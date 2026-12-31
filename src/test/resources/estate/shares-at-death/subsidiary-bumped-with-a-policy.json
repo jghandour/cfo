@@ -1,0 +1,79 @@
+{
+  "year": 2026,
+  "finalReturns": {
+    "people": [
+      {
+        "dateOfDeath": "2026-06-15",
+        "id": "p1",
+        "name": "Alex",
+        "age": 80
+      }
+    ]
+  },
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "windUp": {
+        "subsidiaries": [
+          {
+            "corporationId": "opco",
+            "payoutShare": 1,
+            "propertyDistributed": true,
+            "lastAcquiredControl": {
+              "investmentsFairMarketValue": 80000,
+              "investmentsCostAmount": 60000
+            },
+            "bumpDesignated": 5000
+          }
+        ]
+      }
+    },
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "windUp": {
+        "cash": 50000,
+        "shareClasses": [
+          {
+            "id": "common",
+            "paidUpCapital": 30000
+          }
+        ],
+        "shareholders": [
+          {
+            "corporationId": "holdco",
+            "holdings": [
+              {
+                "shareClassId": "common",
+                "shares": 100,
+                "adjustedCostBase": 60000
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "lifeInsurancePolicies": [
+    {
+      "corporationId": "holdco",
+      "insuredId": "p1",
+      "adjustedCostBasis": 0
+    }
+  ],
+  "holdings": [
+    {
+      "holderId": "p1",
+      "corporationId": "holdco",
+      "sharesAdjustedCostBase": 0
+    }
+  ],
+  "otherHoldings": [
+    {
+      "corporationId": "opco",
+      "holderCorporationId": "holdco",
+      "payoutShare": 1
+    }
+  ]
+}

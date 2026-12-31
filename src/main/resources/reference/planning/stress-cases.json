@@ -1,0 +1,52 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "The presets a plan is run through (POST /api/v1/simulations/stress), each a case of the kind a request could write itself: hypothetical, each modelled on a historical episode and milder than it.",
+      "MARKET: a path from the start or the plan's retirement (its first, or the start for a plan already retired), in stretches of years. Returns are excess returns over what each investment is expected to earn (its own or its account's annualReturnRate), compounded with it, so a fund expected at 6% earns 1.06 × (1 + the excess) − 1; cash keeps its own rate. One excess for every investment a year (no asset classes yet). After the path, the assumptions again (no rebound)."
+    ],
+    "CRASH_AT_RETIREMENT": "At 6% expected: -25.8% in the retirement's year, then -9.9%. Modelled on 2008, when the S&P/TSX Composite fell 35% (price).",
+    "CRASH_NOW": "The same two years from the start.",
+    "LOST_DECADE": "Ten years 4 points below expected (6% expected: 2%). Modelled on 2000-2009, when the S&P 500 returned -0.95% a year.",
+    "HIGH_INFLATION": "Ten years at 6% inflation, investment returns as expected, so their real returns shrink. Modelled on Canada's 1974-1982, 7.2% to 12.5% a year.",
+    "STAGFLATION": "High inflation and the lost decade together.",
+    "HISTORICAL": "Each year since 1928 in a run of its own: US stock returns (S&P 500, dividends in) and Canadian inflation as they came from that year (reference/planning/market-history.json), from the retirement, as departures from their own average around the plan's assumptions (a fund expected at 6% earns 6% plus the year's return's departure; inflation is the plan's times the year's departure), the assumptions after 2025. Not milder than history: history itself, centred on the plan's assumptions.",
+    "LONGEVITY": "Every taxpayer planned to die younger lives to 100.",
+    "EARLY_DEATH": "Each taxpayer in a run of their own dies five years after their own retirement (after the start if already retired); one planned to die sooner keeps their own age.",
+    "CAPITAL_GAINS_TWO_THIRDS": "TAX_RULES: the law changed, not the market. Capital gains included at two-thirds from the plan's second year, an individual's or a graduated rate estate's first $250,000 of a year's net gains at one-half (taken as fixed: the proposal didn't index it), a corporation's and other trusts' all at two-thirds (the CDA taking one-third); net capital losses of other years used at the year's rate (s. 111(1.1)). The 2024 federal proposal (Budget 2024; Finance's legislative proposals of August 2024, s. 38.01), withdrawn in 2025: a law that was proposed, not an episode."
+  },
+  "presets": {
+    "CRASH_AT_RETIREMENT": {"_type": "MARKET", "from": "RETIREMENT", "path": [{"excessReturnRate": -0.30}, {"excessReturnRate": -0.15}]},
+    "CRASH_NOW": {"_type": "MARKET", "from": "START", "path": [{"excessReturnRate": -0.30}, {"excessReturnRate": -0.15}]},
+    "LOST_DECADE": {"_type": "MARKET", "from": "RETIREMENT", "path": [{"years": 10, "excessReturnRate": -0.04}]},
+    "HIGH_INFLATION": {"_type": "MARKET", "from": "RETIREMENT", "path": [{"years": 10, "inflationRate": 0.06}]},
+    "STAGFLATION": {"_type": "MARKET", "from": "RETIREMENT", "path": [{"years": 10, "inflationRate": 0.06, "excessReturnRate": -0.04}]},
+    "HISTORICAL": {"_type": "HISTORICAL", "from": "RETIREMENT"},
+    "LONGEVITY": {"_type": "LONGER_LIFE", "age": 100},
+    "EARLY_DEATH": {"_type": "EARLY_DEATH", "yearsAfterRetirement": 5},
+    "CAPITAL_GAINS_TWO_THIRDS": {"_type": "TAX_RULES", "changes": [{"_type": "CAPITAL_GAINS_INCLUSION", "yearsAfterStart": 1,
+      "rate": 0.6666666666666667, "lowerRateUpTo": 250000, "lowerRate": 0.5}]}
+  },
+  "sources": [
+    {
+      "name": "Finance Canada - Explanatory Notes to Legislative Proposals Relating to the Income Tax Act and Regulations (Capital Gains Inclusion Rate), August 2024: s. 38.01, s. 111(1.1), the CDA's s. 89(1)",
+      "url": "https://fin.canada.ca/drleg-apl/2024/ita-lir-0824-n-2-eng.html",
+      "retrieved": "2026-10-27"
+    },
+    {
+      "name": "CBC News - TSX down 35% in 2008",
+      "url": "https://www.cbc.ca/lite/story/1.814643",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "name": "Dimensional Fund Advisors - A Tale of Two Decades: Lessons for Long-Term Investors (S&P 500, 2000-2009: -0.95% a year)",
+      "url": "https://www.dimensional.com/ca-en/insights/a-tale-of-two-decades",
+      "retrieved": "2026-10-21"
+    },
+    {
+      "name": "Federal Reserve Bank of St. Louis (FRED, from the OECD) - Consumer Price Index: All Items: Total for Canada, growth rate, annual",
+      "url": "https://fred.stlouisfed.org/data/CPALTT01CAA657N",
+      "retrieved": "2026-10-21"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "_type": "VEHICLE_OR_VESSEL",
+      "name": "Car",
+      "fairMarketValue": 30000,
+      "encumbrances": 20000
+    }
+  ]
+}

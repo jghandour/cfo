@@ -1,0 +1,154 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 62,
+      "opening": {
+        "tfsaRoom": 100000
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "fund-sale",
+        "name": "Fund sale",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-12-01"
+        },
+        "fromAccountId": "fund",
+        "toAccountId": "chequing"
+      },
+      {
+        "id": "december-sale",
+        "name": "December sale",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-12-20"
+        },
+        "fromAccountId": "xeqt",
+        "toAccountId": "chequing"
+      },
+      {
+        "id": "tfsa-buys",
+        "name": "TFSA buys",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-10"
+        },
+        "fromAccountId": "chequing",
+        "toAccountId": "tfsa"
+      }
+    ]
+  },
+  "incomes": [
+    {
+      "id": "salary",
+      "name": "Salary",
+      "personId": "p1",
+      "_type": "SALARY",
+      "amount": {
+        "_type": "FIXED",
+        "value": 27000
+      },
+      "frequency": "YEARLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-01-15"
+      }
+    }
+  ],
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 20000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "xeqt",
+      "name": "XEQT account",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "xeqt-equity",
+            "name": "All-equity ETF",
+            "balance": 10000,
+            "annualReturnRate": 0,
+            "security": "XEQT",
+            "adjustedCostBase": 15000
+          }
+        ]
+      }
+    },
+    {
+      "id": "fund",
+      "name": "Fund account",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "fund-equity",
+            "name": "Fund",
+            "balance": 10000,
+            "annualReturnRate": 0,
+            "adjustedCostBase": 5000
+          }
+        ]
+      }
+    },
+    {
+      "id": "tfsa",
+      "name": "TFSA",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "tfsa-equity",
+            "name": "All-equity ETF",
+            "balance": 0,
+            "annualReturnRate": 0,
+            "security": "XEQT"
+          }
+        ]
+      }
+    }
+  ]
+}

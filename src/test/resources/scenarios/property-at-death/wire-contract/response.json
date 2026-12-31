@@ -1,0 +1,139 @@
+{
+  "depreciableClasses": {
+    "bakery-equipment": {
+      "additions": 0,
+      "classNumber": "8",
+      "incomeFrom": "BUSINESS",
+      "proceedsOfDispositions": 10000,
+      "recapturedCapitalCostAllowance": 0,
+      "terminalLoss": 20000,
+      "undepreciatedCapitalCost": 30000,
+      "undepreciatedCapitalCostAfter": 20000,
+      "businessName": "Alex's Bakery"
+    },
+    "rental-appliances": {
+      "additions": 0,
+      "classNumber": "8",
+      "incomeFrom": "RENTAL",
+      "proceedsOfDispositions": 4000,
+      "recapturedCapitalCostAllowance": 2000,
+      "terminalLoss": 0,
+      "undepreciatedCapitalCost": 2000,
+      "undepreciatedCapitalCostAfter": -2000
+    },
+    "practice-computers": {
+      "additions": 0,
+      "classNumber": "50",
+      "incomeFrom": "PROFESSION",
+      "proceedsOfDispositions": 1500,
+      "recapturedCapitalCostAllowance": 500,
+      "terminalLoss": 0,
+      "undepreciatedCapitalCost": 1000,
+      "undepreciatedCapitalCostAfter": -500,
+      "businessName": "Alex Consulting"
+    }
+  },
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "finalReturn": {
+    "otherDeductions": 0,
+    "otherIncome": 0,
+    "pensionIncome": 0,
+    "rentalIncome": 2000,
+    "businessIncome": -20000,
+    "professionalIncome": 500,
+    "commissionIncome": 0,
+    "rrspDeduction": 0,
+    "rrspIncome": 0,
+    "taxableCapitalGains": 0,
+    "totalCapitalGains": 0
+  },
+  "properties": [
+    {
+      "adjustedCostBase": 50000,
+      "capitalGain": 0,
+      "deemedProceeds": 10000,
+      "depreciationDeemedAllowed": 40000,
+      "designatedBenefit": 0,
+      "eligibleAmount": 0,
+      "fairMarketValue": 10000,
+      "propertyId": "ovens",
+      "passesTo": "ESTATE",
+      "principalResidenceExemption": 0,
+      "recipientCost": 10000,
+      "refundOfPremiums": 0,
+      "rolledOver": false,
+      "rrifDeemedReceived": 0,
+      "rrspDeemedReceived": 0,
+      "toEstate": 10000,
+      "toSpouse": 0,
+      "type": "DEPRECIABLE_PROPERTY",
+      "recipientCapitalCost": 50000
+    },
+    {
+      "adjustedCostBase": 5000,
+      "capitalGain": 0,
+      "deemedProceeds": 4000,
+      "depreciationDeemedAllowed": 1000,
+      "designatedBenefit": 0,
+      "eligibleAmount": 0,
+      "fairMarketValue": 4000,
+      "propertyId": "fridge-and-stove",
+      "passesTo": "ESTATE",
+      "principalResidenceExemption": 0,
+      "recipientCost": 4000,
+      "refundOfPremiums": 0,
+      "rolledOver": false,
+      "rrifDeemedReceived": 0,
+      "rrspDeemedReceived": 0,
+      "toEstate": 4000,
+      "toSpouse": 0,
+      "type": "DEPRECIABLE_PROPERTY",
+      "recipientCapitalCost": 5000
+    },
+    {
+      "adjustedCostBase": 3000,
+      "capitalGain": 0,
+      "deemedProceeds": 1500,
+      "depreciationDeemedAllowed": 1500,
+      "designatedBenefit": 0,
+      "eligibleAmount": 0,
+      "fairMarketValue": 1500,
+      "propertyId": "laptop",
+      "passesTo": "ESTATE",
+      "principalResidenceExemption": 0,
+      "recipientCost": 1500,
+      "refundOfPremiums": 0,
+      "rolledOver": false,
+      "rrifDeemedReceived": 0,
+      "rrspDeemedReceived": 0,
+      "toEstate": 1500,
+      "toSpouse": 0,
+      "type": "DEPRECIABLE_PROPERTY",
+      "recipientCapitalCost": 3000
+    }
+  ],
+  "spouse": {
+    "otherDeductions": 0,
+    "otherIncome": 0,
+    "pensionIncome": 0,
+    "rentalIncome": 0,
+    "businessIncome": 0,
+    "professionalIncome": 0,
+    "commissionIncome": 0,
+    "rrspDeduction": 0,
+    "rrspIncome": 0,
+    "taxableCapitalGains": 0,
+    "totalCapitalGains": 0
+  },
+  "year": 2026
+}

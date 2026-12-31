@@ -1,0 +1,177 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Guidance on the application of the split income rules for adults",
+    "edition": "page modified 2019-07-10",
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults.html",
+    "read": "2026-11-11",
+    "section": "Examples, Example 1: Dividends to adult child away at school"
+  },
+  "notes": [
+    "The guidance gives no year and no amounts: each case is of 2026, a year the calculator offers (s. 120.4 has read the same for these rules since 2018 and reads no yearly figure for them), and each dividend is a fictional $10,000, grossed up.",
+    "The guidance wrote of the December 2017 proposals before Royal Assent; enacted, s. 120.4(1) says 'attained the age of 24 years before the year' for its 'age 25 or over' and 'attained the age of 17 years but not 24' for its 'between the age of 18 and 24', and (1.1)(c)(i) 'attained the age of 64 years before the year' for 'over 65'. Each age is typed as the person's age at the end of 2026 (born June 15).",
+    "Its general assumption, that each amount 'would otherwise be split income from a Related Business', is typed as each corporation carrying on a business (carriesOnBusiness) with a source individual owning 10% or more of its value or actively engaged in it; a shareholder's part the guidance doesn't give is typed and said so.",
+    "A trust's distribution of a corporation's dividend, designated under s. 104(19), is a taxable dividend on the trust's shares: typed as the corporation's dividend to a beneficiary with no shares of their own (votes and value nil), as the projection asks it (docs/model/trusts.md)."
+  ],
+  "cases": [
+    {
+      "name": "child-1",
+      "quote": "The following examples are intended to provide general guidance on how the Agency intends to administer the different Excluded Amounts. The examples assume that all of the taxpayers are residents of Canada at all relevant times and that the amounts received by the individual would otherwise be split income from a Related Business unless the payment is of an Excluded Amount. It is also assumed in the examples that, unless otherwise stated, shares of a corporation were not acquired as a consequence of the death of a person, and individuals between the age of 18 and 24 did not otherwise make a capital contribution to the Related Business with Arm’s Length Capital. Where relevant, the examples indicate where the payment could be considered more than one kind of Excluded Amounts but such additional comments are generally for illustrative purposes only and may depend on a review of the facts and circumstances of the particular case. Example 1: Dividends to adult child away at school Facts - Opco carries on an active business supplying parts to an auto parts manufacturer. The sole shareholder of Opco is Holdco. The shareholders of Holdco are Parent A and Family Trust, a discretionary trustFootnote 5 for the benefit of Parent B, Child 1 and Child 2. Parent A and Family Trust each owns a separate class of shares of Holdco. Parent A is the founder of Opco’s business and is the controlling shareholder of Holdco. - Child 1 is age 23 and is a full-time graduate student at a university and is away from home for most of the year either attending classes during the school term or working part-time as a research assistant during the summer. Child 1 has never performed any functions for Holdco or Opco and has not made any other contribution to Holdco or Opco and its business. - Child 2 is age 16 and is a high school student. - Opco pays a dividend to Holdco. Holdco pays a dividend on the class of shares held by Family Trust. Family Trust distributes the full amount of the dividend to Child 1 and that amount is included in computing the income of Child 1. Conclusion The Proposals will apply to the amount received by Child 1 from the Family Trust. The amount received by Child 1 will be split income and subject to tax at the top marginal rate. Explanation The distribution received by Child 1 will be split income unless it is an Excluded Amount. In general, a payment received by an individual will be an Excluded Amount if - the amount is paid directly or indirectly from a business other than a Related Business; - the amount is received from an Excluded Business; - the individual is between the ages of 18 and 24 and the amount does not exceed: the Safe Harbour Capital Return, or a Reasonable Return on contributions of Arm’s Length Capital; - the individual is age 25 or over and the amount is from Excluded Shares; or - the individual is age 25 or over and the amount represents a Reasonable Return based on: - the work performed by the individual in support of the Related Business; - the property contributed directly or indirectly by the individual in support of the Related Business; - the risks assumed by the individual in respect of the Related Business; - the total amounts paid by any person or partnership to or for the benefit of the individual in respect of the Related Business; and - any other factors that may be relevant. In the circumstances, the amount received by Child 1 will not be an Excluded Amount and will be split income. Child 1 is between the ages of 18 and 24 and has never worked in the business. As a result, the amount received by Child 1 is not from an Excluded Business in respect of Child 1 as Child 1 has not been Actively Engaged in the activities of the business. As well, because Child 1 has never contributed property in support of Opco’s business, Child 1 cannot rely on the Safe Harbour Capital Return, or a Reasonable Return on contributions of Arm’s Length Capital. If the Family Trust had distributed any part of the dividend to Child 2, the full amount of the dividend would have been subject to the higher tax on split income under existing law as Child 2 is a minor. There is no change in the law in this respect.",
+      "notes": [
+        "Child 1, 23 (attained 17 but not 24 before the year), a full-time student who never worked in or contributed to the business, gets the Family Trust's distribution of Holdco's dividend. Parent A, Child 1's parent (s. 251(6)(a)), controls Holdco, which holds all of Opco: Parent A's part of Holdco's value isn't given, typed at half (the trust's class the rest, not typed: no beneficiary's interest is needed for the related business)."
+      ],
+      "request": {
+        "year": 2026,
+        "individual": {
+          "id": "child-1",
+          "birthDate": "2003-06-15",
+          "sourceIndividuals": [
+            "parent-a",
+            "parent-b",
+            "child-2"
+          ],
+          "holdings": [
+            {
+              "corporationId": "holdco",
+              "averageWeeklyHours": 0,
+              "votes": 0,
+              "value": 0
+            }
+          ],
+          "fullTimeStudent": true
+        },
+        "corporations": [
+          {
+            "id": "holdco",
+            "servicesIncome": false,
+            "professionalCorporation": false,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": true,
+            "shareholders": [
+              {
+                "personId": "parent-a",
+                "value": 0.5
+              }
+            ]
+          },
+          {
+            "id": "opco",
+            "servicesIncome": false,
+            "professionalCorporation": false,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": true,
+            "shareholders": [
+              {
+                "corporationId": "holdco",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "dividends": [
+          {
+            "corporationId": "holdco",
+            "taxableAmount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/dividends/0/excluded",
+          "quoted": "The amount received by Child 1 will be split income",
+          "value": false
+        },
+        {
+          "path": "/dividends/0/exclusion",
+          "quoted": "The amount received by Child 1 will be split income",
+          "value": null
+        },
+        {
+          "path": "/splitIncome",
+          "quoted": "The amount received by Child 1 will be split income",
+          "value": 10000,
+          "reads": "the whole dividend typed: the source gives no amount"
+        }
+      ]
+    },
+    {
+      "name": "child-2",
+      "quote": "The following examples are intended to provide general guidance on how the Agency intends to administer the different Excluded Amounts. The examples assume that all of the taxpayers are residents of Canada at all relevant times and that the amounts received by the individual would otherwise be split income from a Related Business unless the payment is of an Excluded Amount. It is also assumed in the examples that, unless otherwise stated, shares of a corporation were not acquired as a consequence of the death of a person, and individuals between the age of 18 and 24 did not otherwise make a capital contribution to the Related Business with Arm’s Length Capital. Where relevant, the examples indicate where the payment could be considered more than one kind of Excluded Amounts but such additional comments are generally for illustrative purposes only and may depend on a review of the facts and circumstances of the particular case. Example 1: Dividends to adult child away at school Facts - Opco carries on an active business supplying parts to an auto parts manufacturer. The sole shareholder of Opco is Holdco. The shareholders of Holdco are Parent A and Family Trust, a discretionary trustFootnote 5 for the benefit of Parent B, Child 1 and Child 2. Parent A and Family Trust each owns a separate class of shares of Holdco. Parent A is the founder of Opco’s business and is the controlling shareholder of Holdco. - Child 1 is age 23 and is a full-time graduate student at a university and is away from home for most of the year either attending classes during the school term or working part-time as a research assistant during the summer. Child 1 has never performed any functions for Holdco or Opco and has not made any other contribution to Holdco or Opco and its business. - Child 2 is age 16 and is a high school student. - Opco pays a dividend to Holdco. Holdco pays a dividend on the class of shares held by Family Trust. Family Trust distributes the full amount of the dividend to Child 1 and that amount is included in computing the income of Child 1. Conclusion The Proposals will apply to the amount received by Child 1 from the Family Trust. The amount received by Child 1 will be split income and subject to tax at the top marginal rate. Explanation The distribution received by Child 1 will be split income unless it is an Excluded Amount. In general, a payment received by an individual will be an Excluded Amount if - the amount is paid directly or indirectly from a business other than a Related Business; - the amount is received from an Excluded Business; - the individual is between the ages of 18 and 24 and the amount does not exceed: the Safe Harbour Capital Return, or a Reasonable Return on contributions of Arm’s Length Capital; - the individual is age 25 or over and the amount is from Excluded Shares; or - the individual is age 25 or over and the amount represents a Reasonable Return based on: - the work performed by the individual in support of the Related Business; - the property contributed directly or indirectly by the individual in support of the Related Business; - the risks assumed by the individual in respect of the Related Business; - the total amounts paid by any person or partnership to or for the benefit of the individual in respect of the Related Business; and - any other factors that may be relevant. In the circumstances, the amount received by Child 1 will not be an Excluded Amount and will be split income. Child 1 is between the ages of 18 and 24 and has never worked in the business. As a result, the amount received by Child 1 is not from an Excluded Business in respect of Child 1 as Child 1 has not been Actively Engaged in the activities of the business. As well, because Child 1 has never contributed property in support of Opco’s business, Child 1 cannot rely on the Safe Harbour Capital Return, or a Reasonable Return on contributions of Arm’s Length Capital. If the Family Trust had distributed any part of the dividend to Child 2, the full amount of the dividend would have been subject to the higher tax on split income under existing law as Child 2 is a minor. There is no change in the law in this respect.",
+      "notes": [
+        "Child 2, 16 (not 17 before the year): the guidance's 'If the Family Trust had distributed any part of the dividend to Child 2'. No exclusion of (e) to (g) reaches one under 17, and the shares weren't acquired on a death ((a))."
+      ],
+      "request": {
+        "year": 2026,
+        "individual": {
+          "id": "child-2",
+          "birthDate": "2010-06-15",
+          "sourceIndividuals": [
+            "parent-a",
+            "parent-b",
+            "child-1"
+          ],
+          "holdings": [
+            {
+              "corporationId": "holdco",
+              "averageWeeklyHours": 0,
+              "votes": 0,
+              "value": 0
+            }
+          ]
+        },
+        "corporations": [
+          {
+            "id": "holdco",
+            "servicesIncome": false,
+            "professionalCorporation": false,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": true,
+            "shareholders": [
+              {
+                "personId": "parent-a",
+                "value": 0.5
+              }
+            ]
+          },
+          {
+            "id": "opco",
+            "servicesIncome": false,
+            "professionalCorporation": false,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": true,
+            "shareholders": [
+              {
+                "corporationId": "holdco",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "dividends": [
+          {
+            "corporationId": "holdco",
+            "taxableAmount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/dividends/0/excluded",
+          "quoted": "the full amount of the dividend would have been subject to the higher tax on split income",
+          "value": false
+        },
+        {
+          "path": "/dividends/0/exclusion",
+          "quoted": "the full amount of the dividend would have been subject to the higher tax on split income",
+          "value": null
+        },
+        {
+          "path": "/splitIncome",
+          "quoted": "the full amount of the dividend would have been subject to the higher tax on split income",
+          "value": 10000,
+          "reads": "the whole dividend typed: the source gives no amount"
+        }
+      ]
+    }
+  ]
+}

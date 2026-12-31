@@ -1,0 +1,35 @@
+{
+  "slug": "personal-benefit-sales-tax-credits",
+  "entries": [
+    {
+      "id": "sales-tax-credits-within-year-changes-and-trillium-exclusions",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "ONTARIO_TAXATION_ACT", "section": "98" },
+        { "act": "ONTARIO_TAXATION_ACT", "section": "103.6(4)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The request carries one province (at the benefit year's start), one departure/return pair, and one spouse per benefit year; it has no field for a move to another province, a second period abroad, a second union after separation within the same benefit year, shared/mobile/land-lease/life-lease/non-owner/exempt homes, rent paid in work, moves within Ontario other than out of Northern Ontario, medical separation elections (s. 103.6(4)), s. 103.13(3) regulation, or Ontario's January 2026 one-time trillium top-up.",
+      "reason": "Single-province annual benefit requests keep the API bounded for household plans."
+    },
+    {
+      "id": "sales-tax-credits-planning-standalone-fields",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.personal.benefit.credit.SalesTaxCreditCalculator$SalesTaxCreditsRequest$Residence.heldAtYearEnd",
+        "com.jagsits.financial.personal.benefit.credit.SalesTaxCreditCalculator$SalesTaxCreditsRequest.spouseClaimsResidenceCredits"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "In the projection, household residence costs default heldAtYearEnd to true (a plan does not abandon a principal residence without replacement) and assign residence credits to the household's occupant rather than toggling spouseClaimsResidenceCredits.",
+      "reason": "Standalone residence-abandonment and manual spouse-claimant switches are intentionally defaulted in the projection."
+    }
+  ]
+}

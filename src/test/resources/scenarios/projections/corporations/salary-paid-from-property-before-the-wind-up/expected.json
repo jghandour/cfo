@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.sharesEstateTax": 1537.15,
+  "years[year=2026].nominal.netWorth.corporations": 16638.25,
+  "years[year=2027].nominal.netWorth.estates": 15101.1,
+  "years[year=2026].nominal.payrollDeductions": 3361.75,
+  "summary.estates[nominal.personId=p2].nominal.sharesEstateTax": 1537.15,
+  "years[year=2026].corporations.opco.nominal.activeBusinessIncome": -63361.75,
+  "years[year=2026].corporations.opco.nominal.adjustedCostBase": 31868.09,
+  "years[year=2026].household.income.nominal.salary": 60000,
+  "years[year=2026].corporations.opco.nominal.payroll": 63361.75,
+  "summary.estates[nominal.personId=p2].nominal.shares": 16638.25
+}

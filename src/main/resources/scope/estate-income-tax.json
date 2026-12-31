@@ -1,0 +1,2058 @@
+{
+  "slug": "estate-income-tax",
+  "entries": [
+    {
+      "id": "t3-other-kinds-of-income",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T3",
+          "line": "2"
+        },
+        {
+          "form": "T3",
+          "line": "6"
+        },
+        {
+          "form": "T3",
+          "line": "7"
+        },
+        {
+          "form": "T3",
+          "line": "8"
+        },
+        {
+          "form": "T3",
+          "line": "9"
+        },
+        {
+          "form": "T3",
+          "line": "10"
+        },
+        {
+          "form": "T3",
+          "line": "11"
+        },
+        {
+          "form": "T3_SLIP",
+          "line": "22"
+        },
+        {
+          "form": "T3_SLIP",
+          "line": "24"
+        },
+        {
+          "form": "T3_SLIP",
+          "line": "31"
+        },
+        {
+          "form": "T3_SLIP",
+          "line": "33"
+        },
+        {
+          "form": "T3_SLIP",
+          "line": "35"
+        },
+        {
+          "form": "T3_SLIP",
+          "line": "37"
+        },
+        {
+          "form": "T3_SLIP",
+          "line": "46"
+        },
+        {
+          "form": "T3_SLIP",
+          "line": "47"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The request gives a trust's capital gains, dividends, foreign and other investment income and other income; it has no field for pension income (T3 line 2), business, farming, fishing or rental income (lines 6 to 9), the income a deemed disposition gives beside its capital gains (line 10, Form T1055's land inventory and resource property), or Schedule 130's add-back (line 11), nor for foreign income from a business, from real property or from more than one country (taken as one country's property income). The return is worked out as if the trust had none, and its slips carry none of their boxes.",
+      "reason": "A household's estates and trusts never meet it (the owner's rule: a fact the law asks becomes an input only where a plan can reach it). A plan's trusts hold shares and portfolio investments."
+    },
+    {
+      "id": "t3-other-deductions",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T3",
+          "line": "16"
+        },
+        {
+          "form": "T3",
+          "line": "17"
+        },
+        {
+          "form": "T3",
+          "line": "18"
+        },
+        {
+          "form": "T3",
+          "line": "19"
+        },
+        {
+          "form": "T3",
+          "line": "23"
+        },
+        {
+          "form": "T3",
+          "line": "24"
+        },
+        {
+          "form": "T3",
+          "line": "25"
+        },
+        {
+          "form": "T3",
+          "line": "36"
+        },
+        {
+          "form": "T3",
+          "line": "37"
+        },
+        {
+          "form": "T3",
+          "line": "38"
+        },
+        {
+          "form": "T3",
+          "line": "39"
+        },
+        {
+          "form": "T3",
+          "line": "40"
+        },
+        {
+          "form": "T3",
+          "line": "41"
+        },
+        {
+          "form": "T3",
+          "line": "42"
+        },
+        {
+          "form": "T3",
+          "line": "43"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Of the deductions from total income the request gives carrying charges and interest expenses (line 15) alone, and of those from net income the non-capital and net capital losses of other years (lines 34 and 35): no field gives trustee fees (lines 16 to 18), an allowable business investment loss (line 19), other deductions but the foreign tax s. 20(11) and (12) deduct (line 20), a beneficiary's taxable benefits (lines 23 to 25), or the other deductions of lines 36 to 43 (foreign income exempt by treaty, farm and limited partnership losses, restricted interest and financing expenses). The return is worked out as if there were none.",
+      "reason": "A household's estates and trusts never meet it (the owner's rule: a fact the law asks becomes an input only where a plan can reach it)."
+    },
+    {
+      "id": "t3-other-taxes-and-credits",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "212(1)(c)"
+        }
+      ],
+      "formLines": [
+        {
+          "form": "T3",
+          "line": "46"
+        },
+        {
+          "form": "T3",
+          "line": "49"
+        },
+        {
+          "form": "T3",
+          "line": "52"
+        },
+        {
+          "form": "T3",
+          "line": "53"
+        },
+        {
+          "form": "T3",
+          "line": "54"
+        },
+        {
+          "form": "T3",
+          "line": "55"
+        },
+        {
+          "form": "T3",
+          "line": "56"
+        },
+        {
+          "form": "T3",
+          "line": "57"
+        },
+        {
+          "form": "T3",
+          "line": "58"
+        },
+        {
+          "form": "T3",
+          "line": "59"
+        },
+        {
+          "form": "T3",
+          "line": "60"
+        },
+        {
+          "form": "T3",
+          "line": "61"
+        },
+        {
+          "form": "T3",
+          "line": "62"
+        },
+        {
+          "form": "T3",
+          "line": "63"
+        },
+        {
+          "form": "T3",
+          "line": "64"
+        },
+        {
+          "form": "T3",
+          "line": "65"
+        },
+        {
+          "form": "T3",
+          "line": "66"
+        },
+        {
+          "form": "T3",
+          "line": "67"
+        },
+        {
+          "form": "T3",
+          "line": "68"
+        },
+        {
+          "form": "T3",
+          "line": "69"
+        },
+        {
+          "form": "T3",
+          "line": "70"
+        },
+        {
+          "form": "T3",
+          "line": "71"
+        },
+        {
+          "form": "T3",
+          "line": "72"
+        },
+        {
+          "form": "T3",
+          "line": "73"
+        },
+        {
+          "form": "T3",
+          "line": "74"
+        },
+        {
+          "form": "T3",
+          "line": "75"
+        },
+        {
+          "form": "T3",
+          "line": "76"
+        },
+        {
+          "form": "T3",
+          "line": "77"
+        },
+        {
+          "form": "T3",
+          "line": "79"
+        },
+        {
+          "form": "T3",
+          "line": "80"
+        },
+        {
+          "form": "T3_SLIP",
+          "line": "38"
+        },
+        {
+          "form": "T3_SLIP",
+          "line": "45"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The return's taxes are Part I's and the province's (lines 47 and 48) and its credit the tax paid by instalments (line 51). No field gives a non-resident beneficiary (Part XII.2, line 49 and the slip's box 38; Part XIII, s. 212(1)(c)), Part II.2 tax (line 46), tax deducted at source, a capital gains refund, an investment tax credit or a province's refundable credits (lines 52 to 77), so none is worked.",
+      "reason": "A household's estates and trusts never meet it (the owner's rule: a fact the law asks becomes an input only where a plan can reach it). A plan's beneficiaries are residents of Canada."
+    },
+    {
+      "id": "t3-estate-facts-not-asked",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "104(24)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "118.1(5.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "104(13.4)"
+        }
+      ],
+      "formLines": [
+        {
+          "form": "T3_SLIP",
+          "line": "30"
+        },
+        {
+          "form": "T3_SLIP",
+          "line": "42"
+        },
+        {
+          "form": "T3_SLIP",
+          "line": "48"
+        },
+        {
+          "form": "T3_SLIP",
+          "line": "55"
+        },
+        {
+          "form": "T3_SLIP",
+          "line": "57"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The request has no field for a taxation year's start (it gives its end, `taxYearEnd`: the year begins January 1, or the day after an earlier year ended in the calendar year), gifts of property other than publicly listed securities or of other years (s. 118.1(5.1)'s 60 months), amounts made payable but not paid (s. 104(24): what an allocation gives is paid), rights or things and s. 104(13.4)'s income in an allocation, property bought during the year (each holding's cost amount is one figure), the beneficiaries' shares of income computed without reference to the Act (s. 104(13.1) A, taken as the allocations'), a graduated rate estate's designation in its first return (taken as `trustType` says), a suspended loss carried in from an earlier year (the response gives the year's own, `suspendedLoss`), or a slip's capital gains eligible for the deduction, cost base adjustment and donations (boxes 30, 42, 48, 55 and 57). The return is worked out as if none applied.",
+      "reason": "A household's estates and trusts never meet it (the owner's rule: a fact the law asks becomes an input only where a plan can reach it)."
+    },
+    {
+      "id": "t3-minimum-tax-other-adjustments",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "127.52(1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "127.55"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "127.51"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The minimum tax's adjusted taxable income adds the gains' untaxed part, 30% of the gains on gifted publicly listed securities (`giftedSecuritiesCapitalGains`, s. 127.52(1)(d.1)) and half the carrying charges the request has ((j)(ii)); no field gives the rental, film and resource deductions and the carrying charges on them and on tax shelters (s. 127.52(1)(b) to (d), (e), (e.1), (j)(i), (iii) to (vi)), nor a trust s. 127.55 frees of the tax other than a graduated rate estate (s. 127.55(f)(i)) and an alter ego or joint spousal or common-law partner trust in the taxation year of its lifetime beneficiary's death (s. 127.55(e)), nor a qualified disability trust's exemption (s. 127.51 C (a)), so none is worked.",
+      "reason": "A household's estates and trusts never meet it (the owner's rule: a fact the law asks becomes an input only where a plan can reach it)."
+    },
+    {
+      "id": "t3-lifetime-trust-elections",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "104(4)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "104(13.1)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "An alter ego or joint trust's election out of s. 104(4)(a)(ii.1) has no field (its type is then given as an inter vivos trust's), and in the year of the lifetime beneficiary's death no s. 104(13.1) or (13.2) designation is made where the deemed disposition's taxable gains are more than what is paid out.",
+      "reason": "A household's estates and trusts never meet it (the owner's rule: a fact the law asks becomes an input only where a plan can reach it)."
+    },
+    {
+      "id": "t3-trust-created-before-1972",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "104(4)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.estate.TrustCreatedInTime$Validator",
+      "roadmap": null,
+      "behavior": "A trust created before January 1, 1972 is refused on `trustCreated` (\"a trust created before 1972 isn't covered\"): its 21-year days count from that day, not from its creation (s. 104(4)(b)(i)).",
+      "reason": "A household's trusts were created after 1971."
+    },
+    {
+      "id": "t3-planning-standalone-fields",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest.amountsDesignated",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest.deemedDispositionGains",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest.donationsClaimed",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest.foreignNonBusinessIncomeTaxDeducted",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest.foreignTaxCreditClaimed",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest.giftedSecuritiesCapitalGains",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest.incomeAllocations",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest.minimumTaxCarryover",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest.minimumTaxCarryoverClaimed",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest.netCapitalLossDeduction",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest.nonCapitalLossDeduction",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest.policy",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest$Allocation.incomeOfTheTrust",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest$Allocation.slip",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest$DistributedProperty.costAmount",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest$DistributedProperty.fairMarketValue",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest$DividendsOnTheShares.capitalGainAtDeathPerShare",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest$Received.designatedToAPartnershipWhoseMembersQualify",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest$Received.designatedToAPrivateCorporationAndPaidByAnotherPrivateCorporation",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest$Received.designatedToATrustThatDoesNotDesignateIt",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest$Received.receivedByAnIndividual",
+        "com.jagsits.financial.estate.EstateIncomeTaxRequest$Received.receivedUnderSubsection84_3"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "In the projection a trust's allocations give each beneficiary's payout by kind (`allocations`), never standalone overrides (`amountsDesignated`, `incomeAllocations`, `policy`, manual loss/AMT/donation/FTC claim overrides, scalar `minimumTaxCarryover`, `deemedDispositionGains` outside holdings, or `giftedSecuritiesCapitalGains`), a slip's boxes (`slip`), or a share of the trust's income apart from the payout (`incomeOfTheTrust`: s. 104(13.1)'s A is what the trust paid them, a gain whole); a distribution is a share of a holding (a rollout), never a property given whole with its `costAmount` and `fairMarketValue`; no holding gives a `capitalGainAtDeathPerShare` (an estate's shares at the death are the shares at death calculator's); and a holding's dividends are never given as received under s. 84(3), as an individual's, or as designated to a private corporation, a trust or a partnership that keeps them qualified.",
+      "reason": "The plan's trusts pay out income by kind and distribute their corporations' shares; their holdings' dividends are ordinary taxable dividends. Standalone callers set every field."
+    },
+    {
+      "id": "t3-schedule-1-excluded-dispositions-and-intermediates",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 1 column 1"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 2 column 1"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 2 column 2"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 2 column 3"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 2 column 4"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 2 column 5"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1021"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1022"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 4 column 1"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 4 column 2"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 4 column 3"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 4 column 4"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 4 column 5"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 5 column 1"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 5 column 2"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 5 column 3"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 5 column 4"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 5 column 5"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1051"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1052"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 6 column 1"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 6 column 2"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 6 column 3"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 6 column 4"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 6 column 5"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1061"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1062"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 7 column 1"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 7 column 2"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 7 column 3"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 7 column 4"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 7 column 5"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1072"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1080"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1071"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1101"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "12"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1130"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "14"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1170"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "16"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "18"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1191"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "22"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "23"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1091"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1092"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "T3 Schedule 1 lines for QFFP, bonds/real-estate/PUP/LPP columns, other-slip gains, ABIL, reserves, non-qualifying gifts, and intermediate totals have no request fields and are taken as nil or rolled into cited totals.",
+      "reason": "Household estates and trusts hold corporate shares and portfolio investments; intermediate subtotals feed cited Schedule 1 lines."
+    },
+    {
+      "id": "t3-schedule-11-excluded-taxes-credits-and-intermediates",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "2"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "3"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "4"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "5"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "6"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "7"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "8"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "9"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "11100"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "11101"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "11102"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "13"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "11108"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "11109"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "18"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "19"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "11160"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "23"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "24"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "11191"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "11190"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "11200"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "11210"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "11213"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "11214"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "32"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "33"
+        },
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "34"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "T3 Schedule 11 lines for QDT recovery tax, foreign/political/ITC/other credits, and bracket/subtotal intermediates have no request fields or roll into cited federal tax lines.",
+      "reason": "Household estates and trusts claim only dividend, donation, foreign non-business, and AMT credits."
+    },
+    {
+      "id": "t3-schedule-11a-excluded-donees-and-intermediates",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "11126"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "11127"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "11128"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "11129"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "6"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "11123"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "11124"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "9"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "10"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "11122"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "11118"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "13"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "11119"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "16"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "17"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "18"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "19"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "20"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "21"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "22"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "23"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "24"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "25"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "26"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "27"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "28"
+        },
+        {
+          "form": "T3_SCHEDULE_11A",
+          "line": "29"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "T3 Schedule 11A lines for cultural/ecological/municipal/U.S. gifts, graduated-rate-estate transfer elections, and intermediate subtotals have no request fields or roll into cited donation lines.",
+      "reason": "Household estates and trusts make Canadian registered charity donations."
+    },
+    {
+      "id": "t3-schedule-12-excluded-amt-adjustments-and-intermediates",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "1"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "2"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "3"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "4"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "5"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "7"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "12030"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "12050"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "12060"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "11"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "12080"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "12090"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "14"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "12110"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "12120"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "12130"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "18"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "19"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "12160"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "12170"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "22"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "24"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "25"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "26A"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "12220"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "12221"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "28"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "29"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "12240"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "31"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "32"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "33"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "34"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "35"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "36"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "37"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "12241"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "39"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "12260"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "42"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "43"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "44"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "12280"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "46"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "47"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "48"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "49"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "50"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "51"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "52"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "54"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "55"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "56"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "57"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "58"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "60"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "62"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "63"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "64"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "66"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "67"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "69"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "70"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "73"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "74"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "75"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "76"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "77"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "78"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "79"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "80"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "81"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "82"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "83"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "84"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "85"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "86A"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "86B"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "86"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "87"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "90"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "91"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "92"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "93"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "94"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "95"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "96"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "97"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "99"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "100"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "101"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "T3 Schedule 12 lines for film/resource/shelter/stock-option AMT adjustments, foreign business tax, AMT surtax/excluded credits, and intermediate calculation lines have no request fields or roll into cited AMT lines.",
+      "reason": "Household estates and trusts incur AMT only from capital gains, gifted securities, dividend gross-up, and carrying charges."
+    },
+    {
+      "id": "t3-schedule-8-excluded-investment-lines-and-intermediates",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "4"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "5"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "7"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "8"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "9"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "10"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "11"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "8160"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "8170"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "8180"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "8190"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "18"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "19"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "8239"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "22"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "23"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "24"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "25"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "26"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "8240"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "29"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "30"
+        },
+        {
+          "form": "T3_SCHEDULE_8",
+          "line": "31"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "T3 Schedule 8 lines for non-resident dividends, split interest/carrying-charge categories, and Part B intermediate subtotals have no separate request fields; investment income and carrying charges are carried on cited totals.",
+      "reason": "Household trust investment income and carrying charges are given as totals rather than per-slip categories."
+    },
+    {
+      "id": "t3-schedule-9-excluded-allocations-and-columns",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9001"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9002"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9003"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9004"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9005"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9006"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9007"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9212"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9213"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9221"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9222"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "922"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9232"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9233"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9241"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9242"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9243"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "924"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9252"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9253"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9262"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9263"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9492"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9493"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9301"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9302"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9303"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "930"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9311"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "931"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9323"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9331"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9332"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9333"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "933"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9342"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9343"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9351"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9352"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "935"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9361"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9362"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "937"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9381"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "938"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9393"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9401"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9402"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9403"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "940"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9411"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9412"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9413"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "941"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9551"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9552"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9553"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "942"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9451"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9452"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "945"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9461"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9462"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "946"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9561"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9562"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "947"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9481"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9482"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "948"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9503"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "9513"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "29301"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "29302"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "29303"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "930-1B"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "49301"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "49302"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "49303"
+        },
+        {
+          "form": "T3_SCHEDULE_9",
+          "line": "930-2B"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "T3 Schedule 9 Part A administrative counts, non-resident (column 2) and preferred-beneficiary (column 3) elections, excluded income boxes, Part XII.2/ITC credits, and cost-base/communal/LCGE boxes have no request fields and are taken as nil.",
+      "reason": "A household trust has resident Canadian beneficiaries receiving ordinary investment and capital-gain allocations."
+    },
+    {
+      "id": "t3on-excluded-qdt-and-intermediates",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T3ON",
+          "line": "2"
+        },
+        {
+          "form": "T3ON",
+          "line": "3"
+        },
+        {
+          "form": "T3ON",
+          "line": "4"
+        },
+        {
+          "form": "T3ON",
+          "line": "5"
+        },
+        {
+          "form": "T3ON",
+          "line": "6"
+        },
+        {
+          "form": "T3ON",
+          "line": "7"
+        },
+        {
+          "form": "T3ON",
+          "line": "8"
+        },
+        {
+          "form": "T3ON",
+          "line": "9"
+        },
+        {
+          "form": "T3ON",
+          "line": "10"
+        },
+        {
+          "form": "T3ON",
+          "line": "11"
+        },
+        {
+          "form": "T3ON",
+          "line": "12"
+        },
+        {
+          "form": "T3ON",
+          "line": "13404"
+        },
+        {
+          "form": "T3ON",
+          "line": "16"
+        },
+        {
+          "form": "T3ON",
+          "line": "17"
+        },
+        {
+          "form": "T3ON",
+          "line": "18"
+        },
+        {
+          "form": "T3ON",
+          "line": "19"
+        },
+        {
+          "form": "T3ON",
+          "line": "20"
+        },
+        {
+          "form": "T3ON",
+          "line": "21"
+        },
+        {
+          "form": "T3ON",
+          "line": "13419"
+        },
+        {
+          "form": "T3ON",
+          "line": "13405"
+        },
+        {
+          "form": "T3ON",
+          "line": "25"
+        },
+        {
+          "form": "T3ON",
+          "line": "26"
+        },
+        {
+          "form": "T3ON",
+          "line": "28"
+        },
+        {
+          "form": "T3ON",
+          "line": "29"
+        },
+        {
+          "form": "T3ON",
+          "line": "30"
+        },
+        {
+          "form": "T3ON",
+          "line": "32"
+        },
+        {
+          "form": "T3ON",
+          "line": "13415"
+        },
+        {
+          "form": "T3ON",
+          "line": "13418"
+        },
+        {
+          "form": "T3ON",
+          "line": "38"
+        },
+        {
+          "form": "T3ON",
+          "line": "39"
+        },
+        {
+          "form": "T3ON",
+          "line": "40"
+        },
+        {
+          "form": "T3ON",
+          "line": "41"
+        },
+        {
+          "form": "T3ON",
+          "line": "42"
+        },
+        {
+          "form": "T3ON",
+          "line": "43"
+        },
+        {
+          "form": "T3ON",
+          "line": "44"
+        },
+        {
+          "form": "T3ON",
+          "line": "45"
+        },
+        {
+          "form": "T3ON",
+          "line": "46"
+        },
+        {
+          "form": "T3ON",
+          "line": "47"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Provincial T3 tax schedule lines for QDT recovery tax and intermediate bracket/surtax/credit subtotals have no request fields or roll into cited provincial tax lines.",
+      "reason": "Household estates and trusts do not model qualified disability trusts; bracket and surtax intermediates feed cited lines."
+    },
+    {
+      "id": "t3-deferred-lcge",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 1 column 2"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 1 column 3"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 1 column 4"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 1 column 5"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1011"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "1012"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses qualified small business corporation share dispositions eligible for the lifetime capital gains exemption (s. 110.6); T3 Schedule 1 QSBCS lines are nil.",
+      "reason": "Lifetime capital gains exemption (s. 110.6) is out of scope."
+    },
+    {
+      "id": "t3-deferred-other-provinces",
+      "status": "DEFERRED",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T3_SCHEDULE_11",
+          "line": "36"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "72"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 NL line 1"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 NL line 2"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 amount A"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 NS line 1"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 NS line 2"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 amount B"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 NB line 1"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 NB line 2"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 amount C"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 PE line 1"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 PE line 2"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 amount D"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 MB line 1"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 MB line 2"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 amount F"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 SK line 1"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 SK line 2"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 amount G"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 AB line 1"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 AB line 2"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 amount H"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 BC line 1"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 BC line 2"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 amount I"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 NU line 1"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 NU line 2"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 amount J"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 NT line 1"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 NT line 2"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 amount K"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 YT line 1"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 YT line 2"
+        },
+        {
+          "form": "T3_SCHEDULE_12",
+          "line": "Chart 3 amount L"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": "Other provinces",
+      "behavior": "No request field expresses Quebec abatement or other provinces/territories AMT Chart 3 rates; returns are single-province Ontario only.",
+      "reason": "Other provinces and territories wait on the multi-province stage."
+    }
+  ]
+}

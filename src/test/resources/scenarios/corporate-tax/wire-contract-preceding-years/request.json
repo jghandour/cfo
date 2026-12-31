@@ -1,0 +1,34 @@
+{
+  "year": 2027,
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "opening": {
+        "notional": {
+          "nonEligibleRdtoh": 3067,
+          "cda": 10000
+        }
+      },
+      "windUp": {
+        "cash": 14983,
+        "investments": 10000,
+        "investmentsCostBase": 20000
+      }
+    }
+  ],
+  "precedingYears": [
+    {
+      "year": 2026,
+      "corporations": [
+        {
+          "id": "opco",
+          "name": "OpCo",
+          "investmentIncome": {
+            "capitalGains": 20000
+          }
+        }
+      ]
+    }
+  ]
+}

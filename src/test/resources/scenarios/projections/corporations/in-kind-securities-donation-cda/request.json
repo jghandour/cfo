@@ -1,0 +1,119 @@
+{
+  "startDate": "2027-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2027-01-01",
+      "lifeExpectancy": 62
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "corp-in-kind-gift",
+        "name": "In-kind donation of securities",
+        "amount": {
+          "_type": "FIXED",
+          "value": 50000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-06-01"
+        },
+        "credit": "DONATION",
+        "inKind": true,
+        "fromAccountId": "opco-investments",
+        "paidBy": {
+          "corporationId": "opco"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true,
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 100000
+        }
+      },
+      "dividends": [
+        {
+          "id": "cap-div",
+          "name": "Capital dividend",
+          "shareClassId": "common",
+          "amount": {
+            "_type": "FIXED",
+            "value": 40000
+          },
+          "type": "CAPITAL",
+          "frequency": "SINGLE",
+          "starts": {
+            "_type": "DATE",
+            "date": "2027-09-01"
+          }
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 100000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "opco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "SUMMARY",
+            "balance": 100000,
+            "adjustedCostBase": 20000
+          }
+        }
+      ]
+    }
+  ]
+}

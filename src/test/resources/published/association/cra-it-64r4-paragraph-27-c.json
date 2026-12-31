@@ -1,0 +1,105 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "IT-64R4 (Consolidated), Corporations: Association and Control (archived)",
+    "edition": "IT-64R4 (Consolidated), latest revision October 13, 2004",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it64r4-consolid/archived-corporations-association-control.html",
+    "read": "2026-11-11",
+    "section": "¶ 27, paragraph 256(1)(c), Example"
+  },
+  "quote": "Two corporations are associated with each other under paragraph 256(1)(c) if the following conditions exist: Each corporation is controlled, directly or indirectly in any manner whatever, by a person. The person controlling one of the corporations is related to the person controlling the other corporation. Either of those two persons owns at least 25 per cent of the issued shares of any class—other than a “specified class” (this term is discussed immediately after the final example in this paragraph)—of the capital stock of each corporation. Example [Figure: Mr. X owns 100% of Corporation X and 25% of Corporation Y; Mr. Y (Mr. X's brother) owns 75% of Corporation Y.]",
+  "notes": "The figure, transcribed in the stored bulletin, as voting common shares; it illustrates the conditions, which it meets, so the corporations are associated.",
+  "request": {
+    "year": 2026,
+    "individuals": [
+      {
+        "id": "mr-x"
+      },
+      {
+        "id": "mr-y"
+      }
+    ],
+    "corporations": [
+      {
+        "id": "x",
+        "name": "Corporation X"
+      },
+      {
+        "id": "y",
+        "name": "Corporation Y"
+      }
+    ],
+    "periods": [
+      {
+        "startDate": "2026-01-01",
+        "relatedIndividuals": [
+          {
+            "personIds": [
+              "mr-x",
+              "mr-y"
+            ]
+          }
+        ],
+        "corporations": [
+          {
+            "corporationId": "x",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "mr-x",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          },
+          {
+            "corporationId": "y",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "mr-x",
+                "shareClassId": "common",
+                "shares": 25
+              },
+              {
+                "holderId": "mr-y",
+                "shareClassId": "common",
+                "shares": 75
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "Two corporations are associated with each other under paragraph 256(1)(c)",
+      "path": "associatedGroups",
+      "value": [
+        {
+          "corporationIds": [
+            "x",
+            "y"
+          ]
+        }
+      ]
+    }
+  ]
+}

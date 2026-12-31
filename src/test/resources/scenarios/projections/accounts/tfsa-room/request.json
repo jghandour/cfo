@@ -1,0 +1,87 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1986-01-01",
+      "retirementDate": "2028-12-31",
+      "lifeExpectancy": 42,
+      "opening": {
+        "tfsaRoom": 5000
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0.025,
+    "wageGrowthRate": 0.025,
+    "shelterRate": 0.025,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "trip",
+        "name": "Trip",
+        "amount": {
+          "_type": "FIXED",
+          "value": 4000,
+          "growth": {
+            "_type": "NONE"
+          }
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-06-01"
+        },
+        "fromAccountId": "tfsa"
+      }
+    ],
+    "transfers": [
+      {
+        "id": "contribution",
+        "name": "TFSA contribution",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000,
+          "growth": {
+            "_type": "NONE"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-01-01"
+        },
+        "ends": {
+          "_type": "DATE",
+          "date": "2026-12-31"
+        },
+        "toAccountId": "tfsa"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 100000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "tfsa",
+      "name": "TFSA",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 10000
+      }
+    }
+  ]
+}

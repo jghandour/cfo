@@ -1,0 +1,21 @@
+{
+  "year": 2026,
+  "trustType": "INTER_VIVOS_TRUST",
+  "eligibleDividends": 20000,
+  "nonEligibleDividends": 10000,
+  "allocations": [
+    {
+      "name": "Alex",
+      "recipientId": "alex",
+      "eligibleDividends": 10000,
+      "nonEligibleDividends": 5000
+    },
+    {
+      "name": "HoldCo",
+      "recipientId": "holdco",
+      "beneficiaryCode": "CORPORATION",
+      "eligibleDividends": 10000,
+      "nonEligibleDividends": 5000
+    }
+  ]
+}

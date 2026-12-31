@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "optimization.plan.people[0].retirementDate",
+      "message": "must not be after the year the person reaches lifeExpectancy"
+    }
+  ]
+}

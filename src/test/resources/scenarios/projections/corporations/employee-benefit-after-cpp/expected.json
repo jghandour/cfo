@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.tax.partIIITax": 0,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.basicPersonal": 16452,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.canadaEmployment": 1501,
+  "years[year=2026].household.taxes.p1.nominal.federalTaxOnTaxableIncome": 8496.01,
+  "years[year=2026].household.taxes.p1.nominal.federalTaxWithSplitIncome": 8496.01,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 60000,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 60000,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 7979.54,
+  "years[year=2026].nominal.personalTax": 7979.54,
+  "years[year=2027].household.taxes.p1.nominal.totalTax": 0
+}

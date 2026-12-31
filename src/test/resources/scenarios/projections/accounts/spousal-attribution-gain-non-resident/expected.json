@@ -1,0 +1,6 @@
+{
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 0,
+  "years[year=2027].household.taxes.p2.nominal.income.sharesGainOrLoss": 5000,
+  "years[year=2027].household.taxes.p2.nominal.taxableCapitalGains": 2500,
+  "years[year=2027].household.taxes.p1.nominal.taxableCapitalGains": 0
+}

@@ -1,0 +1,125 @@
+{
+  "source": {
+    "publisher": "Department of Finance Canada",
+    "document": "Explanatory Notes Relating to the Legislative Proposals Relating to Income Tax and Other Legislation (July 2018)",
+    "edition": "page modified 2018-07-27",
+    "section": "Clause 27, Part IV tax – allocation of losses, subsections 129(4.1) and (4.2), Example 1",
+    "url": "https://fin.canada.ca/drleg-apl/2018/ita-lir-0718-n-eng.html",
+    "read": "2026-11-12",
+    "stored": "fin-july-2018-explanatory-notes-2018-07.txt"
+  },
+  "quote": "Example 1: A corporation receives a $100 eligible dividend and a $100 non-eligible dividend, both from non-connected corporations. In the absence of the utilization of any offsetting losses, the corporation would pay 38.33 per cent Part IV tax on each of these amounts, with $38.33 added to its ERDTOH account and $38.33 added to its NERDTOH account. However, if that same corporation also had a $150 non-capital loss that it chose to utilize, its Part IV taxes would be reduced by 38.33 per cent of the loss, or $57.50. Subsection 129(4.2) will first allocate the losses claimed to reduce the amount allocated to the corporation’s NERDTOH. In this example, as the tax-effected amount of the losses claimed ($57.50) exceeds the amount that would otherwise be allocated to the corporation’s NERDTOH ($38.33), the NERDTOH addition is reduced to zero. The amount by which the losses claimed exceeds the amount that would otherwise be added to the corporation’s NERDTOH ($57.50 - $38.33 = $19.17) is allocated to ERDTOH, i.e. it reduces the amount that would otherwise be added to the corporation’s ERDTOH. In summary, the $150 loss claim, or its tax-effected amount of $57.50, reduces the corporation’s Part IV tax otherwise payable from $76.66 to $19.16. Based on the formula in subsection 129(4.2), no portion of this residual Part IV tax payable of $19.16 is added to NERDTOH – the entire amount is added to ERDTOH.",
+  "notes": "Both dividends are portfolio dividends (from non-connected corporations), received in 2026 (the 38 1/3% of s. 186(1)(a) and the allocation of s. 129(4.2) unchanged since taxation years beginning after 2018); the $150 non-capital loss is the opening's, claimed to reduce the Part IV tax (s. 186(1)(c), T2 Schedule 3), the corporation having no other income. The dividends are deducted under s. 112, so its taxable income is nil.",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "corp",
+        "name": "Corporation",
+        "dividendsReceived": [
+          {
+            "fromCorporationId": "eligible-payer",
+            "dividends": {
+              "eligible": 100
+            }
+          },
+          {
+            "fromCorporationId": "other-payer",
+            "dividends": {
+              "nonEligible": 100
+            }
+          }
+        ],
+        "claims": {
+          "nonCapitalLossesForPartIV": 150
+        },
+        "opening": {
+          "nonCapitalLosses": 150
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$76.66",
+      "path": "corporations.corp.partIV.portfolioDividends",
+      "value": 76.66,
+      "sourceRounds": {
+        "engine": 76,
+        "precision": "DOLLARS",
+        "rounds": "Each dividend's Part IV, $38.33, written $38: $76. The T2 has the filer write each line of Schedule 3 in whole dollars (its fillable copy's amount fields; the nearest dollar, half up): each dividend's Part IV in Part 1, column K, then Part 2's totals and the RDTOH additions from them.",
+        "provision": "ITA s. 186(1) and s. 129(4.2): the Part IV tax and its allocation to the RDTOH accounts, written on Schedule 3 and the T2 at their lines."
+      }
+    },
+    {
+      "as": "$57.50",
+      "path": "corporations.corp.partIV.lossReduction",
+      "sourceRounds": {
+        "engine": 58,
+        "precision": "DOLLARS",
+        "rounds": "38 1/3% of the $150 loss, $57.50, written $58 (half up). The T2 has the filer write each line of Schedule 3 in whole dollars (its fillable copy's amount fields; the nearest dollar, half up): each dividend's Part IV in Part 1, column K, then Part 2's totals and the RDTOH additions from them.",
+        "provision": "ITA s. 186(1) and s. 129(4.2): the Part IV tax and its allocation to the RDTOH accounts, written on Schedule 3 and the T2 at their lines."
+      }
+    },
+    {
+      "as": "from $76.66 to $19.16",
+      "value": 19.16,
+      "path": "corporations.corp.partIVTax",
+      "sourceRounds": {
+        "engine": 18,
+        "precision": "DOLLARS",
+        "rounds": "$76 less $58, $18. The T2 has the filer write each line of Schedule 3 in whole dollars (its fillable copy's amount fields; the nearest dollar, half up): each dividend's Part IV in Part 1, column K, then Part 2's totals and the RDTOH additions from them.",
+        "provision": "ITA s. 186(1) and s. 129(4.2): the Part IV tax and its allocation to the RDTOH accounts, written on Schedule 3 and the T2 at their lines."
+      }
+    },
+    {
+      "as": "$38.33 added to its ERDTOH account",
+      "value": 38.33,
+      "path": "corporations.corp.additions.eligibleRdtoh.portfolioDividends",
+      "sourceRounds": {
+        "engine": 38,
+        "precision": "DOLLARS",
+        "rounds": "The eligible dividend's Part IV, $38.33, written $38. The T2 has the filer write each line of Schedule 3 in whole dollars (its fillable copy's amount fields; the nearest dollar, half up): each dividend's Part IV in Part 1, column K, then Part 2's totals and the RDTOH additions from them.",
+        "provision": "ITA s. 186(1) and s. 129(4.2): the Part IV tax and its allocation to the RDTOH accounts, written on Schedule 3 and the T2 at their lines."
+      }
+    },
+    {
+      "as": "$38.33 added to its NERDTOH account",
+      "value": 38.33,
+      "path": "corporations.corp.additions.nonEligibleRdtoh.portfolioDividends",
+      "sourceRounds": {
+        "engine": 38,
+        "precision": "DOLLARS",
+        "rounds": "The other dividend's Part IV, $38.33, written $38. The T2 has the filer write each line of Schedule 3 in whole dollars (its fillable copy's amount fields; the nearest dollar, half up): each dividend's Part IV in Part 1, column K, then Part 2's totals and the RDTOH additions from them.",
+        "provision": "ITA s. 186(1) and s. 129(4.2): the Part IV tax and its allocation to the RDTOH accounts, written on Schedule 3 and the T2 at their lines."
+      }
+    },
+    {
+      "as": "the NERDTOH addition is reduced to zero",
+      "value": 0,
+      "path": "corporations.corp.nonEligibleRdtoh.additions"
+    },
+    {
+      "as": "($57.50 - $38.33 = $19.17)",
+      "value": 19.17,
+      "path": "corporations.corp.additions.eligibleRdtoh.lossReduction",
+      "sourceRounds": {
+        "engine": 20,
+        "precision": "DOLLARS",
+        "rounds": "$58 less the NERDTOH's $38, $20. The T2 has the filer write each line of Schedule 3 in whole dollars (its fillable copy's amount fields; the nearest dollar, half up): each dividend's Part IV in Part 1, column K, then Part 2's totals and the RDTOH additions from them.",
+        "provision": "ITA s. 186(1) and s. 129(4.2): the Part IV tax and its allocation to the RDTOH accounts, written on Schedule 3 and the T2 at their lines."
+      }
+    },
+    {
+      "as": "the entire amount is added to ERDTOH",
+      "value": 19.16,
+      "path": "corporations.corp.eligibleRdtoh.additions",
+      "sourceRounds": {
+        "engine": 18,
+        "precision": "DOLLARS",
+        "rounds": "$38 less $20, $18. The T2 has the filer write each line of Schedule 3 in whole dollars (its fillable copy's amount fields; the nearest dollar, half up): each dividend's Part IV in Part 1, column K, then Part 2's totals and the RDTOH additions from them.",
+        "provision": "ITA s. 186(1) and s. 129(4.2): the Part IV tax and its allocation to the RDTOH accounts, written on Schedule 3 and the T2 at their lines."
+      }
+    }
+  ]
+}

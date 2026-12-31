@@ -1,0 +1,230 @@
+{
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "instalments": {
+    "instalments": [
+      {
+        "currentYear": 0,
+        "dueDate": "2026-03-15",
+        "noCalculation": 0,
+        "paymentDate": "2026-03-16",
+        "priorYear": 0,
+        "reminders": 0,
+        "contributions": {
+          "currentYear": 0,
+          "noCalculation": 0,
+          "priorYear": 0,
+          "reminders": 0
+        }
+      },
+      {
+        "currentYear": 0,
+        "dueDate": "2026-06-15",
+        "noCalculation": 0,
+        "paymentDate": "2026-06-15",
+        "priorYear": 0,
+        "reminders": 0,
+        "contributions": {
+          "currentYear": 0,
+          "noCalculation": 0,
+          "priorYear": 0,
+          "reminders": 0
+        }
+      },
+      {
+        "currentYear": 0,
+        "dueDate": "2026-09-15",
+        "noCalculation": 0,
+        "paymentDate": "2026-09-15",
+        "priorYear": 0,
+        "reminders": 0,
+        "contributions": {
+          "currentYear": 0,
+          "noCalculation": 0,
+          "priorYear": 0,
+          "reminders": 0
+        }
+      },
+      {
+        "currentYear": 0,
+        "dueDate": "2026-12-15",
+        "noCalculation": 0,
+        "paymentDate": "2026-12-15",
+        "priorYear": 0,
+        "reminders": 0,
+        "contributions": {
+          "currentYear": 0,
+          "noCalculation": 0,
+          "priorYear": 0,
+          "reminders": 0
+        }
+      }
+    ],
+    "precedingYearsOverThreshold": false,
+    "required": false,
+    "selfEmployedContributionsByInstalments": false
+  },
+  "tax": {
+    "actualDividends": 30000,
+    "carryingCharges": 0,
+    "dividendGrossUp": 0,
+    "donationsCarriedForward": 0,
+    "donationsClaimed": 0,
+    "elections": [
+      {
+        "amount": 15000,
+        "election": "ITA s. 104(6)(b), allocations[0]",
+        "policy": "UP_TO_THE_INCOME"
+      },
+      {
+        "amount": 15000,
+        "election": "ITA s. 104(19), (21), (22), allocations[0]",
+        "policy": "IN_FULL"
+      },
+      {
+        "amount": 15000,
+        "election": "ITA s. 104(6)(b), allocations[1]",
+        "policy": "UP_TO_THE_INCOME"
+      },
+      {
+        "amount": 15000,
+        "election": "ITA s. 104(19), (21), (22), allocations[1]",
+        "policy": "IN_FULL"
+      },
+      {
+        "amount": 0,
+        "election": "ITA s. 104(13.1)",
+        "policy": "NOT_ELECTED"
+      },
+      {
+        "amount": 0,
+        "election": "ITA s. 104(13.2)",
+        "policy": "NOT_ELECTED"
+      },
+      {
+        "amount": 30000,
+        "election": "T3 line 29",
+        "policy": "IN_FULL"
+      }
+    ],
+    "federalDividendTaxCredit": 0,
+    "federalDonationCredit": 0,
+    "federalForeignTaxCredit": 0,
+    "federalTax": 0,
+    "federalTaxOnTaxableIncome": 0,
+    "foreignInvestmentIncome": 0,
+    "foreignNonBusinessIncomeTaxDeducted": 0,
+    "foreignTaxDeduction": 0,
+    "incomeAllocations": 30000,
+    "incomeDesignated": 0,
+    "minimumTax": {
+      "additionalTaxes": 0,
+      "carryoverApplied": 0,
+      "carryoverExpired": 0,
+      "carryoverForNextYear": 0,
+      "minimumAmount": 0,
+      "netAdjustedTaxableIncome": 0,
+      "specialForeignTaxCredit": 0
+    },
+    "netCapitalLoss": 0,
+    "netCapitalLossDeduction": 0,
+    "netIncome": 0,
+    "nonCapitalLossDeduction": 0,
+    "provincial": {
+      "_type": "ON",
+      "additionalTax": 0,
+      "dividendTaxCredit": 0,
+      "donationCredit": 0,
+      "foreignTaxCredit": 0,
+      "minimumTaxCarryover": 0,
+      "surtax": 0,
+      "tax": 0,
+      "taxOnTaxableIncome": 0
+    },
+    "slips": [
+      {
+        "capitalGains": 0,
+        "deemedIncomeOfThePerson": false,
+        "dividendsNotDesignated": 0,
+        "eligibleDividendTaxCredit": 2072.73,
+        "eligibleDividends": 10000,
+        "foreignIncome": 0,
+        "foreignTaxPaid": 0,
+        "incomePayable": {
+          "capitalGains": 0,
+          "eligibleDividends": 10000,
+          "foreignIncome": 0,
+          "nonEligibleDividends": 5000,
+          "otherIncome": 0
+        },
+        "name": "Alex",
+        "nonEligibleDividendTaxCredit": 519.23,
+        "nonEligibleDividends": 5000,
+        "otherIncome": 0,
+        "recipientId": "alex",
+        "taxableEligibleDividends": 13800,
+        "taxableNonEligibleDividends": 5750
+      },
+      {
+        "capitalGains": 0,
+        "deemedIncomeOfThePerson": false,
+        "dividendsNotDesignated": 0,
+        "eligibleDividendTaxCredit": 0,
+        "eligibleDividends": 10000,
+        "foreignIncome": 0,
+        "foreignTaxPaid": 0,
+        "incomePayable": {
+          "capitalGains": 0,
+          "eligibleDividends": 10000,
+          "foreignIncome": 0,
+          "nonEligibleDividends": 5000,
+          "otherIncome": 0
+        },
+        "name": "HoldCo",
+        "nonEligibleDividendTaxCredit": 0,
+        "nonEligibleDividends": 5000,
+        "otherIncome": 0,
+        "recipientId": "holdco",
+        "taxableEligibleDividends": 0,
+        "taxableNonEligibleDividends": 0
+      }
+    ],
+    "taxableCapitalGains": 0,
+    "taxableIncome": 0,
+    "totalIncome": 30000,
+    "totalTax": 0,
+    "amountsPaidOrPayable": 30000,
+    "deductionsFromNetIncome": 0,
+    "deductionsFromTotalIncome": 0,
+    "incomeAfterAllocations": 0,
+    "incomeBeforeAllocations": 30000,
+    "otherDeductionsFromTotalIncome": 0,
+    "otherIncome": 0,
+    "otherInvestmentIncome": 0
+  },
+  "year": 2026,
+  "schedule1": {
+    "capitalGainsOrLosses": 0,
+    "informationSlipsCapitalGains": 0
+  },
+  "step5": {
+    "balanceOwingOrRefund": 0,
+    "instalmentsPaid": 0,
+    "totalTax": 0
+  }
+}

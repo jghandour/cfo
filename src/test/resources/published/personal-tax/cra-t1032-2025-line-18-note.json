@@ -1,0 +1,55 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "T1032, Joint Election to Split Pension Income",
+    "edition": "T1032 E (25)",
+    "section": "Step 2, Adjustment for marital status change during the tax year, line 18, note (1)",
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t1032/t1032-25e.pdf",
+    "read": "2026-11-14",
+    "stored": "t1032-2025.txt"
+  },
+  "notes": [
+    "The note's example gives no amounts: the transferring spouse, Alex, 70, dies on 2025-05-15, married to Sam, 68, all their year, with $20,000 of pension income (line 11500, eligible pension income; fictional), and the couple elect the whole maximum (FIXED, share 1). Line 18: the 5 months married over the 5 months of Alex's year, so line 19 is line 17's $20,000 whole; line 21, × 50%, $10,000, on Alex's line 21000 and Sam's line 11600 (ITA s. 60.03(1) \"split-pension amount\")."
+  ],
+  "quote": "(1) If the transferring spouse or common-law partner is deceased, replace the \"12\" with the number of months up to and including the month of death. For example, if the month of death is May, the number of months in the tax year would be \"5\".",
+  "request": {
+    "year": 2025,
+    "policy": {
+      "pensionSplit": {
+        "_type": "SHARE_OF_THE_MAXIMUM",
+        "pensionerId": "alex",
+        "share": 1
+      }
+    },
+    "people": [
+      {
+        "id": "alex",
+        "name": "Alex",
+        "age": 70,
+        "rrifPayments": 20000,
+        "dateOfDeath": "2025-05-15"
+      },
+      {
+        "id": "sam",
+        "name": "Sam",
+        "age": 68
+      }
+    ]
+  },
+  "expected": [
+    {
+      "person": "alex",
+      "line": "T1 21000",
+      "as": "if the month of death is May, the number of months in the tax year would be \"5\"",
+      "value": 10000,
+      "reads": "the maximum split-pension amount, line 21: line 18's 5 months married ÷ 5 months in the tax year × line 17's $20,000, × 50%"
+    },
+    {
+      "person": "sam",
+      "line": "T1 11600",
+      "as": "if the month of death is May, the number of months in the tax year would be \"5\"",
+      "value": 10000,
+      "reads": "the same amount, the receiving spouse's elected split-pension amount (Step 3)"
+    }
+  ]
+}

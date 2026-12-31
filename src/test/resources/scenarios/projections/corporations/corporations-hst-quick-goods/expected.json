@@ -1,0 +1,7 @@
+{
+  "years[year=2026].corporations.holdco.nominal.businessIncome": 100000,
+  "years[year=2026].corporations.holdco.nominal.tax.partIIITax": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.provincial.taxableIncome": 116356,
+  "years[year=2026].corporations.holdco.nominal.tax.taxableIncome": 116356,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0
+}

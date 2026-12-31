@@ -1,0 +1,17 @@
+{
+  "sales": 0,
+  "smallSupplier": {
+    "fromYear": 2025,
+    "fromQuarter": 4,
+    "quarters": [
+      {
+        "taxableSupplies": 9000,
+        "associatedSupplies": 3000
+      },
+      {
+        "taxableSupplies": 30000,
+        "associatedSupplies": 6000
+      }
+    ]
+  }
+}

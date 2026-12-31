@@ -1,0 +1,31 @@
+{
+  "employees": [
+    {
+      "name": "Alex",
+      "deductionsNotRecovered": [
+        {
+          "payDate": "2025-12-31",
+          "cpp": 167.10,
+          "eiPremiums": 1.63
+        }
+      ],
+      "pays": [
+        {
+          "year": 2026,
+          "frequency": "MONTHLY",
+          "payDate": "2026-01-30",
+          "grossPay": 5000,
+          "age": 40
+        },
+        {
+          "year": 2026,
+          "frequency": "MONTHLY",
+          "payDate": "2026-12-31",
+          "grossPay": 100,
+          "taxableBenefits": 3000,
+          "age": 40
+        }
+      ]
+    }
+  ]
+}

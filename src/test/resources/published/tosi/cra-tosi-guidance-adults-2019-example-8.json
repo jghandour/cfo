@@ -1,0 +1,154 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Guidance on the application of the split income rules for adults",
+    "edition": "page modified 2019-07-10",
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults.html",
+    "read": "2026-11-11",
+    "section": "Examples, Example 8: Retired Owner-Manager"
+  },
+  "notes": [
+    "The guidance gives no year and no amounts: each case is of 2026, a year the calculator offers (s. 120.4 has read the same for these rules since 2018 and reads no yearly figure for them), and each dividend is a fictional $10,000, grossed up.",
+    "The guidance wrote of the December 2017 proposals before Royal Assent; enacted, s. 120.4(1) says 'attained the age of 24 years before the year' for its 'age 25 or over' and 'attained the age of 17 years but not 24' for its 'between the age of 18 and 24', and (1.1)(c)(i) 'attained the age of 64 years before the year' for 'over 65'. Each age is typed as the person's age at the end of 2026 (born June 15).",
+    "Its general assumption, that each amount 'would otherwise be split income from a Related Business', is typed as each corporation carrying on a business (carriesOnBusiness) with a source individual owning 10% or more of its value or actively engaged in it; a shareholder's part the guidance doesn't give is typed and said so.",
+    "A trust's distribution of a corporation's dividend, designated under s. 104(19), is a taxable dividend on the trust's shares: typed as the corporation's dividend to a beneficiary with no shares of their own (votes and value nil), as the projection asks it (docs/model/trusts.md)."
+  ],
+  "cases": [
+    {
+      "name": "sibling-a",
+      "quote": "The following examples are intended to provide general guidance on how the Agency intends to administer the different Excluded Amounts. The examples assume that all of the taxpayers are residents of Canada at all relevant times and that the amounts received by the individual would otherwise be split income from a Related Business unless the payment is of an Excluded Amount. It is also assumed in the examples that, unless otherwise stated, shares of a corporation were not acquired as a consequence of the death of a person, and individuals between the age of 18 and 24 did not otherwise make a capital contribution to the Related Business with Arm’s Length Capital. Where relevant, the examples indicate where the payment could be considered more than one kind of Excluded Amounts but such additional comments are generally for illustrative purposes only and may depend on a review of the facts and circumstances of the particular case. Example 8: Retired Owner-Manager Facts - Sibling A and Sibling B were the original shareholders of Investco from incorporation. - They each owned 50% of the common shares of Investco. - Investco carried on an active business for over 20 years. Investco wound down that business many years ago and now owns a portfolio of passive investment assets that requires sporadic management decisions and investment activity. - During the period when Investco was carrying on its active business, Sibling A and Sibling B were involved full time in different aspects of the management and operation of the business. - Sibling A is now retired but still owns shares in Investco. Sibling B passed away a few years ago and his Investco shares were left to Sibling B’s spouse, Spouse B. - Investco pays substantially all of its net investment income each year as dividends to Sibling A and Spouse B to augment their other retirement income. Conclusion The Proposals will not apply to the dividends paid to Sibling A or Spouse B. Explanation: The dividend paid to Sibling A and Spouse B will be split income unless it is an Excluded Amount. In the circumstances, the dividend will be an Excluded Amount as Sibling A and Spouse B hold shares that qualify as Excluded Shares.",
+      "notes": [
+        "Sibling A and Spouse B, typed 70 (both retired), each hold half of Investco's common shares (the only class), Spouse B's left to her by Sibling B a few years ago. Investco now holds passive investments; by the guidance's general assumption it is typed as carrying on a business, and Sibling A and Spouse B as each other's source individuals (s. 251(6)(b): Spouse B was married to Sibling A's brother). Their full-time years were in the business Investco wound down, not the one its dividends now derive from (none typed). The shares Spouse B acquired on the death need no (1.1)(b) for one over 24 whose own shares qualify (not typed). Its income is from no services (no business income from services) and from no related business other than its own."
+      ],
+      "request": {
+        "year": 2026,
+        "individual": {
+          "id": "sibling-a",
+          "birthDate": "1956-06-15",
+          "sourceIndividuals": [
+            "spouse-b"
+          ],
+          "holdings": [
+            {
+              "corporationId": "investco",
+              "averageWeeklyHours": 0,
+              "votes": 0.5,
+              "value": 0.5
+            }
+          ]
+        },
+        "corporations": [
+          {
+            "id": "investco",
+            "servicesIncome": false,
+            "professionalCorporation": false,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": true,
+            "shareholders": [
+              {
+                "personId": "sibling-a",
+                "value": 0.5
+              },
+              {
+                "personId": "spouse-b",
+                "value": 0.5
+              }
+            ]
+          }
+        ],
+        "dividends": [
+          {
+            "corporationId": "investco",
+            "taxableAmount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/dividends/0/excluded",
+          "quoted": "the dividend will be an Excluded Amount as Sibling A and Spouse B hold shares that qualify as Excluded Shares",
+          "value": true
+        },
+        {
+          "path": "/dividends/0/exclusion",
+          "quoted": "the dividend will be an Excluded Amount as Sibling A and Spouse B hold shares that qualify as Excluded Shares",
+          "value": "EXCLUDED_SHARES"
+        },
+        {
+          "path": "/splitIncome",
+          "quoted": "the dividend will be an Excluded Amount as Sibling A and Spouse B hold shares that qualify as Excluded Shares",
+          "value": 0,
+          "reads": "none of it: the source gives no amount"
+        }
+      ]
+    },
+    {
+      "name": "spouse-b",
+      "quote": "The following examples are intended to provide general guidance on how the Agency intends to administer the different Excluded Amounts. The examples assume that all of the taxpayers are residents of Canada at all relevant times and that the amounts received by the individual would otherwise be split income from a Related Business unless the payment is of an Excluded Amount. It is also assumed in the examples that, unless otherwise stated, shares of a corporation were not acquired as a consequence of the death of a person, and individuals between the age of 18 and 24 did not otherwise make a capital contribution to the Related Business with Arm’s Length Capital. Where relevant, the examples indicate where the payment could be considered more than one kind of Excluded Amounts but such additional comments are generally for illustrative purposes only and may depend on a review of the facts and circumstances of the particular case. Example 8: Retired Owner-Manager Facts - Sibling A and Sibling B were the original shareholders of Investco from incorporation. - They each owned 50% of the common shares of Investco. - Investco carried on an active business for over 20 years. Investco wound down that business many years ago and now owns a portfolio of passive investment assets that requires sporadic management decisions and investment activity. - During the period when Investco was carrying on its active business, Sibling A and Sibling B were involved full time in different aspects of the management and operation of the business. - Sibling A is now retired but still owns shares in Investco. Sibling B passed away a few years ago and his Investco shares were left to Sibling B’s spouse, Spouse B. - Investco pays substantially all of its net investment income each year as dividends to Sibling A and Spouse B to augment their other retirement income. Conclusion The Proposals will not apply to the dividends paid to Sibling A or Spouse B. Explanation: The dividend paid to Sibling A and Spouse B will be split income unless it is an Excluded Amount. In the circumstances, the dividend will be an Excluded Amount as Sibling A and Spouse B hold shares that qualify as Excluded Shares.",
+      "notes": [
+        "Sibling A and Spouse B, typed 70 (both retired), each hold half of Investco's common shares (the only class), Spouse B's left to her by Sibling B a few years ago. Investco now holds passive investments; by the guidance's general assumption it is typed as carrying on a business, and Sibling A and Spouse B as each other's source individuals (s. 251(6)(b): Spouse B was married to Sibling A's brother). Their full-time years were in the business Investco wound down, not the one its dividends now derive from (none typed). The shares Spouse B acquired on the death need no (1.1)(b) for one over 24 whose own shares qualify (not typed). Its income is from no services (no business income from services) and from no related business other than its own."
+      ],
+      "request": {
+        "year": 2026,
+        "individual": {
+          "id": "spouse-b",
+          "birthDate": "1956-06-15",
+          "sourceIndividuals": [
+            "sibling-a"
+          ],
+          "holdings": [
+            {
+              "corporationId": "investco",
+              "averageWeeklyHours": 0,
+              "votes": 0.5,
+              "value": 0.5
+            }
+          ]
+        },
+        "corporations": [
+          {
+            "id": "investco",
+            "servicesIncome": false,
+            "professionalCorporation": false,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": true,
+            "shareholders": [
+              {
+                "personId": "sibling-a",
+                "value": 0.5
+              },
+              {
+                "personId": "spouse-b",
+                "value": 0.5
+              }
+            ]
+          }
+        ],
+        "dividends": [
+          {
+            "corporationId": "investco",
+            "taxableAmount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/dividends/0/excluded",
+          "quoted": "the dividend will be an Excluded Amount as Sibling A and Spouse B hold shares that qualify as Excluded Shares",
+          "value": true
+        },
+        {
+          "path": "/dividends/0/exclusion",
+          "quoted": "the dividend will be an Excluded Amount as Sibling A and Spouse B hold shares that qualify as Excluded Shares",
+          "value": "EXCLUDED_SHARES"
+        },
+        {
+          "path": "/splitIncome",
+          "quoted": "the dividend will be an Excluded Amount as Sibling A and Spouse B hold shares that qualify as Excluded Shares",
+          "value": 0,
+          "reads": "none of it: the source gives no amount"
+        }
+      ]
+    }
+  ]
+}

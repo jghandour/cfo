@@ -1,0 +1,229 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1954-01-01",
+      "retirementDate": "2028-12-31",
+      "lifeExpectancy": 75
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1954-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 75
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "type": "COMMON_LAW",
+      "personIds": [
+        "p1",
+        "p2"
+      ],
+      "startDate": "2010-01-01",
+      "endDate": "2020-01-01"
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "alexco",
+      "name": "AlexCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "alexco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 350000,
+          "annualReturnRate": 0
+        }
+      ]
+    },
+    {
+      "id": "samco",
+      "name": "SamCo",
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        },
+        {
+          "id": "preferred",
+          "_type": "PREFERRED",
+          "redemptionValue": 100000,
+          "paidUpCapital": 100000,
+          "nonVoting": true
+        }
+      ],
+      "shareholders": [
+        {
+          "holderId": "p2",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        },
+        {
+          "holderId": "p1",
+          "holdings": [
+            {
+              "shareClassId": "preferred",
+              "shares": 1000
+            }
+          ]
+        }
+      ],
+      "accounts": [
+        {
+          "id": "samco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 350000,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ],
+  "incomes": [
+    {
+      "_type": "SALARY",
+      "id": "alexco-2026",
+      "name": "alexco salary 2026",
+      "personId": "p1",
+      "payerId": "alexco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 100000
+      },
+      "frequency": "SINGLE",
+      "daysInPayPeriod": 365,
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-12-15"
+      },
+      "eiExempt": true
+    },
+    {
+      "_type": "SALARY",
+      "id": "samco-2026",
+      "name": "samco salary 2026",
+      "personId": "p1",
+      "payerId": "samco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 100000
+      },
+      "frequency": "SINGLE",
+      "daysInPayPeriod": 365,
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-12-15"
+      },
+      "eiExempt": true
+    },
+    {
+      "_type": "SALARY",
+      "id": "alexco-2027",
+      "name": "alexco salary 2027",
+      "personId": "p1",
+      "payerId": "alexco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 100000
+      },
+      "frequency": "SINGLE",
+      "daysInPayPeriod": 365,
+      "starts": {
+        "_type": "DATE",
+        "date": "2027-12-15"
+      },
+      "eiExempt": true
+    },
+    {
+      "_type": "SALARY",
+      "id": "samco-2027",
+      "name": "samco salary 2027",
+      "personId": "p1",
+      "payerId": "samco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 100000
+      },
+      "frequency": "SINGLE",
+      "daysInPayPeriod": 365,
+      "starts": {
+        "_type": "DATE",
+        "date": "2027-12-15"
+      },
+      "eiExempt": true
+    },
+    {
+      "_type": "SALARY",
+      "id": "alexco-2028",
+      "name": "alexco salary 2028",
+      "personId": "p1",
+      "payerId": "alexco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 100000
+      },
+      "frequency": "SINGLE",
+      "daysInPayPeriod": 365,
+      "starts": {
+        "_type": "DATE",
+        "date": "2028-12-15"
+      },
+      "eiExempt": true
+    },
+    {
+      "_type": "SALARY",
+      "id": "samco-2028",
+      "name": "samco salary 2028",
+      "personId": "p1",
+      "payerId": "samco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 100000
+      },
+      "frequency": "SINGLE",
+      "daysInPayPeriod": 365,
+      "starts": {
+        "_type": "DATE",
+        "date": "2028-12-15"
+      },
+      "eiExempt": true
+    }
+  ]
+}

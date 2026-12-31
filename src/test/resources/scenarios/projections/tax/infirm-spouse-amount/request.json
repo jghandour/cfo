@@ -1,0 +1,74 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Sam",
+      "birthDate": "1970-06-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 57,
+      "infirm": true
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Alex",
+      "birthDate": "1962-06-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 65
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0,
+    "chequingReturnRate": 0,
+    "savingsReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p2",
+    "transfers": [
+      {
+        "id": "rrsp-out",
+        "name": "RRSP withdrawal",
+        "amount": {
+          "_type": "FIXED",
+          "value": 39968
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-06-30"
+        },
+        "fromAccountId": "rrsp",
+        "toAccountId": "chequing"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p2",
+      "balance": 0
+    },
+    {
+      "id": "rrsp",
+      "name": "RRSP",
+      "_type": "RRSP",
+      "ownerId": "p2",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 39968,
+        "annualReturnRate": 0
+      }
+    }
+  ]
+}

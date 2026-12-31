@@ -1,0 +1,43 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "RC4064, Disability-Related Information",
+    "edition": "RC4064(E) Rev. 25 (2025), page modified 2026-01-20",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4064/disability-related-information.html",
+    "read": "2026-11-14",
+    "stored": "rc4064-2026-01.txt",
+    "section": "Canada caregiver amount, Supporting documents, Example 1"
+  },
+  "notes": [
+    "The example is in words, of 2025 (the guide's year): each figure is a line the words say is claimed or not, its amount the 2025 one CRA prints (T1 5006-R E (25) line 30000 '$16,129', line 30499 '× $2,687'; CRA's indexation page, the caregiver amount for other infirm dependants '$8,601'). What the example leaves out is typed as fictional: each claimant earns $60,000 of employment income and no dependant has income, so no amount is reduced by income ('Based on ... income').",
+    "Amal, 60, has no income and is infirm (not eligible for the DTC); Abdul and Amal are a couple all year."
+  ],
+  "quote": "Example 1 Amal has an infirmity. Her husband, Abdul, has been taking time off from work to take her to appointments and to help with her personal needs. Amal's doctor certified in writing that she is dependent on her husband for her personal needs because of her infirmity. Based on Amal’s income, Abdul can claim the spouse or common‑law partner amount, including the Canada caregiver amount, on line 30300 of his tax return (Step 5 – Federal tax). He may also be able to claim the additional amount on line 30425.",
+  "request": {
+    "year": 2025,
+    "people": [
+      {
+        "id": "abdul",
+        "name": "Abdul",
+        "age": 60,
+        "employmentIncome": 60000,
+        "supportsSpouse": true
+      },
+      {
+        "id": "amal",
+        "name": "Amal",
+        "age": 60,
+        "infirm": true
+      }
+    ]
+  },
+  "expected": [
+    {
+      "person": "abdul",
+      "line": "T1 30300",
+      "as": "Abdul can claim the spouse or common‑law partner amount, including the Canada caregiver amount, on line 30300",
+      "value": 18816,
+      "reads": "the spouse amount with the Canada caregiver amount for a dependant spouse: $16,129 + $2,687 less Amal's nil income (ITA s. 118(1)(a))"
+    }
+  ]
+}

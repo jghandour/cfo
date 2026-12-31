@@ -1,0 +1,98 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 61
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "living",
+        "name": "Living",
+        "amount": {
+          "_type": "FIXED",
+          "value": 5000
+        },
+        "frequency": "MONTHLY"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "taxYearEnd": "--06-30",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "opening": {
+        "taxableIncome": 100000,
+        "smallBusinessDeductionClaimed": true,
+        "notional": {
+          "grip": 30000,
+          "nonEligibleRdtoh": 11500
+        }
+      },
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 600000
+        }
+      },
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 500000,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ],
+  "drawdown": {
+    "sources": [
+      {
+        "_type": "DIVIDENDS",
+        "corporationId": "holdco",
+        "pool": "NERDTOH"
+      },
+      {
+        "_type": "DIVIDENDS",
+        "corporationId": "holdco",
+        "pool": "GENERAL_RATE_INCOME_POOL"
+      },
+      {
+        "_type": "DIVIDENDS",
+        "corporationId": "holdco",
+        "pool": "NON_ELIGIBLE"
+      }
+    ]
+  }
+}

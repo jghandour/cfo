@@ -1,0 +1,180 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "How to repay the amounts withdrawn from your RRSPs under the Home Buyers' Plan",
+    "edition": "page modified 2026-01-20",
+    "section": "Example 2 - Calculation of minimum required repayment – first withdrawal between January 1, 2022 and December 31, 2026 (when the temporary repayment relief applies)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/repay-funds-withdrawn-rrsp-s-under-home-buyers-plan.html",
+    "read": "2026-11-14",
+    "stored": "cra-hbp-repayments-2026-01.txt"
+  },
+  "quote": "In 2023, Paul withdrew $30,000 from his RRSP to participate in the HBP. His minimum required repayment starting in 2028 would be $2,000 ($30,000 ÷ 15). Paul would make repayments of $2,000 for 2028, 2029, and 2030. In 2031, if he contributed $8,000 to his RRSP and designated that amount as a repayment under the HBP for 2031, the amount he will have to repay for the year 2032 can be calculated using the chart below. Example 2 - Annual repayment calculation Year | 2028 | 2029 | 2030 | 2031 | 2032 HBP balance | $30,000 | $28,000 | $26,000 | $24,000 | $16,000 Annual minimum required repayment | $2,000 ($30,000/15 years) | $2,000 ($28,000/14 years) | $2,000 ($26,000/13 years) | $2,000 ($24,000/12 years) | $1,454.55 ($16,000/11 years) Repayment made | $2,000 | $2,000 | $2,000 | $8,000 | $1,454.55",
+  "notes": "Each case is a column of the page's chart, the year's request from the HBP statement of account at its start: the $30,000 received in 2023 (completion date October 1, 2024), the repayments designated for the years before and the year's, designated in full. The temporary relief puts the first year of repayment in the fourth calendar year after the completion date (s. 146.01(4.1)(c)), 2028, with no instalment before it ((4.2)(d): 2027 for a 2024 completion date), the 2027 case. The page's heading says first withdrawals from 2022 to 2026, its \"Temporary repayment relief\" paragraph 2022 to 2028 (s. 146.01(4.1): completion dates after 2022 and before 2030); 2023's is in either. The years past the last published RRSP dollar limit take the latest one (the request gives no wages); the HBP doesn't read it. The birth date and the days are not in the source.",
+  "cases": [
+    {
+      "name": "2027",
+      "request": {
+        "year": 2027,
+        "birthDate": "1990-01-01",
+        "homeBuyersPlan": {
+          "eligibleAmountsReceived": 30000,
+          "repaymentsDesignated": 0,
+          "completionDate": "2024-10-01"
+        }
+      },
+      "quote": "In 2023, Paul withdrew $30,000 from his RRSP to participate in the HBP. His minimum required repayment starting in 2028 would be $2,000 ($30,000 ÷ 15). Paul would make repayments of $2,000 for 2028, 2029, and 2030. In 2031, if he contributed $8,000 to his RRSP and designated that amount as a repayment under the HBP for 2031, the amount he will have to repay for the year 2032 can be calculated using the chart below. Example 2 - Annual repayment calculation Year | 2028 | 2029 | 2030 | 2031 | 2032 HBP balance | $30,000 | $28,000 | $26,000 | $24,000 | $16,000 Annual minimum required repayment | $2,000 ($30,000/15 years) | $2,000 ($28,000/14 years) | $2,000 ($26,000/13 years) | $2,000 ($24,000/12 years) | $1,454.55 ($16,000/11 years) Repayment made | $2,000 | $2,000 | $2,000 | $8,000 | $1,454.55",
+      "expected": [
+        {
+          "as": "His minimum required repayment starting in 2028",
+          "path": "homeBuyersPlan.minimumRepayment",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "2028",
+      "request": {
+        "year": 2028,
+        "birthDate": "1990-01-01",
+        "homeBuyersPlan": {
+          "eligibleAmountsReceived": 30000,
+          "repaymentsDesignated": 0,
+          "completionDate": "2024-10-01"
+        },
+        "contributions": [
+          {
+            "date": "2028-06-01",
+            "amount": 2000,
+            "homeBuyersPlanRepayment": 2000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$2,000",
+          "path": "homeBuyersPlan.minimumRepayment"
+        },
+        {
+          "as": "$28,000",
+          "path": "homeBuyersPlan.balanceAtYearEnd"
+        }
+      ]
+    },
+    {
+      "name": "2029",
+      "request": {
+        "year": 2029,
+        "birthDate": "1990-01-01",
+        "homeBuyersPlan": {
+          "eligibleAmountsReceived": 30000,
+          "repaymentsDesignated": 2000,
+          "completionDate": "2024-10-01"
+        },
+        "contributions": [
+          {
+            "date": "2029-06-01",
+            "amount": 2000,
+            "homeBuyersPlanRepayment": 2000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$2,000",
+          "path": "homeBuyersPlan.minimumRepayment"
+        },
+        {
+          "as": "$26,000",
+          "path": "homeBuyersPlan.balanceAtYearEnd"
+        }
+      ]
+    },
+    {
+      "name": "2030",
+      "request": {
+        "year": 2030,
+        "birthDate": "1990-01-01",
+        "homeBuyersPlan": {
+          "eligibleAmountsReceived": 30000,
+          "repaymentsDesignated": 4000,
+          "completionDate": "2024-10-01"
+        },
+        "contributions": [
+          {
+            "date": "2030-06-01",
+            "amount": 2000,
+            "homeBuyersPlanRepayment": 2000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$2,000",
+          "path": "homeBuyersPlan.minimumRepayment"
+        },
+        {
+          "as": "$24,000",
+          "path": "homeBuyersPlan.balanceAtYearEnd"
+        }
+      ]
+    },
+    {
+      "name": "2031",
+      "request": {
+        "year": 2031,
+        "birthDate": "1990-01-01",
+        "homeBuyersPlan": {
+          "eligibleAmountsReceived": 30000,
+          "repaymentsDesignated": 6000,
+          "completionDate": "2024-10-01"
+        },
+        "contributions": [
+          {
+            "date": "2031-06-01",
+            "amount": 8000,
+            "homeBuyersPlanRepayment": 8000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$2,000",
+          "path": "homeBuyersPlan.minimumRepayment"
+        },
+        {
+          "as": "$16,000",
+          "path": "homeBuyersPlan.balanceAtYearEnd"
+        }
+      ]
+    },
+    {
+      "name": "2032",
+      "request": {
+        "year": 2032,
+        "birthDate": "1990-01-01",
+        "homeBuyersPlan": {
+          "eligibleAmountsReceived": 30000,
+          "repaymentsDesignated": 14000,
+          "completionDate": "2024-10-01"
+        },
+        "contributions": [
+          {
+            "date": "2032-06-01",
+            "amount": 1454.55,
+            "homeBuyersPlanRepayment": 1454.55
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$1,454.55",
+          "path": "homeBuyersPlan.minimumRepayment"
+        },
+        {
+          "as": "$1,454.55",
+          "path": "homeBuyersPlan.designatedRepayment"
+        }
+      ]
+    }
+  ]
+}

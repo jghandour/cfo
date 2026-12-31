@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.taxes.p2.nominal.allowableDonations": 1000,
+  "years[year=2026].household.taxes.p2.nominal.federalDonationCredit": 260,
+  "years[year=2026].household.taxes.p2.nominal.provincial.donationCredit": 99.38,
+  "years[year=2026].household.taxes.p1.nominal.allowableDonations": 0,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0
+}

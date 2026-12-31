@@ -1,0 +1,113 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Repayments to your Registered Retirement Savings Plan under the Lifelong Learning Plan",
+    "edition": "page modified 2025-12-19",
+    "section": "LLP election on death: \"Example\" (Irene and Paul)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/repayments-your-rrsp-under.html",
+    "read": "2026-11-14",
+    "stored": "cra-llp-repayments-2025-12.txt"
+  },
+  "quote": "If the surviving spouse or common-law partner already had an LLP balance of their own at the time the person dies, the deceased person's LLP balance is added to the survivor's LLP balance. This may cause the survivor's LLP balance to be more than the $10,000 annual limit or the $20,000 total limit. If this occurs, the CRA will not include the excess in the income of either the survivor or the deceased person. The surviving spouse or common law partner has to repay the new balance over their own repayment period. Example Irene died on June 10, 2025. At the time of her death, she had an LLP balance of $7,000 to be repaid. Irene’s common law partner Paul is the estate’s legal representative and acts as her administrator, decides to make Irene's LLP repayment. He has his own LLP balance of $14,000, and his repayment period began in 2025. Paul will add Irene’s LLP balance of $7,000 to his own LLP balance of $14,000. However, Paul is only required to make a repayment of $1,400 in 2025 based on his own LLP balance of $14,000 at the beginning of the year. If he pays only the required amount in 2025, his minimum LLP repayment in 2026 will be $2,177 ($19,600 ÷ 9).",
+  "notes": "Paul's own $14,000 received in a participation period taken as begun in 2023, he a qualifying student that year only, so his repayment period begins in 2025 (s. 146.02(1) \"repayment period\" (a)(i)); the $7,000 an eligible amount he is deemed to receive at Irene's death (s. 146.02(7)(b)), after the year's start, so not in 2025's A (eligible amounts of preceding years, s. 146.02(4)) but in 2026's. He pays and designates the $1,400 in 2025. The $7,000 takes his eligible amounts past $20,000 (and the year's past $10,000), but the limits are conditions of an amount received on a request (s. 146.02(1) \"eligible amount\" (c), (d)), not of the amount (7)(b) deems an eligible amount: none of it is income, his balance the $21,000 less his $1,400. Irene's own: her balance at her death is the $7,000 received in a participation period taken as begun in 2024 (a qualifying student that year), nothing repaid; with the election it isn't her income (s. 146.02(7)(a)) but Paul's eligible amount. The birth dates and the day of the payment are not in the source.",
+  "cases": [
+    {
+      "name": "Irene, the election",
+      "request": {
+        "year": 2025,
+        "birthDate": "1980-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 7000,
+          "repaymentsDesignated": 0,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2024,
+          "qualifyingStudentYears": [
+            2024
+          ],
+          "spouseElects": true
+        },
+        "dateOfDeath": "2025-06-10"
+      },
+      "expected": [
+        {
+          "as": "$7,000",
+          "path": "lifelongLearningPlan.deemedReceivedBySpouse"
+        },
+        {
+          "as": "the CRA will not include the excess in the income of either the survivor or the deceased person",
+          "path": "lifelongLearningPlan.deathIncome",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "Paul, 2025",
+      "request": {
+        "year": 2025,
+        "birthDate": "1990-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 14000,
+          "repaymentsDesignated": 0,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2023,
+          "qualifyingStudentYears": [
+            2023
+          ],
+          "eligibleAmountAtSpousesDeath": {
+            "date": "2025-06-10",
+            "amount": 7000
+          }
+        },
+        "contributions": [
+          {
+            "date": "2025-06-01",
+            "amount": 1400,
+            "lifelongLearningPlanRepayment": 1400
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$1,400",
+          "path": "lifelongLearningPlan.minimumRepayment"
+        },
+        {
+          "as": "$19,600",
+          "path": "lifelongLearningPlan.balanceAtYearEnd"
+        },
+        {
+          "as": "the CRA will not include the excess in the income of either the survivor or the deceased person",
+          "path": "lifelongLearningPlan.shortfall",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "Paul, 2026",
+      "request": {
+        "year": 2026,
+        "birthDate": "1990-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 21000,
+          "repaymentsDesignated": 1400,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2023,
+          "qualifyingStudentYears": [
+            2023
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$2,177",
+          "path": "lifelongLearningPlan.minimumRepayment",
+          "sourceDeparts": {
+            "engine": 2177.78,
+            "departs": "The page gives the quotient in whole dollars, the cents dropped: $19,600 ÷ 9 is $2,177.78. The Act divides with no rounding to the dollar; the engine's figure is the quotient to the cent.",
+            "provision": "s. 146.02(4): \"there shall be included in computing an individual’s income for a particular taxation year that begins after 2000 the amount determined by the formula [(A - B - C)/(10 - D)] - E\""
+          }
+        }
+      ]
+    }
+  ]
+}

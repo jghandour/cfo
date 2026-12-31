@@ -1,0 +1,10 @@
+{
+  "years[year=2026].trusts.family-trust.nominal.balanceDueDay.dueDate": "2027-03-31",
+  "years[year=2026].trusts.family-trust.nominal.step5.totalTax": 26966.18,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalTax": 16624.02,
+  "years[year=2026].trusts.family-trust.nominal.tax.provincial.tax": 10342.16,
+  "years[year=2026].nominal.taxOwing": 0,
+  "years[year=2026].trusts.family-trust.nominal.taxPaid": -10000,
+  "summary.estates[nominal.personId=p1].nominal.probate.deposited": "2027-01-01",
+  "summary.totals.nominal.trustTax": 26966.18
+}

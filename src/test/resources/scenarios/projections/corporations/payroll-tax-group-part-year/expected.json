@@ -1,0 +1,8 @@
+{
+  "years[year=2026].corporations.bco.nominal.payrollTax": 4395,
+  "years[year=2026].corporations.aco.nominal.cash": 0,
+  "years[year=2026].nominal.income": 900000,
+  "years[year=2026].corporations.aco.nominal.payroll": 600000,
+  "years[year=2026].corporations.bco.nominal.payroll": 300000,
+  "years[year=2026].corporations.aco.nominal.accounts.aco-chequing.withdrawals": 1000000
+}

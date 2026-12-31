@@ -1,0 +1,41 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Lifelong Learning Plan Withdrawals",
+    "edition": "page modified 2026-09-17",
+    "section": "If the LLP student leaves the educational program: \"Example 5\" (George)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/participate.html",
+    "read": "2026-11-14",
+    "stored": "cra-llp-participate-2026-09.txt"
+  },
+  "quote": "In September 2026, George withdraws $1,000 from his RRSPs under the LLP. Earlier in the same month, he enrolled in a four-month college program and paid $750 in tuition fees. George completes the program in January 2027. Therefore, he can repay his LLP amounts over a 10-year period.",
+  "notes": "Enrolled at the withdrawal (s. 146.02(1) \"eligible amount\" (f)(i)) and completing the program before April of the next year ((h)(i)): an eligible amount, no income. The birth date and the day are not in the source.",
+  "request": {
+    "year": 2026,
+    "birthDate": "1990-01-01",
+    "withdrawals": [
+      {
+        "_type": "LIFELONG_LEARNING_PLAN",
+        "date": "2026-09-20",
+        "amount": 1000,
+        "enrolledOrEntitledToEnrol": true,
+        "staysEnrolled": true
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$1,000",
+      "path": "withdrawals[0].lifelongLearningPlanAmount"
+    },
+    {
+      "as": "$1,000",
+      "path": "lifelongLearningPlan.eligibleAmounts"
+    },
+    {
+      "as": "he can repay his LLP amounts over a 10-year period",
+      "path": "withdrawals[0].income",
+      "value": 0
+    }
+  ]
+}

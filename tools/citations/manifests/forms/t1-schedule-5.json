@@ -1,0 +1,33 @@
+{
+  "form": "T1_SCHEDULE_5",
+  "area": "personal-tax",
+  "lines": [
+    "55220",
+    "30300 line 1",
+    "51090",
+    "30300 line 3",
+    "30300 line 4",
+    "30300 line 5",
+    "55290",
+    "55295",
+    "30400 dependant address",
+    "30400 dependant infirmity",
+    "30400 line 1",
+    "51100",
+    "30400 line 3",
+    "51106",
+    "30400 line 5",
+    "30425 line 1",
+    "30425 line 2",
+    "30425 line 3",
+    "30425 line 4",
+    "30425 line 5",
+    "30450 dependant name",
+    "30450 dependant address",
+    "30450 line 1",
+    "30450 line 2",
+    "30450 line 3",
+    "51120"
+  ],
+  "pending": []
+}

@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.lifeInsurance.alex-term.nominal.premiums": 1200,
+  "years[year=2026].household.lifeInsurance.alex-term.nominal.benefit": 0,
+  "years[year=2026].nominal.sources.deathBenefits": 0,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 48800,
+  "years[year=2027].household.lifeInsurance.alex-term.nominal.premiums": 0,
+  "years[year=2027].household.lifeInsurance.alex-term.nominal.benefit": 200000,
+  "years[year=2027].nominal.sources.deathBenefits": 200000,
+  "summary.estates[nominal.personId=p1].nominal.outsideEstate": 24400
+}

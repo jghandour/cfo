@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "prices.rates",
+      "message": "is not a valid value"
+    }
+  ]
+}

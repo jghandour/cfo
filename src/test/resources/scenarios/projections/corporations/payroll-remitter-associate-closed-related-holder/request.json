@@ -1,0 +1,203 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1954-01-01",
+      "retirementDate": "2028-12-31",
+      "lifeExpectancy": 75
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 250000,
+          "annualReturnRate": 0
+        }
+      ],
+      "remittedBefore": {
+        "secondYearBefore": {
+          "required": 360000,
+          "months": 12
+        },
+        "firstYearBefore": {
+          "required": 360000,
+          "months": 12
+        }
+      }
+    },
+    {
+      "id": "servco",
+      "name": "ServCo",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "opco",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 90
+            }
+          ]
+        },
+        {
+          "holderId": "holdco",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 10
+            }
+          ]
+        }
+      ],
+      "accounts": [
+        {
+          "id": "servco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 100000,
+          "annualReturnRate": 0
+        }
+      ],
+      "closes": {
+        "_type": "DATE",
+        "date": "2026-12-31"
+      },
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        }
+      ],
+      "remittedBefore": {
+        "secondYearBefore": {
+          "required": 360000,
+          "months": 12
+        },
+        "firstYearBefore": {
+          "required": 360000,
+          "months": 12
+        }
+      }
+    },
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "p1"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ],
+      "remittedBefore": {
+        "secondYearBefore": {
+          "required": 360000,
+          "months": 12
+        },
+        "firstYearBefore": {
+          "required": 360000,
+          "months": 12
+        }
+      }
+    }
+  ],
+  "incomes": [
+    {
+      "_type": "SALARY",
+      "id": "opco-2026",
+      "name": "OpCo salary 2026",
+      "personId": "p1",
+      "payerId": "opco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 100000
+      },
+      "frequency": "SINGLE",
+      "daysInPayPeriod": 365,
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-12-15"
+      },
+      "eiExempt": true
+    },
+    {
+      "_type": "SALARY",
+      "id": "servco-2026",
+      "name": "ServCo salary 2026",
+      "personId": "p1",
+      "payerId": "servco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 100000
+      },
+      "frequency": "SINGLE",
+      "daysInPayPeriod": 365,
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-12-15"
+      },
+      "eiExempt": true
+    },
+    {
+      "_type": "SALARY",
+      "id": "opco-2028",
+      "name": "OpCo salary 2028",
+      "personId": "p1",
+      "payerId": "opco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 100000
+      },
+      "frequency": "SINGLE",
+      "daysInPayPeriod": 365,
+      "starts": {
+        "_type": "DATE",
+        "date": "2028-12-15"
+      },
+      "eiExempt": true
+    }
+  ]
+}

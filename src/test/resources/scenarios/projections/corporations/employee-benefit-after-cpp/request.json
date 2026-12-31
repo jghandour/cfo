@@ -1,0 +1,97 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1950-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 77
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0
+  },
+  "incomes": [
+    {
+      "_type": "SALARY",
+      "id": "salary",
+      "name": "OpCo salary",
+      "personId": "p1",
+      "payerId": "opco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 50000
+      },
+      "frequency": "YEARLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-12-15"
+      },
+      "eiExempt": true
+    }
+  ],
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "phone",
+        "name": "Phone and car paid by OpCo",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-06-01"
+        },
+        "paidBy": {
+          "corporationId": "opco",
+          "taxableBenefitToId": "p1",
+          "taxableBenefitAs": "EMPLOYEE"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 100000
+        }
+      },
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ]
+}

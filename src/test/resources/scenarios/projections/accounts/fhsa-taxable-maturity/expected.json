@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.accounts.fhsa.nominal.withdrawals": 10000,
+  "years[year=2026].household.accounts.fhsa.nominal.closing": 0,
+  "years[year=2026].household.accounts.chequing.nominal.deposits": 8000,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 13000,
+  "years[year=2026].household.taxes.p1.nominal.income.fhsaIncome": 10000,
+  "years[year=2026].nominal.taxWithheld": 2000,
+  "years[year=2026].nominal.taxOwing": -2000,
+  "years[year=2026].nominal.netWorth.household": 15000
+}

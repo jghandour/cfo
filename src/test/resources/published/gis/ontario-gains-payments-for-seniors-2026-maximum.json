@@ -1,0 +1,46 @@
+{
+  "source": {
+    "publisher": "Ontario Ministry of Finance",
+    "document": "Guaranteed Annual Income System (GAINS) payments for seniors",
+    "edition": "updated July 02, 2026",
+    "section": "How much you can get",
+    "url": "https://www.ontario.ca/page/guaranteed-annual-income-system-payments-seniors",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "The 2026 benefit year runs from July 2026 to June 2027; the maximum to a single senior and to each of a couple both pensioners with no private income in 2025, in July 2026."
+  ],
+  "cases": [
+    {
+      "quote": "Eligible seniors can receive up to $92 per month through GAINS for the 2026 benefit year, which runs from July 1, 2026 to June 30, 2027. If you had no private income in 2025, you'll receive the maximum amount.",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "up to $92 per month",
+          "value": 92
+        }
+      ]
+    },
+    {
+      "quote": "Eligible seniors can receive up to $92 per month through GAINS for the 2026 benefit year, which runs from July 1, 2026 to June 30, 2027. If you had no private income in 2025, you'll receive the maximum amount.",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_OAS",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "up to $92 per month",
+          "value": 92
+        }
+      ]
+    }
+  ]
+}

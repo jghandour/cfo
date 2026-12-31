@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.deemedInterest.nominal.p1": 700,
+  "years[year=2026].household.income.nominal['holdco.on-frozen.p1']": 2000,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 4150,
+  "years[year=2026].household.taxes.p1.nominal.nonEligibleTaxableDividends": 3450,
+  "years[year=2026].household.taxes.p1.nominal.taxableDividends": 3450,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 4150,
+  "years[year=2026].household.taxes.p2.nominal.income.nonEligibleDividends": 1000,
+  "years[year=2026].household.taxes.p2.nominal.t5Slips[payerId=holdco].nonEligibleDividends": 1000,
+  "years[year=2027].household.taxes.p1.nominal.netIncome": 3000,
+  "years[year=2027].household.taxes.p1.nominal.taxableIncome": 3000
+}

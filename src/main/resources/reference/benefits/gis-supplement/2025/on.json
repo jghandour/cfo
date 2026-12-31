@@ -1,0 +1,36 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Ontario's Guaranteed Annual Income System (GAINS, Ontario Guaranteed Annual Income Act, R.S.O. 1990, c. O.17) for the benefit year July 2025 to June 2026, for a GIS recipient 65 or older: from July 2024 the increment is s. 2(4)'s monthly benefit (s. 3(1.1)(b)): the maximum less reduction (s. 2(4.1)) for every full (a) singleIncomeStep of the recipient's income for the base calendar year (the GIS's, OAS Act s. 2), unmarried; (b) coupleIncomeStep of the couple's combined income, the spouse entitled to GAINS; (c) coupleIncomeStep of the combined income over 12 × the maximum OAS pension for the month, the spouse entitled to no GAINS, OAS pension or GIS, or entitled to the Allowance.",
+      "(c)'s maximum OAS pension 'authorized to be paid in the month ... to an unmarried person' names no age; Ontario's rate tables (data.ontario.ca, 'Ontario Guaranteed Annual Income System benefit rates'), which apply it, take the recipient's own maximum, the 75+ one from 75 (OAS Act s. 7(5)), and so does the engine. The tables put each $48 step at a multiple of $48 of combined income, where the Act counts each full $48 of the excess: for July to September 2026 GAINS first falls in the tables at $9,072 from 65 to 74 (12 × $751.97 = $9,023.64; the Act's first step $9,071.64) and at $9,984 from 75 (12 × $827.17 = $9,926.04; the Act's $9,974.04).",
+      "An increment over zero and under minimumMonthly is paid minimumMonthly (s. 5(4)); Ontario's rate tables list amounts down to $0.50.",
+      "Indexing (s. 1.1): each July 1 the maximum is the last adjusted one × (1 + the change in the cost of living index, Ontario's average CPI for the 12 months to September 30, rounded to the nearest thousandth), rounded up to the next whole dollar (s. 1.1(4)); no adjustment while the index hasn't passed its level at the last adjustment (s. 1.1(5)), the next one measured from that level (s. 1.1(6)). A fiscal year after the latest published file is adjusted so from this one, on Ontario's CPI as published (on-consumer-price-index.json), the plan's prices only for the months not yet published.",
+      "Paid monthly with OAS and the GIS (Ontario pays on or about the 25th; the plan uses Service Canada's date). Not taxable.",
+      "Maximum $90 a month from July 2025 (Ontario's rate tables for July to September 2025)."
+    ]
+  },
+  "year": 2025,
+  "maximumMonthly": 90,
+  "reduction": 0.5,
+  "singleIncomeStep": 24,
+  "coupleIncomeStep": 48,
+  "minimumMonthly": 2.5,
+  "indexing": {
+    "ratioDecimals": 3,
+    "roundTo": 1,
+    "rounding": "CEILING"
+  },
+  "sources": [
+    {
+      "name": "Ontario Guaranteed Annual Income Act, R.S.O. 1990, c. O.17",
+      "url": "https://www.ontario.ca/laws/statute/90o17",
+      "retrieved": "2026-10-26"
+    },
+    {
+      "name": "Ontario Data Catalogue - Ontario Guaranteed Annual Income System benefit rates",
+      "url": "https://data.ontario.ca/dataset/ontario-guaranteed-annual-income-system-benefit-rates",
+      "retrieved": "2026-10-26"
+    }
+  ]
+}

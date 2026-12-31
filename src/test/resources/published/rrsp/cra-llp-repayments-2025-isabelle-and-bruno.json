@@ -1,0 +1,114 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Repayments to your Registered Retirement Savings Plan under the Lifelong Learning Plan",
+    "edition": "page modified 2025-12-19",
+    "section": "LLP election on death: \"Example\" (Isabelle and Bruno)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/repayments-your-rrsp-under.html",
+    "read": "2026-11-14",
+    "stored": "cra-llp-repayments-2025-12.txt"
+  },
+  "notes": "Isabelle's balance at her death is the $7,200 left at the start of 2025, nothing designated for it: taken as $8,000 received and 2024's $800 (1/10) designated, the participation period begun in 2022 with her a qualifying student that year only, so its repayment period begins in 2024 (s. 146.02(1) \"repayment period\" (a)(i)). With the election the balance isn't her income (s. 146.02(7)(a)) but an eligible amount Bruno is deemed to receive at the death ((7)(b)), his participation period begun in 2025, he its designated person ((7)(c)); without it, her income (s. 146.02(6)). Neither a qualifying student in 2026 nor 2027, his repayment period begins in 2027 ((a)(i)). The page's limits for Bruno's own withdrawals ($10,000 and $20,000 less the balance taken over) give no figure. The day of death and the birth dates are not in the source.",
+  "cases": [
+    {
+      "name": "Isabelle, the election",
+      "quote": "Isabelle died in 2025. At the time of death, she had an LLP balance of $7,200. Her repayment period began in 2024. Her husband Bruno is her legal representative and acts as her administrator. Bruno decides to elect to make the repayments. When he prepares Isabelle’s final income tax and benefit return for 2025, he does not include her LLP balance in her income. Instead, he fills out Form RC98 which explains that he is electing to make his late wife’s LLP repayments. He fills out Form RC98 and attaches it to her final income tax and benefit return. Bruno becomes an LLP participant in 2025 having an LLP balance of $7,200.",
+      "request": {
+        "year": 2025,
+        "birthDate": "1980-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 8000,
+          "repaymentsDesignated": 800,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2022,
+          "qualifyingStudentYears": [
+            2022
+          ],
+          "spouseElects": true
+        },
+        "dateOfDeath": "2025-06-01"
+      },
+      "expected": [
+        {
+          "as": "$7,200",
+          "path": "lifelongLearningPlan.deemedReceivedBySpouse"
+        },
+        {
+          "as": "he does not include her LLP balance in her income",
+          "path": "lifelongLearningPlan.deathIncome",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "Isabelle, no election",
+      "quote": "If Bruno did not make the election, he would have to include $7,200 as income on line 12900 of Isabelle's final income tax and benefit return for 2025.",
+      "request": {
+        "year": 2025,
+        "birthDate": "1980-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 8000,
+          "repaymentsDesignated": 800,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2022,
+          "qualifyingStudentYears": [
+            2022
+          ]
+        },
+        "dateOfDeath": "2025-06-01"
+      },
+      "expected": [
+        {
+          "as": "$7,200",
+          "path": "lifelongLearningPlan.deathIncome"
+        }
+      ]
+    },
+    {
+      "name": "Bruno, 2025",
+      "quote": "Isabelle died in 2025. At the time of death, she had an LLP balance of $7,200. Her repayment period began in 2024. Her husband Bruno is her legal representative and acts as her administrator. Bruno decides to elect to make the repayments. When he prepares Isabelle’s final income tax and benefit return for 2025, he does not include her LLP balance in her income. Instead, he fills out Form RC98 which explains that he is electing to make his late wife’s LLP repayments. He fills out Form RC98 and attaches it to her final income tax and benefit return. Bruno becomes an LLP participant in 2025 having an LLP balance of $7,200.",
+      "request": {
+        "year": 2025,
+        "birthDate": "1980-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 0,
+          "repaymentsDesignated": 0,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2025,
+          "qualifyingStudentYears": [],
+          "eligibleAmountAtSpousesDeath": {
+            "date": "2025-06-01",
+            "amount": 7200
+          }
+        }
+      },
+      "expected": [
+        {
+          "as": "$7,200",
+          "path": "lifelongLearningPlan.balanceAtYearEnd"
+        }
+      ]
+    },
+    {
+      "name": "Bruno, 2027",
+      "quote": "If Bruno is not a full-time qualifying student for at least three months in both 2026 and 2027, his repayment period will begin in 2027.",
+      "request": {
+        "year": 2027,
+        "birthDate": "1980-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 7200,
+          "repaymentsDesignated": 0,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2025,
+          "qualifyingStudentYears": []
+        }
+      },
+      "expected": [
+        {
+          "as": "2027",
+          "path": "lifelongLearningPlan.repaymentPeriodStart"
+        }
+      ]
+    }
+  ]
+}

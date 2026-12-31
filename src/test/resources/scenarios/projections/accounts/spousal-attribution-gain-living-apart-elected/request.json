@@ -1,0 +1,114 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 61
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 62
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "gift",
+        "name": "Alex funds Sam's account",
+        "amount": {
+          "_type": "FIXED",
+          "value": 100000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-01-01"
+        },
+        "fromAccountId": "chequing",
+        "toAccountId": "sam-broker"
+      },
+      {
+        "id": "sam-sells",
+        "name": "Sam sells",
+        "amount": {
+          "_type": "FIXED",
+          "value": 55000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-01"
+        },
+        "fromAccountId": "sam-broker",
+        "toAccountId": "sam-chequing"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 100000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "sam-chequing",
+      "name": "Sam's chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p2",
+      "balance": 10000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "sam-broker",
+      "name": "Sam's broker",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p2",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "sam-equity",
+            "name": "All-equity ETF",
+            "security": "XEQT",
+            "balance": 0,
+            "annualReturnRate": 0.1,
+            "adjustedCostBase": 0
+          }
+        ]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ],
+      "endDate": "2026-07-01",
+      "livingApartElection": true
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ]
+}

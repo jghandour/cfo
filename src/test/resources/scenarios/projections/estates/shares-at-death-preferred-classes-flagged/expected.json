@@ -1,0 +1,7 @@
+{
+  "years[year=2026].corporations.holdco.nominal.netAssets": 300000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 100000,
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 99900,
+  "years[year=2026].household.taxes.p1.nominal.income.capitalLossesTransferred": 99900,
+  "summary.milestones[type=END_OF_PLAN].nominal.familyShares": 200000
+}

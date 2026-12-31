@@ -1,0 +1,118 @@
+{
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "FHSA"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "excessTax": {
+    "months": [
+      {
+        "highestExcess": 0,
+        "month": 1,
+        "tax": 0
+      },
+      {
+        "highestExcess": 3000,
+        "month": 2,
+        "tax": 30
+      },
+      {
+        "highestExcess": 3000,
+        "month": 3,
+        "tax": 30
+      },
+      {
+        "highestExcess": 0,
+        "month": 4,
+        "tax": 0
+      },
+      {
+        "highestExcess": 0,
+        "month": 5,
+        "tax": 0
+      },
+      {
+        "highestExcess": 0,
+        "month": 6,
+        "tax": 0
+      },
+      {
+        "highestExcess": 0,
+        "month": 7,
+        "tax": 0
+      },
+      {
+        "highestExcess": 0,
+        "month": 8,
+        "tax": 0
+      },
+      {
+        "highestExcess": 0,
+        "month": 9,
+        "tax": 0
+      },
+      {
+        "highestExcess": 0,
+        "month": 10,
+        "tax": 0
+      },
+      {
+        "highestExcess": 0,
+        "month": 11,
+        "tax": 0
+      },
+      {
+        "highestExcess": 0,
+        "month": 12,
+        "tax": 0
+      }
+    ],
+    "nextLifetimeUsed": 16000,
+    "nextParticipationRoomCarryforward": 0,
+    "nextUnusedReParticipationRoom": 0,
+    "participationRoom": 11000,
+    "tax": 60,
+    "unusedParticipationRoom": 0,
+    "yearEndExcess": 0
+  },
+  "maximumParticipationPeriodEnd": 2040,
+  "schedule15": {
+    "annualFhsaLimit": 14000,
+    "availableContributions": 14000,
+    "contributions": 14000,
+    "deductionClaimed": 14000,
+    "designatedTransfersOut": 3000,
+    "designatedWithdrawals": 0,
+    "maxDeduction": 14000,
+    "netRrspToFhsaTransferAmount": 2000,
+    "nextAnnualLimitCarryoverB": 0,
+    "nextFhsaCarryforward": 0,
+    "openedFirstFhsa": false,
+    "partA": 14000,
+    "partB": 14000,
+    "postQualifyingContributions": 0,
+    "priorDesignatedTransfersOut": 0,
+    "qualifyingWithdrawals": 0,
+    "rrspTransferOffsetF": 5000,
+    "unusedContributionsCarriedForward": 0
+  },
+  "t4Fhsa": {
+    "cessationAmounts": 0,
+    "contributions": 14000,
+    "designatedTransfersOut": 3000,
+    "designatedWithdrawals": 0,
+    "incomeTaxDeducted": 0,
+    "qualifyingWithdrawals": 0,
+    "rrspTransfersIn": 0,
+    "spousalRrspTransfersIn": 0,
+    "taxableWithdrawals": 0
+  },
+  "taxFreeTransfersToRrspOrRrif": 0,
+  "withinMaximumParticipationPeriod": true,
+  "year": 2026
+}

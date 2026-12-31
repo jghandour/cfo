@@ -1,0 +1,37 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "How much you can get - Canada child benefit (CCB)",
+    "edition": "page details 2026-10-22",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+    "read": "2026-11-01",
+    "section": "Maximum Canada child benefit: \"Examples\""
+  },
+  "notes": [
+    "The page names the month only; the birth date is typed on the 15th, a day with no rule of its own (a birthday on the 1st is at the beginning of the month, ITA s. 122.61(1), Interpretation Act s. 30).",
+    "At an adjusted family net income of $30,000, under the $38,237 the reduction starts at, so each month is the maximum's twelfth, which the page gives for each age.",
+    "months/0 is July 2026, months/11 June 2027."
+  ],
+  "quote": "For each child: under 6 years of age: $8,157 per year ($679.75 per month) 6 to 17 years of age: $6,883 per year ($573.58 per month) For a child turning 6 years of age in March 2027, the payment will be calculated at the under 6 years of age rate for the month of March and, at the 6 to 17 years of age rate for the month of April 2027.",
+  "request": {
+    "benefitYear": 2026,
+    "netIncome": 30000,
+    "children": [
+      {
+        "birthDate": "2021-03-15"
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/months/8/monthly/canadaChildBenefit",
+      "value": 679.75,
+      "quoted": "$8,157 per year ($679.75 per month)"
+    },
+    {
+      "path": "/months/9/monthly/canadaChildBenefit",
+      "value": 573.58,
+      "quoted": "$6,883 per year ($573.58 per month)"
+    }
+  ]
+}

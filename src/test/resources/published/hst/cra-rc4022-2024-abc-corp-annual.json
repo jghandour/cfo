@@ -1,0 +1,53 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4022, General Information for GST/HST Registrants",
+    "edition": "RC4022(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+    "read": "2026-11-01",
+    "section": "Reporting periods, When does your reporting period change?: \"Example\" (ABC Corp, annual)"
+  },
+  "quote": "ABC Corp is a registrant with an annual reporting period and a fiscal year end of December 31. In 2024, it had taxable sales of $1,000,000 in each of its four fiscal quarters. ABC Corp had a quarterly reporting period beginning July 1, 2024, as it went over the $1,500,000 threshold in its first two fiscal quarters of 2024. ABC Corp contacted the CRA to report the change in its reporting period. ABC Corp was sent a GST/HST return for its reporting period from January 1 to June 30, 2024, and then GST/HST returns for quarterly reporting periods starting July 1, 2024.",
+  "notes": "An annual reporting period in 2024 carried from 2023 (ETA s. 245(2)(a)(ii)) needs 2023's threshold amount at or under $1,500,000, which the guide doesn't give: the request takes $1,000,000. The sales are taken as made in Canada, in Ontario. The quarters' return is due one month after June 30 (s. 238(1)(b): the period isn't a fiscal year). The guide gives each quarter's sales: the request's months take each in the quarter's first month, which no figure checked here depends on (the thresholds read the quarters).",
+  "request": {
+    "sales": 4000000,
+    "priorSuppliesInCanada": 1000000,
+    "priorPeriod": "ANNUAL",
+    "months": [
+      {"sales": 1000000},
+      {"sales": 0},
+      {"sales": 0},
+      {"sales": 1000000},
+      {"sales": 0},
+      {"sales": 0},
+      {"sales": 1000000},
+      {"sales": 0},
+      {"sales": 0},
+      {"sales": 1000000},
+      {"sales": 0},
+      {"sales": 0}
+    ]
+  },
+  "expected": [
+    {
+      "as": "an annual reporting period",
+      "path": "reporting.period",
+      "value": "ANNUAL"
+    },
+    {
+      "as": "in its first two fiscal quarters of 2024",
+      "path": "reporting.annual.lastQuarter",
+      "value": 2
+    },
+    {
+      "as": "from January 1 to June 30, 2024",
+      "path": "reporting.annual.shortPeriodReturnDueMonthsAfterPeriod",
+      "value": 1
+    },
+    {
+      "as": "quarterly reporting periods starting July 1, 2024",
+      "path": "reporting.monthlyFromQuarter",
+      "value": null
+    }
+  ]
+}

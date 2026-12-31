@@ -1,0 +1,8 @@
+{
+  "notes": [
+    "Tracked statutory amendments not yet in force (docs/testing.md, Structural rules).",
+    "ReferenceYearCompletenessTest triggers each watch once any year-partitioned reference folder reaches effectiveYear, verifying appliedFile exists and (when jsonPath and expectedValue are given) that the JSON pointer value in appliedFile matches expectedValue.",
+    "Retire a watch once its amendment is applied and verified in the published reference file."
+  ],
+  "watches": []
+}

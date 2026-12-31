@@ -1,0 +1,171 @@
+{
+  "startDate": "2026-01-01",
+  "harvestLosses": false,
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 62
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "fund-sale",
+        "name": "Fund sale",
+        "amount": {
+          "_type": "FIXED",
+          "value": 20000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-02-01"
+        },
+        "fromAccountId": "opco-fund",
+        "toAccountId": "opco-savings"
+      },
+      {
+        "id": "december-sale",
+        "name": "December sale",
+        "amount": {
+          "_type": "FIXED",
+          "value": 15000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-12-20"
+        },
+        "fromAccountId": "opco-xeqt",
+        "toAccountId": "opco-savings"
+      },
+      {
+        "id": "january-buy",
+        "name": "January buy",
+        "amount": {
+          "_type": "FIXED",
+          "value": 15000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-10"
+        },
+        "fromAccountId": "opco-chequing",
+        "toAccountId": "opco-xeqt"
+      },
+      {
+        "id": "fund-sale-2027",
+        "name": "Fund sale 2027",
+        "amount": {
+          "_type": "FIXED",
+          "value": 20000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-02-01"
+        },
+        "fromAccountId": "opco-fund",
+        "toAccountId": "opco-savings"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 50000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "opco-savings",
+          "name": "Savings",
+          "_type": "SAVINGS",
+          "balance": 0,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "opco-fund",
+          "name": "Fund",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "fund",
+                "name": "Fund",
+                "balance": 40000,
+                "adjustedCostBase": 20000,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "opco-xeqt",
+          "name": "XEQT",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "xeqt",
+                "name": "All-equity ETF",
+                "balance": 30000,
+                "adjustedCostBase": 50000,
+                "annualReturnRate": 0,
+                "security": "XEQT"
+              }
+            ]
+          }
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "ends": {
+          "_type": "DATE",
+          "date": "2026-12-31"
+        }
+      },
+      "opening": {
+        "nonCapitalLosses": 10000
+      }
+    }
+  ]
+}

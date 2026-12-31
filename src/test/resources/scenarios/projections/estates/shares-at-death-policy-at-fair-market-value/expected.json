@@ -1,0 +1,6 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 137050,
+  "summary.estates[nominal.personId=p1].nominal.sharesFinalReturnTax": 0,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 0,
+  "summary.milestones[type=TODAY].nominal.corporations": 100000
+}

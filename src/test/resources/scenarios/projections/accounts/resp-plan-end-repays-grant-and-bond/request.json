@@ -1,0 +1,82 @@
+{
+  "startDate": "2026-01-01",
+  "assumptions": {
+    "inflationRate": 0,
+    "annualReturnRate": 0
+  },
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "alex",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2030-12-31",
+      "lifeExpectancy": 55
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "child",
+      "name": "Sam",
+      "birthDate": "2004-03-01"
+    }
+  ],
+  "accounts": [
+    {
+      "_type": "CHEQUING",
+      "id": "cash",
+      "ownerId": "alex",
+      "balance": 50000,
+      "cashFlowAccount": true
+    },
+    {
+      "_type": "RESP",
+      "id": "resp",
+      "ownerId": "alex",
+      "beneficiaryIds": [
+        "child"
+      ],
+      "openedYear": 1991,
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 30000
+      },
+      "grantBalance": 4000,
+      "lifetimeContributionsByBeneficiary": {
+        "child": 10000
+      },
+      "lifetimeCesgByBeneficiary": {
+        "child": 4000
+      },
+      "clbBalance": 1000,
+      "accumulatedIncomeBalance": 15000,
+      "lifetimeClbByBeneficiary": {
+        "child": 1000
+      }
+    }
+  ],
+  "incomes": [
+    {
+      "_type": "SALARY",
+      "id": "alex-salary",
+      "personId": "alex",
+      "amount": {
+        "_type": "FIXED",
+        "value": 80000
+      },
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-01-01"
+      },
+      "ends": {
+        "_type": "DATE",
+        "date": "2030-12-31"
+      },
+      "toAccountId": "cash"
+    }
+  ],
+  "budget": {
+    "ageBasisPersonId": "alex",
+    "expenses": [],
+    "transfers": []
+  }
+}

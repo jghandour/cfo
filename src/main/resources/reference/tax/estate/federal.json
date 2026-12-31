@@ -1,0 +1,90 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Federal rules for an estate and the deceased's final return (Income Tax Act).",
+      "Loss carry-back (s. 164(6)): the legal representative may elect that the graduated rate estate's capital losses (and terminal losses) are the deceased's, for the final return: those of its first three taxation years since S.C. 2026, c. 3, s. 79 (the Budget 2025 Implementation Act, No. 1), for a death after August 11, 2024; its first taxation year before.",
+      "Alter ego and joint partner trusts (s. 248(1), through s. 104(4)(a)(iv)): a trust created after 1999 (s. 104(4)(a)(ii.1)), so on or after January 1, 2000 (lifetimeBenefitTrustsFrom).",
+      "Alter ego and joint partner trusts' settlor: \"a taxpayer who had attained 65 years of age at the time the trust was created\" (s. 104(4)(a)(iv); settlorAge).",
+      "Personal-use property (s. 46(1)): its adjusted cost base and its proceeds are each at least $1,000 (personalUseFloor).",
+      "A rental building whose capital cost is not less than $50,000 is a class of its own (Reg. 1101(1ac); separateClassCost).",
+      "A principal residence owned before 1982 (s. 40(6)'s gain before 1982) isn't covered: the years owned start in 1982 at the earliest (principalResidencesFrom).",
+      "A graduated rate estate is one \"no more than 36 months after\" the death (s. 248(1) \"graduated rate estate\" (a); graduatedRateEstateMonths): the last day of its 36 months ends a taxation year (s. 249(4.1)).",
+      "A testamentary trust's taxation years were fiscal periods until 2015: the year that would include the time \"immediately after 2015\" is deemed to end immediately before it (s. 249(4.1)(a)(ii)), an estate's then or at \"the first time after 2015 at which the estate is not a graduated rate estate\" ((a)(i)); calendar years from then (testamentaryTrustFiscalPeriodsUntil).",
+      "A trust's 21 years run from January 1, 1972 at the earliest (s. 104(4)(b)(i)): one created before isn't covered (trustsFrom).",
+      "Multiple wills: CRA's view is one trust for tax, so one graduated rate estate, when the estate trustees of each will are the same."
+    ],
+    "financialDependency": "s. 146(1.1): A + B for the taxation year preceding the year of death (A = s. 118(1.1) F unreduced basic personal amount; B = $6,180 indexed from 2002 under s. 117.1 = s. 118.3(1) base disability amount when dependent by infirmity). 2024 is stored here because tax/personal/ begins at 2025."
+  },
+  "lifetimeBenefitTrustsFrom": "2000-01-01",
+  "settlorAge": 65,
+  "personalUseFloor": 1000,
+  "separateClassCost": 50000,
+  "principalResidencesFrom": 1982,
+  "graduatedRateEstateMonths": 36,
+  "testamentaryTrustFiscalPeriodsUntil": "2015-12-31",
+  "trustsFrom": 1972,
+  "financialDependency": {
+    "2024": {
+      "basicPersonalMax": 15705,
+      "disability": 9872
+    }
+  },
+  "sources": [
+    {
+      "name": "Income Tax Act, s. 249(4.1) (a testamentary trust's taxation year ending immediately after 2015, or when an estate is no longer a graduated rate estate)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-249.html",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "name": "Income Tax Act, s. 248(1) \"graduated rate estate\" (a) (no more than 36 months after the death)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-248.html",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Income Tax Act, s. 104(4)(b)(i) (a trust's 21 years from January 1, 1972)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-104.html",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Budget 2025 Implementation Act, No. 1, S.C. 2026, c. 3, s. 79(1), (2) (s. 164(6)'s first three taxation years, for graduated rate estates of individuals who died on or after August 12, 2024)",
+      "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/FullText.html",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "CRA - T3 Trust Guide 2025 (T4013): s. 164(6) election",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4013/t3-trust-guide.html",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "name": "STEP Inside, October 2024 (Keung and Ratnam), Top 10 Tax Nasties: s. 164(6) and s. 112(3.2)",
+      "url": "https://moodysprivateclient.com/wp-content/uploads/Step-Inside-Oct-2024-Kenneth-Keung-article.pdf",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "name": "Income Tax Act, s. 104(4)(a)(ii.1) (an alter ego or joint partner trust created after 1999)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-104.html",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "name": "Income Tax Act, ss. 122(1) and 150(1.2) (the tax of a trust other than a graduated rate estate; the T3 return of a trust, read for the estate's turn)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/index.html",
+      "retrieved": "2026-11-10"
+    },
+    {
+      "name": "Income Tax Act, s. 146.2(9) (a TFSA at its holder's death; read for property at death in the estate's turn)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.2.html",
+      "retrieved": "2026-11-10"
+    },
+    {
+      "name": "CRA - Indexation adjustment for personal income tax and benefit amounts (2024: basic personal amount $15,705, disability amount $9,872)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "retrieved": "2026-11-08"
+    },
+    {
+      "name": "Income Tax Act, ss. 146(1.1), 118(1.1) and 118.3(1) (preceding-year income restriction for a financially dependent child or grandchild)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html",
+      "retrieved": "2026-11-12"
+    }
+  ]
+}

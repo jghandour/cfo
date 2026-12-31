@@ -1,0 +1,11 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.sharesWay": "FIFTY_PERCENT_SOLUTION",
+  "summary.estates[nominal.personId=p2].nominal.sharesWay": "LOSS_CARRY_BACK",
+  "years[year=2026].corporations.holdco.nominal.cash": 400000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule89.capitalDividendsPayable[date=2026-01-01].capitalDividends": 100000,
+  "years[year=2026].household.dividends.p1.nominal.capital": 60000,
+  "years[year=2026].household.dividends.p2.nominal.capital": 40000,
+  "years[year=2026].corporations.holdco.nominal.tax.capitalDividendElections[payable=2026-01-01].dividend": 100000,
+  "years[year=2026].corporations.holdco.nominal.taxOwing": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.nextYearBusinessLimit": 500000
+}

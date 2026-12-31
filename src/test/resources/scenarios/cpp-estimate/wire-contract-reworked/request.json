@@ -1,0 +1,36 @@
+{
+  "birthDate": "1985-04-20",
+  "source": {
+    "_type": "EARNINGS",
+    "earnings": {
+      "2020": 30000,
+      "2021": 30000,
+      "2022": 30000
+    },
+    "disabilities": [
+      {
+        "from": "2026-02"
+      }
+    ],
+    "divisions": [
+      {
+        "from": 2023,
+        "to": 2025,
+        "tookPlace": "2052-08",
+        "spouseBirthDate": "1984-01-01",
+        "spouseEarnings": {
+          "2023": 120000,
+          "2024": 120000,
+          "2025": 120000
+        }
+      }
+    ]
+  },
+  "inflationRate": 0,
+  "asOfYear": 2026,
+  "starts": {
+    "_type": "ONE_START",
+    "firstPayment": "2052-05",
+    "scheduleUntil": "2053-01"
+  }
+}

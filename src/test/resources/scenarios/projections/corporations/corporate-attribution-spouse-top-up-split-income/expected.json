@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.taxableIncome": 100000,
+  "years[year=2026].household.corporateFunding.holdco.nominal.total": 69565.22,
+  "years[year=2026].household.dividends.p1.nominal.total": 34782.61,
+  "years[year=2026].household.dividends.p2.nominal.total": 34782.61,
+  "years[year=2026].household.taxes.p2.nominal.federalTax": 9587.96,
+  "years[year=2026].household.taxes.p2.nominal.netFederalTax": 9587.96,
+  "years[year=2026].household.taxes.p2.nominal.provincial.splitIncomeTax": 8212,
+  "years[year=2026].household.taxes.p2.nominal.provincial.total": 7467.48,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 17055.44,
+  "years[year=2026].nominal.dividends.total": 69565.22
+}

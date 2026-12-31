@@ -1,0 +1,1835 @@
+{
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "TFSA"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "RRSP"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PROBATE"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "summary": {
+    "cashFlowAccountId": "chequing",
+    "estates": [
+      {
+        "nominal": {
+          "date": "2026-12-31",
+          "outsideEstate": 100000,
+          "personId": "p1",
+          "primaryWill": 80000,
+          "probate": {
+            "deposited": "2027-01-01",
+            "dualWillSaving": 0,
+            "engine": {
+              "tables": [
+                {
+                  "jurisdiction": "ON",
+                  "status": "VERIFIED",
+                  "type": "HOLIDAYS"
+                },
+                {
+                  "jurisdiction": "ON",
+                  "status": "VERIFIED",
+                  "type": "PROBATE"
+                }
+              ],
+              "version": "0.0.1-SNAPSHOT"
+            },
+            "outsideEstateValue": 100000,
+            "province": "ON",
+            "provincial": {
+              "_type": "ON",
+              "bankAccounts": 30000,
+              "deposit": 0,
+              "investments": 50000,
+              "netTaxOwing": 450,
+              "otherAssets": 0,
+              "realEstate": 0,
+              "returnDue": {
+                "dueDate": "2027-06-30",
+                "paymentDate": "2027-06-30"
+              },
+              "roundedEstateAssets": 80000,
+              "taxOverExemption": 450,
+              "taxPayable": 450,
+              "totalEstateAssets": 80000,
+              "vehiclesAndVessels": 0
+            },
+            "realEstateOutsideProvince": 0,
+            "secondaryWillValue": 0,
+            "singleWillTax": 450,
+            "tax": 450,
+            "valueOfEstate": 80000
+          },
+          "provincialGisSupplementOwed": 0,
+          "realEstateGain": 0,
+          "refund": 0,
+          "secondaryWill": 0,
+          "shares": 0,
+          "sharesEstateTax": 0,
+          "sharesFinalReturnTax": 0,
+          "sharesGain": 0,
+          "taxOnShares": 0,
+          "dualWillActive": false,
+          "grossAssets": 180000,
+          "hasCharitableGifts": false,
+          "hasCppDeathBenefit": false,
+          "hasDualWillSaving": false,
+          "hasOutsideEstate": true,
+          "hasOwedToCorporations": false,
+          "hasPrimaryWill": true,
+          "hasProbateTax": true,
+          "hasRealEstateGain": false,
+          "hasRefund": false,
+          "hasSecondaryWill": false,
+          "hasTaxOnShares": false,
+          "probateAndSharesTax": 450,
+          "owedToCorporationsOutflow": 0,
+          "probateTaxOutflow": -450,
+          "taxOnSharesOutflow": 0
+        },
+        "real": {
+          "date": "2026-12-31",
+          "outsideEstate": 100000,
+          "personId": "p1",
+          "primaryWill": 80000,
+          "probate": {
+            "deposited": "2027-01-01",
+            "dualWillSaving": 0,
+            "engine": {
+              "tables": [
+                {
+                  "jurisdiction": "ON",
+                  "status": "VERIFIED",
+                  "type": "HOLIDAYS"
+                },
+                {
+                  "jurisdiction": "ON",
+                  "status": "VERIFIED",
+                  "type": "PROBATE"
+                }
+              ],
+              "version": "0.0.1-SNAPSHOT"
+            },
+            "outsideEstateValue": 100000,
+            "province": "ON",
+            "provincial": {
+              "_type": "ON",
+              "bankAccounts": 30000,
+              "deposit": 0,
+              "investments": 50000,
+              "netTaxOwing": 450,
+              "otherAssets": 0,
+              "realEstate": 0,
+              "returnDue": {
+                "dueDate": "2027-06-30",
+                "paymentDate": "2027-06-30"
+              },
+              "roundedEstateAssets": 80000,
+              "taxOverExemption": 450,
+              "taxPayable": 450,
+              "totalEstateAssets": 80000,
+              "vehiclesAndVessels": 0
+            },
+            "realEstateOutsideProvince": 0,
+            "secondaryWillValue": 0,
+            "singleWillTax": 450,
+            "tax": 450,
+            "valueOfEstate": 80000
+          },
+          "provincialGisSupplementOwed": 0,
+          "realEstateGain": 0,
+          "refund": 0,
+          "secondaryWill": 0,
+          "shares": 0,
+          "sharesEstateTax": 0,
+          "sharesFinalReturnTax": 0,
+          "sharesGain": 0,
+          "taxOnShares": 0,
+          "dualWillActive": false,
+          "grossAssets": 180000,
+          "hasCharitableGifts": false,
+          "hasCppDeathBenefit": false,
+          "hasDualWillSaving": false,
+          "hasOutsideEstate": true,
+          "hasOwedToCorporations": false,
+          "hasPrimaryWill": true,
+          "hasProbateTax": true,
+          "hasRealEstateGain": false,
+          "hasRefund": false,
+          "hasSecondaryWill": false,
+          "hasTaxOnShares": false,
+          "probateAndSharesTax": 450,
+          "owedToCorporationsOutflow": 0,
+          "probateTaxOutflow": -450,
+          "taxOnSharesOutflow": 0
+        }
+      },
+      {
+        "nominal": {
+          "date": "2026-12-31",
+          "outsideEstate": 60000,
+          "personId": "p2",
+          "primaryWill": 30000,
+          "probate": {
+            "deposited": "2027-01-01",
+            "dualWillSaving": 0,
+            "engine": {
+              "tables": [
+                {
+                  "jurisdiction": "ON",
+                  "status": "VERIFIED",
+                  "type": "HOLIDAYS"
+                },
+                {
+                  "jurisdiction": "ON",
+                  "status": "VERIFIED",
+                  "type": "PROBATE"
+                }
+              ],
+              "version": "0.0.1-SNAPSHOT"
+            },
+            "outsideEstateValue": 60000,
+            "province": "ON",
+            "provincial": {
+              "_type": "ON",
+              "bankAccounts": 30000,
+              "deposit": 0,
+              "investments": 0,
+              "netTaxOwing": 0,
+              "otherAssets": 0,
+              "realEstate": 0,
+              "returnDue": {
+                "dueDate": "2027-06-30",
+                "paymentDate": "2027-06-30"
+              },
+              "roundedEstateAssets": 30000,
+              "taxOverExemption": 0,
+              "taxPayable": 0,
+              "totalEstateAssets": 30000,
+              "vehiclesAndVessels": 0
+            },
+            "realEstateOutsideProvince": 0,
+            "secondaryWillValue": 0,
+            "singleWillTax": 0,
+            "tax": 0,
+            "valueOfEstate": 30000
+          },
+          "provincialGisSupplementOwed": 0,
+          "realEstateGain": 0,
+          "refund": 0,
+          "secondaryWill": 0,
+          "shares": 0,
+          "sharesEstateTax": 0,
+          "sharesFinalReturnTax": 0,
+          "sharesGain": 0,
+          "taxOnShares": 0,
+          "dualWillActive": false,
+          "grossAssets": 90000,
+          "hasCharitableGifts": false,
+          "hasCppDeathBenefit": false,
+          "hasDualWillSaving": false,
+          "hasOutsideEstate": true,
+          "hasOwedToCorporations": false,
+          "hasPrimaryWill": true,
+          "hasProbateTax": false,
+          "hasRealEstateGain": false,
+          "hasRefund": false,
+          "hasSecondaryWill": false,
+          "hasTaxOnShares": false,
+          "probateAndSharesTax": 0,
+          "owedToCorporationsOutflow": 0,
+          "probateTaxOutflow": 0,
+          "taxOnSharesOutflow": 0
+        },
+        "real": {
+          "date": "2026-12-31",
+          "outsideEstate": 60000,
+          "personId": "p2",
+          "primaryWill": 30000,
+          "probate": {
+            "deposited": "2027-01-01",
+            "dualWillSaving": 0,
+            "engine": {
+              "tables": [
+                {
+                  "jurisdiction": "ON",
+                  "status": "VERIFIED",
+                  "type": "HOLIDAYS"
+                },
+                {
+                  "jurisdiction": "ON",
+                  "status": "VERIFIED",
+                  "type": "PROBATE"
+                }
+              ],
+              "version": "0.0.1-SNAPSHOT"
+            },
+            "outsideEstateValue": 60000,
+            "province": "ON",
+            "provincial": {
+              "_type": "ON",
+              "bankAccounts": 30000,
+              "deposit": 0,
+              "investments": 0,
+              "netTaxOwing": 0,
+              "otherAssets": 0,
+              "realEstate": 0,
+              "returnDue": {
+                "dueDate": "2027-06-30",
+                "paymentDate": "2027-06-30"
+              },
+              "roundedEstateAssets": 30000,
+              "taxOverExemption": 0,
+              "taxPayable": 0,
+              "totalEstateAssets": 30000,
+              "vehiclesAndVessels": 0
+            },
+            "realEstateOutsideProvince": 0,
+            "secondaryWillValue": 0,
+            "singleWillTax": 0,
+            "tax": 0,
+            "valueOfEstate": 30000
+          },
+          "provincialGisSupplementOwed": 0,
+          "realEstateGain": 0,
+          "refund": 0,
+          "secondaryWill": 0,
+          "shares": 0,
+          "sharesEstateTax": 0,
+          "sharesFinalReturnTax": 0,
+          "sharesGain": 0,
+          "taxOnShares": 0,
+          "dualWillActive": false,
+          "grossAssets": 90000,
+          "hasCharitableGifts": false,
+          "hasCppDeathBenefit": false,
+          "hasDualWillSaving": false,
+          "hasOutsideEstate": true,
+          "hasOwedToCorporations": false,
+          "hasPrimaryWill": true,
+          "hasProbateTax": false,
+          "hasRealEstateGain": false,
+          "hasRefund": false,
+          "hasSecondaryWill": false,
+          "hasTaxOnShares": false,
+          "probateAndSharesTax": 0,
+          "owedToCorporationsOutflow": 0,
+          "probateTaxOutflow": 0,
+          "taxOnSharesOutflow": 0
+        }
+      }
+    ],
+    "events": [
+      {
+        "ages": {
+          "p1": 60
+        },
+        "event": {
+          "_type": "Death",
+          "date": "2026-12-31",
+          "personId": "p1"
+        }
+      },
+      {
+        "ages": {
+          "p2": 60
+        },
+        "event": {
+          "_type": "Death",
+          "date": "2026-12-31",
+          "personId": "p2"
+        }
+      }
+    ],
+    "lastYear": 2026,
+    "milestones": [
+      {
+        "ages": {
+          "p1": 60,
+          "p2": 60
+        },
+        "date": "2026-01-01",
+        "nominal": {
+          "combined": 270000,
+          "household": 270000,
+          "total": 270000,
+          "corporations": 0,
+          "property": 0,
+          "hasFamilyShares": false
+        },
+        "real": {
+          "combined": 270000,
+          "household": 270000,
+          "total": 270000,
+          "corporations": 0,
+          "property": 0,
+          "hasFamilyShares": false
+        },
+        "type": "TODAY"
+      },
+      {
+        "date": "2026-12-31",
+        "nominal": {
+          "afterTaxEstate": 239717.23,
+          "combined": 240167.23,
+          "household": 240167.23,
+          "toHeirs": 239717.23,
+          "total": 240167.23,
+          "corporations": 0,
+          "familyShares": 0,
+          "property": 0,
+          "hasFamilyShares": false
+        },
+        "real": {
+          "afterTaxEstate": 239717.23,
+          "combined": 240167.23,
+          "household": 240167.23,
+          "toHeirs": 239717.23,
+          "total": 240167.23,
+          "corporations": 0,
+          "familyShares": 0,
+          "property": 0,
+          "hasFamilyShares": false
+        },
+        "type": "END_OF_PLAN"
+      }
+    ],
+    "retirementStartDate": "2026-01-01",
+    "startDate": "2026-01-01",
+    "totals": {
+      "closingBalances": {
+        "nominal": {
+          "chequing": 170167.23,
+          "fund": 50000,
+          "sam-tfsa": 20000,
+          "alex-rrsp": 0,
+          "sam-rrsp": 0
+        },
+        "real": {
+          "chequing": 170167.23,
+          "fund": 50000,
+          "sam-tfsa": 20000,
+          "alex-rrsp": 0,
+          "sam-rrsp": 0
+        }
+      },
+      "closingContributionRoom": {
+        "p1": {
+          "nominal": {
+            "rrsp": {
+              "overLimit": false,
+              "carriedForward": 0,
+              "contributed": 0,
+              "deducted": 0,
+              "excess": 0,
+              "newRoom": 0,
+              "opening": 0,
+              "overContributionTax": 0,
+              "roomRemaining": 0
+            },
+            "tfsa": {
+              "overLimit": false,
+              "contributed": 0,
+              "excess": 0,
+              "newRoom": 0,
+              "opening": 0,
+              "overContributionTax": 0,
+              "roomRemaining": 0
+            }
+          },
+          "real": {
+            "rrsp": {
+              "overLimit": false,
+              "carriedForward": 0,
+              "contributed": 0,
+              "deducted": 0,
+              "excess": 0,
+              "newRoom": 0,
+              "opening": 0,
+              "overContributionTax": 0,
+              "roomRemaining": 0
+            },
+            "tfsa": {
+              "overLimit": false,
+              "contributed": 0,
+              "excess": 0,
+              "newRoom": 0,
+              "opening": 0,
+              "overContributionTax": 0,
+              "roomRemaining": 0
+            }
+          }
+        },
+        "p2": {
+          "nominal": {
+            "rrsp": {
+              "overLimit": false,
+              "carriedForward": 0,
+              "contributed": 0,
+              "deducted": 0,
+              "excess": 0,
+              "newRoom": 0,
+              "opening": 0,
+              "overContributionTax": 0,
+              "roomRemaining": 0
+            },
+            "tfsa": {
+              "overLimit": false,
+              "contributed": 0,
+              "excess": 0,
+              "newRoom": 0,
+              "opening": 0,
+              "overContributionTax": 0,
+              "roomRemaining": 0
+            }
+          },
+          "real": {
+            "rrsp": {
+              "overLimit": false,
+              "carriedForward": 0,
+              "contributed": 0,
+              "deducted": 0,
+              "excess": 0,
+              "newRoom": 0,
+              "opening": 0,
+              "overContributionTax": 0,
+              "roomRemaining": 0
+            },
+            "tfsa": {
+              "overLimit": false,
+              "contributed": 0,
+              "excess": 0,
+              "newRoom": 0,
+              "opening": 0,
+              "overContributionTax": 0,
+              "roomRemaining": 0
+            }
+          }
+        }
+      },
+      "nominal": {
+        "governmentPensions": {
+          "cpp": {
+            "children": 0,
+            "deathBenefit": 0,
+            "disability": 0,
+            "postRetirement": 0,
+            "retirement": 0,
+            "survivor": 0,
+            "total": 0
+          },
+          "gis": {
+            "base": 0,
+            "topUp": 0,
+            "total": 0
+          },
+          "oas": {
+            "gross": 0,
+            "net": 0,
+            "recovery": 0
+          },
+          "allowance": 0,
+          "provincialGisSupplement": 0,
+          "recovery": 0,
+          "supplementsRecovery": 0,
+          "total": 0
+        },
+        "personalTax": 29832.77,
+        "childBenefits": 0,
+        "corporateReassessedTax": 0,
+        "corporateTax": 0,
+        "income": 0,
+        "payrollDeductions": 0,
+        "probate": 0,
+        "realEstateFinalReturnTax": 0,
+        "reassessedTax": 0,
+        "salesTaxCredits": 0,
+        "sharesEstateTax": 0,
+        "sharesFinalReturnTax": 0,
+        "shortfall": 0,
+        "spending": 0,
+        "transfers": 0,
+        "withdrawals": 0,
+        "trustTax": 0
+      },
+      "real": {
+        "governmentPensions": {
+          "cpp": {
+            "children": 0,
+            "deathBenefit": 0,
+            "disability": 0,
+            "postRetirement": 0,
+            "retirement": 0,
+            "survivor": 0,
+            "total": 0
+          },
+          "gis": {
+            "base": 0,
+            "topUp": 0,
+            "total": 0
+          },
+          "oas": {
+            "gross": 0,
+            "net": 0,
+            "recovery": 0
+          },
+          "allowance": 0,
+          "provincialGisSupplement": 0,
+          "recovery": 0,
+          "supplementsRecovery": 0,
+          "total": 0
+        },
+        "personalTax": 29832.77,
+        "childBenefits": 0,
+        "corporateReassessedTax": 0,
+        "corporateTax": 0,
+        "income": 0,
+        "payrollDeductions": 0,
+        "probate": 0,
+        "realEstateFinalReturnTax": 0,
+        "reassessedTax": 0,
+        "salesTaxCredits": 0,
+        "sharesEstateTax": 0,
+        "sharesFinalReturnTax": 0,
+        "shortfall": 0,
+        "spending": 0,
+        "transfers": 0,
+        "withdrawals": 0,
+        "trustTax": 0
+      }
+    }
+  },
+  "years": [
+    {
+      "ages": {
+        "p1": 60,
+        "p2": 60
+      },
+      "funded": true,
+      "household": {
+        "accounts": {
+          "chequing": {
+            "nominal": {
+              "closing": 170167.23,
+              "deposits": 140000,
+              "opening": 60000,
+              "personal": {
+                "gainAtDeath": 0,
+                "rolledOverAtDeath": 0,
+                "taxedAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "CHEQUING",
+              "withdrawals": 29832.77,
+              "capitalGainDistributions": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "rebalancedGain": 0
+            },
+            "real": {
+              "closing": 170167.23,
+              "deposits": 140000,
+              "opening": 60000,
+              "personal": {
+                "gainAtDeath": 0,
+                "rolledOverAtDeath": 0,
+                "taxedAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "CHEQUING",
+              "withdrawals": 29832.77,
+              "capitalGainDistributions": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "rebalancedGain": 0
+            }
+          },
+          "fund": {
+            "nominal": {
+              "adjustedCostBase": 50000,
+              "closing": 50000,
+              "opening": 50000,
+              "personal": {
+                "gainAtDeath": 20000,
+                "rolledOverAtDeath": 0,
+                "taxedAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "NON_REGISTERED",
+              "capitalGainDistributions": 0,
+              "deposits": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "realizedGain": 0,
+              "rebalancedGain": 0,
+              "withdrawals": 0
+            },
+            "real": {
+              "adjustedCostBase": 50000,
+              "closing": 50000,
+              "opening": 50000,
+              "personal": {
+                "gainAtDeath": 20000,
+                "rolledOverAtDeath": 0,
+                "taxedAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "NON_REGISTERED",
+              "capitalGainDistributions": 0,
+              "deposits": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "realizedGain": 0,
+              "rebalancedGain": 0,
+              "withdrawals": 0
+            }
+          },
+          "alex-rrsp": {
+            "nominal": {
+              "opening": 100000,
+              "personal": {
+                "taxedAtDeath": 100000,
+                "gainAtDeath": 0,
+                "rolledOverAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "RRSP",
+              "withdrawals": 100000,
+              "capitalGainDistributions": 0,
+              "closing": 0,
+              "deposits": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "rebalancedGain": 0
+            },
+            "real": {
+              "opening": 100000,
+              "personal": {
+                "taxedAtDeath": 100000,
+                "gainAtDeath": 0,
+                "rolledOverAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "RRSP",
+              "withdrawals": 100000,
+              "capitalGainDistributions": 0,
+              "closing": 0,
+              "deposits": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "rebalancedGain": 0
+            }
+          },
+          "sam-rrsp": {
+            "nominal": {
+              "opening": 40000,
+              "personal": {
+                "taxedAtDeath": 40000,
+                "gainAtDeath": 0,
+                "rolledOverAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "RRSP",
+              "withdrawals": 40000,
+              "capitalGainDistributions": 0,
+              "closing": 0,
+              "deposits": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "rebalancedGain": 0
+            },
+            "real": {
+              "opening": 40000,
+              "personal": {
+                "taxedAtDeath": 40000,
+                "gainAtDeath": 0,
+                "rolledOverAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "RRSP",
+              "withdrawals": 40000,
+              "capitalGainDistributions": 0,
+              "closing": 0,
+              "deposits": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "rebalancedGain": 0
+            }
+          },
+          "sam-tfsa": {
+            "nominal": {
+              "closing": 20000,
+              "opening": 20000,
+              "personal": {
+                "gainAtDeath": 0,
+                "rolledOverAtDeath": 0,
+                "taxedAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "TFSA",
+              "capitalGainDistributions": 0,
+              "deposits": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "rebalancedGain": 0,
+              "withdrawals": 0
+            },
+            "real": {
+              "closing": 20000,
+              "opening": 20000,
+              "personal": {
+                "gainAtDeath": 0,
+                "rolledOverAtDeath": 0,
+                "taxedAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "TFSA",
+              "capitalGainDistributions": 0,
+              "deposits": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "rebalancedGain": 0,
+              "withdrawals": 0
+            }
+          }
+        },
+        "contributionRoom": {
+          "p1": {
+            "nominal": {
+              "rrsp": {
+                "overLimit": false,
+                "carriedForward": 0,
+                "contributed": 0,
+                "deducted": 0,
+                "excess": 0,
+                "newRoom": 0,
+                "opening": 0,
+                "overContributionTax": 0,
+                "roomRemaining": 0
+              },
+              "tfsa": {
+                "overLimit": false,
+                "contributed": 0,
+                "excess": 0,
+                "newRoom": 0,
+                "opening": 0,
+                "overContributionTax": 0,
+                "roomRemaining": 0
+              }
+            },
+            "real": {
+              "rrsp": {
+                "overLimit": false,
+                "carriedForward": 0,
+                "contributed": 0,
+                "deducted": 0,
+                "excess": 0,
+                "newRoom": 0,
+                "opening": 0,
+                "overContributionTax": 0,
+                "roomRemaining": 0
+              },
+              "tfsa": {
+                "overLimit": false,
+                "contributed": 0,
+                "excess": 0,
+                "newRoom": 0,
+                "opening": 0,
+                "overContributionTax": 0,
+                "roomRemaining": 0
+              }
+            }
+          },
+          "p2": {
+            "nominal": {
+              "rrsp": {
+                "overLimit": false,
+                "carriedForward": 0,
+                "contributed": 0,
+                "deducted": 0,
+                "excess": 0,
+                "newRoom": 0,
+                "opening": 0,
+                "overContributionTax": 0,
+                "roomRemaining": 0
+              },
+              "tfsa": {
+                "overLimit": false,
+                "contributed": 0,
+                "excess": 0,
+                "newRoom": 0,
+                "opening": 0,
+                "overContributionTax": 0,
+                "roomRemaining": 0
+              }
+            },
+            "real": {
+              "rrsp": {
+                "overLimit": false,
+                "carriedForward": 0,
+                "contributed": 0,
+                "deducted": 0,
+                "excess": 0,
+                "newRoom": 0,
+                "opening": 0,
+                "overContributionTax": 0,
+                "roomRemaining": 0
+              },
+              "tfsa": {
+                "overLimit": false,
+                "contributed": 0,
+                "excess": 0,
+                "newRoom": 0,
+                "opening": 0,
+                "overContributionTax": 0,
+                "roomRemaining": 0
+              }
+            }
+          }
+        },
+        "governmentPensions": {
+          "p1": {
+            "nominal": {
+              "cpp": {
+                "children": 0,
+                "deathBenefit": 0,
+                "disability": 0,
+                "postRetirement": 0,
+                "retirement": 0,
+                "survivor": 0,
+                "total": 0
+              },
+              "gis": {
+                "base": 0,
+                "topUp": 0,
+                "total": 0
+              },
+              "oas": {
+                "gross": 0,
+                "net": 0,
+                "recovery": 0
+              },
+              "allowance": 0,
+              "provincialGisSupplement": 0,
+              "recovery": 0,
+              "supplementsRecovery": 0,
+              "total": 0
+            },
+            "real": {
+              "cpp": {
+                "children": 0,
+                "deathBenefit": 0,
+                "disability": 0,
+                "postRetirement": 0,
+                "retirement": 0,
+                "survivor": 0,
+                "total": 0
+              },
+              "gis": {
+                "base": 0,
+                "topUp": 0,
+                "total": 0
+              },
+              "oas": {
+                "gross": 0,
+                "net": 0,
+                "recovery": 0
+              },
+              "allowance": 0,
+              "provincialGisSupplement": 0,
+              "recovery": 0,
+              "supplementsRecovery": 0,
+              "total": 0
+            }
+          },
+          "p2": {
+            "nominal": {
+              "cpp": {
+                "children": 0,
+                "deathBenefit": 0,
+                "disability": 0,
+                "postRetirement": 0,
+                "retirement": 0,
+                "survivor": 0,
+                "total": 0
+              },
+              "gis": {
+                "base": 0,
+                "topUp": 0,
+                "total": 0
+              },
+              "oas": {
+                "gross": 0,
+                "net": 0,
+                "recovery": 0
+              },
+              "allowance": 0,
+              "provincialGisSupplement": 0,
+              "recovery": 0,
+              "supplementsRecovery": 0,
+              "total": 0
+            },
+            "real": {
+              "cpp": {
+                "children": 0,
+                "deathBenefit": 0,
+                "disability": 0,
+                "postRetirement": 0,
+                "retirement": 0,
+                "survivor": 0,
+                "total": 0
+              },
+              "gis": {
+                "base": 0,
+                "topUp": 0,
+                "total": 0
+              },
+              "oas": {
+                "gross": 0,
+                "net": 0,
+                "recovery": 0
+              },
+              "allowance": 0,
+              "provincialGisSupplement": 0,
+              "recovery": 0,
+              "supplementsRecovery": 0,
+              "total": 0
+            }
+          }
+        },
+        "provinces": {
+          "p1": "ON",
+          "p2": "ON"
+        },
+        "taxes": {
+          "p1": {
+            "nominal": {
+              "averageRate": 0.224745,
+              "marginalRate": 0.33892,
+              "netFederalTax": 16442.73,
+              "netIncome": 110000,
+              "provincial": {
+                "_type": "ON",
+                "healthPremium": 750,
+                "tax": 7529.26,
+                "total": 8279.26,
+                "liftCredit": 0,
+                "minimumTax": 0,
+                "minimumTaxCredit": 0,
+                "careCredit": 0,
+                "refundableCredits": 0,
+                "credits": {
+                  "adoptionExpenses": 0,
+                  "age": 0,
+                  "basicPersonal": 12989,
+                  "caregiverAdults": 0,
+                  "cppContributions": 0,
+                  "dependantDisability": 0,
+                  "disability": 0,
+                  "eiPremiums": 0,
+                  "eligibleDependant": 0,
+                  "medicalExpenses": 0,
+                  "pension": 0,
+                  "spouse": 0,
+                  "total": 12989,
+                  "transferFromSpouse": 0,
+                  "tuition": 0,
+                  "selfEmployedCppContributions": 0
+                },
+                "creditsAtRate": 655.94,
+                "dividendTaxCredit": 0,
+                "donationCredit": 0,
+                "foreignTaxCredit": 0,
+                "nonRefundableCredits": 655.94,
+                "splitIncomeTax": 0,
+                "surtax": 285.21,
+                "taxOnTaxableIncome": 7899.99,
+                "taxReduction": 0
+              },
+              "spouseAmountClaimed": false,
+              "taxableCapitalGains": 10000,
+              "taxableIncome": 110000,
+              "totalIncome": 110000,
+              "totalTax": 24721.99,
+              "income": {
+                "rrspIncome": 100000,
+                "sharesGainOrLoss": 20000,
+                "bondsGainOrLoss": 0,
+                "cppBenefits": 0,
+                "electedSplitPensionAmount": 0,
+                "eligibleDividends": 0,
+                "employmentIncome": 0,
+                "foreignNonBusinessIncome": 0,
+                "foreignNonBusinessTaxPaid": 0,
+                "interestAndInvestmentIncome": 0,
+                "netFederalSupplements": 0,
+                "nonEligibleDividends": 0,
+                "oasPension": 0,
+                "otherIncome": 0,
+                "pensionIncome": 0,
+                "personalUseGain": 0,
+                "realEstateGainOrLoss": 0,
+                "rentalIncome": 0,
+                "slipCapitalGains": 0,
+                "trustCapitalGains": 0,
+                "businessIncome": 0,
+                "commissionIncome": 0,
+                "grossBusinessIncome": 0,
+                "grossCommissionIncome": 0,
+                "grossProfessionalIncome": 0,
+                "netSelfEmploymentIncome": 0,
+                "professionalIncome": 0
+              },
+              "allowableDonations": 0,
+              "carryingCharges": 0,
+              "cppDeduction": 0,
+              "medicalExpensesClaimed": 0,
+              "minimumTax": 0,
+              "minimumTaxCarryoverApplied": 0,
+              "oasRecovery": 0,
+              "pensionSplit": 0,
+              "rrspDeduction": 0,
+              "splitEligibleDividends": 0,
+              "splitIncome": 0,
+              "splitNonEligibleDividends": 0,
+              "taxableDividends": 0,
+              "unusedDividendTaxCredit": 0,
+              "splitOtherIncome": 0,
+              "basicFederalTax": 16442.73,
+              "federalCredits": {
+                "adoptionExpenses": 0,
+                "age": 0,
+                "basicPersonal": 16452,
+                "canadaEmployment": 0,
+                "caregiverAdults": 0,
+                "caregiverChildren": 0,
+                "caregiverEligibleDependant": 0,
+                "cppContributions": 0,
+                "dependantDisability": 0,
+                "disability": 0,
+                "eiPremiums": 0,
+                "eligibleDependant": 0,
+                "homeBuyers": 0,
+                "medicalExpenses": 0,
+                "pension": 0,
+                "spouse": 0,
+                "total": 16452,
+                "transferFromSpouse": 0,
+                "tuition": 0,
+                "tuitionFromChildren": 0,
+                "selfEmployedCppContributions": 0
+              },
+              "federalCreditsAtRate": 2303.28,
+              "federalDividendTaxCredit": 0,
+              "federalDonationCredit": 0,
+              "federalForeignTaxCredit": 0,
+              "federalNonRefundableCredits": 2303.28,
+              "federalSplitIncomeTax": 0,
+              "federalTaxOnTaxableIncome": 18746.01,
+              "federalTopUpCredit": 0,
+              "nonEligibleTaxableDividends": 0,
+              "northernResidentsDeduction": 0,
+              "splitPensionDeduction": 0,
+              "t691": {
+                "adjustedTaxableIncome": 120000,
+                "disallowedDeductions": 0,
+                "disallowedDeductionsAdded": 0,
+                "grossMinimumAmount": 0,
+                "minimumAmount": 0,
+                "minimumTaxCreditsAllowed": 0,
+                "minimumTaxDonationCreditAllowed": 0,
+                "netAdjustedTaxableIncome": 0,
+                "specialForeignTaxCredit": 0,
+                "additionalTaxes": 0
+              },
+              "federalTax": 16442.73,
+              "federalTaxAfterCredits": 16442.73,
+              "federalTaxWithSplitIncome": 18746.01,
+              "netIncomeBeforeAdjustments": 110000,
+              "netIncomeDeductions": 0,
+              "taxableIncomeDeductions": 0,
+              "selfEmployedCppDeduction": 0,
+              "selfEmployedCppPayable": 0
+            },
+            "real": {
+              "averageRate": 0.224745,
+              "marginalRate": 0.33892,
+              "netFederalTax": 16442.73,
+              "netIncome": 110000,
+              "provincial": {
+                "_type": "ON",
+                "healthPremium": 750,
+                "tax": 7529.26,
+                "total": 8279.26,
+                "liftCredit": 0,
+                "minimumTax": 0,
+                "minimumTaxCredit": 0,
+                "careCredit": 0,
+                "refundableCredits": 0,
+                "credits": {
+                  "adoptionExpenses": 0,
+                  "age": 0,
+                  "basicPersonal": 12989,
+                  "caregiverAdults": 0,
+                  "cppContributions": 0,
+                  "dependantDisability": 0,
+                  "disability": 0,
+                  "eiPremiums": 0,
+                  "eligibleDependant": 0,
+                  "medicalExpenses": 0,
+                  "pension": 0,
+                  "spouse": 0,
+                  "total": 12989,
+                  "transferFromSpouse": 0,
+                  "tuition": 0,
+                  "selfEmployedCppContributions": 0
+                },
+                "creditsAtRate": 655.94,
+                "dividendTaxCredit": 0,
+                "donationCredit": 0,
+                "foreignTaxCredit": 0,
+                "nonRefundableCredits": 655.94,
+                "splitIncomeTax": 0,
+                "surtax": 285.21,
+                "taxOnTaxableIncome": 7899.99,
+                "taxReduction": 0
+              },
+              "spouseAmountClaimed": false,
+              "taxableCapitalGains": 10000,
+              "taxableIncome": 110000,
+              "totalIncome": 110000,
+              "totalTax": 24721.99,
+              "income": {
+                "rrspIncome": 100000,
+                "sharesGainOrLoss": 20000,
+                "bondsGainOrLoss": 0,
+                "cppBenefits": 0,
+                "electedSplitPensionAmount": 0,
+                "eligibleDividends": 0,
+                "employmentIncome": 0,
+                "foreignNonBusinessIncome": 0,
+                "foreignNonBusinessTaxPaid": 0,
+                "interestAndInvestmentIncome": 0,
+                "netFederalSupplements": 0,
+                "nonEligibleDividends": 0,
+                "oasPension": 0,
+                "otherIncome": 0,
+                "pensionIncome": 0,
+                "personalUseGain": 0,
+                "realEstateGainOrLoss": 0,
+                "rentalIncome": 0,
+                "slipCapitalGains": 0,
+                "trustCapitalGains": 0,
+                "businessIncome": 0,
+                "commissionIncome": 0,
+                "grossBusinessIncome": 0,
+                "grossCommissionIncome": 0,
+                "grossProfessionalIncome": 0,
+                "netSelfEmploymentIncome": 0,
+                "professionalIncome": 0
+              },
+              "allowableDonations": 0,
+              "carryingCharges": 0,
+              "cppDeduction": 0,
+              "medicalExpensesClaimed": 0,
+              "minimumTax": 0,
+              "minimumTaxCarryoverApplied": 0,
+              "oasRecovery": 0,
+              "pensionSplit": 0,
+              "rrspDeduction": 0,
+              "splitEligibleDividends": 0,
+              "splitIncome": 0,
+              "splitNonEligibleDividends": 0,
+              "taxableDividends": 0,
+              "unusedDividendTaxCredit": 0,
+              "splitOtherIncome": 0,
+              "basicFederalTax": 16442.73,
+              "federalCredits": {
+                "adoptionExpenses": 0,
+                "age": 0,
+                "basicPersonal": 16452,
+                "canadaEmployment": 0,
+                "caregiverAdults": 0,
+                "caregiverChildren": 0,
+                "caregiverEligibleDependant": 0,
+                "cppContributions": 0,
+                "dependantDisability": 0,
+                "disability": 0,
+                "eiPremiums": 0,
+                "eligibleDependant": 0,
+                "homeBuyers": 0,
+                "medicalExpenses": 0,
+                "pension": 0,
+                "spouse": 0,
+                "total": 16452,
+                "transferFromSpouse": 0,
+                "tuition": 0,
+                "tuitionFromChildren": 0,
+                "selfEmployedCppContributions": 0
+              },
+              "federalCreditsAtRate": 2303.28,
+              "federalDividendTaxCredit": 0,
+              "federalDonationCredit": 0,
+              "federalForeignTaxCredit": 0,
+              "federalNonRefundableCredits": 2303.28,
+              "federalSplitIncomeTax": 0,
+              "federalTaxOnTaxableIncome": 18746.01,
+              "federalTopUpCredit": 0,
+              "nonEligibleTaxableDividends": 0,
+              "northernResidentsDeduction": 0,
+              "splitPensionDeduction": 0,
+              "t691": {
+                "adjustedTaxableIncome": 120000,
+                "disallowedDeductions": 0,
+                "disallowedDeductionsAdded": 0,
+                "grossMinimumAmount": 0,
+                "minimumAmount": 0,
+                "minimumTaxCreditsAllowed": 0,
+                "minimumTaxDonationCreditAllowed": 0,
+                "netAdjustedTaxableIncome": 0,
+                "specialForeignTaxCredit": 0,
+                "additionalTaxes": 0
+              },
+              "federalTax": 16442.73,
+              "federalTaxAfterCredits": 16442.73,
+              "federalTaxWithSplitIncome": 18746.01,
+              "netIncomeBeforeAdjustments": 110000,
+              "netIncomeDeductions": 0,
+              "taxableIncomeDeductions": 0,
+              "selfEmployedCppDeduction": 0,
+              "selfEmployedCppPayable": 0
+            }
+          },
+          "p2": {
+            "nominal": {
+              "averageRate": 0.12777,
+              "marginalRate": 0.1905,
+              "netFederalTax": 3296.72,
+              "netIncome": 40000,
+              "provincial": {
+                "_type": "ON",
+                "healthPremium": 450,
+                "tax": 1364.06,
+                "total": 1814.06,
+                "liftCredit": 0,
+                "minimumTax": 0,
+                "minimumTaxCredit": 0,
+                "careCredit": 0,
+                "refundableCredits": 0,
+                "credits": {
+                  "adoptionExpenses": 0,
+                  "age": 0,
+                  "basicPersonal": 12989,
+                  "caregiverAdults": 0,
+                  "cppContributions": 0,
+                  "dependantDisability": 0,
+                  "disability": 0,
+                  "eiPremiums": 0,
+                  "eligibleDependant": 0,
+                  "medicalExpenses": 0,
+                  "pension": 0,
+                  "spouse": 0,
+                  "total": 12989,
+                  "transferFromSpouse": 0,
+                  "tuition": 0,
+                  "selfEmployedCppContributions": 0
+                },
+                "creditsAtRate": 655.94,
+                "dividendTaxCredit": 0,
+                "donationCredit": 0,
+                "foreignTaxCredit": 0,
+                "nonRefundableCredits": 655.94,
+                "splitIncomeTax": 0,
+                "surtax": 0,
+                "taxOnTaxableIncome": 2020,
+                "taxReduction": 0
+              },
+              "spouseAmountClaimed": false,
+              "taxableIncome": 40000,
+              "totalIncome": 40000,
+              "totalTax": 5110.78,
+              "income": {
+                "rrspIncome": 40000,
+                "bondsGainOrLoss": 0,
+                "cppBenefits": 0,
+                "electedSplitPensionAmount": 0,
+                "eligibleDividends": 0,
+                "employmentIncome": 0,
+                "foreignNonBusinessIncome": 0,
+                "foreignNonBusinessTaxPaid": 0,
+                "interestAndInvestmentIncome": 0,
+                "netFederalSupplements": 0,
+                "nonEligibleDividends": 0,
+                "oasPension": 0,
+                "otherIncome": 0,
+                "pensionIncome": 0,
+                "personalUseGain": 0,
+                "realEstateGainOrLoss": 0,
+                "rentalIncome": 0,
+                "sharesGainOrLoss": 0,
+                "slipCapitalGains": 0,
+                "trustCapitalGains": 0,
+                "businessIncome": 0,
+                "commissionIncome": 0,
+                "grossBusinessIncome": 0,
+                "grossCommissionIncome": 0,
+                "grossProfessionalIncome": 0,
+                "netSelfEmploymentIncome": 0,
+                "professionalIncome": 0
+              },
+              "allowableDonations": 0,
+              "carryingCharges": 0,
+              "cppDeduction": 0,
+              "medicalExpensesClaimed": 0,
+              "minimumTax": 0,
+              "minimumTaxCarryoverApplied": 0,
+              "oasRecovery": 0,
+              "pensionSplit": 0,
+              "rrspDeduction": 0,
+              "splitEligibleDividends": 0,
+              "splitIncome": 0,
+              "splitNonEligibleDividends": 0,
+              "taxableCapitalGains": 0,
+              "taxableDividends": 0,
+              "unusedDividendTaxCredit": 0,
+              "splitOtherIncome": 0,
+              "basicFederalTax": 3296.72,
+              "federalCredits": {
+                "adoptionExpenses": 0,
+                "age": 0,
+                "basicPersonal": 16452,
+                "canadaEmployment": 0,
+                "caregiverAdults": 0,
+                "caregiverChildren": 0,
+                "caregiverEligibleDependant": 0,
+                "cppContributions": 0,
+                "dependantDisability": 0,
+                "disability": 0,
+                "eiPremiums": 0,
+                "eligibleDependant": 0,
+                "homeBuyers": 0,
+                "medicalExpenses": 0,
+                "pension": 0,
+                "spouse": 0,
+                "total": 16452,
+                "transferFromSpouse": 0,
+                "tuition": 0,
+                "tuitionFromChildren": 0,
+                "selfEmployedCppContributions": 0
+              },
+              "federalCreditsAtRate": 2303.28,
+              "federalDividendTaxCredit": 0,
+              "federalDonationCredit": 0,
+              "federalForeignTaxCredit": 0,
+              "federalNonRefundableCredits": 2303.28,
+              "federalSplitIncomeTax": 0,
+              "federalTaxOnTaxableIncome": 5600,
+              "federalTopUpCredit": 0,
+              "nonEligibleTaxableDividends": 0,
+              "northernResidentsDeduction": 0,
+              "splitPensionDeduction": 0,
+              "t691": {
+                "adjustedTaxableIncome": 40000,
+                "disallowedDeductions": 0,
+                "disallowedDeductionsAdded": 0,
+                "grossMinimumAmount": 0,
+                "minimumAmount": 0,
+                "minimumTaxCreditsAllowed": 0,
+                "minimumTaxDonationCreditAllowed": 0,
+                "netAdjustedTaxableIncome": 0,
+                "specialForeignTaxCredit": 0,
+                "additionalTaxes": 0
+              },
+              "federalTax": 3296.72,
+              "federalTaxAfterCredits": 3296.72,
+              "federalTaxWithSplitIncome": 5600,
+              "netIncomeBeforeAdjustments": 40000,
+              "netIncomeDeductions": 0,
+              "taxableIncomeDeductions": 0,
+              "selfEmployedCppDeduction": 0,
+              "selfEmployedCppPayable": 0
+            },
+            "real": {
+              "averageRate": 0.12777,
+              "marginalRate": 0.1905,
+              "netFederalTax": 3296.72,
+              "netIncome": 40000,
+              "provincial": {
+                "_type": "ON",
+                "healthPremium": 450,
+                "tax": 1364.06,
+                "total": 1814.06,
+                "liftCredit": 0,
+                "minimumTax": 0,
+                "minimumTaxCredit": 0,
+                "careCredit": 0,
+                "refundableCredits": 0,
+                "credits": {
+                  "adoptionExpenses": 0,
+                  "age": 0,
+                  "basicPersonal": 12989,
+                  "caregiverAdults": 0,
+                  "cppContributions": 0,
+                  "dependantDisability": 0,
+                  "disability": 0,
+                  "eiPremiums": 0,
+                  "eligibleDependant": 0,
+                  "medicalExpenses": 0,
+                  "pension": 0,
+                  "spouse": 0,
+                  "total": 12989,
+                  "transferFromSpouse": 0,
+                  "tuition": 0,
+                  "selfEmployedCppContributions": 0
+                },
+                "creditsAtRate": 655.94,
+                "dividendTaxCredit": 0,
+                "donationCredit": 0,
+                "foreignTaxCredit": 0,
+                "nonRefundableCredits": 655.94,
+                "splitIncomeTax": 0,
+                "surtax": 0,
+                "taxOnTaxableIncome": 2020,
+                "taxReduction": 0
+              },
+              "spouseAmountClaimed": false,
+              "taxableIncome": 40000,
+              "totalIncome": 40000,
+              "totalTax": 5110.78,
+              "income": {
+                "rrspIncome": 40000,
+                "bondsGainOrLoss": 0,
+                "cppBenefits": 0,
+                "electedSplitPensionAmount": 0,
+                "eligibleDividends": 0,
+                "employmentIncome": 0,
+                "foreignNonBusinessIncome": 0,
+                "foreignNonBusinessTaxPaid": 0,
+                "interestAndInvestmentIncome": 0,
+                "netFederalSupplements": 0,
+                "nonEligibleDividends": 0,
+                "oasPension": 0,
+                "otherIncome": 0,
+                "pensionIncome": 0,
+                "personalUseGain": 0,
+                "realEstateGainOrLoss": 0,
+                "rentalIncome": 0,
+                "sharesGainOrLoss": 0,
+                "slipCapitalGains": 0,
+                "trustCapitalGains": 0,
+                "businessIncome": 0,
+                "commissionIncome": 0,
+                "grossBusinessIncome": 0,
+                "grossCommissionIncome": 0,
+                "grossProfessionalIncome": 0,
+                "netSelfEmploymentIncome": 0,
+                "professionalIncome": 0
+              },
+              "allowableDonations": 0,
+              "carryingCharges": 0,
+              "cppDeduction": 0,
+              "medicalExpensesClaimed": 0,
+              "minimumTax": 0,
+              "minimumTaxCarryoverApplied": 0,
+              "oasRecovery": 0,
+              "pensionSplit": 0,
+              "rrspDeduction": 0,
+              "splitEligibleDividends": 0,
+              "splitIncome": 0,
+              "splitNonEligibleDividends": 0,
+              "taxableCapitalGains": 0,
+              "taxableDividends": 0,
+              "unusedDividendTaxCredit": 0,
+              "splitOtherIncome": 0,
+              "basicFederalTax": 3296.72,
+              "federalCredits": {
+                "adoptionExpenses": 0,
+                "age": 0,
+                "basicPersonal": 16452,
+                "canadaEmployment": 0,
+                "caregiverAdults": 0,
+                "caregiverChildren": 0,
+                "caregiverEligibleDependant": 0,
+                "cppContributions": 0,
+                "dependantDisability": 0,
+                "disability": 0,
+                "eiPremiums": 0,
+                "eligibleDependant": 0,
+                "homeBuyers": 0,
+                "medicalExpenses": 0,
+                "pension": 0,
+                "spouse": 0,
+                "total": 16452,
+                "transferFromSpouse": 0,
+                "tuition": 0,
+                "tuitionFromChildren": 0,
+                "selfEmployedCppContributions": 0
+              },
+              "federalCreditsAtRate": 2303.28,
+              "federalDividendTaxCredit": 0,
+              "federalDonationCredit": 0,
+              "federalForeignTaxCredit": 0,
+              "federalNonRefundableCredits": 2303.28,
+              "federalSplitIncomeTax": 0,
+              "federalTaxOnTaxableIncome": 5600,
+              "federalTopUpCredit": 0,
+              "nonEligibleTaxableDividends": 0,
+              "northernResidentsDeduction": 0,
+              "splitPensionDeduction": 0,
+              "t691": {
+                "adjustedTaxableIncome": 40000,
+                "disallowedDeductions": 0,
+                "disallowedDeductionsAdded": 0,
+                "grossMinimumAmount": 0,
+                "minimumAmount": 0,
+                "minimumTaxCreditsAllowed": 0,
+                "minimumTaxDonationCreditAllowed": 0,
+                "netAdjustedTaxableIncome": 0,
+                "specialForeignTaxCredit": 0,
+                "additionalTaxes": 0
+              },
+              "federalTax": 3296.72,
+              "federalTaxAfterCredits": 3296.72,
+              "federalTaxWithSplitIncome": 5600,
+              "netIncomeBeforeAdjustments": 40000,
+              "netIncomeDeductions": 0,
+              "taxableIncomeDeductions": 0,
+              "selfEmployedCppDeduction": 0,
+              "selfEmployedCppPayable": 0
+            }
+          }
+        }
+      },
+      "inflationFactor": 1,
+      "nominal": {
+        "accountBalances": 240167.23,
+        "cashBalance": 170167.23,
+        "dividends": {
+          "capital": 0,
+          "eligible": 0,
+          "nonEligible": 0,
+          "total": 0
+        },
+        "governmentPensions": {
+          "cpp": {
+            "children": 0,
+            "deathBenefit": 0,
+            "disability": 0,
+            "postRetirement": 0,
+            "retirement": 0,
+            "survivor": 0,
+            "total": 0
+          },
+          "gis": {
+            "base": 0,
+            "topUp": 0,
+            "total": 0
+          },
+          "oas": {
+            "gross": 0,
+            "net": 0,
+            "recovery": 0
+          },
+          "allowance": 0,
+          "provincialGisSupplement": 0,
+          "recovery": 0,
+          "supplementsRecovery": 0,
+          "total": 0
+        },
+        "personalTax": 29832.77,
+        "netWorth": {
+          "combined": 240167.23,
+          "household": 240167.23,
+          "total": 240167.23,
+          "corporations": 0,
+          "property": 0,
+          "hasFamilyShares": false
+        },
+        "sources": {
+          "accountWithdrawals": 0,
+          "childBenefits": 0,
+          "corporateFunding": 0,
+          "deathBenefits": 0,
+          "governmentPensions": 0,
+          "income": 0,
+          "plannedWithdrawals": 0,
+          "requiredWithdrawals": 0,
+          "salesTaxCredits": 0,
+          "shareholderLoanRepayments": 0,
+          "taxRefunds": 0
+        },
+        "taxSettled": 29832.77,
+        "childBenefits": 0,
+        "corporateReassessedTax": 0,
+        "corporateTax": 0,
+        "income": 0,
+        "payrollDeductions": 0,
+        "probate": 0,
+        "realEstateFinalReturnTax": 0,
+        "reassessedTax": 0,
+        "salesTaxCredits": 0,
+        "sharesEstateTax": 0,
+        "sharesFinalReturnTax": 0,
+        "shortfall": 0,
+        "spending": 0,
+        "transfers": 0,
+        "withdrawals": 0,
+        "payOverpayments": 0,
+        "spendingPaidByCorporations": 0,
+        "taxInstalments": 0,
+        "taxInstalmentsBeforeStart": 0,
+        "taxOwing": 0,
+        "taxWithheld": 0,
+        "trustTax": 0,
+        "taxWithheldBeforeStart": 0,
+        "payrollDeductionsBeforeStart": 0
+      },
+      "partial": false,
+      "real": {
+        "accountBalances": 240167.23,
+        "cashBalance": 170167.23,
+        "dividends": {
+          "capital": 0,
+          "eligible": 0,
+          "nonEligible": 0,
+          "total": 0
+        },
+        "governmentPensions": {
+          "cpp": {
+            "children": 0,
+            "deathBenefit": 0,
+            "disability": 0,
+            "postRetirement": 0,
+            "retirement": 0,
+            "survivor": 0,
+            "total": 0
+          },
+          "gis": {
+            "base": 0,
+            "topUp": 0,
+            "total": 0
+          },
+          "oas": {
+            "gross": 0,
+            "net": 0,
+            "recovery": 0
+          },
+          "allowance": 0,
+          "provincialGisSupplement": 0,
+          "recovery": 0,
+          "supplementsRecovery": 0,
+          "total": 0
+        },
+        "personalTax": 29832.77,
+        "netWorth": {
+          "combined": 240167.23,
+          "household": 240167.23,
+          "total": 240167.23,
+          "corporations": 0,
+          "property": 0,
+          "hasFamilyShares": false
+        },
+        "sources": {
+          "accountWithdrawals": 0,
+          "childBenefits": 0,
+          "corporateFunding": 0,
+          "deathBenefits": 0,
+          "governmentPensions": 0,
+          "income": 0,
+          "plannedWithdrawals": 0,
+          "requiredWithdrawals": 0,
+          "salesTaxCredits": 0,
+          "shareholderLoanRepayments": 0,
+          "taxRefunds": 0
+        },
+        "taxSettled": 29832.77,
+        "childBenefits": 0,
+        "corporateReassessedTax": 0,
+        "corporateTax": 0,
+        "income": 0,
+        "payrollDeductions": 0,
+        "probate": 0,
+        "realEstateFinalReturnTax": 0,
+        "reassessedTax": 0,
+        "salesTaxCredits": 0,
+        "sharesEstateTax": 0,
+        "sharesFinalReturnTax": 0,
+        "shortfall": 0,
+        "spending": 0,
+        "transfers": 0,
+        "withdrawals": 0,
+        "payOverpayments": 0,
+        "spendingPaidByCorporations": 0,
+        "taxInstalments": 0,
+        "taxInstalmentsBeforeStart": 0,
+        "taxOwing": 0,
+        "taxWithheld": 0,
+        "trustTax": 0,
+        "taxWithheldBeforeStart": 0,
+        "payrollDeductionsBeforeStart": 0
+      },
+      "survivor": false,
+      "year": 2026,
+      "yearFactor": 1
+    }
+  ]
+}

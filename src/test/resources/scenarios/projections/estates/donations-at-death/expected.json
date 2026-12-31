@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.accounts.rrsp.nominal.personal.minimumWithdrawal": 58200,
+  "years[year=2026].household.accounts.rrsp.nominal.personal.taxedAtDeath": 941800,
+  "years[year=2026].household.taxes.p1.nominal.allowableDonations": 900000,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 10989.27,
+  "years[year=2026].household.taxes.p1.nominal.provincial.tax": 31021.17,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 42910.44,
+  "summary.estates[nominal.personId=p1].nominal.primaryWill": 158200,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 1635
+}

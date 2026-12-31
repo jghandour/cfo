@@ -1,0 +1,92 @@
+{
+  "optimization": {
+    "plan": {
+      "startDate": "2026-01-01",
+      "people": [
+        {
+          "_type": "TAXPAYER",
+          "id": "p1",
+          "name": "Alex",
+          "birthDate": "1966-07-01",
+          "retirementDate": "2090-01-01",
+          "lifeExpectancy": 85,
+          "cpp": {
+            "_type": "ESTIMATE",
+            "annualAt65": 12000
+          },
+          "oas": {}
+        }
+      ],
+      "assumptions": {
+        "inflationRate": 0,
+        "wageGrowthRate": 0,
+        "shelterRate": 0,
+        "annualReturnRate": 0
+      },
+      "incomes": [
+        {
+          "id": "job",
+          "name": "Job",
+          "personId": "p1",
+          "_type": "SALARY",
+          "amount": {
+            "_type": "FIXED",
+            "value": 80000
+          },
+          "frequency": "YEARLY",
+          "ends": {
+            "_type": "RETIREMENT",
+            "personId": "p1"
+          }
+        }
+      ],
+      "budget": {
+        "ageBasisPersonId": "p1",
+        "expenses": [
+          {
+            "id": "living",
+            "name": "Living",
+            "amount": {
+              "_type": "FIXED",
+              "value": 35000
+            },
+            "frequency": "YEARLY",
+            "starts": {
+              "_type": "DATE",
+              "date": "2026-01-01"
+            }
+          }
+        ]
+      },
+      "accounts": [
+        {
+          "id": "chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "ownerId": "p1",
+          "balance": 0,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "rrsp",
+          "name": "RRSP",
+          "_type": "RRSP",
+          "ownerId": "p1",
+          "holdings": {
+            "_type": "SUMMARY",
+            "balance": 600000
+          }
+        }
+      ]
+    },
+    "goal": "HIGHEST_SPENDING",
+    "variables": []
+  },
+  "sweep": {
+    "_type": "ASSUMPTION",
+    "assumption": "INFLATION_RATE",
+    "rates": [
+      0.01
+    ]
+  }
+}

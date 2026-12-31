@@ -1,0 +1,11 @@
+{
+  "years[year=2026].household.governmentPensions.p1.nominal.oas.gross": 4543.41,
+  "years[year=2027].household.governmentPensions.p1.nominal.oas.gross": 9186.6,
+  "years[year=2027].household.governmentPensions.p1.nominal.gis.base": 3828.66,
+  "years[year=2027].household.governmentPensions.p1.nominal.gis.topUp": 301.14,
+  "years[year=2027].household.governmentPensions.p2.nominal.allowance": 8723.1,
+  "years[year=2028].household.governmentPensions.p2.nominal.allowance": 20797.08,
+  "years[year=2029].household.governmentPensions.p2.nominal.allowance": 20797.08,
+  "years[year=2030].household.governmentPensions.p2.nominal.allowance": 1733.09,
+  "summary.estates[nominal.personId=p2].nominal.probate.provincial.returnDue.paymentDate": "2036-06-30"
+}

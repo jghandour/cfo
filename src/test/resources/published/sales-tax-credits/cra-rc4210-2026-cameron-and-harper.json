@@ -1,0 +1,64 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4210 Canada Groceries and Essentials Benefit",
+    "edition": "For the 2026-2027 payment period (page details 2026-07-02)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+    "read": "2026-11-01",
+    "section": "If you have children who are under 19 years of age, Example"
+  },
+  "notes": [
+    "Cameron and Harper are a couple with two children; Kristin, the elder, is born August 6, 2007 (19 on August 6, 2026), the younger in 2010. The source gives no income: typed at nil, so the year's amounts are the couple's $890 and $234 a child.",
+    "Kristin is under 19 at the beginning of July and August (s. 122.5(1) \"qualified dependant\" (c)), not from September: the October quarter (months/3) counts one child."
+  ],
+  "quote": "Cameron and Harper have 2 children. Cameron gets the CGEB on behalf of the family. Kristin, their elder child, turns 19 years of age on August 6, 2026. Cameron's CGEB will be automatically recalculated to include only one child for the next quarterly payment made in October 2026.",
+  "request": {
+    "benefitYear": 2026,
+    "individual": {
+      "birthDate": "1980-01-15",
+      "netIncome": 0,
+      "children": [
+        {
+          "birthDate": "2007-08-06"
+        },
+        {
+          "birthDate": "2010-03-01"
+        }
+      ]
+    },
+    "spouse": {
+      "birthDate": "1982-01-15",
+      "netIncome": 0
+    }
+  },
+  "expected": [
+    {
+      "path": "/months/0/children",
+      "value": 2,
+      "quoted": "Cameron and Harper have 2 children"
+    },
+    {
+      "path": "/months/0/groceriesAndEssentials/annual",
+      "value": 1358,
+      "quoted": "Cameron and Harper have 2 children",
+      "reads": "$890 for the couple and $234 for each of two children"
+    },
+    {
+      "path": "/months/3/children",
+      "value": 1,
+      "quoted": "include only one child for the next quarterly payment made in October 2026"
+    },
+    {
+      "path": "/months/3/groceriesAndEssentials/annual",
+      "value": 1124,
+      "quoted": "include only one child for the next quarterly payment made in October 2026",
+      "reads": "$890 for the couple and $234 for the one child"
+    },
+    {
+      "path": "/months/3/groceriesAndEssentials/paid",
+      "value": 281,
+      "quoted": "include only one child for the next quarterly payment made in October 2026",
+      "reads": "a quarter of the one child's family's $1,124"
+    }
+  ]
+}

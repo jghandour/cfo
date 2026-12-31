@@ -1,0 +1,11 @@
+{
+  "years[year=2026].corporations.holdco.nominal.netAssets": 10000,
+  "years[year=2026].corporations.holdco.nominal.tax.netIncome": 10000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.totalTax": 0,
+  "years[year=2026].corporations.opco.nominal.netAssets": 100000,
+  "years[year=2026].nominal.netWorth.corporations": 110000,
+  "years[year=2027].corporations.opco.nominal.netAssets": 100000,
+  "years[year=2027].nominal.netWorth.corporations": 110000,
+  "summary.estates[nominal.personId=p1].nominal.probate.provincial.roundedEstateAssets": 1000
+}

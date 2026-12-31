@@ -1,0 +1,75 @@
+# JSON settings (unknown fields rejected, nulls not written) live in common.Json, applied by WebBeanConfig.
+
+server:
+  # Port to listen on; honours PORT (e.g. Cloud Run), defaulting to 8080.
+  port: ${PORT:8080}
+  compression:
+    # Gzip for responses over 2 KB (JSON included). Off: on localhost it adds about 20 ms to a projection's 3.8 MB and
+    # saves no time; on a network it saves about half a second at 50 Mbps (2026-11-13). On when running remote.
+    enabled: false
+
+spring:
+  application:
+    name: CFO
+  main:
+    banner-mode: off
+  web:
+    resources:
+      # The pages: Vite build output (frontend/dist when running locally, classpath:/static in a jar) plus example.json.
+      static-locations:
+        - file:frontend/dist/
+        - classpath:/static/
+        - file:src/main/resources/ui/
+        - classpath:/ui/
+  ai:
+    mcp:
+      server:
+        # The MCP server: the calculators as tools and the guide as resources (app.mcp), over stateless Streamable HTTP at /mcp.
+        protocol: STATELESS
+        # The tools and resources are registered in code (app.mcp): no annotated methods to scan for.
+        annotation-scanner:
+          enabled: false
+        name: cfo
+        version: "@project.version@"
+        instructions: >-
+          Canadian household and corporate financial planning engine, corporate accounting tools (T2 reconciliation,
+          compliance checklists, GIFI statements), and standalone personal and corporate tax and benefit calculators.
+          Each tool takes the JSON its schema gives and answers what the app's endpoint does.
+          ${financial.api-conventions} What each input means is in the guide:// resources (each tool names its section);
+          what each response amount represents (form line or statute) is in cfo://results/<tool>; offered provinces,
+          stress presets, and locked-in jurisdictions are in cfo://reference/*; and calculator-years gives the years and
+          provinces each calculator has rules for. projections returns the summary and warnings unless years is passed
+          (each full year is ~60 KB); optimizations returns the best plan plus up to 5 runners-up and stops after 60
+          seconds.
+
+financial:
+  # Filled in by Maven's resource filtering (spring-boot-starter-parent's @...@ delimiters); reported in each projection.
+  engine-version: "@project.version@"
+  # The zone the clock tells the day in: the household's own, whose calendar day "today" is.
+  time-zone: America/Toronto
+  # Saved plans on disk (/api/v1/plans): on for local and self-hosted runs, off for stateless deployments (e.g. Cloud Run).
+  plans:
+    enabled: true
+    folder: plans
+  # Saved corporate books on disk (/api/v1/books): on for local and self-hosted runs, off for stateless deployments.
+  books:
+    enabled: true
+    folder: books
+  # The API's conventions, the spec's description (app.openapi.SpecHeader) and part of the MCP server's instructions.
+  api-conventions: >-
+    Amounts are CAD, in whole cents; rates are decimals (0.025 is 2.5%); dates are yyyy-MM-dd.
+    A field left out takes its default; an invalid request lists each error by its path.
+
+# The API as an OpenAPI spec (app.openapi, docs/api.md): the calculators' and the projection's endpoints only; its keys
+# in order and indented so the committed copy is stable.
+springdoc:
+  paths-to-match: /api/**
+  # Every answer JSON, not springdoc's */* for a controller that names none.
+  default-produces-media-type: application/json
+  writer-with-order-by-keys: true
+  writer-with-default-pretty-printer: true
+  model-converters:
+    polymorphic-converter:
+      # A polymorphic part's base is a schema of its own in the spec (app.openapi.PolymorphicSchemas makes it the oneOf
+      # of its kinds), not springdoc's oneOf written in place of each reference to it.
+      enabled: false

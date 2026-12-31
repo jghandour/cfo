@@ -1,0 +1,44 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Lifelong Learning Plan Withdrawals",
+    "edition": "page modified 2026-09-17",
+    "section": "When you can make LLP withdrawals: \"Example 2\" (Nadia)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/participate.html",
+    "read": "2026-11-14",
+    "stored": "cra-llp-participate-2026-09.txt"
+  },
+  "quote": "Nadia made her first LLP withdrawal in 2024 for herself as the LLP student and completed the program the same year. She was not a student in 2025 or in 2026. However, in 2026 she enrolled full-time in a program beginning in January 2027 and would like to make another LLP withdrawal. Since Nadia will have to start repaying her 2024 withdrawal in 2026 (refer to chart When to start repaying your LLP withdrawals) she cannot make another LLP withdrawal in 2026 nor in subsequent years until the year after her first withdrawal has been fully repaid.",
+  "notes": "A qualifying student in 2024 only: the repayment period begins in the participation period's third year, 2026 (s. 146.02(1) \"repayment period\" (a)(i)), and a withdrawal in it is no eligible amount (\"eligible amount\" (i)(i)) though she is entitled to enrol ((f)(ii)). The page gives neither amount: $5,000 received in 2024 and $5,000 asked for in 2026. The birth date and the day are not in the source.",
+  "request": {
+    "year": 2026,
+    "birthDate": "1990-01-01",
+    "lifelongLearningPlan": {
+      "eligibleAmountsReceived": 5000,
+      "repaymentsDesignated": 0,
+      "amountsIncluded": 0,
+      "participationPeriodStart": 2024,
+      "qualifyingStudentYears": [
+        2024
+      ]
+    },
+    "withdrawals": [
+      {
+        "_type": "LIFELONG_LEARNING_PLAN",
+        "date": "2026-09-01",
+        "amount": 5000
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "2026",
+      "path": "lifelongLearningPlan.repaymentPeriodStart"
+    },
+    {
+      "as": "she cannot make another LLP withdrawal in 2026",
+      "path": "withdrawals[0].lifelongLearningPlanAmount",
+      "value": 0
+    }
+  ]
+}

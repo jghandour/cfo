@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.income.rrspIncome": 142857.14,
+  "years[year=2026].nominal.taxWithheld": 42857.14,
+  "years[year=2026].household.accounts.rrsp-sam.nominal.closing": 157142.86,
+  "years[year=2026].household.accounts.investments.nominal.personal.rolledOverAtDeath": 250000,
+  "summary.estates[nominal.personId=p1].nominal.primaryWill": 250000,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 3000
+}

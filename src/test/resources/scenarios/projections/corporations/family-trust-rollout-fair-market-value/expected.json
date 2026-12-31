@@ -1,0 +1,12 @@
+{
+  "years[year=2027].trusts.family-trust.nominal.tax.federalTax": 12279.5,
+  "years[year=2027].trusts.family-trust.nominal.tax.provincial.tax": 7069.5,
+  "years[year=2026].trusts.family-trust.nominal.balanceDueDay.dueDate": "2027-03-31",
+  "years[year=2027].trusts.family-trust.nominal.balanceDueDay.dueDate": "2028-03-30",
+  "years[year=2027].trusts.family-trust.nominal.step5.totalTax": 19349,
+  "years[year=2027].trusts.family-trust.nominal.tax.netIncome": 29950,
+  "years[year=2027].trusts.family-trust.nominal.tax.federalTaxOnTaxableIncome": 9883.5,
+  "years[year=2026].corporations.opco.nominal.cash": 60000,
+  "years[year=2027].corporations.opco.nominal.cash": 60000,
+  "years[year=2026].trusts.family-trust.nominal.cash": 0
+}

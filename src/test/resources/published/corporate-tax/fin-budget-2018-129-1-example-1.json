@@ -1,0 +1,53 @@
+{
+  "source": {
+    "publisher": "Department of Finance Canada",
+    "document": "Explanatory Notes Relating to the Income Tax Act, the Excise Act, 2001 and Other Related Texts (Budget 2018)",
+    "edition": "page modified 2018-03-22",
+    "section": "Subsection 129(1), Dividend refund, Example 1",
+    "url": "https://fin.canada.ca/drleg-apl/2018/bia-leb-0318-n1-eng.html",
+    "read": "2026-11-12",
+    "stored": "fin-budget-2018-explanatory-notes-2018-03.txt"
+  },
+  "quote": "Example 1 At the end of its 2021 taxation year, ACo has $100 in its ERDTOH and $300 in its NERDTOH. During that year, ACo paid a $1,000 eligible dividend and no non-eligible dividends. ACo's total dividend refund for the year will be $100, all from its ERDTOH, based on the lesser of $1,000 x 38 1/3% = $383.33 and $100 (the year-end balance of its ERDTOH). The dividend being an eligible dividend, ACo cannot receive a dividend refund in respect of its NERDTOH.",
+  "notes": "The example's year is 2021; s. 129(1)(a)'s 38 1/3% is unchanged since, so the case is 2026. Its balances are the accounts at the year's end with nothing added in the year: the opening's (T2 lines 530 and 545 of last year, with no dividend refund for last year to take off them).",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "aco",
+        "name": "ACo",
+        "dividendsPaid": {
+          "eligible": 1000
+        },
+        "opening": {
+          "notional": {
+            "eligibleRdtoh": 100,
+            "nonEligibleRdtoh": 300
+          }
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "total dividend refund for the year will be $100",
+      "value": 100,
+      "path": "corporations.aco.dividendRefund.total"
+    },
+    {
+      "as": "$100, all from its ERDTOH",
+      "value": 100,
+      "path": "corporations.aco.dividendRefund.eligible"
+    },
+    {
+      "as": "cannot receive a dividend refund in respect of its NERDTOH",
+      "value": 0,
+      "path": "corporations.aco.dividendRefund.nonEligible"
+    },
+    {
+      "as": "$300 in its NERDTOH",
+      "value": 300,
+      "path": "corporations.aco.nonEligibleRdtoh.closing"
+    }
+  ]
+}

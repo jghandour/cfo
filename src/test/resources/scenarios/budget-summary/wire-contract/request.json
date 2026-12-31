@@ -1,0 +1,57 @@
+{
+  "expenses": [
+    {
+      "id": "rent",
+      "name": "Rent",
+      "group": "Home",
+      "amount": {
+        "_type": "FIXED",
+        "value": 1000
+      },
+      "frequency": "MONTHLY"
+    },
+    {
+      "id": "groceries",
+      "name": "Groceries",
+      "group": "Food",
+      "amount": {
+        "_type": "FIXED",
+        "value": 100
+      },
+      "frequency": "WEEKLY"
+    },
+    {
+      "id": "insurance",
+      "name": "Home insurance",
+      "group": "Home",
+      "amount": {
+        "_type": "FIXED",
+        "value": 200
+      },
+      "frequency": "YEARLY"
+    },
+    {
+      "id": "phone",
+      "name": "Phone",
+      "amount": {
+        "_type": "FIXED",
+        "value": 50
+      },
+      "frequency": "MONTHLY"
+    },
+    {
+      "id": "roof",
+      "name": "New roof",
+      "group": "Home",
+      "amount": {
+        "_type": "FIXED",
+        "value": 5000
+      },
+      "frequency": "SINGLE",
+      "starts": {
+        "_type": "DATE",
+        "date": "2028-06-01"
+      }
+    }
+  ]
+}

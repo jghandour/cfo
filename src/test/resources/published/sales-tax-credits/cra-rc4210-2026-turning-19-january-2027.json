@@ -1,0 +1,34 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4210 Canada Groceries and Essentials Benefit",
+    "edition": "For the 2026-2027 payment period (page details 2026-07-02)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+    "read": "2026-11-01",
+    "section": "If you turn 19 years of age before April 2027, Example"
+  },
+  "notes": [
+    "Alex is born January 5, 2008 and files a 2025 return with no income: single, no children, $445 a year, a quarter $111.25."
+  ],
+  "quote": "Alex will turn 19 years of age on January 5, 2027. If Alex files a 2025 tax return, they may be eligible for the CGEB issued in April 2027. Alex will not be eligible for the January 2027 benefit, since they will not be 19 years of age before the 1st day of January 2027.",
+  "request": {
+    "benefitYear": 2026,
+    "individual": {
+      "birthDate": "2008-01-05",
+      "netIncome": 0
+    }
+  },
+  "expected": [
+    {
+      "path": "/months/6/groceriesAndEssentials/paid",
+      "value": 0,
+      "quoted": "Alex will not be eligible for the January 2027 benefit"
+    },
+    {
+      "path": "/months/9/groceriesAndEssentials/paid",
+      "value": 111.25,
+      "quoted": "they may be eligible for the CGEB issued in April 2027",
+      "reads": "a quarter of $445"
+    }
+  ]
+}

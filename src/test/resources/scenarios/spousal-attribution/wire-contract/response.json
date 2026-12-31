@@ -1,0 +1,95 @@
+{
+  "engine": {
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "gainOverLosses": 450,
+  "lentOrTransferredProperty": {
+    "holdings": {
+      "attributedUnder": [
+        "SECTION_74_3"
+      ]
+    }
+  },
+  "lossesOverGains": 0,
+  "recipient": {
+    "bondsGainOrLoss": 0,
+    "carryingCharges": 0,
+    "eligibleDividends": 0,
+    "foreignNonBusinessIncome": 0,
+    "foreignNonBusinessTaxPaid": 0,
+    "interestAndInvestmentIncome": 550,
+    "nonEligibleDividends": 0,
+    "sharesGainOrLoss": 0,
+    "trustCapitalGains": 50
+  },
+  "transferor": {
+    "bondsGainOrLoss": 0,
+    "carryingCharges": 0,
+    "eligibleDividends": 0,
+    "foreignNonBusinessIncome": 0,
+    "foreignNonBusinessTaxPaid": 0,
+    "interestAndInvestmentIncome": 450,
+    "nonEligibleDividends": 0,
+    "sharesGainOrLoss": 0,
+    "trustCapitalGains": 450
+  },
+  "year": 2027,
+  "partsOfTheHolding": {
+    "alex": {
+      "earned": {
+        "bondsGainOrLoss": 0,
+        "carryingCharges": 0,
+        "eligibleDividends": 0,
+        "foreignNonBusinessIncome": 0,
+        "foreignNonBusinessTaxPaid": 0,
+        "interestAndInvestmentIncome": 0,
+        "nonEligibleDividends": 0,
+        "sharesGainOrLoss": 0,
+        "trustCapitalGains": 0
+      },
+      "gainsFromProperty": 550,
+      "incomeFromProperty": {
+        "holdings": {
+          "bondsGainOrLoss": 0,
+          "carryingCharges": 0,
+          "eligibleDividends": 0,
+          "foreignNonBusinessIncome": 0,
+          "foreignNonBusinessTaxPaid": 0,
+          "interestAndInvestmentIncome": 1100,
+          "nonEligibleDividends": 0,
+          "sharesGainOrLoss": 0,
+          "trustCapitalGains": 0
+        }
+      },
+      "lossesFromProperty": 0
+    },
+    "sam": {
+      "earned": {
+        "bondsGainOrLoss": 0,
+        "carryingCharges": 0,
+        "eligibleDividends": 0,
+        "foreignNonBusinessIncome": 0,
+        "foreignNonBusinessTaxPaid": 0,
+        "interestAndInvestmentIncome": 0,
+        "nonEligibleDividends": 0,
+        "sharesGainOrLoss": 0,
+        "trustCapitalGains": 0
+      },
+      "gainsFromProperty": 450,
+      "incomeFromProperty": {
+        "holdings": {
+          "bondsGainOrLoss": 0,
+          "carryingCharges": 0,
+          "eligibleDividends": 0,
+          "foreignNonBusinessIncome": 0,
+          "foreignNonBusinessTaxPaid": 0,
+          "interestAndInvestmentIncome": 900,
+          "nonEligibleDividends": 0,
+          "sharesGainOrLoss": 0,
+          "trustCapitalGains": 0
+        }
+      },
+      "lossesFromProperty": 0
+    }
+  }
+}

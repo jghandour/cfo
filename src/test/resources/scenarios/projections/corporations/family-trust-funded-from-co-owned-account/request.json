@@ -1,0 +1,96 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1955-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 72
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Jordan",
+      "birthDate": "1955-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 72
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kid",
+      "name": "Sam",
+      "birthDate": "2000-01-01"
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "joint-investments",
+      "name": "Alex and Jordan's investments",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "coOwnerId": "p2",
+      "ownerShare": 0.5,
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 100000,
+        "adjustedCostBase": 60000,
+        "annualReturnRate": 0.05,
+        "yields": {
+          "interestRate": 0.05
+        }
+      }
+    }
+  ],
+  "trusts": [
+    {
+      "id": "family-trust",
+      "name": "Family trust",
+      "created": "2026-01-01",
+      "transfers": [
+        {
+          "fromAccountId": "joint-investments"
+        }
+      ],
+      "allocation": {
+        "_type": "SHARES",
+        "shares": [
+          {
+            "beneficiaryId": "kid",
+            "share": 0.5
+          }
+        ]
+      },
+      "beneficiaries": [
+        {
+          "beneficiaryId": "p1"
+        },
+        {
+          "beneficiaryId": "kid"
+        }
+      ]
+    }
+  ]
+}

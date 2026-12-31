@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.partIVTax": 15334,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 51750,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule3.partIVTax": 15334,
+  "years[year=2026].corporations.holdco.nominal.netAssets": 29666,
+  "years[year=2026].corporations.opco.nominal.tax.netTax": -30667,
+  "years[year=2026].corporations.opco.nominal.tax.payments.dividendRefund": 30667,
+  "years[year=2026].corporations.holdco.nominal.tax.netIncome": 45000,
+  "years[year=2026].household.taxes.p1.nominal.federalDividendTaxCredit": 4673.08,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule1.netIncome": 45000,
+  "years[year=2026].corporations.opco.nominal.tax.partIVTax": 0
+}

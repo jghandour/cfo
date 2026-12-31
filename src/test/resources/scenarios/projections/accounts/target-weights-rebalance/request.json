@@ -1,0 +1,134 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1961-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 66
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "living",
+        "name": "Living",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-01-01"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 10000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "investments",
+      "name": "Investments",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "trading": {
+          "_type": "TARGET_WEIGHTS",
+          "rebalance": "YEARLY",
+          "weights": [
+            {
+              "investmentId": "stocks",
+              "share": 0.4
+            },
+            {
+              "investmentId": "bonds",
+              "share": 0.4
+            },
+            {
+              "investmentId": "international",
+              "share": 0.2
+            }
+          ]
+        },
+        "investments": [
+          {
+            "id": "stocks",
+            "name": "Stocks",
+            "balance": 50000,
+            "adjustedCostBase": 25000,
+            "annualReturnRate": 0
+          },
+          {
+            "id": "bonds",
+            "name": "Bonds",
+            "balance": 30000,
+            "adjustedCostBase": 30000,
+            "annualReturnRate": 0
+          },
+          {
+            "id": "international",
+            "name": "International",
+            "balance": 20000,
+            "adjustedCostBase": 26000,
+            "annualReturnRate": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "tfsa",
+      "name": "TFSA",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "trading": {
+          "_type": "TARGET_WEIGHTS",
+          "rebalance": "YEARLY",
+          "weights": [
+            {
+              "investmentId": "tfsa-stocks",
+              "share": 0.5
+            },
+            {
+              "investmentId": "tfsa-bonds",
+              "share": 0.5
+            }
+          ]
+        },
+        "investments": [
+          {
+            "id": "tfsa-stocks",
+            "name": "Stocks",
+            "balance": 30000,
+            "annualReturnRate": 0
+          },
+          {
+            "id": "tfsa-bonds",
+            "name": "Bonds",
+            "balance": 10000,
+            "annualReturnRate": 0
+          }
+        ]
+      }
+    }
+  ]
+}

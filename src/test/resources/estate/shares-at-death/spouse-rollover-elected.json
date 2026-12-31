@@ -1,0 +1,40 @@
+{
+  "year": 2026,
+  "finalReturns": {
+    "people": [
+      {
+        "id": "alex",
+        "name": "Alex",
+        "age": 80,
+        "dateOfDeath": "2026-06-15",
+        "pensionPlanIncome": 30000
+      },
+      {
+        "id": "sam",
+        "name": "Sam",
+        "age": 78,
+        "pensionPlanIncome": 20000
+      }
+    ]
+  },
+  "holdings": [
+    {
+      "holderId": "alex",
+      "corporationId": "holdco",
+      "passesTo": "SPOUSE",
+      "shares": 1000,
+      "issuedShares": 2000,
+      "sharesAdjustedCostBase": 50000,
+      "sharesFairMarketValue": 400000,
+      "subsection70_5ElectedShares": 300
+    }
+  ],
+  "otherHoldings": [
+    {
+      "corporationId": "holdco",
+      "holderId": "sam",
+      "shares": 1000,
+      "issuedShares": 2000
+    }
+  ]
+}

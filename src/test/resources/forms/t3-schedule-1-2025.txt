@@ -1,0 +1,147 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t3sch1/t3sch1-25e.pdf
+Form: T3_SCHEDULE_1
+Version: T3 SCH 1 E (25)
+Downloaded: 2026-11-10
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+T3 –
+Dispositions of Capital Property
+• Enter the tax year in the box above.
+• For information on completing this schedule, see Chapter 3 on the T4013, T3 Trust Guide.
+• If the trust is reporting a deemed disposition, first complete Form T1055, Summary of Deemed Dispositions (2002 and later tax years).
+• If you need more space, attach a separate sheet of paper. Include a completed copy of this schedule with the trust's return.
+4
+Outlays and
+expenses
+(from dispositions)
+Protected B when completed
+Schedule 1
+Note: Do not use this schedule to claim an allowable
+business investment loss from disposing of shares or
+debts of a small business corporation
+(see Line 19 on the T4013, T3 Trust Guide).
+1
+Year
+of
+acquisition
+2
+Proceeds
+of
+disposition
+3
+Adjusted
+cost
+base
+5
+Gain (or loss)
+(column 2 minus
+columns 3 and 4)
+Qualified small business corporation shares (QSBCS) (report publicly traded shares, mutual fund units, and other shares on line 3 below)
+No. of shares Name of corporation and class of shares
+Total 1011
+Gain (or loss)
+1012 1
+Qualified farm or fishing property (QFFP)
+Address or legal description
+1021
+Total Publicly traded shares, mutual fund units, and other shares (include the amounts from line 1512 of column 7 and line 1 of column 8 of
+Schedule 1A) (report capital gains or losses shown on an information slip on line 10 below)
+No. of shares Gain (or loss) +
+1022 2
+Name of corporation and class of shares
+1031
+Gain (or loss) +
+1032 3
+Total Bonds, debentures, promissory notes, crypto-assets, and other similar properties (include the amounts from line 1522 of column 7 and
+line 2 of column 8 of Schedule 1A)
+Face value Maturity date Name of issuer
+1041
+Total Real estate, depreciable property and other properties (include the amounts from line 1532 of column 7 and line 3 of column 8 of
+Schedule 1A) (see "Flipped property" on page 2)
+Gain (or loss) +
+1042 4
+Address or legal description
+Total Personal-use property (see "Flipped property" on page 2)
+1051
+Gain (or loss) +
+1052 5
+1061 (if negative, enter "0") +
+1062 6
+Listed personal property (LPP) (describe in full)
+Note: You can only apply LPP losses against LPP gains. Enter LPP losses from line 7 of Form T1055, and unapplied LPP losses from other years (provide details).–
+1080 8
+1071 Line 7 minus line 8. =
+Net LPP gain
+1100 T3 information slips – Capital gains (or losses) +
+1101 T5, T4PS, and T5013 information slips – Capital gains (or losses) +
+Subtotal
+Add lines 1 to 6, and 9 to 11. =
+1130 Capital losses from a reduction in business investment loss–
+Line 12 minus line 13 =
+Total capital gains (or losses) before reserves
+1170 Reserves from line 4, column 3 of Schedule 2 (if negative, show it in brackets) +
+Subtotal
+Line 14 plus line 15 =
+Capital gains on gifts of certain capital property eligible for the 0% inclusion rate
+(amount from line 4 of Schedule 1A; attach Schedule 1A)–
+Subtotal
+Line 16 minus line 17 =
+Capital gains from gifts of other capital property
+(see Schedule 1, line 17 on the T4013, T3 Trust Guide)
+1191 Gain (or loss) +
+1072 7
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+20
+21
+22
+19
+1646 Total capital losses transferred under subsection 164(6) (do not put this amount in brackets) +
+Total capital gains (or losses)
+Line 18 plus line 20 =
+×
+Subtotal
+Multiply line 21 by 1/2.=
+T3 SCH 1 E (25) (Ce formulaire est disponible en français.) Page 1 of 2
+1/2
+
+=== page 2
+Enter the amount from line 22 on the previous page.
+Protected B when completed
+Schedule 1
+23
+Non-qualified investments for TFSA, FHSA, RRSP, RRIF, RDSP, and RESP trusts (describe in full), or Disposition of
+interest in a partnership to a Tax Exempt Entity, Non-Residents, certain persons and partnerships (describe in full)
+(see Schedule 1, line 24 on the T4013, T3 Trust Guide)
+1091 1092 Gain (or loss) +
+Line 23 plus line 24 =
+Total taxable capital gains (or net capital losses)
+1220 24
+25
+If the amount on line 25 is positive and the trust is reporting an allowable capital loss from deemed dispositions on Form T1055, enter the amount on line 21 of
+Form T1055. Otherwise, enter the amount on line 1 of the T3 return.
+If the amount on line 25 is negative and the trust is reporting a taxable capital gain from deemed dispositions on Form T1055, enter the amount on line 13 of
+Form T1055. Otherwise, see "Line 1 – Taxable capital gains" on the T4013, T3 Trust Guide.
+Flipped property
+If a trust owned a housing unit (including a rental property) or a right to acquire a housing unit located in Canada for less than 365 consecutive days before the
+disposition, the property is generally considered to be flipped property. The resulting gain on the disposition of a flipped property is taxable as business income
+and not as a capital gain. The deeming rule does not apply to inventory, the disposition of which would already result in business income. Exceptions to the
+flipped property rule may apply in certain situations where the disposition occurs due to, or in anticipation of, certain life events.
+If the property is a flipped property, do not report the gain on this schedule, but rather report the income on Form T2125, Statement of Business or Professional
+Activities. If the property is not a flipped property, and the trust has a capital gain or loss, use this schedule to report the disposition.
+For more information about property flipping and the life event exceptions, go to canada.ca/cra-property-flipping or see Guide T4037, Capital Gains.
+See the privacy notice on your return.
+T3 SCH 1 E (25) Page 2 of 2
+
+

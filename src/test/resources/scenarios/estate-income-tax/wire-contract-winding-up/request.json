@@ -1,0 +1,28 @@
+{
+  "year": 2026,
+  "trustType": "INTER_VIVOS_TRUST",
+  "investmentIncome": 100000,
+  "capitalGains": 50000,
+  "holdings": [
+    {
+      "name": "opco",
+      "costAmount": 30100,
+      "dividendsOnTheShares": [
+        {
+          "shares": 1000,
+          "received": [
+            {
+              "date": "2026-06-30",
+              "capitalDividendsPerShare": 20
+            }
+          ]
+        }
+      ],
+      "windingUp": {
+        "date": "2026-06-30",
+        "proceedsOfDisposition": 100
+      }
+    }
+  ],
+  "trustCreated": "2005-09-30"
+}

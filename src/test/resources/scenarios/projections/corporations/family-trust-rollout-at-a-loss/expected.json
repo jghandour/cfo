@@ -1,0 +1,7 @@
+{
+  "years[year=2026].nominal.taxOwing": 0,
+  "years[year=2027].nominal.taxOwing": 0,
+  "years[year=2026].corporations.opco.nominal.cash": 60000,
+  "years[year=2027].corporations.opco.nominal.cash": 60000,
+  "summary.milestones[type=END_OF_PLAN].nominal.familyShares": 60000
+}

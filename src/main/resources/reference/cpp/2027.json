@@ -1,0 +1,78 @@
+{
+  "year": 2027,
+  "status": "verified",
+  "notes": {
+    "indexing": "A projected year's YMPE is last year's before rounding × the plan's wage growth, rounded down to $100 (CPP s. 18(2)-(3)); its YAMPE is 1.14 × that YMPE, rounded down to $100 (s. 18.1). The chain starts from 2027's YMPE before rounding, $76,788.04 (T4127 Table 8.3), as s. 18(1)(c) takes the preceding year's 'calculated without reference to subsections (2) and (3)'.",
+    "general": [
+      "Self-employed pay both employee and employer shares (double the rates).",
+      "The employer contributes the same amount as the employee (employerFactor 1.0; CRA: 'you also have to pay the employer's share of CPP contributions')",
+      "Benefit amounts (maximum pension at 65, OAS) belong with the CPP/OAS step and are not captured here."
+    ],
+    "maxEmployeeContributions": {
+      "base": 3477.00,
+      "firstAdditional": 732.00,
+      "total": 4209.00,
+      "secondAdditional": 428.00
+    },
+    "employeeRates.total": 0.0575,
+    "employeeRates.baseRate": "4.75% from 2027: Schedule 1 of the Canada Pension Plan as S.C. 2026, c. 22, ss. 41 to 43 amended it, '2027 and each subsequent year | 4.75 | 4.75 | 9.5' (employees, employers, the self-employed), 4.95% for 2003 to 2026; T4127's January 2027 edition deducts 5.75% in all (Tables 8.3 and 8.4).",
+    "actualBaseContributionShare": "82.6087%: the base rate over the base and first additional rates together (4.75 / 5.75), to the four decimals of a percent CRA's Schedule 8 prints (5000-S8 E (25) Part 3 line 9 has 83.1933% for 4.95 / 5.95). The 2027 form isn't published: confirm against it when it is (docs/roadmap.md, Annual upkeep)."
+  },
+  "ympe": 76700,
+  "ympeBeforeRounding": 76788.04,
+  "yampe": 87400,
+  "contributionStartAge": 18,
+  "contributionEndAge": 70,
+  "stopElectionAge": 65,
+  "yampeFactor": 1.14,
+  "indexing": {
+    "ratioDecimals": null,
+    "roundTo": 100,
+    "rounding": "DOWN"
+  },
+  "basicExemption": 3500,
+  "employeeRates": {
+    "baseRate": 0.0475,
+    "firstAdditionalRate": 0.01,
+    "secondAdditionalRate": 0.04
+  },
+  "employerFactor": 1.0,
+  "actualBaseContributionShare": 0.826087,
+  "sources": [
+    {
+      "name": "CRA Schedule 8, 5000-S8 E (25) Part 3, line 9: the actual base contributions are box 16 × the base rate's share of the rates deducted together, 83.1933% on the 2025 form (2027's form not yet published; its share worked the same way from 2027's rates, notes.actualBaseContributionShare)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-s8/5000-s8-25e.pdf",
+      "retrieved": "2026-11-18"
+    },
+    {
+      "name": "Interpretation Act s.30 and s.28 (an age, contributionStartAge's and contributionEndAge's, is attained at the commencement of the birthday's anniversary; one born February 29 reaches it on February 28 in a common year, as a period of months ends on a shorter month's last day)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-21/section-30.html",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "CRA T4127 Payroll Deductions Formulas, 124th edition (Jan 1, 2027), Tables 8.3-8.6 (stored: forms/t4127-edition-124-2027-01.txt): YMPE $76,700, before rounding $76,788.04, YAMPE $87,400, 5.75% in all ($4,209.00), base 4.75% ($3,477.00), first additional 1% ($732.00), second additional 4% ($428.00)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "Canada Pension Plan s.18 (YMPE: preceding year's before rounding × the wage ratio, the next multiple of $100 below) and s.18.1 (YAMPE: 1.14 × the YMPE after 2025, the next multiple of $100 below)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-18.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Canada Pension Plan ss. 11.1(2) and 11.2, Schedules 1 and 2: the contribution rates (4.75% for 2027 and each subsequent year, 4.95% for 2003 to 2026; the first additional 1% and the second 4% from 2024; employers the same), the stored Act (law/cpp-act-2026-11-12.xml)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/FullText.html",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "Canada Pension Plan s. 12(1)(c): the election to stop contributing excludes pay received after the employee reaches 65 (stopElectionAge) while a retirement pension is payable",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-12.html",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "CRA - MP, DB, RRSP, DPSP, ALDA, TFSA limits, YMPE and the YAMPE, date modified 2026-12-01 (stored: forms/cra-limits-2026-12.txt): 2027's YMPE $76,700 and YAMPE $87,400",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}

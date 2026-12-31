@@ -1,0 +1,11 @@
+{
+  "form": "PD7A",
+  "area": "payroll",
+  "lines": [
+    "Amount paid",
+    "End of remitting period",
+    "Gross payroll in remitting period",
+    "Number of employees in last pay period"
+  ],
+  "pending": []
+}

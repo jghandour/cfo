@@ -1,0 +1,41 @@
+{
+  "assets": [
+    {
+      "code": "1001",
+      "amount": 50000.40
+    },
+    {
+      "code": "1180",
+      "amount": 100000.40
+    }
+  ],
+  "liabilities": [
+    {
+      "code": "2620",
+      "amount": 20000.40
+    }
+  ],
+  "equity": [
+    {
+      "code": "3500",
+      "amount": 100.00
+    },
+    {
+      "code": "3600",
+      "amount": 129900.40
+    }
+  ],
+  "revenue": [
+    {
+      "code": "8090",
+      "amount": 12000.60
+    }
+  ],
+  "expenses": [
+    {
+      "code": "8860",
+      "amount": 2000.40
+    }
+  ],
+  "schedule1LineA": 10001
+}

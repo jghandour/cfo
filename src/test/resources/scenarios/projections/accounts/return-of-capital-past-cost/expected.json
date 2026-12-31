@@ -1,0 +1,11 @@
+{
+  "years[year=2026].household.accounts.fund.nominal.realizedGain": 1000,
+  "years[year=2026].household.accounts.fund.nominal.personal.gainAtDeath": 98000,
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 49500,
+  "years[year=2026].household.taxes.p1.nominal.provincial.tax": 1843.81,
+  "years[year=2026].household.taxes.p1.nominal.provincial.healthPremium": 600,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-fund.closing": 98000,
+  "years[year=2026].corporations.holdco.nominal.realizedGain": 1000,
+  "years[year=2026].corporations.holdco.nominal.tax.taxableIncome": 500,
+  "years[year=2026].corporations.holdco.nominal.tax.cda.closing": 500
+}

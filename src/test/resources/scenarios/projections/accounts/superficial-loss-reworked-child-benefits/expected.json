@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 61935,
+  "years[year=2027].household.taxes.p1.nominal.taxableIncome": 59435,
+  "years[year=2027].household.childBenefits.p1.nominal.canadaChildBenefit": 2788.86,
+  "years[year=2027].household.overpayments.p1.nominal.childBenefits.canadaChildBenefit": 52.5,
+  "years[year=2027].household.overpayments.p1.nominal.salesTaxCredits.groceriesAndEssentials": 37.5,
+  "years[year=2028].household.childBenefits.p1.nominal.canadaChildBenefit": 5560.22
+}

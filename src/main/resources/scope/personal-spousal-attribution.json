@@ -1,0 +1,46 @@
+{
+  "slug": "personal-spousal-attribution",
+  "entries": [
+    {
+      "id": "spousal-attribution-caller-settled-facts",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "74.1(2)" },
+        { "act": "INCOME_TAX_ACT", "section": "74.1(3)" },
+        { "act": "INCOME_TAX_ACT", "section": "74.2(3)" },
+        { "act": "INCOME_TAX_ACT", "section": "74.5(1)" },
+        { "act": "INCOME_TAX_ACT", "section": "74.5(6)" },
+        { "act": "INCOME_TAX_ACT", "section": "74.5(7)" },
+        { "act": "INCOME_TAX_ACT", "section": "74.5(11)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses direct transfers or loans to minors (s. 74.1(2)), debt repayment with transferred property (s. 74.1(3)), listed personal property (s. 74.2(1)(c)-(d)), the fair-market-value sale exception (s. 74.5(1)), back-to-back loans and guarantees (s. 74.5(6)-(7)), the artificial-transaction anti-avoidance rule (s. 74.5(11)), emigration deemed dispositions (s. 74.2(3)), or tracing substituted property; the caller settles those facts and passes only earnings that remain subject to attribution.",
+      "reason": "These are factual predicates or separate events settled before calling the attribution calculator (in the projection, minor-child attribution through trusts uses the minor's attribution periods via SpousalAttributionRequests.ofMinor)."
+    },
+    {
+      "id": "spousal-attribution-trust-dividends-not-designated-planning-path",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "104(19)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.personal.attribution.SpousalAttributionRequest$Contributed.eligibleDividendsNotDesignated",
+        "com.jagsits.financial.personal.attribution.SpousalAttributionRequest$Contributed.nonEligibleDividendsNotDesignated",
+        "com.jagsits.financial.personal.attribution.SpousalAttributionRequest$DividendReceived.payer",
+        "com.jagsits.financial.personal.attribution.SpousalAttributionRequest$BeneficiaryIncome.attributedBySection74Point1",
+        "com.jagsits.financial.personal.attribution.SpousalAttributionRequest$Payout.fromPropertyShare",
+        "com.jagsits.financial.personal.attribution.SpousalAttributionRequest$Payout.fromTheLentOrTransferredPropertyShare"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Each of these fields is an alternative input shape for standalone callers: Contributed.eligibleDividendsNotDesignated and nonEligibleDividendsNotDesignated are mutually exclusive with eligibleDividendsReceived and nonEligibleDividendsReceived (isEachKindGivenOnce); DividendReceived.payer defaults to Contributed.payer; BeneficiaryIncome.attributedBySection74Point1 is mutually exclusive with per-payout Payout.attributedBySection74Point1 (BeneficiariesPayouts); and Payout.fromPropertyShare / fromTheLentOrTransferredPropertyShare are mutually exclusive with keyed Payout.payer (KeyedSources). The projection always uses per-dividend receipts, Contributed.payer, keyed payers, and per-payout attribution.",
+      "reason": "The projection tracks trust dividends per receipt, keys trust income and payouts by payer corporation/investments, and attributes s. 74.1(1) per payout rather than via the standalone aggregate/unkeyed shortcuts."
+    }
+  ]
+}

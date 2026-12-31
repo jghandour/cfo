@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.taxInstalments": 4000,
+  "years[year=2026].household.contributionRoom.p1.nominal.tfsa.overContributionTax": 1200,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 40000,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 3296.72,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 5110.78,
+  "years[year=2026].nominal.taxOwing": -889.22,
+  "years[year=2027].nominal.taxInstalments": 3110.78,
+  "years[year=2027].household.taxes.p1.nominal.taxableIncome": 0,
+  "years[year=2027].nominal.reassessedTax": -1769.25,
+  "years[year=2027].nominal.taxOwing": -1769.25
+}

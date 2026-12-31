@@ -1,0 +1,145 @@
+{
+  "startDate": "2026-01-01",
+  "harvestLosses": false,
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 62
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kid",
+      "name": "Kid",
+      "birthDate": "2000-01-01"
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "fund-sale",
+        "name": "Fund sale",
+        "amount": {
+          "_type": "FIXED",
+          "value": 20000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-02-01"
+        },
+        "fromAccountId": "holdco-fund",
+        "toAccountId": "holdco-savings"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON",
+          "paidUpCapital": 100
+        }
+      ],
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100,
+              "adjustedCostBase": 100
+            }
+          ]
+        }
+      ],
+      "freeze": {
+        "freezes": {
+          "_type": "DATE",
+          "date": "2027-01-01"
+        },
+        "shareholders": [
+          {
+            "holderId": "kid",
+            "shares": 100,
+            "adjustedCostBase": 100
+          }
+        ]
+      },
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 50000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-savings",
+          "name": "Savings",
+          "_type": "SAVINGS",
+          "balance": 0,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-fund",
+          "name": "Fund",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "fund",
+                "name": "Fund",
+                "balance": 40000,
+                "adjustedCostBase": 20000,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "holdco-xeqt",
+          "name": "XEQT",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "xeqt",
+                "name": "All-equity ETF",
+                "balance": 30000,
+                "adjustedCostBase": 50000,
+                "annualReturnRate": 0,
+                "security": "XEQT"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

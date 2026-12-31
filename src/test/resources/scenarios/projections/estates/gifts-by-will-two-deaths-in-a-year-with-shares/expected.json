@@ -1,0 +1,9 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.charitableGiftsByWill": 100000,
+  "summary.estates[nominal.personId=p2].nominal.charitableGiftsByWill": 40000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 60000,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.actualDividends": 30000,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 7260,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 60000,
+  "years[year=2027].household.taxes.p1.nominal.income.capitalLossesTransferred": 60000
+}

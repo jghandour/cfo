@@ -1,0 +1,132 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Income Tax Regulations, Schedule I (Ranges of Remuneration and of Total Remuneration), as amended to SOR/2007-149, typed from Justice Laws (current to 2026-09-30). Section 1 gives each pay period's ranges of remuneration for s. 102(1)(c): from a start, in increments of a width up to and including an end, each line one of its subparagraphs; a range runs from its start to the cent before the next, and the mid-point is half an increment above its start. Section 2 gives the mid-points of the ranges of personal credits for s. 102(1)(d); past the last, (k): 'the amount of the personal credits'.",
+      "Each pay period is matched by the pay's frequency (Frequency): (a) daily DAILY, (b) weekly WEEKLY, (c) bi-weekly BIWEEKLY, (d) semi-monthly SEMI_MONTHLY, (e) 12 monthly MONTHLY, (f) 10 monthly MONTHLY_FOR_TEN_MONTHS, (g) four-week QUADRI_WEEKLY, (h) 22 pay periods per annum TWENTY_TWO_A_YEAR. A payment for a period Schedule I has none for (HOURLY, SEMI_MONTHLY_FOR_TEN_MONTHS, QUARTERLY, SEMI_ANNUALLY, YEARLY) or greater than its last range is s. 106(1)'s.",
+      "Neither the Act nor the Regulations index these amounts, and the Schedule names no year: they apply as written in every year until amended."
+    ]
+  },
+  "payPeriods": [
+    {
+      "period": "(a) daily",
+      "frequency": "DAILY",
+      "ranges": [
+        { "from": 44, "increment": 2, "upTo": 151.99 }
+      ]
+    },
+    {
+      "period": "(b) weekly",
+      "frequency": "WEEKLY",
+      "ranges": [
+        { "from": 202, "increment": 2, "upTo": 309.99 },
+        { "from": 310, "increment": 4, "upTo": 529.99 },
+        { "from": 530, "increment": 8, "upTo": 969.99 },
+        { "from": 970, "increment": 12, "upTo": 1629.99 },
+        { "from": 1630, "increment": 16, "upTo": 2509.99 },
+        { "from": 2510, "increment": 20, "upTo": 3609.99 }
+      ]
+    },
+    {
+      "period": "(c) bi-weekly",
+      "frequency": "BIWEEKLY",
+      "ranges": [
+        { "from": 403, "increment": 4, "upTo": 618.99 },
+        { "from": 619, "increment": 8, "upTo": 1058.99 },
+        { "from": 1059, "increment": 16, "upTo": 1938.99 },
+        { "from": 1939, "increment": 24, "upTo": 3258.99 },
+        { "from": 3259, "increment": 32, "upTo": 5018.99 },
+        { "from": 5019, "increment": 40, "upTo": 7218.99 }
+      ]
+    },
+    {
+      "period": "(d) semi-monthly",
+      "frequency": "SEMI_MONTHLY",
+      "ranges": [
+        { "from": 437, "increment": 4, "upTo": 652.99 },
+        { "from": 653, "increment": 8, "upTo": 1092.99 },
+        { "from": 1093, "increment": 18, "upTo": 2082.99 },
+        { "from": 2083, "increment": 26, "upTo": 3512.99 },
+        { "from": 3513, "increment": 34, "upTo": 5382.99 },
+        { "from": 5383, "increment": 44, "upTo": 7802.99 }
+      ]
+    },
+    {
+      "period": "(e) 12 monthly",
+      "frequency": "MONTHLY",
+      "ranges": [
+        { "from": 873, "increment": 8, "upTo": 1304.99 },
+        { "from": 1305, "increment": 18, "upTo": 2294.99 },
+        { "from": 2295, "increment": 34, "upTo": 4164.99 },
+        { "from": 4165, "increment": 52, "upTo": 7024.99 },
+        { "from": 7025, "increment": 70, "upTo": 10874.99 },
+        { "from": 10875, "increment": 86, "upTo": 15604.99 }
+      ]
+    },
+    {
+      "period": "(f) 10 monthly",
+      "frequency": "MONTHLY_FOR_TEN_MONTHS",
+      "ranges": [
+        { "from": 1048, "increment": 10, "upTo": 1587.99 },
+        { "from": 1588, "increment": 20, "upTo": 2687.99 },
+        { "from": 2688, "increment": 42, "upTo": 4997.99 },
+        { "from": 4998, "increment": 62, "upTo": 8407.99 },
+        { "from": 8408, "increment": 84, "upTo": 13027.99 },
+        { "from": 13028, "increment": 104, "upTo": 18747.99 }
+      ]
+    },
+    {
+      "period": "(g) four-week",
+      "frequency": "QUADRI_WEEKLY",
+      "ranges": [
+        { "from": 806, "increment": 8, "upTo": 1237.99 },
+        { "from": 1238, "increment": 16, "upTo": 2117.99 },
+        { "from": 2118, "increment": 32, "upTo": 3877.99 },
+        { "from": 3878, "increment": 48, "upTo": 6517.99 },
+        { "from": 6518, "increment": 64, "upTo": 10037.99 },
+        { "from": 10038, "increment": 80, "upTo": 14437.99 }
+      ]
+    },
+    {
+      "period": "(h) 22 a year",
+      "frequency": "TWENTY_TWO_A_YEAR",
+      "ranges": [
+        { "from": 477, "increment": 6, "upTo": 800.99 },
+        { "from": 801, "increment": 10, "upTo": 1350.99 },
+        { "from": 1351, "increment": 18, "upTo": 2340.99 },
+        { "from": 2341, "increment": 28, "upTo": 3880.99 },
+        { "from": 3881, "increment": 38, "upTo": 5970.99 },
+        { "from": 5971, "increment": 48, "upTo": 8610.99 }
+      ]
+    }
+  ],
+  "personalCredits": [
+    { "upTo": 8929, "midpoint": 8929 },
+    { "upTo": 10817, "midpoint": 9873 },
+    { "upTo": 12705, "midpoint": 11761 },
+    { "upTo": 14593, "midpoint": 13649 },
+    { "upTo": 16481, "midpoint": 15537 },
+    { "upTo": 18369, "midpoint": 17425 },
+    { "upTo": 20257, "midpoint": 19313 },
+    { "upTo": 22145, "midpoint": 21201 },
+    { "upTo": 24033, "midpoint": 23089 },
+    { "upTo": 25921, "midpoint": 24977 }
+  ],
+  "sources": [
+    {
+      "name": "Income Tax Regulations, C.R.C., c. 945, Schedule I (Ranges of Remuneration and of Total Remuneration), ss. 1 and 2",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/FullText.html",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "Income Tax Regulations, C.R.C., c. 945, ss. 102(1) and 106(1)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/FullText.html",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "Income Tax Regulations, C.R.C., c. 945, Part I (Tax Deductions): ss. 100(1) (remuneration), 101, 103(2), 104(2), 105(1), 107(1) and 109(1), the other rules around the withholding on pay",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/FullText.html",
+      "retrieved": "2026-11-06"
+    }
+  ]
+}

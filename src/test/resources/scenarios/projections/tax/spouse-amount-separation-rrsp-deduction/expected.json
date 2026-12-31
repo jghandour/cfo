@@ -1,0 +1,9 @@
+{
+  "years[year=2026].household.taxes.p2.nominal.rrspDeduction": 3000,
+  "years[year=2026].household.taxes.p2.nominal.netIncome": 15000,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 0,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 4169.45,
+  "years[year=2026].household.taxes.p1.nominal.provincial.tax": 2112.86,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 6882.31,
+  "years[year=2026].nominal.cashBalance": 61217.69
+}

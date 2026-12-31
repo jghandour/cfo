@@ -1,0 +1,105 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Guidance on the application of the split income rules for adults",
+    "edition": "page modified 2019-07-10",
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults.html",
+    "read": "2026-11-11",
+    "section": "Examples, Example 11: Reasonable Return"
+  },
+  "notes": [
+    "The guidance gives no year and no amounts: each case is of 2026, a year the calculator offers (s. 120.4 has read the same for these rules since 2018 and reads no yearly figure for them), and each dividend is a fictional $10,000, grossed up.",
+    "The guidance wrote of the December 2017 proposals before Royal Assent; enacted, s. 120.4(1) says 'attained the age of 24 years before the year' for its 'age 25 or over' and 'attained the age of 17 years but not 24' for its 'between the age of 18 and 24', and (1.1)(c)(i) 'attained the age of 64 years before the year' for 'over 65'. Each age is typed as the person's age at the end of 2026 (born June 15).",
+    "Its general assumption, that each amount 'would otherwise be split income from a Related Business', is typed as each corporation carrying on a business (carriesOnBusiness) with a source individual owning 10% or more of its value or actively engaged in it; a shareholder's part the guidance doesn't give is typed and said so.",
+    "A trust's distribution of a corporation's dividend, designated under s. 104(19), is a taxable dividend on the trust's shares: typed as the corporation's dividend to a beneficiary with no shares of their own (votes and value nil), as the projection asks it (docs/model/trusts.md)."
+  ],
+  "cases": [
+    {
+      "name": "spouse-b",
+      "quote": "The following examples are intended to provide general guidance on how the Agency intends to administer the different Excluded Amounts. The examples assume that all of the taxpayers are residents of Canada at all relevant times and that the amounts received by the individual would otherwise be split income from a Related Business unless the payment is of an Excluded Amount. It is also assumed in the examples that, unless otherwise stated, shares of a corporation were not acquired as a consequence of the death of a person, and individuals between the age of 18 and 24 did not otherwise make a capital contribution to the Related Business with Arm’s Length Capital. Where relevant, the examples indicate where the payment could be considered more than one kind of Excluded Amounts but such additional comments are generally for illustrative purposes only and may depend on a review of the facts and circumstances of the particular case. Example 11: Reasonable Return Facts - Professionalco carries on a professional practice business. The sole shareholders of Professionalco are Spouse A and Spouse B. Each holds a different class of shares. - Spouse A and Spouse B are both over age 25. - Spouse A is a licenced professional and works full-time in the business. - Spouse B works less than an average of 20 hours per week and assists with bookkeeping. Before their marriage, Professionalco hired an arm’s length person to keep the books. - Professionalco pays a dividend to Spouse B. The amount of the dividend approximates but is higher than the amount that was paid to the arm’s length bookkeeper. - Spouse B does not receive any other payment for his/her services. Conclusion The Proposals will not apply to the dividend paid to Spouse B. Explanation: The dividend paid to Spouse B will be split income unless it is an Excluded Amount. In the circumstances, the dividend paid by Professionalco to Spouse B will be an Excluded Amount because it is a Reasonable Return based on the Reasonableness Criteria. Spouse B works at Professionalco’s business. While high, the amount of the dividend is comparable to the amount that was paid to an arm’s length person. In general, the Agency will not substitute its judgment for what is a reasonable amount where the taxpayers have made a good faith attempt to determine a Reasonable Return based on the Reasonableness Criteria.",
+      "notes": [
+        "Spouse A and Spouse B, 45 (the guidance: 'over age 25'), each hold a class of Professionalco, a professional practice (a professional corporation, its income from services): parts not given, typed at half. Spouse B works 'less than an average of 20 hours per week' (typed 10). The guidance judges the dividend a reasonable return for the bookkeeping: s. 120.4(1) 'reasonable return' is a judgment the law leaves to the facts, so given, the whole dividend ((g)(ii))."
+      ],
+      "request": {
+        "year": 2026,
+        "individual": {
+          "id": "spouse-b",
+          "birthDate": "1981-06-15",
+          "sourceIndividuals": [
+            "spouse-a"
+          ],
+          "holdings": [
+            {
+              "corporationId": "professionalco",
+              "averageWeeklyHours": 10,
+              "votes": 0.5,
+              "value": 0.5,
+              "reasonableReturn": 10000
+            }
+          ]
+        },
+        "spouse": {
+          "id": "spouse-a",
+          "birthDate": "1981-06-15",
+          "sourceIndividuals": [
+            "spouse-b"
+          ],
+          "holdings": [
+            {
+              "corporationId": "professionalco",
+              "averageWeeklyHours": 40,
+              "votes": 0.5,
+              "value": 0.5
+            }
+          ]
+        },
+        "corporations": [
+          {
+            "id": "professionalco",
+            "servicesIncome": true,
+            "professionalCorporation": true,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": true,
+            "shareholders": [
+              {
+                "personId": "spouse-a",
+                "value": 0.5
+              },
+              {
+                "personId": "spouse-b",
+                "value": 0.5
+              }
+            ],
+            "activelyEngaged": [
+              "spouse-a"
+            ]
+          }
+        ],
+        "dividends": [
+          {
+            "corporationId": "professionalco",
+            "taxableAmount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/dividends/0/excluded",
+          "quoted": "the dividend paid by Professionalco to Spouse B will be an Excluded Amount because it is a Reasonable Return",
+          "value": true
+        },
+        {
+          "path": "/dividends/0/exclusion",
+          "quoted": "the dividend paid by Professionalco to Spouse B will be an Excluded Amount because it is a Reasonable Return",
+          "value": "REASONABLE_RETURN"
+        },
+        {
+          "path": "/splitIncome",
+          "quoted": "the dividend paid by Professionalco to Spouse B will be an Excluded Amount because it is a Reasonable Return",
+          "value": 0,
+          "reads": "none of it: the source gives no amount"
+        }
+      ]
+    }
+  ]
+}

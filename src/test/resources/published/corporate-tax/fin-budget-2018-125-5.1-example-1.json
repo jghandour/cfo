@@ -1,0 +1,49 @@
+{
+  "source": {
+    "publisher": "Department of Finance Canada",
+    "document": "Explanatory Notes Relating to the Income Tax Act, the Excise Act, 2001 and Other Related Texts (Budget 2018)",
+    "edition": "page modified 2018-03-22",
+    "section": "Subsection 125(5.1), Business limit reduction – passive investment income, Example 1",
+    "url": "https://fin.canada.ca/drleg-apl/2018/bia-leb-0318-n1-eng.html",
+    "read": "2026-11-12",
+    "stored": "fin-budget-2018-explanatory-notes-2018-03.txt"
+  },
+  "quote": "Example 1 ACo has a July 1 to June 30 taxation year. It is not associated with any other corporation in its taxation year ending June 30, 2021 nor in its previous taxation year. For the taxation year ending June 30, 2020, it has taxable capital employed in Canada of $14 million and adjusted aggregate investment income of $100,000. Its business limit, determined without reference to subsection 125(5.1) is $500,000 for its taxation year ending June 30, 2021. For its taxation year ending June 30, 2021: ACo's taxable capital reduction under paragraph 125(5.1)(a) is $500,000 x (0.225% x ($14,000,000 – $10,000,000)) / $11,250 = $400,000; and ACo's passive income reduction under paragraph 125(5.1)(b) is $500,000/$500,000 x 5 × ($100,000 - $50,000) = $250,000. Therefore, the reduction to ACo's business limit is $400,000, which is the greater of the taxable capital and passive income reductions, leaving it with a business limit of $100,000 for its taxation year ending June 30, 2021.",
+  "notes": "The example's years end June 30, 2020 (last year's taxable capital and adjusted aggregate investment income) and June 30, 2021 (the limit they grind), typed as the calculator's first year with the same dates: the year from July 1, 2025 to June 30, 2026, its opening last year's figures (s. 125(5.1)(a) C(i): the taxable capital \"for the preceding taxation year\"; (b): the adjusted aggregate investment income for its taxation year ending in the preceding calendar year). No business income is given: lines 410 to 428 don't read it.",
+  "otherYear": "The 2018 law's taxable capital reduction: s. 125(5.1)(a) then divided by $11,250 (the $10 million to $15 million range); the Act as it stands (law/ita-2026-11-29.txt) divides by $90,000 (\"A × B ÷ $90,000\", the $10 million to $50 million range), so $14 million of taxable capital now grinds $500,000 × 0.225% × $4,000,000 ÷ $90,000 = $50,000, the passive income reduction ($250,000, the same today) is the greater, and the business limit is $250,000, not $100,000.",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "aco",
+        "name": "ACo",
+        "taxYearStart": "2025-07-01",
+        "taxYearEnd": "2026-06-30",
+        "opening": {
+          "taxableCapital": 14000000,
+          "adjustedAggregateInvestmentIncome": 100000
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$400,000",
+      "path": "corporations.aco.smallBusinessDeduction.businessLimit.taxableCapitalReduction"
+    },
+    {
+      "as": "$250,000",
+      "path": "corporations.aco.smallBusinessDeduction.businessLimit.passiveIncomeReduction"
+    },
+    {
+      "as": "the reduction to ACo's business limit is $400,000",
+      "value": 400000,
+      "path": "corporations.aco.smallBusinessDeduction.businessLimit.reduction"
+    },
+    {
+      "as": "leaving it with a business limit of $100,000",
+      "value": 100000,
+      "path": "corporations.aco.smallBusinessDeduction.businessLimit.reducedBusinessLimit"
+    }
+  ]
+}

@@ -1,0 +1,472 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t3/t3-25b.pdf
+Form: T3 slip
+Version: T3 (25)
+Downloaded: 2026-11-14
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+Protected B when completed / Protégé B une fois rempli
+Year
+Année
+Statement of Trust Income Allocations and Designations
+État des revenus de fiducie (répartitions et attributions) T3
+49
+Actual amount of eligible dividends
+Montant réel des dividendes 
+déterminés
+50
+Taxable amount of eligible dividends
+Montant imposable des dividendes 
+déterminés
+51
+Dividend tax credit for eligible dividends
+Crédit d'impôt pour dividendes 
+déterminés
+21
+Capital gains
+Gains en capital
+30
+Capital gains eligible for deduction
+Gains en capital admissibles pour 
+déduction
+23
+Actual amount of dividends other than 
+eligible dividends
+Montant réel des dividendes autres que des 
+dividendes déterminés
+32
+Taxable amount of dividends other than 
+eligible dividends
+Montant imposable des dividendes 
+autres que des dividendes déterminés
+39
+Dividend tax credit for dividends other 
+than eligible dividends
+Crédit d'impôt pour dividendes autres 
+que des dividendes déterminés
+26
+Other income
+Autres revenus
+Trust year end
+Fin de l'année de la fiducie
+Year
+Année
+Month
+Mois
+Other information 
+(see page 3)
+Autres
+renseignements
+(lisez la page 3)
+Box / Case Amount / Montant Box / Case Amount / Montant Footnotes – Notes de bas de page
+Recipient's name (last name first) and address – Nom, prénom et adresse du bénéficiaire Trust's name and address – Nom et adresse de la fiducie
+12
+Recipient identification number
+Numéro d'identification du bénéficiaire
+14
+Account number
+Numéro de compte
+16
+Report code
+Code du type de feuillet
+18
+Beneficiary code
+Code du bénéficiaire For details, see next pages.
+Lisez aussi les renseignements aux 
+pages suivantes.T3 (25)
+Protected B when completed / Protégé B une fois rempli
+Year
+Année
+Statement of Trust Income Allocations and Designations
+État des revenus de fiducie (répartitions et attributions) T3
+49
+Actual amount of eligible dividends
+Montant réel des dividendes 
+déterminés
+50
+Taxable amount of eligible dividends
+Montant imposable des dividendes 
+déterminés
+51
+Dividend tax credit for eligible dividends
+Crédit d'impôt pour dividendes 
+déterminés
+21
+Capital gains
+Gains en capital
+30
+Capital gains eligible for deduction
+Gains en capital admissibles pour 
+déduction
+23
+Actual amount of dividends other than 
+eligible dividends
+Montant réel des dividendes autres que des 
+dividendes déterminés
+32
+Taxable amount of dividends other than 
+eligible dividends
+Montant imposable des dividendes 
+autres que des dividendes déterminés
+39
+Dividend tax credit for dividends other 
+than eligible dividends
+Crédit d'impôt pour dividendes autres 
+que des dividendes déterminés
+26
+Other income
+Autres revenus
+Trust year end
+Fin de l'année de la fiducie
+Year
+Année
+Month
+Mois
+Other information 
+(see page 3)
+Autres
+renseignements
+(lisez la page 3)
+Box / Case Amount / Montant Box / Case Amount / Montant Footnotes – Notes de bas de page
+Recipient's name (last name first) and address – Nom, prénom et adresse du bénéficiaire Trust's name and address – Nom et adresse de la fiducie
+12
+Recipient identification number
+Numéro d'identification du bénéficiaire
+14
+Account number
+Numéro de compte
+16
+Report code
+Code du type de feuillet
+18
+Beneficiary code
+Code du bénéficiaire For details, see next pages.
+Lisez aussi les renseignements aux 
+pages suivantes.T3 (25)
+Protected B when completed / Protégé B une fois rempli
+Year
+Année
+Statement of Trust Income Allocations and Designations
+État des revenus de fiducie (répartitions et attributions) T3
+49
+Actual amount of eligible dividends
+Montant réel des dividendes 
+déterminés
+50
+Taxable amount of eligible dividends
+Montant imposable des dividendes 
+déterminés
+51
+Dividend tax credit for eligible dividends
+Crédit d'impôt pour dividendes 
+déterminés
+21
+Capital gains
+Gains en capital
+30
+Capital gains eligible for deduction
+Gains en capital admissibles pour 
+déduction
+23
+Actual amount of dividends other than 
+eligible dividends
+Montant réel des dividendes autres que des 
+dividendes déterminés
+32
+Taxable amount of dividends other than 
+eligible dividends
+Montant imposable des dividendes 
+autres que des dividendes déterminés
+39
+Dividend tax credit for dividends other 
+than eligible dividends
+Crédit d'impôt pour dividendes autres 
+que des dividendes déterminés
+26
+Other income
+Autres revenus
+Trust year end
+Fin de l'année de la fiducie
+Year
+Année
+Month
+Mois
+Other information 
+(see page 3)
+Autres
+renseignements
+(lisez la page 3)
+Box / Case Amount / Montant Box / Case Amount / Montant Footnotes – Notes de bas de page
+Recipient's name (last name first) and address – Nom, prénom et adresse du bénéficiaire Trust's name and address – Nom et adresse de la fiducie
+12
+Recipient identification number
+Numéro d'identification du bénéficiaire
+14
+Account number
+Numéro de compte
+16
+Report code
+Code du type de feuillet
+18
+Beneficiary code
+Code du bénéficiaire For details, see next pages.
+Lisez aussi les renseignements aux 
+pages suivantes.T3 (25)
+IMPORTANT
+For instructions on how to fill out this form, see the next pages. For instructions on how to report 
+capital gains on a T3 slip, see the T4013, T3 Trust Guide.
+Pour obtenir des instructions sur la façon de remplir ce formulaire, consultez les pages suivantes. Pour savoir comment déclarer les 
+gains en capital sur un feuillet T3, consultez le T4013, T3 Guide des fiducies.
+Page 1 of 3
+=== page 2
+Comment remplir ce formulaire
+Vous pouvez utiliser ce formulaire pour produire votre 
+déclaration par voie électronique ou sur papier. Pour en savoir 
+plus sur la façon de remplir ce feuillet, consultez le T4013, T3 
+Guide des fiducies. 
+Production sur papier 
+Vous devez préparer une copie pour l'Agence du revenu du 
+Canada (ARC) et deux copies pour le bénéficiaire. Vous 
+pouvez également conserver une copie dans vos dossiers. 
+Incluez la copie pour l'ARC avec la déclaration T3 et le 
+Sommaire T3. Utilisez une page pour trois bénéficiaires. 
+Production par voie électronique 
+Si vous produisez vos feuillets T3 en ligne, vous pouvez 
+choisir une de ces méthodes :
+– Transfert de fichiers par Internet (XML);
+– Formulaires Web.
+Pour en savoir plus sur la façon de produire par voie 
+électronique, allez à canada.ca/impots-tedr.
+Consultez l'avis de confidentialité dans votre déclaration.
+How to complete this form
+You can use this form to file your return electronically or on 
+paper. For more information on how to complete this slip, see 
+the T4013, T3 Trust Guide. 
+Filing on paper 
+You have to prepare one copy for the Canada Revenue 
+Agency (CRA) and give two separate copies to the beneficiary. 
+Also, you may want a copy for your records. Include the CRA 
+copy with the T3 return and T3 Summary. For three 
+beneficiaries, use one sheet. 
+Electronic filing 
+If you file your T3 slips online, you can choose one of these 
+formats:
+– Internet file transfer (XML)
+– Web Forms
+For more information about filing electronically, go 
+to canada.ca/taxes-iref.
+See the privacy notice on your return.
+Conservez une copie de ce feuillet dans vos dossiers
+et joignez l'autre à votre déclaration.
+Sauf indication contraire, les lignes mentionnées sur ce feuillet renvoient à la trousse 
+d'impôt sur le revenu T1. Pour en savoir plus sur la façon de déclarer vos revenus, allez 
+à canada.ca/renseignements-impot-fed.
+23
+32
+39
+49
+50
+51
+Dividendes de sociétés canadiennes – Les montants que vous devez 
+déclarer comme revenus figurent aux cases 32 et 50. Le crédit d'impôt fédéral 
+pour dividendes auquel vous avez droit correspond au total des cases 39 et 
+51. Pour en savoir plus, lisez les lignes 12000 et 40425 de la feuille de travail 
+fédérale.
+21 Gains en capital – Soustrayez le montant indiqué à la case 30 de celui à la case 
+21. Inscrivez la différence à la ligne 17600 de l'annexe 3.
+La totalité ou une partie du montant indiqué à la case 21 peut être un revenu 
+étranger ne provenant pas d'une entreprise, ce qui sera indiqué dans les notes de 
+bas de page. Inscrivez tout montant indiqué dans les notes de bas de page à la 
+ligne 43300 du formulaire T2209, Crédits fédéraux pour impôt étranger.
+30 Gains en capital admissibles pour déduction – La case 30 comprend les 
+montants indiqués aux cases 55 et 57, ainsi que tout montant lié à une réserve 
+pour gains en capital demandée par la fiducie lors d'une année d'imposition 
+précédente. Si un montant est indiqué aux cases 55 ou 57, lisez les instructions 
+relatives à ces cases à la page 3.
+Si le montant indiqué à la case 30 est lié à une réserve de gains en capital, les 
+notes de bas de page fourniront les renseignements suivants : (i) la nature du bien 
+disposé (actions admissibles de petite entreprise [AAPE] et/ou biens agricoles ou 
+de pêche admissibles [BAPA]), (ii) le ou les montants de la case 30 liés à chaque 
+disposition et (iii) l'année au cours de laquelle chaque disposition a eu lieu (si la 
+disposition a eu lieu en 2024, indiquez si elle a eu lieu avant le 25 juin 2024 ou 
+après le 24 juin 2024).
+Endroits où déclarer les montants mentionnés en note de bas de page
+Annexe 3, Gains ou pertes en capital :
+Inscrivez le total de la réserve de gains en capital qui se rapporte à des AAPE à la 
+ligne 10700, et le total de la réserve de gains en capital qui se rapporte à des 
+BAPA à la ligne 11000.
+Formulaire T657, Calcul de la déduction pour gains en capital : 
+Consultez le formulaire T657 pour en savoir plus sur la façon de calculer la 
+déduction pour gains en capital que vous pouvez demander. Déclarez le ou les 
+montants de la case 30 liés à chaque disposition mentionnée dans les notes de 
+bas de page indiquant la ligne concernée dans la partie du formulaire T657 qui 
+correspond à l'année de la disposition.
+26 Autres revenus – Soustrayez le montant de la case 31 de celui de la case 26. 
+Inscrivez la différence à la ligne 13000 de votre déclaration.
+12 Numéro d'identification du bénéficiaire – Fournissez votre numéro d'assurance 
+sociale ou votre numéro d'entreprise à l'émetteur de ce feuillet. Si cette case est en 
+blanc, fournissez sans tarder votre numéro à l'émetteur.
+Keep a copy of this slip for your records and attach the other 
+copy to your return.
+Unless otherwise stated, the lines referred to on this slip are in the T1 income tax 
+package. For more information on how to report your income, go 
+to canada.ca/fed-tax-information.
+23
+32
+39
+49
+50
+51
+Dividends from Canadian corporations – The amounts you have to report 
+as income are the amounts shown in boxes 32 and 50. The federal dividend 
+tax credit to which you are entitled is the total of boxes 39 and 51. For more 
+information, see lines 12000 and 40425 in the Federal Worksheet.
+21 Capital gains – Subtract any amount reported in box 30 from the amount in box 
+21. Include the difference on line 17600 of Schedule 3. All or part of the amount in 
+box 21 may be foreign non-business income, which will be footnoted. Enter any 
+footnoted amount for foreign non-business income on line 43300 of Form T2209, 
+Federal Foreign Tax Credits.
+30 Capital gains eligible for deduction – Box 30 includes amounts reported in 
+boxes 55 and 57, as well as any amount related to a capital gains reserve claimed 
+by the trust in a prior tax year. If an amount is reported in boxes 55 or 57, read the 
+instructions for the relevant boxes on page 3.
+If the amount in box 30 relates to a capital gains reserve, the footnotes will provide 
+the following information: (i) the nature of the property disposed of (qualified small 
+business corporation shares (QSBSC) and/or qualified farm or fishing property 
+(QFFP)), (ii) the amount(s) in box 30 related to each disposition, and (iii) the year in 
+which each disposition occurred (if the disposition occurred in 2024, whether it 
+occurred before June 25, 2024 or after June 24, 2024).
+Areas to report the footnoted amounts
+Schedule 3, Capital Gains or Losses: 
+Report the total of QSBCS capital gains reserve on line 10700, and the total of 
+QFFP capital gains reserve on line 11000.
+Form T657, Calculation of Capital Gains Deduction: 
+See Form T657 for more information on how to calculate the capital gains 
+deduction you may claim. Report the amount(s) in box 30 that relate to each 
+disposition shown in the footnotes on the applicable line in the relevant part of 
+Form T657 that corresponds to the year of the disposition.
+26 Other income – Subtract any amount in box 31 from the amount in box 26. 
+Include the difference on line 13000 of your return.
+12 Recipient identification number – Give your social insurance number or 
+business number to the preparer of this slip. If this box is blank, provide your 
+number to the preparer as soon as possible.
+Page 2 of 3
+=== page 3
+Autres renseignements (voir page 1) 
+Case 22 – Paiement forfaitaire au titre de pension – Inscrivez ce montant à la 
+ligne 13000 de votre déclaration. Ce montant peut être admissible à un transfert être 
+transféré dans un régime enregistré d'épargne-retraite (REER) ou un régime de 
+pension agréé (RPA). Pour en savoir plus, consultez le guide T4040, REER et autres 
+régimes enregistrés pour la retraite.
+Case 24 – Revenu étranger tiré d'une entreprise – Inscrivez ce montant à la ligne 
+13500 de votre déclaration et à la ligne 43900 du formulaire T2209, Crédits fédéraux 
+pour impôt étranger.
+Case 25 – Revenu étranger ne provenant pas d'une entreprise – Inscrivez ce 
+montant à la ligne 12100 de votre déclaration et la ligne 43300 du formulaire T2209, 
+Crédits fédéraux pour impôt étranger.
+Case 31 – Revenu de pension admissible – Inscrivez ce montant à la ligne 11500 
+de votre déclaration. Pour en savoir plus, lisez la ligne 31400 de la feuille de travail 
+fédérale.
+Case 33 – Impôt étranger payé sur un revenu d'entreprise – Inscrivez ce montant 
+à la ligne 4 du formulaire T2209, Crédits fédéraux pour impôt étranger.
+Case 34 – Impôt étranger payé sur un revenu ne provenant pas d'une 
+entreprise – Inscrivez ce montant à la ligne 1 du formulaire T2209, Crédits fédéraux 
+pour impôt étranger.
+Case 35 – Prestations de décès admissibles – Ce montant figure à la case 26. 
+Vous pourriez en exclure jusqu'à 10 000 $ de votre revenu. Pour en savoir plus, lisez 
+« Ligne 13000 – Autres revenus » à canada.ca/renseignements-impot-fed.
+Case 37 – Pertes en capital nettes sur les fonds réservés d'un assureur – 
+Inscrivez cette perte à la ligne 17600 de l'annexe 3.
+Case 38 – Crédit d'impôt de la partie XII.2 – Inscrivez ce montant à la ligne 45600 
+de votre déclaration.
+Cases 40, 41 et 43 – Crédit d'impôt à l'investissement – Inscrivez ces montants 
+dans le formulaire T2038(IND), Crédit d'impôt à l'investissement (particuliers). 
+Consultez la note fournie par la fiducie pour des renseignements sur le numéro de 
+code.
+Case 42 – Montant nécessitant un rajustement du prix de base – Ce montant 
+représente une distribution ou un remboursement de capital de la fiducie. Suivez les 
+instructions dans l'espace réservé aux notes de bas de page pour rajuster le prix de 
+base du bien à la fin de l'année d'imposition. Pour savoir comment calculer votre prix 
+de base rajustée, allez à Traitement fiscal des fonds communs de placement.
+Case 45 – Autres crédits – Pour Terre-Neuve-et-Labrador, inscrivez le montant 
+indiqué en note de bas de page dans le formulaire T1129, Crédit d'impôt de Terre-
+Neuve-et-Labrador pour la recherche et le développement (particuliers). Pour le 
+Yukon, inscrivez ce montant dans le formulaire T1232, Crédit d'impôt du Yukon pour 
+la recherche et le développement (particuliers).
+Case 46 – Revenu de pension admissible pour l'acquisition d'une rente pour un 
+mineur – Ce montant figure déjà à la case 26. Pour en savoir plus, consultez le 
+guide T4040, REER et autres régimes enregistrés pour la retraite.
+Case 47 – Allocation de retraite admissible au transfert dans un REER ou un 
+RPA – Ce montant figure déjà à la case 26. Pour en savoir plus, consultez le guide 
+T4040, REER et autres régimes enregistrés pour la retraite.
+Case 48 – Montant admissible des dons de bienfaisance – Selon le type de don 
+de bienfaisance, inscrivez ce montant à la ligne 33700, 33900, 34000 ou 34200 de 
+l'annexe 9.
+Case 55 – Gains en capital admissibles pour déduction provenant de 
+dispositions de BAPA
+Inscrivez ce montant dans le total indiqué à la ligne 11000 de l'annexe 3.
+Les notes de bas de page indiqueront si la disposition a eu lieu avant le 25 juin 2024 
+ou après le 24 juin 2024. Pour en savoir plus sur la façon de calculer la déduction 
+pour gains en capital que vous pouvez demander, consultez le formulaire T657.
+Case 57 – Gains en capital admissibles pour déduction provenant de 
+dispositions d'AAPE
+Inscrivez ce montant dans le total indiqué à la ligne 10700 de l'annexe 3.
+Les notes de bas de page indiqueront si la disposition a eu lieu avant le 25 juin 2024 
+ou après le 24 juin 2024. Pour en savoir plus sur la façon de calculer la déduction 
+pour gains en capital que vous pouvez demander, consultez le formulaire T657. 
+Consultez l'avis de confidentialité dans votre déclaration.
+Other information (see page 1) 
+Box 22 – Lump-sum pension income – Include this amount on line 13000 of your 
+return. This amount may be transferred to a registered retirement savings plan 
+(RRSP) or registered pension plan (RPP). For more information, see Guide T4040, 
+RRSPs and Other Registered Plans for Retirement.
+Box 24 – Foreign business income – Include this amount on line 13500 of your 
+return and on line 43900 of Form T2209, Federal Foreign Tax Credits.
+Box 25 – Foreign non-business income – Include this amount on line 12100 of 
+your return and on line 43300 of Form T2209, Federal Foreign Tax Credits.
+Box 31 – Qualifying pension income – Include this amount on line 11500 of your 
+return. For more information, see line 31400 in the Federal Worksheet.
+Box 33 – Foreign business income tax paid – Include this amount on line 4 of 
+Form T2209, Federal Foreign Tax Credits.
+Box 34 – Foreign non-business income tax paid – Include this amount on line 1 of 
+Form T2209, Federal Foreign Tax Credits.
+Box 35 – Eligible death benefits – This amount is included in box 26. You may be 
+able to exclude up to $10,000 from income. For details, see "Line 13000 – Other 
+Income" at canada.ca/fed-tax-information.
+Box 37 – Insurance segregated fund net capital losses – Include this loss on line 
+17600 of Schedule 3.
+Box 38 – Part XII.2 tax credit – Include this amount on line 45600 of your return.
+Boxes 40, 41 and 43 – Investment tax credit – Include these amounts on Form 
+T2038(IND), Investment Tax Credit (Individuals). See the statement provided by the 
+trust for information on the code number.
+Box 42 – Amount resulting in cost base adjustment – This amount represents a 
+distribution or return of capital from the trust. Follow the instructions in the footnote 
+area and adjust the cost base of the property at the end of the tax year. For more 
+information on calculating your adjusted cost base, go to Tax treatment of mutual 
+funds.
+Box 45 – Other credits – For Newfoundland and Labrador, include the footnoted 
+amount on Form T1129, Newfoundland and Labrador Research and Development 
+Tax Credit (Individuals). For Yukon, include that amount on Form T1232, Yukon 
+Research and Development Tax Credit (Individuals).
+Box 46 – Pension income qualifying the annuity purchase for a minor – This
+amount is already included in box 26. For more information, see Guide T4040, 
+RRSPs and Other Registered Plans for Retirement.
+Box 47 – Retiring allowance qualifying for transfer to an RPP or RRSP – This
+amount is already included in box 26. For more information, see Guide T4040, 
+RRSPs and Other Registered Plans for Retirement.
+Box 48 – Eligible amount of charitable donations – Depending on the type of 
+donation, include this amount on line 33700, 33900, 34000, or 34200 of Schedule 9.
+Box 55 – Capital gains eligible for deduction from dispositions of QFFP
+Include this amount in the total reported on line 11000 of Schedule 3.
+The footnotes will state whether the disposition occurred before June 25, 2024 or 
+after June 24, 2024. See Form T657 for more information on how to calculate the 
+capital gains deduction you may claim.
+Box 57 – Capital gains eligible for deduction from dispositions of QSBCS 
+Include this amount in the total reported on line 10700 of Schedule 3.
+The footnotes will state whether the disposition occurred before June 25, 2024 or 
+after June 24, 2024. See Form T657 for more information on how to calculate the 
+capital gains deduction you may claim. 
+See the privacy notice on your return.
+Page 3 of 3

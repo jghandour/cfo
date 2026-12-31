@@ -1,0 +1,7 @@
+{
+  "years[year=2026].nominal.taxInstalments": 8000,
+  "years[year=2026].nominal.cashBalance": 98000,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 720,
+  "summary.milestones[type=END_OF_PLAN].nominal.toHeirs": 97280
+}

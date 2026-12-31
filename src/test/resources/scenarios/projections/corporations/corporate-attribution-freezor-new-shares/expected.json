@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.netAssets": 100,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.totalTax": 0,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 5291.78,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 5291.78,
+  "years[year=2026].nominal.income": 4000,
+  "years[year=2026].nominal.sources.income": 4000,
+  "years[year=2027].corporations.holdco.nominal.netAssets": 100,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 50,
+  "years[year=2027].household.taxes.p2.nominal.income.sharesGainOrLoss": -50
+}

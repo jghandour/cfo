@@ -1,0 +1,7 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.charitableGiftsByWill": 100000,
+  "years[year=2026].household.accounts.sam-chequing.nominal.closing": 50000,
+  "years[year=2027].nominal.netWorth.household": 50000,
+  "years[year=2028].household.accounts.sam-chequing.nominal.closing": 50000,
+  "summary.estates[nominal.personId=p2].nominal.primaryWill": 50000
+}

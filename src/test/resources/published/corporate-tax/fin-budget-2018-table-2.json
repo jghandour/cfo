@@ -1,0 +1,505 @@
+{
+  "source": {
+    "publisher": "Department of Finance Canada",
+    "document": "Budget 2018, Tax Measures: Supplementary Information (archived)",
+    "edition": "page modified 2018-02-27",
+    "section": "Passive Investment Income, Business Limit – Reduction, Table 2 and the text before it",
+    "url": "https://www.budget.canada.ca/2018/docs/tm-mf/si-rs-en.html",
+    "read": "2026-11-12",
+    "stored": "fin-budget-2018-tax-measures-2018-02.txt"
+  },
+  "quote": "Under this measure, the business limit will be reduced on a straight-line basis for CCPCs having between $50,000 and $150,000 in investment income. The measure will affect CCPCs only to the extent that their business income exceeds the reduced business limit (Table 2). For example, a CCPC with $100,000 of investment income would have its business limit reduced to $250,000. As long as the reduced business limit remains above the active business income of the CCPC, all of that income would continue to be taxed at the small business tax rate. A CCPC with $75,000 of business income would have to earn more than $135,000 in passive income before its business limit is reduced below its business income. This feature of the proposed rules recognizes that CCPCs with lower amounts of business income generate less retained earnings that can later be used for reinvestment in the business, and may have more difficulty accessing capital. CCPCs with business income above the reduced business limit will be taxed on income above the business limit at the general corporate tax rate. Table 2 Active business income qualifying for the small business tax rate under new business limit ($) Business Income | Investment Income | | 50,000 | 75,000 | 100,000 | 125,000 | 150,000 | 50,000 | | | | | 0 | 75,000 | | NOT AFFECTED | | | 0 | 100,000 | | | | | 0 | 200,000 | | | | 125,000 | 0 | 300,000 | | | 250,000 | 125,000 | 0 | 400,000 | | 375,000 | 250,000 | 125,000 | 0 | 500,000 | | 375,000 | 250,000 | 125,000 | 0 | Note: Assumes that the corporation has less than $10 million of taxable capital.",
+  "notes": "Table 2's cells: each row's business income (active business income, T2 line 400) and each column's investment income (adjusted aggregate investment income for last year, the opening's, s. 125(5.1)(b)), the active business income qualifying for the small business rate the cell (line 400 to 428's least, the federal smallBusinessIncome). A blank cell is in the region the table labels NOT AFFECTED: the whole business income qualifies. Each cell is a corporation of its own, associated with none, its taxable capital under $10 million (none given), as the table's note assumes. The measure's figures are the Act's (s. 125(2)'s $500,000, s. 125(5.1)(b)'s $50,000 and 5), unchanged since taxation years beginning after 2018, so the case is 2026. The text's two examples are the last two corporations: $100,000 of investment income leaves a $250,000 limit, and with $75,000 of business income the limit falls below it only past $135,000 (at $135,000 it is $500,000 − 5 × $85,000 = $75,000, all of the income qualifying). Table 3 isn't a case: its cells are Table 2's at an assumed return on the passive assets (5% or 2%), and the calculator takes the investment income, not the assets.",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "b50-i50",
+        "name": "Business income 50,000, investment income 50,000",
+        "activeBusinessIncome": 50000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 50000
+        }
+      },
+      {
+        "id": "b50-i75",
+        "name": "Business income 50,000, investment income 75,000",
+        "activeBusinessIncome": 50000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 75000
+        }
+      },
+      {
+        "id": "b50-i100",
+        "name": "Business income 50,000, investment income 100,000",
+        "activeBusinessIncome": 50000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 100000
+        }
+      },
+      {
+        "id": "b50-i125",
+        "name": "Business income 50,000, investment income 125,000",
+        "activeBusinessIncome": 50000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 125000
+        }
+      },
+      {
+        "id": "b50-i150",
+        "name": "Business income 50,000, investment income 150,000",
+        "activeBusinessIncome": 50000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 150000
+        }
+      },
+      {
+        "id": "b75-i50",
+        "name": "Business income 75,000, investment income 50,000",
+        "activeBusinessIncome": 75000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 50000
+        }
+      },
+      {
+        "id": "b75-i75",
+        "name": "Business income 75,000, investment income 75,000",
+        "activeBusinessIncome": 75000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 75000
+        }
+      },
+      {
+        "id": "b75-i100",
+        "name": "Business income 75,000, investment income 100,000",
+        "activeBusinessIncome": 75000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 100000
+        }
+      },
+      {
+        "id": "b75-i125",
+        "name": "Business income 75,000, investment income 125,000",
+        "activeBusinessIncome": 75000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 125000
+        }
+      },
+      {
+        "id": "b75-i150",
+        "name": "Business income 75,000, investment income 150,000",
+        "activeBusinessIncome": 75000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 150000
+        }
+      },
+      {
+        "id": "b100-i50",
+        "name": "Business income 100,000, investment income 50,000",
+        "activeBusinessIncome": 100000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 50000
+        }
+      },
+      {
+        "id": "b100-i75",
+        "name": "Business income 100,000, investment income 75,000",
+        "activeBusinessIncome": 100000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 75000
+        }
+      },
+      {
+        "id": "b100-i100",
+        "name": "Business income 100,000, investment income 100,000",
+        "activeBusinessIncome": 100000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 100000
+        }
+      },
+      {
+        "id": "b100-i125",
+        "name": "Business income 100,000, investment income 125,000",
+        "activeBusinessIncome": 100000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 125000
+        }
+      },
+      {
+        "id": "b100-i150",
+        "name": "Business income 100,000, investment income 150,000",
+        "activeBusinessIncome": 100000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 150000
+        }
+      },
+      {
+        "id": "b200-i50",
+        "name": "Business income 200,000, investment income 50,000",
+        "activeBusinessIncome": 200000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 50000
+        }
+      },
+      {
+        "id": "b200-i75",
+        "name": "Business income 200,000, investment income 75,000",
+        "activeBusinessIncome": 200000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 75000
+        }
+      },
+      {
+        "id": "b200-i100",
+        "name": "Business income 200,000, investment income 100,000",
+        "activeBusinessIncome": 200000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 100000
+        }
+      },
+      {
+        "id": "b200-i125",
+        "name": "Business income 200,000, investment income 125,000",
+        "activeBusinessIncome": 200000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 125000
+        }
+      },
+      {
+        "id": "b200-i150",
+        "name": "Business income 200,000, investment income 150,000",
+        "activeBusinessIncome": 200000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 150000
+        }
+      },
+      {
+        "id": "b300-i50",
+        "name": "Business income 300,000, investment income 50,000",
+        "activeBusinessIncome": 300000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 50000
+        }
+      },
+      {
+        "id": "b300-i75",
+        "name": "Business income 300,000, investment income 75,000",
+        "activeBusinessIncome": 300000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 75000
+        }
+      },
+      {
+        "id": "b300-i100",
+        "name": "Business income 300,000, investment income 100,000",
+        "activeBusinessIncome": 300000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 100000
+        }
+      },
+      {
+        "id": "b300-i125",
+        "name": "Business income 300,000, investment income 125,000",
+        "activeBusinessIncome": 300000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 125000
+        }
+      },
+      {
+        "id": "b300-i150",
+        "name": "Business income 300,000, investment income 150,000",
+        "activeBusinessIncome": 300000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 150000
+        }
+      },
+      {
+        "id": "b400-i50",
+        "name": "Business income 400,000, investment income 50,000",
+        "activeBusinessIncome": 400000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 50000
+        }
+      },
+      {
+        "id": "b400-i75",
+        "name": "Business income 400,000, investment income 75,000",
+        "activeBusinessIncome": 400000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 75000
+        }
+      },
+      {
+        "id": "b400-i100",
+        "name": "Business income 400,000, investment income 100,000",
+        "activeBusinessIncome": 400000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 100000
+        }
+      },
+      {
+        "id": "b400-i125",
+        "name": "Business income 400,000, investment income 125,000",
+        "activeBusinessIncome": 400000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 125000
+        }
+      },
+      {
+        "id": "b400-i150",
+        "name": "Business income 400,000, investment income 150,000",
+        "activeBusinessIncome": 400000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 150000
+        }
+      },
+      {
+        "id": "b500-i50",
+        "name": "Business income 500,000, investment income 50,000",
+        "activeBusinessIncome": 500000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 50000
+        }
+      },
+      {
+        "id": "b500-i75",
+        "name": "Business income 500,000, investment income 75,000",
+        "activeBusinessIncome": 500000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 75000
+        }
+      },
+      {
+        "id": "b500-i100",
+        "name": "Business income 500,000, investment income 100,000",
+        "activeBusinessIncome": 500000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 100000
+        }
+      },
+      {
+        "id": "b500-i125",
+        "name": "Business income 500,000, investment income 125,000",
+        "activeBusinessIncome": 500000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 125000
+        }
+      },
+      {
+        "id": "b500-i150",
+        "name": "Business income 500,000, investment income 150,000",
+        "activeBusinessIncome": 500000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 150000
+        }
+      },
+      {
+        "id": "investment-100000",
+        "name": "$100,000 of investment income",
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 100000
+        }
+      },
+      {
+        "id": "business-75000",
+        "name": "$75,000 of business income, $135,000 of passive income",
+        "activeBusinessIncome": 75000,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 135000
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "NOT AFFECTED",
+      "value": 50000,
+      "path": "corporations.b50-i50.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 50000,
+      "path": "corporations.b50-i75.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 50000,
+      "path": "corporations.b50-i100.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 50000,
+      "path": "corporations.b50-i125.federal.smallBusinessIncome"
+    },
+    {
+      "as": "0",
+      "value": 0,
+      "path": "corporations.b50-i150.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 75000,
+      "path": "corporations.b75-i50.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 75000,
+      "path": "corporations.b75-i75.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 75000,
+      "path": "corporations.b75-i100.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 75000,
+      "path": "corporations.b75-i125.federal.smallBusinessIncome"
+    },
+    {
+      "as": "0",
+      "value": 0,
+      "path": "corporations.b75-i150.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 100000,
+      "path": "corporations.b100-i50.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 100000,
+      "path": "corporations.b100-i75.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 100000,
+      "path": "corporations.b100-i100.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 100000,
+      "path": "corporations.b100-i125.federal.smallBusinessIncome"
+    },
+    {
+      "as": "0",
+      "value": 0,
+      "path": "corporations.b100-i150.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 200000,
+      "path": "corporations.b200-i50.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 200000,
+      "path": "corporations.b200-i75.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 200000,
+      "path": "corporations.b200-i100.federal.smallBusinessIncome"
+    },
+    {
+      "as": "125,000",
+      "value": 125000,
+      "path": "corporations.b200-i125.federal.smallBusinessIncome"
+    },
+    {
+      "as": "0",
+      "value": 0,
+      "path": "corporations.b200-i150.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 300000,
+      "path": "corporations.b300-i50.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 300000,
+      "path": "corporations.b300-i75.federal.smallBusinessIncome"
+    },
+    {
+      "as": "250,000",
+      "value": 250000,
+      "path": "corporations.b300-i100.federal.smallBusinessIncome"
+    },
+    {
+      "as": "125,000",
+      "value": 125000,
+      "path": "corporations.b300-i125.federal.smallBusinessIncome"
+    },
+    {
+      "as": "0",
+      "value": 0,
+      "path": "corporations.b300-i150.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 400000,
+      "path": "corporations.b400-i50.federal.smallBusinessIncome"
+    },
+    {
+      "as": "375,000",
+      "value": 375000,
+      "path": "corporations.b400-i75.federal.smallBusinessIncome"
+    },
+    {
+      "as": "250,000",
+      "value": 250000,
+      "path": "corporations.b400-i100.federal.smallBusinessIncome"
+    },
+    {
+      "as": "125,000",
+      "value": 125000,
+      "path": "corporations.b400-i125.federal.smallBusinessIncome"
+    },
+    {
+      "as": "0",
+      "value": 0,
+      "path": "corporations.b400-i150.federal.smallBusinessIncome"
+    },
+    {
+      "as": "NOT AFFECTED",
+      "value": 500000,
+      "path": "corporations.b500-i50.federal.smallBusinessIncome"
+    },
+    {
+      "as": "375,000",
+      "value": 375000,
+      "path": "corporations.b500-i75.federal.smallBusinessIncome"
+    },
+    {
+      "as": "250,000",
+      "value": 250000,
+      "path": "corporations.b500-i100.federal.smallBusinessIncome"
+    },
+    {
+      "as": "125,000",
+      "value": 125000,
+      "path": "corporations.b500-i125.federal.smallBusinessIncome"
+    },
+    {
+      "as": "0",
+      "value": 0,
+      "path": "corporations.b500-i150.federal.smallBusinessIncome"
+    },
+    {
+      "as": "a CCPC with $100,000 of investment income would have its business limit reduced to $250,000",
+      "value": 250000,
+      "path": "corporations.investment-100000.smallBusinessDeduction.businessLimit.reducedBusinessLimit"
+    },
+    {
+      "as": "A CCPC with $75,000 of business income would have to earn more than $135,000 in passive income before its business limit is reduced below its business income",
+      "value": 75000,
+      "path": "corporations.business-75000.smallBusinessDeduction.businessLimit.reducedBusinessLimit"
+    },
+    {
+      "as": "A CCPC with $75,000 of business income would have to earn more than $135,000 in passive income before its business limit is reduced below its business income",
+      "value": 75000,
+      "path": "corporations.business-75000.federal.smallBusinessIncome"
+    }
+  ]
+}

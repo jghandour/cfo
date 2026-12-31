@@ -1,0 +1,87 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 62
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "roof",
+        "name": "Roof",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1350
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-01-01"
+        },
+        "fromAccountId": "invest"
+      },
+      {
+        "id": "furnace",
+        "name": "Furnace",
+        "amount": {
+          "_type": "FIXED",
+          "value": 2769.5
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-01"
+        },
+        "fromAccountId": "invest"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "invest",
+      "name": "Broker",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "equity",
+            "name": "Equity fund",
+            "balance": 20000,
+            "adjustedCostBase": 10000,
+            "annualReturnRate": 0
+          },
+          {
+            "id": "bonds",
+            "name": "Bond fund",
+            "balance": 10000,
+            "adjustedCostBase": 10000,
+            "annualReturnRate": -0.1
+          }
+        ]
+      }
+    }
+  ]
+}

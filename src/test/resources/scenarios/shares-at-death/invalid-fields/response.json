@@ -1,0 +1,35 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "corporations[0].dividendsReceived[0].fromCorporationId",
+      "message": "must be another corporation's id"
+    },
+    {
+      "field": "holdings[0].holderId",
+      "message": "must not be null"
+    },
+    {
+      "field": "holdings[0].sharesFairMarketValue",
+      "message": "must be greater than or equal to 0"
+    },
+    {
+      "field": "corporations[0].dividendsReceived[0].fromCorporationId",
+      "message": "must be from a payer outside the request: a corporation in it pays its parent through windUp.subsidiaries"
+    },
+    {
+      "field": "corporations[0].windUp",
+      "message": "must not be null"
+    },
+    {
+      "field": "finalReturns.people[0].id",
+      "message": "must not be null"
+    },
+    {
+      "field": "holdings[0].sharesAdjustedCostBase",
+      "message": "must be greater than or equal to 0"
+    }
+  ]
+}

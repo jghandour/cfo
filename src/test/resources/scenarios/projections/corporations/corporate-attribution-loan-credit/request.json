@@ -1,0 +1,133 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 51
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 51
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "holdco-costs",
+        "name": "HoldCo's costs",
+        "group": "Business",
+        "amount": {
+          "_type": "FIXED",
+          "value": 12000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "paidBy": {
+          "corporationId": "holdco",
+          "share": 1,
+          "method": "REIMBURSED"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 20000,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 10
+            }
+          ]
+        },
+        {
+          "holderId": "p2",
+          "holdings": [
+            {
+              "shareClassId": "spouse-preferred",
+              "shares": 10
+            }
+          ]
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 200000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-loan",
+          "name": "Due to Alex",
+          "_type": "SHAREHOLDER_LOAN",
+          "shareholderId": "p1",
+          "balance": 0,
+          "repayment": {
+            "_type": "SCHEDULED",
+            "afterMonths": 6
+          },
+          "mainPurposeToBenefitDesignatedPerson": true
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        },
+        {
+          "id": "spouse-preferred",
+          "_type": "PREFERRED",
+          "paidUpCapital": 10,
+          "redemptionValue": 10
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ]
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ]
+}

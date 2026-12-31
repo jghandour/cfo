@@ -1,0 +1,29 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Minimum withdrawal factors for registered retirement income funds (Budget 2015: Strong Leadership)",
+    "edition": "page details 2015-07-15",
+    "section": "Question 3, How is the budget changing the calculation of the minimum amount?",
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/budget-2015-strong-leadership/minimum-withdrawal-factors-registered-retirement-income-funds.html",
+    "read": "2026-10-31, through the Internet Archive's copy of 2025-11-14"
+  },
+  "quote": "a RRIF holder who was 71 years of age and had RRIF assets valued at $100,000 at the beginning of 2015 would have had to withdraw a minimum amount of $7,380 from his or her RRIF in 2015 (applying the previous factor of 7.38% to the RRIF assets). Under the new RRIF factors, the RRIF holder will have to withdraw a minimum amount of $5,280 (applying the new factor of 5.28% to the RRIF assets).",
+  "request": {
+    "year": 2015,
+    "_type": "RRIF",
+    "age": 71,
+    "balance": 100000
+  },
+  "expected": [
+    {
+      "path": "/minimum/rate",
+      "value": 0.0528,
+      "quoted": "5.28%"
+    },
+    {
+      "path": "/minimum/amount",
+      "value": 5280,
+      "quoted": "$5,280"
+    }
+  ]
+}

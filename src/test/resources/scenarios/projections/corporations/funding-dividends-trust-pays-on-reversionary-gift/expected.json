@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 40767.5,
+  "years[year=2026].nominal.income": 17725,
+  "years[year=2026].nominal.taxSettled": 450,
+  "years[year=2026].corporations.holdco.nominal.cash": 454550,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 35450,
+  "years[year=2026].nominal.sharesFinalReturnTax": 0,
+  "years[year=2026].trusts.family-trust.nominal.cash": 5000,
+  "years[year=2026].nominal.dividends.total": 22725,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule89.capitalDividendsPayable[date=2026-01-01].capitalDividends": 10000,
+  "years[year=2026].household.spending.nominal.living": 40000
+}

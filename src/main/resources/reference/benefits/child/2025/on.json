@@ -1,0 +1,52 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Ontario child benefit for the benefit year July 2025 to June 2026, on 2024 adjusted family net income: per child under 18, reduced by 8% of AFNI over the threshold.",
+      "The maximum and threshold are the Taxation Act, 2007's: s. 104(5)'s $1,310 (A(d)) and $20,000 (C) for a month after June 30, 2014, adjusted each July from 2015 by s. 23(3.5) (K/L - 1) of Ontario's CPI (s. 23(5); Statistics Canada table 18-10-0004-01, vector 41691919), 2.0%, 1.5%, 1.6%, 1.8%, 2.2%, 1.9%, 0.9%, 2.4%, 6.5%, 4.5% and 2.8%, each on the year before's amount before s. 23(4)'s rounding to the dollar: $1,726.8483946115 and $26,364.0976276571, which round to $1,727 and $26,364. Worked forward from the Act's base, as the reference model does (ChildBenefitLaw.ontario).",
+      "deathsDeemedAfter: s. 104(2.1) applies ITA s. 122.62(9) and (10) \"in respect of the death of a qualified dependant that occurs after 2024\" (2024, c. 20, Sched. 16, s. 5): the last day before such a death."
+    ]
+  },
+  "year": 2025,
+  "ontarioChildBenefit": {
+    "maximum": 1727,
+    "threshold": 26364,
+    "reductionRate": 0.08
+  },
+  "smallestYear": 2.01,
+  "repaymentThreshold": 2,
+  "deathsDeemedAfter": "2024-12-31",
+  "indexing": {
+    "ratioDecimals": 3,
+    "roundTo": 1,
+    "rounding": "HALF_UP"
+  },
+  "unrounded": {
+    "ontarioChildBenefit": {
+      "maximum": 1726.8483946115,
+      "threshold": 26364.0976276571
+    }
+  },
+  "sources": [
+    {
+      "name": "Taxation Act, 2007, s. 104(6.2), (8) and (9) (a year of less than $2.01 is nil, smallestYear; nothing repayable for a year of $2 or less, repaymentThreshold)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "name": "Taxation Act, 2007 (Ontario), s. 104(5) (the Ontario child benefit) and s. 23(3.5) and (4) (its amounts adjusted each July, to the dollar)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-10-27"
+    },
+    {
+      "name": "Ontario Data Catalogue - personal income tax rates (Ontario child benefit reduction rate)",
+      "url": "https://data.ontario.ca/dataset/6e252f87-6578-4929-a4f0-21b6fc0bfe4f/resource/feaa1663-1067-495a-b8ff-a6de5feeb9f5/download/personal-income-tax-rates-en.csv",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Statistics Canada - Consumer Price Index, monthly, not seasonally adjusted (table 18-10-0004-01), Ontario all-items, vector 41691919",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
+      "retrieved": "2026-11-01"
+    }
+  ]
+}

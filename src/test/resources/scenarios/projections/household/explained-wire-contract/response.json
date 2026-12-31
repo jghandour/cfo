@@ -1,0 +1,3178 @@
+{
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "BENEFIT_PAYMENT_DATES"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "BENEFIT_PAYMENT_DATES"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "TFSA"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "RRSP"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "SALES_TAX_CREDITS",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "SALES_TAX_CREDITS",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PROBATE"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "summary": {
+    "cashFlowAccountId": "chequing",
+    "estates": [
+      {
+        "nominal": {
+          "date": "2027-12-31",
+          "personId": "p1",
+          "primaryWill": 17121.5,
+          "outsideEstate": 0,
+          "probate": {
+            "deposited": "2028-01-01",
+            "dualWillSaving": 0,
+            "engine": {
+              "tables": [
+                {
+                  "jurisdiction": "ON",
+                  "status": "VERIFIED",
+                  "type": "HOLIDAYS"
+                },
+                {
+                  "jurisdiction": "ON",
+                  "status": "VERIFIED",
+                  "type": "PROBATE"
+                }
+              ],
+              "version": "0.0.1-SNAPSHOT"
+            },
+            "outsideEstateValue": 0,
+            "province": "ON",
+            "provincial": {
+              "_type": "ON",
+              "bankAccounts": 17122,
+              "deposit": 0,
+              "investments": 0,
+              "netTaxOwing": 0,
+              "otherAssets": 0,
+              "realEstate": 0,
+              "returnDue": {
+                "dueDate": "2028-06-29",
+                "paymentDate": "2028-06-29"
+              },
+              "roundedEstateAssets": 18000,
+              "taxOverExemption": 0,
+              "taxPayable": 0,
+              "totalEstateAssets": 17122,
+              "vehiclesAndVessels": 0
+            },
+            "realEstateOutsideProvince": 0,
+            "secondaryWillValue": 0,
+            "singleWillTax": 0,
+            "tax": 0,
+            "valueOfEstate": 17121.5
+          },
+          "provincialGisSupplementOwed": 0,
+          "realEstateGain": 0,
+          "refund": 0,
+          "secondaryWill": 0,
+          "shares": 0,
+          "sharesEstateTax": 0,
+          "sharesFinalReturnTax": 0,
+          "sharesGain": 0,
+          "taxOnShares": 0,
+          "dualWillActive": false,
+          "grossAssets": 17121.5,
+          "hasCharitableGifts": false,
+          "hasCppDeathBenefit": false,
+          "hasDualWillSaving": false,
+          "hasOutsideEstate": false,
+          "hasOwedToCorporations": false,
+          "hasPrimaryWill": true,
+          "hasProbateTax": false,
+          "hasRealEstateGain": false,
+          "hasRefund": false,
+          "hasSecondaryWill": false,
+          "hasTaxOnShares": false,
+          "probateAndSharesTax": 0,
+          "owedToCorporationsOutflow": 0,
+          "probateTaxOutflow": 0,
+          "taxOnSharesOutflow": 0
+        },
+        "real": {
+          "date": "2027-12-31",
+          "personId": "p1",
+          "primaryWill": 17121.5,
+          "outsideEstate": 0,
+          "probate": {
+            "deposited": "2028-01-01",
+            "dualWillSaving": 0,
+            "engine": {
+              "tables": [
+                {
+                  "jurisdiction": "ON",
+                  "status": "VERIFIED",
+                  "type": "HOLIDAYS"
+                },
+                {
+                  "jurisdiction": "ON",
+                  "status": "VERIFIED",
+                  "type": "PROBATE"
+                }
+              ],
+              "version": "0.0.1-SNAPSHOT"
+            },
+            "outsideEstateValue": 0,
+            "province": "ON",
+            "provincial": {
+              "_type": "ON",
+              "bankAccounts": 17122,
+              "deposit": 0,
+              "investments": 0,
+              "netTaxOwing": 0,
+              "otherAssets": 0,
+              "realEstate": 0,
+              "returnDue": {
+                "dueDate": "2028-06-29",
+                "paymentDate": "2028-06-29"
+              },
+              "roundedEstateAssets": 18000,
+              "taxOverExemption": 0,
+              "taxPayable": 0,
+              "totalEstateAssets": 17122,
+              "vehiclesAndVessels": 0
+            },
+            "realEstateOutsideProvince": 0,
+            "secondaryWillValue": 0,
+            "singleWillTax": 0,
+            "tax": 0,
+            "valueOfEstate": 17121.5
+          },
+          "provincialGisSupplementOwed": 0,
+          "realEstateGain": 0,
+          "refund": 0,
+          "secondaryWill": 0,
+          "shares": 0,
+          "sharesEstateTax": 0,
+          "sharesFinalReturnTax": 0,
+          "sharesGain": 0,
+          "taxOnShares": 0,
+          "dualWillActive": false,
+          "grossAssets": 17121.5,
+          "hasCharitableGifts": false,
+          "hasCppDeathBenefit": false,
+          "hasDualWillSaving": false,
+          "hasOutsideEstate": false,
+          "hasOwedToCorporations": false,
+          "hasPrimaryWill": true,
+          "hasProbateTax": false,
+          "hasRealEstateGain": false,
+          "hasRefund": false,
+          "hasSecondaryWill": false,
+          "hasTaxOnShares": false,
+          "probateAndSharesTax": 0,
+          "owedToCorporationsOutflow": 0,
+          "probateTaxOutflow": 0,
+          "taxOnSharesOutflow": 0
+        }
+      }
+    ],
+    "events": [
+      {
+        "ages": {
+          "p1": 61
+        },
+        "event": {
+          "_type": "Death",
+          "date": "2027-12-31",
+          "personId": "p1"
+        }
+      }
+    ],
+    "lastYear": 2027,
+    "milestones": [
+      {
+        "ages": {
+          "p1": 60
+        },
+        "date": "2026-01-01",
+        "nominal": {
+          "combined": 50300,
+          "household": 50300,
+          "total": 50300,
+          "corporations": 0,
+          "property": 0,
+          "hasFamilyShares": false
+        },
+        "real": {
+          "combined": 50300,
+          "household": 50300,
+          "total": 50300,
+          "corporations": 0,
+          "property": 0,
+          "hasFamilyShares": false
+        },
+        "type": "TODAY"
+      },
+      {
+        "date": "2027-12-31",
+        "nominal": {
+          "afterTaxEstate": 17121.5,
+          "combined": 17121.5,
+          "household": 17121.5,
+          "toHeirs": 17121.5,
+          "total": 17121.5,
+          "corporations": 0,
+          "familyShares": 0,
+          "property": 0,
+          "hasFamilyShares": false
+        },
+        "real": {
+          "afterTaxEstate": 17121.5,
+          "combined": 17121.5,
+          "household": 17121.5,
+          "toHeirs": 17121.5,
+          "total": 17121.5,
+          "corporations": 0,
+          "familyShares": 0,
+          "property": 0,
+          "hasFamilyShares": false
+        },
+        "type": "END_OF_PLAN"
+      }
+    ],
+    "retirementStartDate": "2026-01-01",
+    "startDate": "2026-01-01",
+    "totals": {
+      "closingBalances": {
+        "nominal": {
+          "savings": 17121.5,
+          "chequing": 0
+        },
+        "real": {
+          "savings": 17121.5,
+          "chequing": 0
+        }
+      },
+      "closingContributionRoom": {
+        "p1": {
+          "nominal": {
+            "rrsp": {
+              "overLimit": false,
+              "carriedForward": 0,
+              "contributed": 0,
+              "deducted": 0,
+              "excess": 0,
+              "newRoom": 0,
+              "opening": 0,
+              "overContributionTax": 0,
+              "roomRemaining": 0
+            },
+            "tfsa": {
+              "newRoom": 7500,
+              "overLimit": false,
+              "roomRemaining": 7500,
+              "contributed": 0,
+              "excess": 0,
+              "opening": 0,
+              "overContributionTax": 0
+            }
+          },
+          "real": {
+            "rrsp": {
+              "overLimit": false,
+              "carriedForward": 0,
+              "contributed": 0,
+              "deducted": 0,
+              "excess": 0,
+              "newRoom": 0,
+              "opening": 0,
+              "overContributionTax": 0,
+              "roomRemaining": 0
+            },
+            "tfsa": {
+              "newRoom": 7500,
+              "overLimit": false,
+              "roomRemaining": 7500,
+              "contributed": 0,
+              "excess": 0,
+              "opening": 0,
+              "overContributionTax": 0
+            }
+          }
+        }
+      },
+      "nominal": {
+        "governmentPensions": {
+          "cpp": {
+            "children": 0,
+            "deathBenefit": 0,
+            "disability": 0,
+            "postRetirement": 0,
+            "retirement": 0,
+            "survivor": 0,
+            "total": 0
+          },
+          "gis": {
+            "base": 0,
+            "topUp": 0,
+            "total": 0
+          },
+          "oas": {
+            "gross": 0,
+            "net": 0,
+            "recovery": 0
+          },
+          "allowance": 0,
+          "provincialGisSupplement": 0,
+          "recovery": 0,
+          "supplementsRecovery": 0,
+          "total": 0
+        },
+        "salesTaxCredits": 421.5,
+        "spending": 33600,
+        "withdrawals": 32878.5,
+        "childBenefits": 0,
+        "corporateReassessedTax": 0,
+        "corporateTax": 0,
+        "income": 0,
+        "payrollDeductions": 0,
+        "personalTax": 0,
+        "probate": 0,
+        "realEstateFinalReturnTax": 0,
+        "reassessedTax": 0,
+        "sharesEstateTax": 0,
+        "sharesFinalReturnTax": 0,
+        "shortfall": 0,
+        "transfers": 0,
+        "trustTax": 0
+      },
+      "real": {
+        "governmentPensions": {
+          "cpp": {
+            "children": 0,
+            "deathBenefit": 0,
+            "disability": 0,
+            "postRetirement": 0,
+            "retirement": 0,
+            "survivor": 0,
+            "total": 0
+          },
+          "gis": {
+            "base": 0,
+            "topUp": 0,
+            "total": 0
+          },
+          "oas": {
+            "gross": 0,
+            "net": 0,
+            "recovery": 0
+          },
+          "allowance": 0,
+          "provincialGisSupplement": 0,
+          "recovery": 0,
+          "supplementsRecovery": 0,
+          "total": 0
+        },
+        "salesTaxCredits": 421.5,
+        "spending": 33600,
+        "withdrawals": 32878.5,
+        "childBenefits": 0,
+        "corporateReassessedTax": 0,
+        "corporateTax": 0,
+        "income": 0,
+        "payrollDeductions": 0,
+        "personalTax": 0,
+        "probate": 0,
+        "realEstateFinalReturnTax": 0,
+        "reassessedTax": 0,
+        "sharesEstateTax": 0,
+        "sharesFinalReturnTax": 0,
+        "shortfall": 0,
+        "transfers": 0,
+        "trustTax": 0
+      }
+    }
+  },
+  "years": [
+    {
+      "ages": {
+        "p1": 60
+      },
+      "funded": true,
+      "household": {
+        "accounts": {
+          "chequing": {
+            "nominal": {
+              "deposits": 16500,
+              "opening": 300,
+              "personal": {
+                "gainAtDeath": 0,
+                "rolledOverAtDeath": 0,
+                "taxedAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "CHEQUING",
+              "withdrawals": 16800,
+              "capitalGainDistributions": 0,
+              "closing": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "rebalancedGain": 0
+            },
+            "real": {
+              "deposits": 16500,
+              "opening": 300,
+              "personal": {
+                "gainAtDeath": 0,
+                "rolledOverAtDeath": 0,
+                "taxedAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "CHEQUING",
+              "withdrawals": 16800,
+              "capitalGainDistributions": 0,
+              "closing": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "rebalancedGain": 0
+            }
+          },
+          "savings": {
+            "nominal": {
+              "closing": 33500,
+              "opening": 50000,
+              "personal": {
+                "gainAtDeath": 0,
+                "rolledOverAtDeath": 0,
+                "taxedAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "SAVINGS",
+              "withdrawals": 16500,
+              "capitalGainDistributions": 0,
+              "deposits": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "rebalancedGain": 0
+            },
+            "real": {
+              "closing": 33500,
+              "opening": 50000,
+              "personal": {
+                "gainAtDeath": 0,
+                "rolledOverAtDeath": 0,
+                "taxedAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "SAVINGS",
+              "withdrawals": 16500,
+              "capitalGainDistributions": 0,
+              "deposits": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "rebalancedGain": 0
+            }
+          }
+        },
+        "contributionRoom": {
+          "p1": {
+            "nominal": {
+              "rrsp": {
+                "overLimit": false,
+                "carriedForward": 0,
+                "contributed": 0,
+                "deducted": 0,
+                "excess": 0,
+                "newRoom": 0,
+                "opening": 0,
+                "overContributionTax": 0,
+                "roomRemaining": 0
+              },
+              "tfsa": {
+                "overLimit": false,
+                "contributed": 0,
+                "excess": 0,
+                "newRoom": 0,
+                "opening": 0,
+                "overContributionTax": 0,
+                "roomRemaining": 0
+              }
+            },
+            "real": {
+              "rrsp": {
+                "overLimit": false,
+                "carriedForward": 0,
+                "contributed": 0,
+                "deducted": 0,
+                "excess": 0,
+                "newRoom": 0,
+                "opening": 0,
+                "overContributionTax": 0,
+                "roomRemaining": 0
+              },
+              "tfsa": {
+                "overLimit": false,
+                "contributed": 0,
+                "excess": 0,
+                "newRoom": 0,
+                "opening": 0,
+                "overContributionTax": 0,
+                "roomRemaining": 0
+              }
+            }
+          }
+        },
+        "governmentPensions": {
+          "p1": {
+            "nominal": {
+              "cpp": {
+                "children": 0,
+                "deathBenefit": 0,
+                "disability": 0,
+                "postRetirement": 0,
+                "retirement": 0,
+                "survivor": 0,
+                "total": 0
+              },
+              "gis": {
+                "base": 0,
+                "topUp": 0,
+                "total": 0
+              },
+              "oas": {
+                "gross": 0,
+                "net": 0,
+                "recovery": 0
+              },
+              "allowance": 0,
+              "provincialGisSupplement": 0,
+              "recovery": 0,
+              "supplementsRecovery": 0,
+              "total": 0
+            },
+            "real": {
+              "cpp": {
+                "children": 0,
+                "deathBenefit": 0,
+                "disability": 0,
+                "postRetirement": 0,
+                "retirement": 0,
+                "survivor": 0,
+                "total": 0
+              },
+              "gis": {
+                "base": 0,
+                "topUp": 0,
+                "total": 0
+              },
+              "oas": {
+                "gross": 0,
+                "net": 0,
+                "recovery": 0
+              },
+              "allowance": 0,
+              "provincialGisSupplement": 0,
+              "recovery": 0,
+              "supplementsRecovery": 0,
+              "total": 0
+            }
+          }
+        },
+        "provinces": {
+          "p1": "ON"
+        },
+        "spending": {
+          "nominal": {
+            "rent": 12000,
+            "groceries": 4800
+          },
+          "real": {
+            "rent": 12000,
+            "groceries": 4800
+          }
+        },
+        "spendingByGroup": {
+          "nominal": {
+            "ungrouped": 16800
+          },
+          "real": {
+            "ungrouped": 16800
+          }
+        },
+        "taxes": {
+          "p1": {
+            "nominal": {
+              "provincial": {
+                "_type": "ON",
+                "healthPremium": 0,
+                "liftCredit": 0,
+                "minimumTax": 0,
+                "minimumTaxCredit": 0,
+                "tax": 0,
+                "total": 0,
+                "careCredit": 0,
+                "refundableCredits": 0,
+                "credits": {
+                  "adoptionExpenses": 0,
+                  "age": 0,
+                  "basicPersonal": 12989,
+                  "caregiverAdults": 0,
+                  "cppContributions": 0,
+                  "dependantDisability": 0,
+                  "disability": 0,
+                  "eiPremiums": 0,
+                  "eligibleDependant": 0,
+                  "medicalExpenses": 0,
+                  "pension": 0,
+                  "spouse": 0,
+                  "total": 12989,
+                  "transferFromSpouse": 0,
+                  "tuition": 0,
+                  "selfEmployedCppContributions": 0
+                },
+                "creditsAtRate": 655.94,
+                "dividendTaxCredit": 0,
+                "donationCredit": 0,
+                "foreignTaxCredit": 0,
+                "nonRefundableCredits": 655.94,
+                "splitIncomeTax": 0,
+                "surtax": 0,
+                "taxOnTaxableIncome": 0,
+                "taxReduction": 0
+              },
+              "spouseAmountClaimed": false,
+              "income": {
+                "bondsGainOrLoss": 0,
+                "cppBenefits": 0,
+                "electedSplitPensionAmount": 0,
+                "eligibleDividends": 0,
+                "employmentIncome": 0,
+                "foreignNonBusinessIncome": 0,
+                "foreignNonBusinessTaxPaid": 0,
+                "interestAndInvestmentIncome": 0,
+                "netFederalSupplements": 0,
+                "nonEligibleDividends": 0,
+                "oasPension": 0,
+                "otherIncome": 0,
+                "pensionIncome": 0,
+                "personalUseGain": 0,
+                "realEstateGainOrLoss": 0,
+                "rentalIncome": 0,
+                "rrspIncome": 0,
+                "sharesGainOrLoss": 0,
+                "slipCapitalGains": 0,
+                "trustCapitalGains": 0,
+                "businessIncome": 0,
+                "commissionIncome": 0,
+                "grossBusinessIncome": 0,
+                "grossCommissionIncome": 0,
+                "grossProfessionalIncome": 0,
+                "netSelfEmploymentIncome": 0,
+                "professionalIncome": 0
+              },
+              "allowableDonations": 0,
+              "averageRate": 0,
+              "carryingCharges": 0,
+              "cppDeduction": 0,
+              "marginalRate": 0,
+              "medicalExpensesClaimed": 0,
+              "minimumTax": 0,
+              "minimumTaxCarryoverApplied": 0,
+              "netFederalTax": 0,
+              "netIncome": 0,
+              "oasRecovery": 0,
+              "pensionSplit": 0,
+              "rrspDeduction": 0,
+              "splitEligibleDividends": 0,
+              "splitIncome": 0,
+              "splitNonEligibleDividends": 0,
+              "taxableCapitalGains": 0,
+              "taxableDividends": 0,
+              "taxableIncome": 0,
+              "totalIncome": 0,
+              "totalTax": 0,
+              "unusedDividendTaxCredit": 0,
+              "splitOtherIncome": 0,
+              "basicFederalTax": 0,
+              "federalCredits": {
+                "adoptionExpenses": 0,
+                "age": 0,
+                "basicPersonal": 16452,
+                "canadaEmployment": 0,
+                "caregiverAdults": 0,
+                "caregiverChildren": 0,
+                "caregiverEligibleDependant": 0,
+                "cppContributions": 0,
+                "dependantDisability": 0,
+                "disability": 0,
+                "eiPremiums": 0,
+                "eligibleDependant": 0,
+                "homeBuyers": 0,
+                "medicalExpenses": 0,
+                "pension": 0,
+                "spouse": 0,
+                "total": 16452,
+                "transferFromSpouse": 0,
+                "tuition": 0,
+                "tuitionFromChildren": 0,
+                "selfEmployedCppContributions": 0
+              },
+              "federalCreditsAtRate": 2303.28,
+              "federalDividendTaxCredit": 0,
+              "federalDonationCredit": 0,
+              "federalForeignTaxCredit": 0,
+              "federalNonRefundableCredits": 2303.28,
+              "federalSplitIncomeTax": 0,
+              "federalTaxOnTaxableIncome": 0,
+              "federalTopUpCredit": 0,
+              "nonEligibleTaxableDividends": 0,
+              "northernResidentsDeduction": 0,
+              "splitPensionDeduction": 0,
+              "t691": {
+                "adjustedTaxableIncome": 0,
+                "disallowedDeductions": 0,
+                "disallowedDeductionsAdded": 0,
+                "grossMinimumAmount": 0,
+                "minimumAmount": 0,
+                "minimumTaxCreditsAllowed": 1151.64,
+                "minimumTaxDonationCreditAllowed": 0,
+                "netAdjustedTaxableIncome": 0,
+                "specialForeignTaxCredit": 0,
+                "additionalTaxes": 0
+              },
+              "federalTax": 0,
+              "federalTaxAfterCredits": 0,
+              "federalTaxWithSplitIncome": 0,
+              "netIncomeBeforeAdjustments": 0,
+              "netIncomeDeductions": 0,
+              "taxableIncomeDeductions": 0,
+              "selfEmployedCppDeduction": 0,
+              "selfEmployedCppPayable": 0
+            },
+            "real": {
+              "provincial": {
+                "_type": "ON",
+                "healthPremium": 0,
+                "liftCredit": 0,
+                "minimumTax": 0,
+                "minimumTaxCredit": 0,
+                "tax": 0,
+                "total": 0,
+                "careCredit": 0,
+                "refundableCredits": 0,
+                "credits": {
+                  "adoptionExpenses": 0,
+                  "age": 0,
+                  "basicPersonal": 12989,
+                  "caregiverAdults": 0,
+                  "cppContributions": 0,
+                  "dependantDisability": 0,
+                  "disability": 0,
+                  "eiPremiums": 0,
+                  "eligibleDependant": 0,
+                  "medicalExpenses": 0,
+                  "pension": 0,
+                  "spouse": 0,
+                  "total": 12989,
+                  "transferFromSpouse": 0,
+                  "tuition": 0,
+                  "selfEmployedCppContributions": 0
+                },
+                "creditsAtRate": 655.94,
+                "dividendTaxCredit": 0,
+                "donationCredit": 0,
+                "foreignTaxCredit": 0,
+                "nonRefundableCredits": 655.94,
+                "splitIncomeTax": 0,
+                "surtax": 0,
+                "taxOnTaxableIncome": 0,
+                "taxReduction": 0
+              },
+              "spouseAmountClaimed": false,
+              "income": {
+                "bondsGainOrLoss": 0,
+                "cppBenefits": 0,
+                "electedSplitPensionAmount": 0,
+                "eligibleDividends": 0,
+                "employmentIncome": 0,
+                "foreignNonBusinessIncome": 0,
+                "foreignNonBusinessTaxPaid": 0,
+                "interestAndInvestmentIncome": 0,
+                "netFederalSupplements": 0,
+                "nonEligibleDividends": 0,
+                "oasPension": 0,
+                "otherIncome": 0,
+                "pensionIncome": 0,
+                "personalUseGain": 0,
+                "realEstateGainOrLoss": 0,
+                "rentalIncome": 0,
+                "rrspIncome": 0,
+                "sharesGainOrLoss": 0,
+                "slipCapitalGains": 0,
+                "trustCapitalGains": 0,
+                "businessIncome": 0,
+                "commissionIncome": 0,
+                "grossBusinessIncome": 0,
+                "grossCommissionIncome": 0,
+                "grossProfessionalIncome": 0,
+                "netSelfEmploymentIncome": 0,
+                "professionalIncome": 0
+              },
+              "allowableDonations": 0,
+              "averageRate": 0,
+              "carryingCharges": 0,
+              "cppDeduction": 0,
+              "marginalRate": 0,
+              "medicalExpensesClaimed": 0,
+              "minimumTax": 0,
+              "minimumTaxCarryoverApplied": 0,
+              "netFederalTax": 0,
+              "netIncome": 0,
+              "oasRecovery": 0,
+              "pensionSplit": 0,
+              "rrspDeduction": 0,
+              "splitEligibleDividends": 0,
+              "splitIncome": 0,
+              "splitNonEligibleDividends": 0,
+              "taxableCapitalGains": 0,
+              "taxableDividends": 0,
+              "taxableIncome": 0,
+              "totalIncome": 0,
+              "totalTax": 0,
+              "unusedDividendTaxCredit": 0,
+              "splitOtherIncome": 0,
+              "basicFederalTax": 0,
+              "federalCredits": {
+                "adoptionExpenses": 0,
+                "age": 0,
+                "basicPersonal": 16452,
+                "canadaEmployment": 0,
+                "caregiverAdults": 0,
+                "caregiverChildren": 0,
+                "caregiverEligibleDependant": 0,
+                "cppContributions": 0,
+                "dependantDisability": 0,
+                "disability": 0,
+                "eiPremiums": 0,
+                "eligibleDependant": 0,
+                "homeBuyers": 0,
+                "medicalExpenses": 0,
+                "pension": 0,
+                "spouse": 0,
+                "total": 16452,
+                "transferFromSpouse": 0,
+                "tuition": 0,
+                "tuitionFromChildren": 0,
+                "selfEmployedCppContributions": 0
+              },
+              "federalCreditsAtRate": 2303.28,
+              "federalDividendTaxCredit": 0,
+              "federalDonationCredit": 0,
+              "federalForeignTaxCredit": 0,
+              "federalNonRefundableCredits": 2303.28,
+              "federalSplitIncomeTax": 0,
+              "federalTaxOnTaxableIncome": 0,
+              "federalTopUpCredit": 0,
+              "nonEligibleTaxableDividends": 0,
+              "northernResidentsDeduction": 0,
+              "splitPensionDeduction": 0,
+              "t691": {
+                "adjustedTaxableIncome": 0,
+                "disallowedDeductions": 0,
+                "disallowedDeductionsAdded": 0,
+                "grossMinimumAmount": 0,
+                "minimumAmount": 0,
+                "minimumTaxCreditsAllowed": 1151.64,
+                "minimumTaxDonationCreditAllowed": 0,
+                "netAdjustedTaxableIncome": 0,
+                "specialForeignTaxCredit": 0,
+                "additionalTaxes": 0
+              },
+              "federalTax": 0,
+              "federalTaxAfterCredits": 0,
+              "federalTaxWithSplitIncome": 0,
+              "netIncomeBeforeAdjustments": 0,
+              "netIncomeDeductions": 0,
+              "taxableIncomeDeductions": 0,
+              "selfEmployedCppDeduction": 0,
+              "selfEmployedCppPayable": 0
+            }
+          }
+        }
+      },
+      "inflationFactor": 1,
+      "nominal": {
+        "accountBalances": 33500,
+        "dividends": {
+          "capital": 0,
+          "eligible": 0,
+          "nonEligible": 0,
+          "total": 0
+        },
+        "governmentPensions": {
+          "cpp": {
+            "children": 0,
+            "deathBenefit": 0,
+            "disability": 0,
+            "postRetirement": 0,
+            "retirement": 0,
+            "survivor": 0,
+            "total": 0
+          },
+          "gis": {
+            "base": 0,
+            "topUp": 0,
+            "total": 0
+          },
+          "oas": {
+            "gross": 0,
+            "net": 0,
+            "recovery": 0
+          },
+          "allowance": 0,
+          "provincialGisSupplement": 0,
+          "recovery": 0,
+          "supplementsRecovery": 0,
+          "total": 0
+        },
+        "spending": 16800,
+        "withdrawals": 16500,
+        "netWorth": {
+          "combined": 33500,
+          "household": 33500,
+          "total": 33500,
+          "corporations": 0,
+          "property": 0,
+          "hasFamilyShares": false
+        },
+        "sources": {
+          "accountWithdrawals": 16500,
+          "childBenefits": 0,
+          "corporateFunding": 0,
+          "deathBenefits": 0,
+          "governmentPensions": 0,
+          "income": 0,
+          "plannedWithdrawals": 0,
+          "requiredWithdrawals": 0,
+          "salesTaxCredits": 0,
+          "shareholderLoanRepayments": 0,
+          "taxRefunds": 0
+        },
+        "cashBalance": 0,
+        "childBenefits": 0,
+        "corporateReassessedTax": 0,
+        "corporateTax": 0,
+        "income": 0,
+        "payrollDeductions": 0,
+        "personalTax": 0,
+        "probate": 0,
+        "realEstateFinalReturnTax": 0,
+        "reassessedTax": 0,
+        "salesTaxCredits": 0,
+        "sharesEstateTax": 0,
+        "sharesFinalReturnTax": 0,
+        "shortfall": 0,
+        "transfers": 0,
+        "payOverpayments": 0,
+        "spendingPaidByCorporations": 0,
+        "taxInstalments": 0,
+        "taxInstalmentsBeforeStart": 0,
+        "taxOwing": 0,
+        "taxSettled": 0,
+        "taxWithheld": 0,
+        "trustTax": 0,
+        "taxWithheldBeforeStart": 0,
+        "payrollDeductionsBeforeStart": 0
+      },
+      "partial": false,
+      "real": {
+        "accountBalances": 33500,
+        "dividends": {
+          "capital": 0,
+          "eligible": 0,
+          "nonEligible": 0,
+          "total": 0
+        },
+        "governmentPensions": {
+          "cpp": {
+            "children": 0,
+            "deathBenefit": 0,
+            "disability": 0,
+            "postRetirement": 0,
+            "retirement": 0,
+            "survivor": 0,
+            "total": 0
+          },
+          "gis": {
+            "base": 0,
+            "topUp": 0,
+            "total": 0
+          },
+          "oas": {
+            "gross": 0,
+            "net": 0,
+            "recovery": 0
+          },
+          "allowance": 0,
+          "provincialGisSupplement": 0,
+          "recovery": 0,
+          "supplementsRecovery": 0,
+          "total": 0
+        },
+        "spending": 16800,
+        "withdrawals": 16500,
+        "netWorth": {
+          "combined": 33500,
+          "household": 33500,
+          "total": 33500,
+          "corporations": 0,
+          "property": 0,
+          "hasFamilyShares": false
+        },
+        "sources": {
+          "accountWithdrawals": 16500,
+          "childBenefits": 0,
+          "corporateFunding": 0,
+          "deathBenefits": 0,
+          "governmentPensions": 0,
+          "income": 0,
+          "plannedWithdrawals": 0,
+          "requiredWithdrawals": 0,
+          "salesTaxCredits": 0,
+          "shareholderLoanRepayments": 0,
+          "taxRefunds": 0
+        },
+        "cashBalance": 0,
+        "childBenefits": 0,
+        "corporateReassessedTax": 0,
+        "corporateTax": 0,
+        "income": 0,
+        "payrollDeductions": 0,
+        "personalTax": 0,
+        "probate": 0,
+        "realEstateFinalReturnTax": 0,
+        "reassessedTax": 0,
+        "salesTaxCredits": 0,
+        "sharesEstateTax": 0,
+        "sharesFinalReturnTax": 0,
+        "shortfall": 0,
+        "transfers": 0,
+        "payOverpayments": 0,
+        "spendingPaidByCorporations": 0,
+        "taxInstalments": 0,
+        "taxInstalmentsBeforeStart": 0,
+        "taxOwing": 0,
+        "taxSettled": 0,
+        "taxWithheld": 0,
+        "trustTax": 0,
+        "taxWithheldBeforeStart": 0,
+        "payrollDeductionsBeforeStart": 0
+      },
+      "survivor": false,
+      "trace": {
+        "household": [
+          {
+            "_type": "Withdrawal",
+            "amount": 1100,
+            "character": "NON_TAXABLE",
+            "date": "2026-01-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1100,
+            "character": "NON_TAXABLE",
+            "date": "2026-01-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-01-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-01-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-01-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-01-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-02-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-02-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-02-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-02-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-02-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-02-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-03-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-03-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-03-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-03-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-03-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-03-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-04-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-04-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-04-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-04-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-04-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-04-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-05-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-05-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-05-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-05-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-05-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-05-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-06-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-06-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-06-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-06-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-06-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-06-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-07-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-07-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-07-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-07-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-07-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-07-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-08-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-08-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-08-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-08-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-08-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-08-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-09-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-09-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-09-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-09-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-09-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-09-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-10-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-10-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-10-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-10-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-10-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-10-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-11-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-11-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-11-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-11-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-11-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-11-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-12-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2026-12-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-12-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2026-12-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-12-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2026-12-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          }
+        ]
+      },
+      "year": 2026,
+      "yearFactor": 1
+    },
+    {
+      "ages": {
+        "p1": 61
+      },
+      "funded": true,
+      "household": {
+        "accounts": {
+          "chequing": {
+            "nominal": {
+              "deposits": 16800,
+              "personal": {
+                "gainAtDeath": 0,
+                "rolledOverAtDeath": 0,
+                "taxedAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "CHEQUING",
+              "withdrawals": 16800,
+              "capitalGainDistributions": 0,
+              "closing": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "opening": 0,
+              "rebalancedGain": 0
+            },
+            "real": {
+              "deposits": 16800,
+              "personal": {
+                "gainAtDeath": 0,
+                "rolledOverAtDeath": 0,
+                "taxedAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "CHEQUING",
+              "withdrawals": 16800,
+              "capitalGainDistributions": 0,
+              "closing": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "opening": 0,
+              "rebalancedGain": 0
+            }
+          },
+          "savings": {
+            "nominal": {
+              "closing": 17121.5,
+              "opening": 33500,
+              "personal": {
+                "gainAtDeath": 0,
+                "rolledOverAtDeath": 0,
+                "taxedAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "SAVINGS",
+              "withdrawals": 16378.5,
+              "capitalGainDistributions": 0,
+              "deposits": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "rebalancedGain": 0
+            },
+            "real": {
+              "closing": 17121.5,
+              "opening": 33500,
+              "personal": {
+                "gainAtDeath": 0,
+                "rolledOverAtDeath": 0,
+                "taxedAtDeath": 0,
+                "transferredDirectly": 0,
+                "unlocked": 0
+              },
+              "type": "SAVINGS",
+              "withdrawals": 16378.5,
+              "capitalGainDistributions": 0,
+              "deposits": 0,
+              "growth": 0,
+              "harvestedGain": 0,
+              "harvestedLoss": 0,
+              "income": 0,
+              "rebalancedGain": 0
+            }
+          }
+        },
+        "contributionRoom": {
+          "p1": {
+            "nominal": {
+              "rrsp": {
+                "overLimit": false,
+                "carriedForward": 0,
+                "contributed": 0,
+                "deducted": 0,
+                "excess": 0,
+                "newRoom": 0,
+                "opening": 0,
+                "overContributionTax": 0,
+                "roomRemaining": 0
+              },
+              "tfsa": {
+                "newRoom": 7500,
+                "overLimit": false,
+                "roomRemaining": 7500,
+                "contributed": 0,
+                "excess": 0,
+                "opening": 0,
+                "overContributionTax": 0
+              }
+            },
+            "real": {
+              "rrsp": {
+                "overLimit": false,
+                "carriedForward": 0,
+                "contributed": 0,
+                "deducted": 0,
+                "excess": 0,
+                "newRoom": 0,
+                "opening": 0,
+                "overContributionTax": 0,
+                "roomRemaining": 0
+              },
+              "tfsa": {
+                "newRoom": 7500,
+                "overLimit": false,
+                "roomRemaining": 7500,
+                "contributed": 0,
+                "excess": 0,
+                "opening": 0,
+                "overContributionTax": 0
+              }
+            }
+          }
+        },
+        "governmentPensions": {
+          "p1": {
+            "nominal": {
+              "cpp": {
+                "children": 0,
+                "deathBenefit": 0,
+                "disability": 0,
+                "postRetirement": 0,
+                "retirement": 0,
+                "survivor": 0,
+                "total": 0
+              },
+              "gis": {
+                "base": 0,
+                "topUp": 0,
+                "total": 0
+              },
+              "oas": {
+                "gross": 0,
+                "net": 0,
+                "recovery": 0
+              },
+              "allowance": 0,
+              "provincialGisSupplement": 0,
+              "recovery": 0,
+              "supplementsRecovery": 0,
+              "total": 0
+            },
+            "real": {
+              "cpp": {
+                "children": 0,
+                "deathBenefit": 0,
+                "disability": 0,
+                "postRetirement": 0,
+                "retirement": 0,
+                "survivor": 0,
+                "total": 0
+              },
+              "gis": {
+                "base": 0,
+                "topUp": 0,
+                "total": 0
+              },
+              "oas": {
+                "gross": 0,
+                "net": 0,
+                "recovery": 0
+              },
+              "allowance": 0,
+              "provincialGisSupplement": 0,
+              "recovery": 0,
+              "supplementsRecovery": 0,
+              "total": 0
+            }
+          }
+        },
+        "provinces": {
+          "p1": "ON"
+        },
+        "salesTaxCredits": {
+          "p1": {
+            "nominal": {
+              "groceriesAndEssentials": 228.5,
+              "provincialBenefit": 193,
+              "total": 421.5
+            },
+            "real": {
+              "groceriesAndEssentials": 228.5,
+              "provincialBenefit": 193,
+              "total": 421.5
+            }
+          }
+        },
+        "spending": {
+          "nominal": {
+            "rent": 12000,
+            "groceries": 4800
+          },
+          "real": {
+            "rent": 12000,
+            "groceries": 4800
+          }
+        },
+        "spendingByGroup": {
+          "nominal": {
+            "ungrouped": 16800
+          },
+          "real": {
+            "ungrouped": 16800
+          }
+        },
+        "taxes": {
+          "p1": {
+            "nominal": {
+              "provincial": {
+                "_type": "ON",
+                "healthPremium": 0,
+                "liftCredit": 0,
+                "minimumTax": 0,
+                "minimumTaxCredit": 0,
+                "tax": 0,
+                "total": 0,
+                "careCredit": 0,
+                "refundableCredits": 0,
+                "credits": {
+                  "adoptionExpenses": 0,
+                  "age": 0,
+                  "basicPersonal": 13261,
+                  "caregiverAdults": 0,
+                  "cppContributions": 0,
+                  "dependantDisability": 0,
+                  "disability": 0,
+                  "eiPremiums": 0,
+                  "eligibleDependant": 0,
+                  "medicalExpenses": 0,
+                  "pension": 0,
+                  "spouse": 0,
+                  "total": 13261,
+                  "transferFromSpouse": 0,
+                  "tuition": 0,
+                  "selfEmployedCppContributions": 0
+                },
+                "creditsAtRate": 669.68,
+                "dividendTaxCredit": 0,
+                "donationCredit": 0,
+                "foreignTaxCredit": 0,
+                "nonRefundableCredits": 669.68,
+                "splitIncomeTax": 0,
+                "surtax": 0,
+                "taxOnTaxableIncome": 0,
+                "taxReduction": 0
+              },
+              "spouseAmountClaimed": false,
+              "income": {
+                "bondsGainOrLoss": 0,
+                "cppBenefits": 0,
+                "electedSplitPensionAmount": 0,
+                "eligibleDividends": 0,
+                "employmentIncome": 0,
+                "foreignNonBusinessIncome": 0,
+                "foreignNonBusinessTaxPaid": 0,
+                "interestAndInvestmentIncome": 0,
+                "netFederalSupplements": 0,
+                "nonEligibleDividends": 0,
+                "oasPension": 0,
+                "otherIncome": 0,
+                "pensionIncome": 0,
+                "personalUseGain": 0,
+                "realEstateGainOrLoss": 0,
+                "rentalIncome": 0,
+                "rrspIncome": 0,
+                "sharesGainOrLoss": 0,
+                "slipCapitalGains": 0,
+                "trustCapitalGains": 0,
+                "businessIncome": 0,
+                "commissionIncome": 0,
+                "grossBusinessIncome": 0,
+                "grossCommissionIncome": 0,
+                "grossProfessionalIncome": 0,
+                "netSelfEmploymentIncome": 0,
+                "professionalIncome": 0
+              },
+              "allowableDonations": 0,
+              "averageRate": 0,
+              "carryingCharges": 0,
+              "cppDeduction": 0,
+              "marginalRate": 0,
+              "medicalExpensesClaimed": 0,
+              "minimumTax": 0,
+              "minimumTaxCarryoverApplied": 0,
+              "netFederalTax": 0,
+              "netIncome": 0,
+              "oasRecovery": 0,
+              "pensionSplit": 0,
+              "rrspDeduction": 0,
+              "splitEligibleDividends": 0,
+              "splitIncome": 0,
+              "splitNonEligibleDividends": 0,
+              "taxableCapitalGains": 0,
+              "taxableDividends": 0,
+              "taxableIncome": 0,
+              "totalIncome": 0,
+              "totalTax": 0,
+              "unusedDividendTaxCredit": 0,
+              "splitOtherIncome": 0,
+              "basicFederalTax": 0,
+              "federalCredits": {
+                "adoptionExpenses": 0,
+                "age": 0,
+                "basicPersonal": 16879,
+                "canadaEmployment": 0,
+                "caregiverAdults": 0,
+                "caregiverChildren": 0,
+                "caregiverEligibleDependant": 0,
+                "cppContributions": 0,
+                "dependantDisability": 0,
+                "disability": 0,
+                "eiPremiums": 0,
+                "eligibleDependant": 0,
+                "homeBuyers": 0,
+                "medicalExpenses": 0,
+                "pension": 0,
+                "spouse": 0,
+                "total": 16879,
+                "transferFromSpouse": 0,
+                "tuition": 0,
+                "tuitionFromChildren": 0,
+                "selfEmployedCppContributions": 0
+              },
+              "federalCreditsAtRate": 2363.06,
+              "federalDividendTaxCredit": 0,
+              "federalDonationCredit": 0,
+              "federalForeignTaxCredit": 0,
+              "federalNonRefundableCredits": 2363.06,
+              "federalSplitIncomeTax": 0,
+              "federalTaxOnTaxableIncome": 0,
+              "federalTopUpCredit": 0,
+              "nonEligibleTaxableDividends": 0,
+              "northernResidentsDeduction": 0,
+              "splitPensionDeduction": 0,
+              "t691": {
+                "adjustedTaxableIncome": 0,
+                "disallowedDeductions": 0,
+                "disallowedDeductionsAdded": 0,
+                "grossMinimumAmount": 0,
+                "minimumAmount": 0,
+                "minimumTaxCreditsAllowed": 0,
+                "minimumTaxDonationCreditAllowed": 0,
+                "netAdjustedTaxableIncome": 0,
+                "specialForeignTaxCredit": 0,
+                "additionalTaxes": 0
+              },
+              "federalTax": 0,
+              "federalTaxAfterCredits": 0,
+              "federalTaxWithSplitIncome": 0,
+              "netIncomeBeforeAdjustments": 0,
+              "netIncomeDeductions": 0,
+              "taxableIncomeDeductions": 0,
+              "selfEmployedCppDeduction": 0,
+              "selfEmployedCppPayable": 0
+            },
+            "real": {
+              "provincial": {
+                "_type": "ON",
+                "healthPremium": 0,
+                "liftCredit": 0,
+                "minimumTax": 0,
+                "minimumTaxCredit": 0,
+                "tax": 0,
+                "total": 0,
+                "careCredit": 0,
+                "refundableCredits": 0,
+                "credits": {
+                  "adoptionExpenses": 0,
+                  "age": 0,
+                  "basicPersonal": 13261,
+                  "caregiverAdults": 0,
+                  "cppContributions": 0,
+                  "dependantDisability": 0,
+                  "disability": 0,
+                  "eiPremiums": 0,
+                  "eligibleDependant": 0,
+                  "medicalExpenses": 0,
+                  "pension": 0,
+                  "spouse": 0,
+                  "total": 13261,
+                  "transferFromSpouse": 0,
+                  "tuition": 0,
+                  "selfEmployedCppContributions": 0
+                },
+                "creditsAtRate": 669.68,
+                "dividendTaxCredit": 0,
+                "donationCredit": 0,
+                "foreignTaxCredit": 0,
+                "nonRefundableCredits": 669.68,
+                "splitIncomeTax": 0,
+                "surtax": 0,
+                "taxOnTaxableIncome": 0,
+                "taxReduction": 0
+              },
+              "spouseAmountClaimed": false,
+              "income": {
+                "bondsGainOrLoss": 0,
+                "cppBenefits": 0,
+                "electedSplitPensionAmount": 0,
+                "eligibleDividends": 0,
+                "employmentIncome": 0,
+                "foreignNonBusinessIncome": 0,
+                "foreignNonBusinessTaxPaid": 0,
+                "interestAndInvestmentIncome": 0,
+                "netFederalSupplements": 0,
+                "nonEligibleDividends": 0,
+                "oasPension": 0,
+                "otherIncome": 0,
+                "pensionIncome": 0,
+                "personalUseGain": 0,
+                "realEstateGainOrLoss": 0,
+                "rentalIncome": 0,
+                "rrspIncome": 0,
+                "sharesGainOrLoss": 0,
+                "slipCapitalGains": 0,
+                "trustCapitalGains": 0,
+                "businessIncome": 0,
+                "commissionIncome": 0,
+                "grossBusinessIncome": 0,
+                "grossCommissionIncome": 0,
+                "grossProfessionalIncome": 0,
+                "netSelfEmploymentIncome": 0,
+                "professionalIncome": 0
+              },
+              "allowableDonations": 0,
+              "averageRate": 0,
+              "carryingCharges": 0,
+              "cppDeduction": 0,
+              "marginalRate": 0,
+              "medicalExpensesClaimed": 0,
+              "minimumTax": 0,
+              "minimumTaxCarryoverApplied": 0,
+              "netFederalTax": 0,
+              "netIncome": 0,
+              "oasRecovery": 0,
+              "pensionSplit": 0,
+              "rrspDeduction": 0,
+              "splitEligibleDividends": 0,
+              "splitIncome": 0,
+              "splitNonEligibleDividends": 0,
+              "taxableCapitalGains": 0,
+              "taxableDividends": 0,
+              "taxableIncome": 0,
+              "totalIncome": 0,
+              "totalTax": 0,
+              "unusedDividendTaxCredit": 0,
+              "splitOtherIncome": 0,
+              "basicFederalTax": 0,
+              "federalCredits": {
+                "adoptionExpenses": 0,
+                "age": 0,
+                "basicPersonal": 16879,
+                "canadaEmployment": 0,
+                "caregiverAdults": 0,
+                "caregiverChildren": 0,
+                "caregiverEligibleDependant": 0,
+                "cppContributions": 0,
+                "dependantDisability": 0,
+                "disability": 0,
+                "eiPremiums": 0,
+                "eligibleDependant": 0,
+                "homeBuyers": 0,
+                "medicalExpenses": 0,
+                "pension": 0,
+                "spouse": 0,
+                "total": 16879,
+                "transferFromSpouse": 0,
+                "tuition": 0,
+                "tuitionFromChildren": 0,
+                "selfEmployedCppContributions": 0
+              },
+              "federalCreditsAtRate": 2363.06,
+              "federalDividendTaxCredit": 0,
+              "federalDonationCredit": 0,
+              "federalForeignTaxCredit": 0,
+              "federalNonRefundableCredits": 2363.06,
+              "federalSplitIncomeTax": 0,
+              "federalTaxOnTaxableIncome": 0,
+              "federalTopUpCredit": 0,
+              "nonEligibleTaxableDividends": 0,
+              "northernResidentsDeduction": 0,
+              "splitPensionDeduction": 0,
+              "t691": {
+                "adjustedTaxableIncome": 0,
+                "disallowedDeductions": 0,
+                "disallowedDeductionsAdded": 0,
+                "grossMinimumAmount": 0,
+                "minimumAmount": 0,
+                "minimumTaxCreditsAllowed": 0,
+                "minimumTaxDonationCreditAllowed": 0,
+                "netAdjustedTaxableIncome": 0,
+                "specialForeignTaxCredit": 0,
+                "additionalTaxes": 0
+              },
+              "federalTax": 0,
+              "federalTaxAfterCredits": 0,
+              "federalTaxWithSplitIncome": 0,
+              "netIncomeBeforeAdjustments": 0,
+              "netIncomeDeductions": 0,
+              "taxableIncomeDeductions": 0,
+              "selfEmployedCppDeduction": 0,
+              "selfEmployedCppPayable": 0
+            }
+          }
+        }
+      },
+      "inflationFactor": 1,
+      "nominal": {
+        "accountBalances": 17121.5,
+        "dividends": {
+          "capital": 0,
+          "eligible": 0,
+          "nonEligible": 0,
+          "total": 0
+        },
+        "governmentPensions": {
+          "cpp": {
+            "children": 0,
+            "deathBenefit": 0,
+            "disability": 0,
+            "postRetirement": 0,
+            "retirement": 0,
+            "survivor": 0,
+            "total": 0
+          },
+          "gis": {
+            "base": 0,
+            "topUp": 0,
+            "total": 0
+          },
+          "oas": {
+            "gross": 0,
+            "net": 0,
+            "recovery": 0
+          },
+          "allowance": 0,
+          "provincialGisSupplement": 0,
+          "recovery": 0,
+          "supplementsRecovery": 0,
+          "total": 0
+        },
+        "salesTaxCredits": 421.5,
+        "spending": 16800,
+        "withdrawals": 16378.5,
+        "netWorth": {
+          "combined": 17121.5,
+          "household": 17121.5,
+          "total": 17121.5,
+          "corporations": 0,
+          "property": 0,
+          "hasFamilyShares": false
+        },
+        "sources": {
+          "accountWithdrawals": 16378.5,
+          "salesTaxCredits": 421.5,
+          "childBenefits": 0,
+          "corporateFunding": 0,
+          "deathBenefits": 0,
+          "governmentPensions": 0,
+          "income": 0,
+          "plannedWithdrawals": 0,
+          "requiredWithdrawals": 0,
+          "shareholderLoanRepayments": 0,
+          "taxRefunds": 0
+        },
+        "cashBalance": 0,
+        "childBenefits": 0,
+        "corporateReassessedTax": 0,
+        "corporateTax": 0,
+        "income": 0,
+        "payrollDeductions": 0,
+        "personalTax": 0,
+        "probate": 0,
+        "realEstateFinalReturnTax": 0,
+        "reassessedTax": 0,
+        "sharesEstateTax": 0,
+        "sharesFinalReturnTax": 0,
+        "shortfall": 0,
+        "transfers": 0,
+        "payOverpayments": 0,
+        "spendingPaidByCorporations": 0,
+        "taxInstalments": 0,
+        "taxInstalmentsBeforeStart": 0,
+        "taxOwing": 0,
+        "taxSettled": 0,
+        "taxWithheld": 0,
+        "trustTax": 0,
+        "taxWithheldBeforeStart": 0,
+        "payrollDeductionsBeforeStart": 0
+      },
+      "partial": false,
+      "real": {
+        "accountBalances": 17121.5,
+        "dividends": {
+          "capital": 0,
+          "eligible": 0,
+          "nonEligible": 0,
+          "total": 0
+        },
+        "governmentPensions": {
+          "cpp": {
+            "children": 0,
+            "deathBenefit": 0,
+            "disability": 0,
+            "postRetirement": 0,
+            "retirement": 0,
+            "survivor": 0,
+            "total": 0
+          },
+          "gis": {
+            "base": 0,
+            "topUp": 0,
+            "total": 0
+          },
+          "oas": {
+            "gross": 0,
+            "net": 0,
+            "recovery": 0
+          },
+          "allowance": 0,
+          "provincialGisSupplement": 0,
+          "recovery": 0,
+          "supplementsRecovery": 0,
+          "total": 0
+        },
+        "salesTaxCredits": 421.5,
+        "spending": 16800,
+        "withdrawals": 16378.5,
+        "netWorth": {
+          "combined": 17121.5,
+          "household": 17121.5,
+          "total": 17121.5,
+          "corporations": 0,
+          "property": 0,
+          "hasFamilyShares": false
+        },
+        "sources": {
+          "accountWithdrawals": 16378.5,
+          "salesTaxCredits": 421.5,
+          "childBenefits": 0,
+          "corporateFunding": 0,
+          "deathBenefits": 0,
+          "governmentPensions": 0,
+          "income": 0,
+          "plannedWithdrawals": 0,
+          "requiredWithdrawals": 0,
+          "shareholderLoanRepayments": 0,
+          "taxRefunds": 0
+        },
+        "cashBalance": 0,
+        "childBenefits": 0,
+        "corporateReassessedTax": 0,
+        "corporateTax": 0,
+        "income": 0,
+        "payrollDeductions": 0,
+        "personalTax": 0,
+        "probate": 0,
+        "realEstateFinalReturnTax": 0,
+        "reassessedTax": 0,
+        "sharesEstateTax": 0,
+        "sharesFinalReturnTax": 0,
+        "shortfall": 0,
+        "transfers": 0,
+        "payOverpayments": 0,
+        "spendingPaidByCorporations": 0,
+        "taxInstalments": 0,
+        "taxInstalmentsBeforeStart": 0,
+        "taxOwing": 0,
+        "taxSettled": 0,
+        "taxWithheld": 0,
+        "trustTax": 0,
+        "taxWithheldBeforeStart": 0,
+        "payrollDeductionsBeforeStart": 0
+      },
+      "survivor": false,
+      "trace": {
+        "household": [
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-01-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-01-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-01-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-01-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-01-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-01-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-02-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-02-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-02-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-02-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-02-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-02-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-03-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-03-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-03-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-03-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-03-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-03-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-04-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-04-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-04-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-04-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-04-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-04-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-05-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-05-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-05-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-05-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-05-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-05-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-06-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-06-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-06-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-06-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-06-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-06-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1092.75,
+            "character": "NON_TAXABLE",
+            "date": "2027-07-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1092.75,
+            "character": "NON_TAXABLE",
+            "date": "2027-07-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-07-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-07-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Benefit",
+            "amount": 114.25,
+            "character": "NON_TAXABLE",
+            "date": "2027-07-05",
+            "origin": "MANDATORY",
+            "personId": "p1",
+            "program": "GROCERIES_AND_ESSENTIALS_BENEFIT",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Benefit",
+            "amount": 193,
+            "character": "NON_TAXABLE",
+            "date": "2027-07-09",
+            "origin": "MANDATORY",
+            "personId": "p1",
+            "program": "PROVINCIAL_BENEFIT",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-07-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-07-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-08-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-08-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-08-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-08-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-08-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-08-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-09-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-09-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-09-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-09-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-09-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-09-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1285.75,
+            "character": "NON_TAXABLE",
+            "date": "2027-10-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1285.75,
+            "character": "NON_TAXABLE",
+            "date": "2027-10-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-10-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-10-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Benefit",
+            "amount": 114.25,
+            "character": "NON_TAXABLE",
+            "date": "2027-10-05",
+            "origin": "MANDATORY",
+            "personId": "p1",
+            "program": "GROCERIES_AND_ESSENTIALS_BENEFIT",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-10-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-10-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-11-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-11-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-11-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-11-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-11-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-11-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-12-01",
+            "fromAccountId": "savings",
+            "origin": "STRATEGY",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Deposit",
+            "amount": 1400,
+            "character": "NON_TAXABLE",
+            "date": "2027-12-01",
+            "origin": "STRATEGY",
+            "reason": "TOP_UP",
+            "toAccountId": "chequing"
+          },
+          {
+            "_type": "Expense",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-12-01",
+            "expenseId": "rent",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 1000,
+            "character": "NON_TAXABLE",
+            "date": "2027-12-01",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          },
+          {
+            "_type": "Expense",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-12-15",
+            "expenseId": "groceries",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED"
+          },
+          {
+            "_type": "Withdrawal",
+            "amount": 400,
+            "character": "NON_TAXABLE",
+            "date": "2027-12-15",
+            "fromAccountId": "chequing",
+            "origin": "SCHEDULED",
+            "reason": "PAYMENT"
+          }
+        ]
+      },
+      "year": 2027,
+      "yearFactor": 1
+    }
+  ]
+}

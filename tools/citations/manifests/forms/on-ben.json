@@ -1,0 +1,13 @@
+{
+  "form": "ON_BEN",
+  "area": "personal-benefit-sales-tax-credits",
+  "lines": [
+    "61040",
+    "61100",
+    "61120",
+    "61140",
+    "61210",
+    "61230"
+  ],
+  "pending": []
+}

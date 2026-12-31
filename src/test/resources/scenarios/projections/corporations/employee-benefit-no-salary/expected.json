@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 10000,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 10000,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2027].household.contributionRoom.p1.nominal.rrsp.newRoom": 1800,
+  "years[year=2027].household.contributionRoom.p1.nominal.rrsp.roomRemaining": 1800,
+  "years[year=2027].household.taxes.p1.nominal.totalTax": 0
+}

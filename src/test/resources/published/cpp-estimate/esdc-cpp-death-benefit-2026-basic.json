@@ -1,0 +1,91 @@
+{
+  "source": {
+    "publisher": "ESDC",
+    "document": "Death Benefit",
+    "edition": "page details as read",
+    "section": "Step 2 How much could you receive",
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+    "read": "2026-10-31"
+  },
+  "quote": "Effective January 1, 2025, the amount of the death benefit for eligible CPP, or CPP and QPP, contributors consist of: a basic amount of $2,500, and a possible top-up of $2,500 The maximum benefit is $5,000.",
+  "notes": [
+    "A contributor who always earned more than the YMPE dies in March 2026, their pension paid since January, leaving a survivor: the basic amount."
+  ],
+  "request": {
+    "birthDate": "1960-12-15",
+    "source": {
+      "_type": "EARNINGS",
+      "earnings": {
+        "1977": 200000,
+        "1978": 200000,
+        "1979": 200000,
+        "1980": 200000,
+        "1981": 200000,
+        "1982": 200000,
+        "1983": 200000,
+        "1984": 200000,
+        "1985": 200000,
+        "1986": 200000,
+        "1987": 200000,
+        "1988": 200000,
+        "1989": 200000,
+        "1990": 200000,
+        "1991": 200000,
+        "1992": 200000,
+        "1993": 200000,
+        "1994": 200000,
+        "1995": 200000,
+        "1996": 200000,
+        "1997": 200000,
+        "1998": 200000,
+        "1999": 200000,
+        "2000": 200000,
+        "2001": 200000,
+        "2002": 200000,
+        "2003": 200000,
+        "2004": 200000,
+        "2005": 200000,
+        "2006": 200000,
+        "2007": 200000,
+        "2008": 200000,
+        "2009": 200000,
+        "2010": 200000,
+        "2011": 200000,
+        "2012": 200000,
+        "2013": 200000,
+        "2014": 200000,
+        "2015": 200000,
+        "2016": 200000,
+        "2017": 200000,
+        "2018": 200000,
+        "2019": 200000,
+        "2020": 200000,
+        "2021": 200000,
+        "2022": 200000,
+        "2023": 200000,
+        "2024": 200000,
+        "2025": 200000
+      }
+    },
+    "inflationRate": 0.025,
+    "asOfYear": 2026,
+    "starts": {
+      "_type": "ONE_START",
+      "firstPayment": "2026-01",
+      "scheduleUntil": "2026-12",
+      "death": {
+        "date": "2026-03-15",
+        "survivor": {
+          "birthDate": "1962-06-15"
+        }
+      }
+    }
+  },
+  "expected": [
+    {
+      "path": "/death/deathBenefit",
+      "value": 2500,
+      "quoted": "a basic amount of $2,500"
+    }
+  ]
+}

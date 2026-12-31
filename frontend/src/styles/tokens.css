@@ -1,0 +1,87 @@
+/*
+ * Design tokens from the Canadian Family Office design system.
+ * Colour semantics: blue = action/selection, green = funded/done, red = short/error. No amber.
+ */
+:root {
+  --color-primary: #2563eb;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #eff6ff;
+  --color-on-primary-container: #1d4ed8;
+
+  --color-surface: #f8fafc;
+  --color-on-surface: #0f172a;
+  --color-surface-card: #ffffff;
+  --color-on-surface-card: #0f172a;
+  --color-surface-subtle: #f1f5f9;
+  --color-on-surface-subtle: #475569;
+  --color-on-surface-variant: #475569;
+  --color-muted: #64748b;
+  --color-border: #e2e8f0;
+  --color-outline: #cbd5e1;
+
+  --color-success: #15803d;
+  --color-on-success: #ffffff;
+  --color-success-container: #f0fdf4;
+  --color-on-success-container: #15803d;
+
+  --color-error: #dc2626;
+  --color-on-error: #ffffff;
+  --color-error-container: #fef2f2;
+  --color-on-error-container: #b91c1c;
+
+  --color-chart-tfsa: #2563eb;
+  --color-chart-rrsp: #0f766e;
+  --color-chart-nonreg: #4f46e5;
+  --color-chart-corp: #15803d;
+  --color-chart-property: #64748b;
+
+  --font-headline: 'Archivo', system-ui, -apple-system, sans-serif;
+  --font-body: 'Recursive', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Source Code Pro', ui-monospace, SFMono-Regular, monospace;
+
+  --radius-sm: 4px;
+  --radius-default: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  --header-height: 52px;
+  --sidebar-width: 232px;
+
+  --duration-state: 100ms;
+  --duration-surface: 180ms;
+}
+
+[data-theme='dark'] {
+  --color-primary: #3b82f6;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #1e3a5f;
+  --color-on-primary-container: #93c5fd;
+
+  --color-surface: #0f172a;
+  --color-on-surface: #f1f5f9;
+  --color-surface-card: #1e293b;
+  --color-on-surface-card: #f1f5f9;
+  --color-surface-subtle: #334155;
+  --color-on-surface-subtle: #cbd5e1;
+  --color-on-surface-variant: #cbd5e1;
+  --color-muted: #94a3b8;
+  --color-border: #334155;
+  --color-outline: #475569;
+
+  --color-success: #22c55e;
+  --color-on-success: #052e16;
+  --color-success-container: #052e16;
+  --color-on-success-container: #86efac;
+
+  --color-error: #f87171;
+  --color-on-error: #450a0a;
+  --color-error-container: #450a0a;
+  --color-on-error-container: #fca5a5;
+}

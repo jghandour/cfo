@@ -1,0 +1,23 @@
+{
+  "slug": "accounting-gifi",
+  "entries": [
+    {
+      "id": "farming-partnerships-and-extraordinary-items",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        { "form": "T2_SCHEDULE_125", "line": "9659" },
+        { "form": "T2_SCHEDULE_125", "line": "9898" },
+        { "form": "T2_SCHEDULE_125", "line": "9899" },
+        { "form": "T2_SCHEDULE_125", "line": "9975" },
+        { "form": "T2_SCHEDULE_125", "line": "9998" }
+      ],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.accounting.gifi.ValidGifiBooks$Validator",
+      "roadmap": null,
+      "behavior": "Schedule 125 models non-farming corporations without extraordinary items or other comprehensive income; CRA GIFI total and subtotal codes (including farming and partnership totals) supplied as detail lines are refused with 400.",
+      "reason": "Farming statements, partnership balance sheets, extraordinary items, and IFRS other comprehensive income are out of scope for household CCPCs."
+    }
+  ]
+}

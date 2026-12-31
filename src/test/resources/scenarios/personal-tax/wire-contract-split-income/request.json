@@ -1,0 +1,18 @@
+{
+  "year": 2026,
+  "people": [
+    {
+      "id": "p1",
+      "name": "Alex",
+      "age": 45,
+      "interestAndInvestmentIncome": 175000,
+      "splitNonEligibleDividends": 20000,
+      "t5Slips": [
+        {
+          "payerId": "payer",
+          "nonEligibleDividends": 20000
+        }
+      ]
+    }
+  ]
+}

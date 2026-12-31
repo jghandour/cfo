@@ -1,0 +1,6 @@
+{
+  "years[year=2030].nominal.cashBalance": 17500,
+  "years[year=2030].nominal.taxWithheld": 7500,
+  "years[year=2030].household.taxes.p1.nominal.taxableIncome": 25000,
+  "years[year=2030].nominal.sources.salesTaxCredits": 0
+}

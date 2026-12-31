@@ -1,0 +1,99 @@
+{
+  "source": {
+    "publisher": "Ontario Ministry of Finance",
+    "document": "Employer Health Tax (EHT)",
+    "edition": "ontario.ca guide, read 2026-09 (forms/on-eht-2026-09.txt)",
+    "url": "https://www.ontario.ca/document/employer-health-tax-eht",
+    "read": "2026-09-30",
+    "section": "\"Pay monthly instalments\", Instalment Example for 2021"
+  },
+  "notes": [
+    "The employer's $210,000 of remuneration each month as what it pays apart from pays, on each month's last day (the source names no day); no prior year given, so each instalment's rate is the year's own ($2,520,000: 1.95%), as the source's.",
+    "The example departs from Employer Health Tax Act s. 3(1), (4), settled from the Act (the engine follows it): the source waits until the cumulative payroll passes $1,200,000 and pays nothing June 15 and $5,070 July 15; the Act sizes every month's instalment of a year over $1,200,000 from its month's pay, $975 June 15 and $4,095 July 15 (the first instalment's sourceDeparts). The example stays as published."
+  ],
+  "quote": "If you have regular monthly payroll of $210,000 per month, you will use up your $1,000,000 exemption after 5 months. That means your payroll costs starting in May 2021 will begin to be subject to EHT . However, you do not need to start making monthly instalment payments until your payroll exceeds the instalment threshold of $1,200,000, which would happen in June. By the end of June, there would be $260,000 in taxable payroll ($210,000 monthly payroll x 6 months - $1,000,000 exemption), which should be multiplied by your EHT tax rate (1.95%). The June monthly instalment would be $5,070, due by July 15 th . To calculate your instalment for each month from July onwards, take your taxable payroll amount ($210,000) and multiply it by your EHT tax rate (1.95%) for a monthly instalment of $4,095 ($210,000 × 1.95%).",
+  "request": {
+    "payrollTax": {
+      "otherRemuneration": [
+        {
+          "paid": "2021-01-31",
+          "amount": 210000
+        },
+        {
+          "paid": "2021-02-28",
+          "amount": 210000
+        },
+        {
+          "paid": "2021-03-31",
+          "amount": 210000
+        },
+        {
+          "paid": "2021-04-30",
+          "amount": 210000
+        },
+        {
+          "paid": "2021-05-31",
+          "amount": 210000
+        },
+        {
+          "paid": "2021-06-30",
+          "amount": 210000
+        },
+        {
+          "paid": "2021-07-31",
+          "amount": 210000
+        },
+        {
+          "paid": "2021-08-31",
+          "amount": 210000
+        },
+        {
+          "paid": "2021-09-30",
+          "amount": 210000
+        },
+        {
+          "paid": "2021-10-31",
+          "amount": 210000
+        },
+        {
+          "paid": "2021-11-30",
+          "amount": 210000
+        },
+        {
+          "paid": "2021-12-31",
+          "amount": 210000
+        }
+      ]
+    }
+  },
+  "expected": [
+    {
+      "path": "/payrollTax/exemption",
+      "value": 1000000,
+      "quoted": "use up your $1,000,000 exemption"
+    },
+    {
+      "path": "/payrollTax/rate",
+      "value": 0.0195,
+      "quoted": "your EHT tax rate (1.95%)"
+    },
+    {
+      "path": "/payrollTax/instalments/0/amount",
+      "value": 5070,
+      "quoted": "The June monthly instalment would be $5,070",
+      "reads": "the year's first instalment: the source's, due July 15; the law's is due June 15",
+      "sourceDeparts": {
+        "engine": 975,
+        "departs": "the source waits until the cumulative payroll passes $1,200,000 (June) and then pays what it has passed the exemption by so far: ($210,000 × 6 − $1,000,000) × 1.95% = $5,070 on July 15",
+        "provision": "Employer Health Tax Act s. 3(1) para. 2 requires monthly instalments at the prescribed times (Reg. 319 s. 2: February 15 of the year and the 15th of each of the next 11 months) of any year beginning after December 31, 2020 whose total Ontario remuneration exceeds $1,200,000, with no wait; s. 3(4) sizes each P = (S − E) × R, S the month last ending before its day, E the exemption not yet deducted up to S (s. 3(4.01)): February 15 to May 15 deduct $840,000 and pay nil, June 15 ($210,000 − $160,000) × 1.95% = $975, July 15 $210,000 × 1.95% = $4,095"
+      }
+    },
+    {
+      "path": "/payrollTax/instalments/1/amount",
+      "value": 4095,
+      "quoted": "a monthly instalment of $4,095 ($210,000 × 1.95%)",
+      "reads": "the source's August 15, the law's July 15: $4,095 each, as every later one"
+    }
+  ],
+  "otherYear": "2021, a year before the first stored payroll year (2025), which the calculator refuses (docs/model/payroll.md, Scope)"
+}

@@ -1,0 +1,7 @@
+{
+  "years[year=2026].corporations.opco.nominal.activeBusinessIncome": 400000,
+  "years[year=2026].corporations.opco.nominal.tax.federal.total": 36000,
+  "years[year=2026].corporations.bco.nominal.tax.federal.total": 39000,
+  "years[year=2026].corporations.bco.nominal.tax.grip.closing": 144000,
+  "summary.estates[nominal.personId=p1].nominal.sharesFinalReturnTax": 0
+}

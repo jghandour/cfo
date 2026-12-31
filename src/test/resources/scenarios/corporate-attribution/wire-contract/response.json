@@ -1,0 +1,24 @@
+{
+  "deemedInterest": 1650,
+  "dividendsOnShares": 1150,
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CORPORATE_ATTRIBUTION_RULES"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "interestReceived": 200,
+  "prescribedInterest": 3000,
+  "splitIncome": 0,
+  "year": 2026
+}

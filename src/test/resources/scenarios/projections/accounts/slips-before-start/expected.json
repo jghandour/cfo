@@ -1,0 +1,15 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.income.interestAndInvestmentIncome": 30000,
+  "years[year=2026].household.taxes.p1.nominal.income.trustCapitalGains": 4000,
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 2000,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 32000,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 2176.72,
+  "years[year=2026].household.taxes.p1.nominal.provincial.tax": 960.06,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 3436.78,
+  "years[year=2026].corporations.holdco.nominal.tax.taxableIncome": 11000,
+  "years[year=2026].corporations.holdco.nominal.tax.federal.total": 4253,
+  "years[year=2026].corporations.holdco.nominal.tax.provincial.total": 1265,
+  "years[year=2026].corporations.holdco.nominal.tax.totalTax": 5518,
+  "years[year=2026].corporations.holdco.nominal.tax.nonEligibleRdtoh.closing": 3373,
+  "years[year=2026].corporations.holdco.nominal.tax.cda.closing": 1000
+}

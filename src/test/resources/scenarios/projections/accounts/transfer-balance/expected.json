@@ -1,0 +1,9 @@
+{
+  "years[year=2026].household.accounts.chequing.nominal.closing": 2000,
+  "years[year=2026].household.accounts.rrsp.nominal.withdrawals": 50000,
+  "years[year=2026].household.accounts.investments.nominal.realizedGain": 10000,
+  "years[year=2026].household.accounts.savings.nominal.closing": 83000,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 55000,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 8163.75,
+  "years[year=2026].nominal.taxOwing": -6836.25
+}

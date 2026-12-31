@@ -1,0 +1,99 @@
+{
+  "year": 2026,
+  "finalReturns": {
+    "people": [
+      {
+        "dateOfDeath": "2026-06-15",
+        "id": "p1",
+        "name": "Alex",
+        "age": 80,
+        "rrifPayments": 300000
+      }
+    ],
+    "donations": 10000
+  },
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "windUp": {
+        "cash": 200000,
+        "paidUpCapital": 100
+      },
+      "lifeInsurance": [
+        {
+          "date": "2026-06-15",
+          "proceeds": 100000
+        }
+      ],
+      "opening": {
+        "notional": {
+          "nonEligibleRdtoh": 30000
+        }
+      }
+    }
+  ],
+  "holdings": [
+    {
+      "holderId": "p1",
+      "corporationId": "holdco",
+      "sharesAdjustedCostBase": 100,
+      "sharesFairMarketValue": 60000,
+      "way": "DOUBLE_TAX"
+    }
+  ],
+  "estates": [
+    {
+      "deceasedId": "p1",
+      "otherIncome": 2500
+    }
+  ],
+  "finalReturnElections": [
+    {
+      "elections": {
+        "people": [
+          {
+            "id": "p1",
+            "giftsClaimed": 0
+          }
+        ]
+      }
+    },
+    {
+      "deceasedId": "p1",
+      "way": "DOUBLE_TAX",
+      "elections": {
+        "people": [
+          {
+            "id": "p1",
+            "giftsClaimed": 0
+          }
+        ]
+      }
+    },
+    {
+      "deceasedId": "p1",
+      "way": "LOSS_CARRY_BACK",
+      "elections": {
+        "people": [
+          {
+            "id": "p1",
+            "giftsClaimed": 0
+          }
+        ]
+      }
+    },
+    {
+      "deceasedId": "p1",
+      "way": "FIFTY_PERCENT_SOLUTION",
+      "elections": {
+        "people": [
+          {
+            "id": "p1",
+            "giftsClaimed": 0
+          }
+        ]
+      }
+    }
+  ]
+}

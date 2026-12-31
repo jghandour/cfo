@@ -1,0 +1,19 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "periods[0].corporations[0].shareholders[0].holderId",
+      "message": "must be an individual's, a corporation's or a trust's id"
+    },
+    {
+      "field": "periods[0].corporations[0].shareholders[1].shareClassId",
+      "message": "must be one of the corporation's share classes"
+    },
+    {
+      "field": "periods[0].startDate",
+      "message": "must be the taxation year's first day"
+    }
+  ]
+}

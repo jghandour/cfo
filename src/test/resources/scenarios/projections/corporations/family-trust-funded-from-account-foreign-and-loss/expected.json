@@ -1,0 +1,10 @@
+{
+  "years[year=2026].trusts.family-trust.nominal.investments": 98200,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 4700,
+  "years[year=2026].nominal.sharesFinalReturnTax": 0,
+  "years[year=2026].household.taxes.p1.nominal.income.interestAndInvestmentIncome": 1700,
+  "years[year=2026].trusts.family-trust.nominal.tax.incomeAllocations": 3000,
+  "summary.milestones[type=END_OF_PLAN].nominal.toHeirs": 98200,
+  "summary.milestones[type=END_OF_PLAN].nominal.familyShares": 98200,
+  "years[year=2026].household.accounts.investments.nominal.withdrawals": 100000
+}

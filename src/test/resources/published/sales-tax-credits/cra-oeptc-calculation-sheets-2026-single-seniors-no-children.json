@@ -1,0 +1,65 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "2026 Ontario Energy and Property Tax Credit (OEPTC) calculation sheets",
+    "edition": "2026 benefit year (July 2026 to June 2027), page details 2026-07-30",
+    "section": "Calculation sheet for single seniors who have no children",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-energy-property-tax-credit-oeptc-calculation-sheets/2026-ontario-energy-property-tax-credit-calculation-sheets/2026-ontario-energy-property-tax-credit-calculation-sheet-single-senior-no-children.html",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Pat, born 1955 (70 at the end of 2025), single, a homeowner.",
+    "Step 5: Pat received the senior homeowners' property tax grant for 2025 and $500 of it for 2026 (s. 103.10(6) reads the base year's grant and the year after's amount; CRA asks only for the year after's; both are given so the case holds on either reading).",
+    "The request's residence (rent, propertyTax, heldAtYearEnd, and Ontario's part, provincial: studentResidence, longTermCare, reserveEnergyCosts, northern, leftNorth, seniorHomeownersGrantForBaseYear, seniorHomeownersGrant; each the base year's) and the response's provincialBenefit (its energyAndPropertyTaxCredit, northernEnergyCredit and paid) are the engine's names for what the reference model's spec named first: a change of names, not of the source's figures.",
+    "The quote is the page's lines as read, joined; a figure's words are each in it."
+  ],
+  "cases": [
+    {
+      "quote": "Use this calculation if you were 64 years of age or older and single on December 31, 2025, Step 1 - Occupancy cost: Multiply your rent paid in Ontario for 2025 by 20%. Add your property tax paid in Ontario for 2025. Add $25.00 if you lived in a student residence. Step 2 - Energy component: Multiply the amount paid for a public or non-profit long-term care home in Ontario for 2025 by 20%. Add the amount paid for home energy costs on a reserve in Ontario for 2025. Add the result of Step 1. Subtract $25.00 if you lived in a student residence. Your energy component is D or $290.00, whichever is less. Step 3 - Property tax component: Multiply the result of Step 1 by 10%. Use A or $581.00, whichever is less. Add $617.00 to B. Your property tax component is C or the result of Step 1, whichever is less. Step 4 - Energy and property tax credit: Add the results of Step 2 and Step 3. Subtract $36,309.00 from your adjusted family net income for 2025 (if negative, the result is zero). Multiply B by 2%. Subtract C from A. This is your annual energy and property tax credit, unless Step 5 applies. Step 5 - Annual Ontario energy and property tax credit: If you will receive or have received a 2026 Ontario senior homeowners' property tax grant (OSHPTG), complete this Step. Add the amount of your 2026 OSHPTG to the result of Step 4. Subtract the result of Step 2 from A (if negative, the result is zero). Subtract the result of Step 1 from B (if negative, the result is zero). Subtract C from the result of Step 4. Divide D by 12.",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1955-01-15",
+          "netIncome": 40000,
+          "residence": {
+            "propertyTax": 3000
+          }
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 1133.18,
+          "quoted": "Subtract $36,309.00 from your adjusted family net income",
+          "reads": "$290 + ($300 + $617) = $1,207 less 2% of $3,691"
+        }
+      ]
+    },
+    {
+      "quote": "Use this calculation if you were 64 years of age or older and single on December 31, 2025, Step 1 - Occupancy cost: Multiply your rent paid in Ontario for 2025 by 20%. Add your property tax paid in Ontario for 2025. Add $25.00 if you lived in a student residence. Step 2 - Energy component: Multiply the amount paid for a public or non-profit long-term care home in Ontario for 2025 by 20%. Add the amount paid for home energy costs on a reserve in Ontario for 2025. Add the result of Step 1. Subtract $25.00 if you lived in a student residence. Your energy component is D or $290.00, whichever is less. Step 3 - Property tax component: Multiply the result of Step 1 by 10%. Use A or $581.00, whichever is less. Add $617.00 to B. Your property tax component is C or the result of Step 1, whichever is less. Step 4 - Energy and property tax credit: Add the results of Step 2 and Step 3. Subtract $36,309.00 from your adjusted family net income for 2025 (if negative, the result is zero). Multiply B by 2%. Subtract C from A. This is your annual energy and property tax credit, unless Step 5 applies. Step 5 - Annual Ontario energy and property tax credit: If you will receive or have received a 2026 Ontario senior homeowners' property tax grant (OSHPTG), complete this Step. Add the amount of your 2026 OSHPTG to the result of Step 4. Subtract the result of Step 2 from A (if negative, the result is zero). Subtract the result of Step 1 from B (if negative, the result is zero). Subtract C from the result of Step 4. Divide D by 12.",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1955-01-15",
+          "netIncome": 0,
+          "residence": {
+            "propertyTax": 900,
+            "provincial": {
+              "_type": "ON",
+              "seniorHomeownersGrantForBaseYear": true,
+              "seniorHomeownersGrant": 500
+            }
+          }
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 690,
+          "quoted": "Add the amount of your 2026 OSHPTG to the result of Step 4.",
+          "reads": "Step 4: $290 + ($90 + $617) = $997; $997 + $500 = $1,497 (A); less $290 is $1,207 (B); less $900 is $307 (C); $997 − $307"
+        }
+      ]
+    }
+  ]
+}

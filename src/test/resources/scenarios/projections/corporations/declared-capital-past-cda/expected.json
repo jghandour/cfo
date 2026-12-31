@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.closing": 30000,
+  "years[year=2026].corporations.holdco.nominal.netAssets": 30000,
+  "years[year=2026].corporations.holdco.nominal.tax.netIncome": 20000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule1.capitalDividends": 10000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule1.netIncome": 20000,
+  "years[year=2026].corporations.opco.nominal.tax.capitalDividendElections[payable=2026-07-01].excess": 0,
+  "years[year=2026].corporations.opco.nominal.tax.schedule89.capitalDividendsPayable[date=2026-07-01].capitalDividends": 10000,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.excess": 0,
+  "years[year=2026].nominal.netWorth.corporations": 100000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 100000
+}

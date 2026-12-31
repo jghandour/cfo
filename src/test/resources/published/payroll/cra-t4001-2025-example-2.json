@@ -1,0 +1,433 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4001 Employers' Guide - Payroll Deductions and Remittances",
+    "edition": "2025 (the web edition read 2026-11-01)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4001/employers-guide-payroll-deductions-remittances.html",
+    "read": "2026-11-01",
+    "section": "Chapter 2, \"Checking the amount of CPP you deducted\", Example 2"
+  },
+  "notes": [
+    "Maria's pays typed as each Wednesday of 2025, the day of the week of her February 26 pay (\"covering the period February 20 to February 26\"): 53 of them, January 1 to December 31.",
+    "The example departs from CPP Regulations s. 5(6), settled from the Regulations (the engine follows them): it counts 52 weekly pays where 53 weekly pay periods end in 2025, so it leaves out s. 5(6)'s amount added to each pay ($79.52 where the law gives $79.60) and its box 14 is 52 pays ($73,000.20 where the 53 paid are $74,404.05). Boxes 16, 16A and 26 agree: the prorated maximum is reached either way. The example stays as published."
+  ],
+  "quote": "Maria turned 70 on February 15, 2025. She receives $1,403.85 per week ($73,000 per year). ... Maria’s last pay in February is February 26, covering the period February 20 to February 26 ... CPP contribution per pay period = $79.52 ... When you fill out Maria’s T4 slip at the end of the year, report $73,000 in box 14, $672.35 in box 16, $30.05 in box 16A and $12,634.65 ($11,883.33 + $751.32) in box 26.",
+  "request": {
+    "employees": [
+      {
+        "pays": [
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-01-01"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-01-08"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-01-15"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-01-22"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-01-29"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-02-05"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-02-12"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-02-19"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-02-26"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-03-05"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-03-12"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-03-19"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-03-26"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-04-02"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-04-09"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-04-16"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-04-23"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-04-30"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-05-07"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-05-14"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-05-21"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-05-28"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-06-04"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-06-11"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-06-18"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-06-25"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-07-02"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-07-09"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-07-16"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-07-23"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-07-30"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-08-06"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-08-13"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-08-20"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-08-27"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-09-03"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-09-10"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-09-17"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-09-24"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-10-01"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-10-08"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-10-15"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-10-22"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-10-29"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-11-05"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-11-12"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-11-19"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-11-26"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-12-03"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-12-10"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-12-17"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-12-24"
+          },
+          {
+            "year": 2025,
+            "frequency": "WEEKLY",
+            "grossPay": 1403.85,
+            "birthDate": "1955-02-15",
+            "payDate": "2025-12-31"
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/employees/0/pays/0/cpp",
+      "value": 79.52,
+      "quoted": "CPP contribution per pay period = $79.52",
+      "reads": "her first pay, January 1, as each to February 19; the ninth, February 26, the last with CPP (she turned 70 in February), is held to the prorated maximum, as the source has it (\"stop deducting when the maximum contribution is reached\"): the law's $672.35 - 8 × $79.60 = $35.55",
+      "sourceDeparts": {
+        "engine": 79.6,
+        "departs": "the source works each pay as a year of 52 weekly periods: ($1,403.85 - $67.30) x 5.95% = $79.52",
+        "provision": "CPP Regulations s. 5(2) gives ($1,403.85 - $67.30) x (4.95% + 1%) = $79.524725, rounded $79.52; s. 5(6): 53 weekly pay periods end in 2025 (each Wednesday, January 1 to December 31), so each pay adds (a) $3,500 / 53 = $66.0377, $66.03 without amounts less than $0.01, (b) $67.30 - $66.03 = $1.27, (c) $1.27 x 5.95% = $0.075565, rounded $0.08: $79.52 + $0.08 = $79.60"
+      }
+    },
+    {
+      "path": "/employees/0/t4/employmentIncome",
+      "value": 73000.2,
+      "quoted": "$73,000 in box 14",
+      "reads": "52 × $1,403.85 = $73,000.20, the example's \"$73,000 per year\"",
+      "sourceDeparts": {
+        "engine": 74404.05,
+        "departs": "the source counts 52 weekly pays in the year: 52 x $1,403.85 = $73,000.20",
+        "provision": "box 14 is the employment income paid in the year (ITA s. 5(1), Income Tax Regulations s. 200(1)): 53 weekly pays end in 2025 (CPP Regulations s. 5(6)'s count, each Wednesday, January 1 to December 31), 53 x $1,403.85 = $74,404.05"
+      }
+    },
+    {
+      "path": "/employees/0/t4/cpp",
+      "value": 672.35,
+      "quoted": "$672.35 in box 16"
+    },
+    {
+      "path": "/employees/0/t4/secondAdditionalCpp",
+      "value": 30.05,
+      "quoted": "$30.05 in box 16A"
+    },
+    {
+      "path": "/employees/0/t4/pensionableEarnings",
+      "value": 12634.65,
+      "quoted": "$12,634.65"
+    }
+  ]
+}

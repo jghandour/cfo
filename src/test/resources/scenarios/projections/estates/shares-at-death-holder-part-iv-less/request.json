@@ -1,0 +1,129 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 60
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kid",
+      "name": "Jordan",
+      "birthDate": "2000-01-01"
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        },
+        {
+          "id": "preferred",
+          "_type": "PREFERRED",
+          "paidUpCapital": 100000,
+          "redemptionValue": 100000
+        }
+      ],
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        },
+        {
+          "holderId": "holdco",
+          "holdings": [
+            {
+              "shareClassId": "preferred",
+              "shares": 100,
+              "adjustedCostBase": 100000
+            }
+          ]
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "portfolio",
+                "name": "Portfolio",
+                "balance": 140000
+              }
+            ]
+          }
+        },
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ],
+      "opening": {
+        "notional": {
+          "nonEligibleRdtoh": 40000
+        }
+      }
+    },
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "kid"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ],
+      "opening": {
+        "notional": {
+          "nonEligibleRdtoh": 100000
+        }
+      }
+    }
+  ]
+}

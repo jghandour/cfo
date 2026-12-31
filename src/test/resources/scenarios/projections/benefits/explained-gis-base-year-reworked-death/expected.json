@@ -1,0 +1,6 @@
+{
+  "years[year=2028].trace.household[_type=BenefitSetOff,personId=p1].amount": 553.14,
+  "years[year=2028].trace.household[_type=BenefitSetOff,personId=p1].date": "2028-01-27",
+  "years[year=2028].trace.household[_type=BenefitSetOff,personId=p2].amount": 553.14,
+  "years[year=2028].trace.household[_type=BenefitSetOff,personId=p2].date": "2028-01-27"
+}

@@ -1,0 +1,46 @@
+{
+  "dateOfDeath": "2026-06-15",
+  "spouse": {},
+  "properties": [
+    {
+      "id": "alex-rrsp",
+      "type": "RRSP",
+      "fairMarketValue": 100000,
+      "adjustedCostBase": 5000,
+      "deceasedShare": 0.5,
+      "passesTo": "SPOUSE_TRUST"
+    },
+    {
+      "id": "alex-home",
+      "type": "PRINCIPAL_RESIDENCE",
+      "fairMarketValue": 500000
+    },
+    {
+      "id": "alex-cottage",
+      "type": "PRINCIPAL_RESIDENCE",
+      "fairMarketValue": 500000,
+      "yearsOwned": 5,
+      "designatedYears": [
+        2019
+      ]
+    },
+    {
+      "id": "alex-tfsa",
+      "type": "TFSA",
+      "fairMarketValue": 10000,
+      "passesTo": "SPOUSE",
+      "spouseTransfersTo": "RRSP",
+      "minimumAmount": 10,
+      "vestedIndefeasibly": false
+    },
+    {
+      "id": "alex-shares",
+      "type": "CAPITAL_PROPERTY",
+      "fairMarketValue": -1,
+      "passesTo": "SUCCESSOR",
+      "yearsOwned": 3,
+      "residentInCanadaInAcquisitionYear": false,
+      "subsection70_5Elected": true
+    }
+  ]
+}

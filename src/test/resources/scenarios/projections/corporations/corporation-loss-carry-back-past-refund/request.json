@@ -1,0 +1,88 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 62
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 10000
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 1000000,
+          "annualReturnRate": 0.05
+        }
+      ],
+      "runningCosts": [
+        {
+          "name": "Investment counsel",
+          "amount": {
+            "_type": "FIXED",
+            "value": 250000
+          },
+          "starts": {
+            "_type": "DATE",
+            "date": "2028-01-01"
+          },
+          "deductibleFrom": "INVESTMENT_INCOME",
+          "ends": {
+            "_type": "DATE",
+            "date": "2028-12-31"
+          }
+        }
+      ]
+    }
+  ],
+  "incomes": [
+    {
+      "id": "dividend",
+      "name": "HoldCo dividend",
+      "personId": "p1",
+      "_type": "DIVIDEND",
+      "payerId": "holdco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 100000
+      },
+      "frequency": "SINGLE",
+      "starts": {
+        "_type": "DATE",
+        "date": "2027-07-01"
+      },
+      "dividendType": "NON_ELIGIBLE"
+    }
+  ]
+}

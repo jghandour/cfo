@@ -1,0 +1,110 @@
+{
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "HST"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "HST_REPORTING"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "province": "ON",
+  "quick": {
+    "eligible": true,
+    "remittanceRate": 0.088,
+    "inEffectNextYear": true,
+    "adjustmentsDeducted": 0,
+    "collected": 0,
+    "fiscalYearRevenue": 0,
+    "ineligibleSuppliesTax": 0,
+    "inputTaxCredits": 0,
+    "kept": 0,
+    "netTax": 0,
+    "remittedOnRevenue": 0,
+    "salesAndOtherRevenue": 0,
+    "totalCreditsAndAdjustments": 0,
+    "totalTaxAndAdjustments": 0,
+    "adjustmentsAdded": 0
+  },
+  "quickMethodSaving": {
+    "saves": false,
+    "amount": 0
+  },
+  "rate": 0.13,
+  "regular": {
+    "adjustmentsAdded": 0,
+    "collected": 0,
+    "inputTaxCredits": 0,
+    "netTax": 0,
+    "salesAndOtherRevenue": 0,
+    "totalCreditsAndAdjustments": 0,
+    "totalTaxAndAdjustments": 0,
+    "adjustmentsDeducted": 0
+  },
+  "reporting": {
+    "annual": {
+      "instalmentDueMonthsAfterQuarter": 1,
+      "instalmentsRequired": false,
+      "returnDueMonthsAfterPeriod": 3,
+      "amountOwing": 0,
+      "balance": 0,
+      "balanceAfterOtherDebits": 0,
+      "instalment": 0,
+      "instalmentsPaid": 0,
+      "netTax": 0,
+      "refundClaimed": 0,
+      "totalOtherCredits": 0
+    },
+    "period": "QUARTERLY",
+    "returnDueMonthsAfterPeriod": 1,
+    "netTax": 0,
+    "electablePeriods": [
+      "ANNUAL",
+      "MONTHLY"
+    ],
+    "thresholdAmount": 0
+  },
+  "simplified": {
+    "eligible": true,
+    "adjustmentsAdded": 0,
+    "collected": 0,
+    "inputTaxCredits": 0,
+    "netTax": 0,
+    "purchasesIncludingTax": 0,
+    "salesAndOtherRevenue": 0,
+    "totalCreditsAndAdjustments": 0,
+    "totalTaxAndAdjustments": 0,
+    "adjustmentsDeducted": 0
+  },
+  "smallSupplier": {
+    "notSmallSupplierFrom": "2026-03-17",
+    "quarters": [
+      {
+        "lastFourQuarters": 12000,
+        "quarter": 4,
+        "taxableSupplies": 12000,
+        "year": 2025
+      },
+      {
+        "lastFourQuarters": 48000,
+        "quarter": 1,
+        "taxableSupplies": 36000,
+        "year": 2026
+      }
+    ],
+    "smallSupplier": false
+  },
+  "elections": [
+    {
+      "election": "GST74",
+      "option": "NOT_ELECTED",
+      "policy": "LEAST_TAX"
+    }
+  ]
+}

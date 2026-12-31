@@ -1,0 +1,110 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 51,
+      "opening": {
+        "rrspRoom": 0,
+        "tfsaRoom": 1000
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "tfsa-move",
+        "name": "TFSA to TFSA",
+        "amount": {
+          "_type": "FIXED",
+          "value": 15000,
+          "growth": {
+            "_type": "NONE"
+          }
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-02"
+        },
+        "fromAccountId": "tfsa-a",
+        "toAccountId": "tfsa-b"
+      },
+      {
+        "id": "rrsp-move",
+        "name": "RRSP to RRSP",
+        "amount": {
+          "_type": "BALANCE"
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-02"
+        },
+        "fromAccountId": "rrsp-a",
+        "toAccountId": "rrsp-b"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "tfsa-a",
+      "name": "TFSA at one bank",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 20000
+      }
+    },
+    {
+      "id": "tfsa-b",
+      "name": "TFSA at another",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 0
+      }
+    },
+    {
+      "id": "rrsp-a",
+      "name": "RRSP at one bank",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 10000
+      }
+    },
+    {
+      "id": "rrsp-b",
+      "name": "RRSP at another",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 0
+      }
+    }
+  ]
+}

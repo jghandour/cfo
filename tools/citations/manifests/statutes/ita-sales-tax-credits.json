@@ -1,0 +1,14 @@
+{
+  "act": "INCOME_TAX_ACT",
+  "area": "personal-benefit-sales-tax-credits",
+  "provisions": [
+    "118(1)(b)",
+    "122.5(1) \"adjusted income\"",
+    "122.5(2)(a)",
+    "122.5(3)",
+    "122.5(3.004)",
+    "122.5(3.05)",
+    "160.1(1)"
+  ],
+  "pending": []
+}

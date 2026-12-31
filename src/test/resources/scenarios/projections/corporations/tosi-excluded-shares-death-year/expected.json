@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.taxes.p2.nominal.taxableIncome": 11500,
+  "years[year=2027].corporations.opco.nominal.tax.payments.instalments[dueDate=2027-12-31].paymentDate": "2027-12-31",
+  "years[year=2026].nominal.income": 10000,
+  "years[year=2026].nominal.sharesFinalReturnTax": 0,
+  "years[year=2027].nominal.sharesFinalReturnTax": 0,
+  "years[year=2027].corporations.opco.nominal.tax.provincial.basicTax": 11500,
+  "summary.totals.nominal.income": 10000,
+  "years[year=2027].corporations.opco.nominal.tax.federal.abatement": 10000
+}

@@ -1,0 +1,49 @@
+{
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PRESCRIBED_RATES"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "advances": [
+    {
+      "id": "loan-2025",
+      "year": 2025,
+      "amount": 8000,
+      "windowCloses": "2026-12-31",
+      "included": 8000
+    },
+    {
+      "id": "loan-2026",
+      "year": 2026,
+      "amount": 5000,
+      "windowCloses": "2027-12-31",
+      "included": 0
+    }
+  ],
+  "repayments": [
+    {
+      "date": "2026-06-30",
+      "amount": 5000,
+      "deductible": 0,
+      "called": false
+    },
+    {
+      "date": "2027-06-30",
+      "amount": 3000,
+      "deductible": 3000,
+      "called": false
+    }
+  ],
+  "benefits": [
+    {
+      "year": 2026,
+      "date": "2026-12-31",
+      "amount": 49.73
+    }
+  ]
+}

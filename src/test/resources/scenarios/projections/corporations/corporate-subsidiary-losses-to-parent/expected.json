@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.netAssets": 100000,
+  "years[year=2026].corporations.holdco.nominal.tax.netIncome": 30000,
+  "years[year=2026].corporations.subco.nominal.tax.schedule6.shares": -10000,
+  "years[year=2026].corporations.subco.nominal.tax.schedule7.allowableCapitalLosses": 5000,
+  "years[year=2027].corporations.holdco.nominal.tax.aggregateInvestmentIncome": 15000,
+  "years[year=2027].corporations.holdco.nominal.tax.provincial.taxableIncome": 7000,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule1.taxableCapitalGains": 20000,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule6.taxableCapitalGains": 20000,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule7.aggregateInvestmentIncome": 15000,
+  "years[year=2027].corporations.holdco.nominal.tax.taxableIncome": 7000
+}

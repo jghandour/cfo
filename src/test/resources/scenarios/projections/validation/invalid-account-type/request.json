@@ -1,0 +1,55 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 60,
+      "opening": {
+        "tfsaRoom": 7000
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 50000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "tfsa",
+      "name": "TFSA",
+      "_type": "RRIF",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 0
+      }
+    },
+    {
+      "id": "investments",
+      "name": "Investments",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 0
+      }
+    }
+  ]
+}

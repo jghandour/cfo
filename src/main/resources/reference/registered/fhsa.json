@@ -1,0 +1,43 @@
+{
+  "status": "verified",
+  "notes": {
+    "rules.eligibility": "Canadian resident, age 18 or older, first-time home buyer (did not inhabit a qualifying home owned by self or spouse in the year or preceding 4 calendar years; ITA s. 146.6(1)).",
+    "rules.limits": "Annual participation room is $8,000, maximum carryforward is $8,000, lifetime limit is $40,000. None of these amounts are indexed under the Act (ITA s. 146.6(1), (5), 207.01(1)).",
+    "rules.participationPeriod": "Begins when the individual first opens an FHSA (after March 2023) and ends at the end of the year following the earliest of: the 14th anniversary of first opening (+15 years), attaining age 70 (end of year turning 71), or first qualifying withdrawal (ITA s. 146.6(1)).",
+    "rules.overContributionTax.note": "1% per month on the highest excess FHSA amount in each month (ITA s. 207.021, RC728 Schedule A)."
+  },
+  "annualLimit": {
+    "2023": 8000,
+    "2024": 8000,
+    "2025": 8000,
+    "2026": 8000,
+    "2027": 8000
+  },
+  "rules": {
+    "maxCarryforward": 8000,
+    "lifetimeLimit": 40000,
+    "minimumAge": 18,
+    "maxAge": 71,
+    "maxParticipationYears": 15,
+    "overContributionTax": {
+      "perMonthRate": 0.01
+    }
+  },
+  "sources": [
+    {
+      "name": "Income Tax Act s. 146.6(1), \"maximum participation period\": First Home Savings Account maximum participation period and limits",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.6.html",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "name": "Income Tax Act s. 207.021: 1% monthly tax on excess FHSA amount",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-207.021.html",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "name": "CRA T1 Schedule 15 (5000-S15 E (25)), RC728 E (25), RC728-SCH-A E (25), T4FHSA (25)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html",
+      "retrieved": "2026-12-01"
+    }
+  ]
+}

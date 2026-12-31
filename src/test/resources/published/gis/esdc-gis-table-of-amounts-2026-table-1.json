@@ -1,0 +1,592 @@
+{
+  "source": {
+    "publisher": "ESDC",
+    "document": "Old Age Security (OAS) - Table of Benefit Amounts by marital status and income level",
+    "edition": "October to December 2026, table1.xlsx (dataset modified 2026-09-29), cells to the cent",
+    "section": "Table 1 - GIS for single person who receives an OAS pension",
+    "url": "https://open.canada.ca/data/en/dataset/dfa4daf1-669e-4514-82cd-982f27707ed0",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Each case is a row: income_from (the base calendar year 2025's income, without the OAS pension and the GIS, as the data dictionary says; a couple's combined) is the request's income, in October 2026.",
+    "Rows are picked: the first and last three, about every sixteenth, and either side of where the top-up ends or the amount steps up."
+  ],
+  "cases": [
+    {
+      "quote": "income_from 0.00, income_to 23.99, gis 962.49, topup 176.41, gistotal 1138.90",
+      "request": {
+        "month": "2026-10",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 962.49",
+          "value": 962.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 176.41",
+          "value": 176.41
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 1138.90",
+          "value": 1138.9
+        }
+      ]
+    },
+    {
+      "quote": "income_from 24.00, income_to 47.99, gis 961.49, topup 176.41, gistotal 1137.90",
+      "request": {
+        "month": "2026-10",
+        "income": 24
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 961.49",
+          "value": 961.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 176.41",
+          "value": 176.41
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 1137.90",
+          "value": 1137.9
+        }
+      ]
+    },
+    {
+      "quote": "income_from 48.00, income_to 71.99, gis 960.49, topup 176.41, gistotal 1136.90",
+      "request": {
+        "month": "2026-10",
+        "income": 48
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 960.49",
+          "value": 960.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 176.41",
+          "value": 176.41
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 1136.90",
+          "value": 1136.9
+        }
+      ]
+    },
+    {
+      "quote": "income_from 1704.00, income_to 1727.99, gis 891.49, topup 176.41, gistotal 1067.90",
+      "request": {
+        "month": "2026-10",
+        "income": 1704
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 891.49",
+          "value": 891.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 176.41",
+          "value": 176.41
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 1067.90",
+          "value": 1067.9
+        }
+      ]
+    },
+    {
+      "quote": "income_from 2952.00, income_to 2959.99, gis 839.49, topup 157.41, gistotal 996.90",
+      "request": {
+        "month": "2026-10",
+        "income": 2952
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 839.49",
+          "value": 839.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 157.41",
+          "value": 157.41
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 996.90",
+          "value": 996.9
+        }
+      ]
+    },
+    {
+      "quote": "income_from 4080.00, income_to 4103.99, gis 792.49, topup 133.41, gistotal 925.90",
+      "request": {
+        "month": "2026-10",
+        "income": 4080
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 792.49",
+          "value": 792.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 133.41",
+          "value": 133.41
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 925.90",
+          "value": 925.9
+        }
+      ]
+    },
+    {
+      "quote": "income_from 5216.00, income_to 5231.99, gis 745.49, topup 109.41, gistotal 854.90",
+      "request": {
+        "month": "2026-10",
+        "income": 5216
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 745.49",
+          "value": 745.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 109.41",
+          "value": 109.41
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 854.90",
+          "value": 854.9
+        }
+      ]
+    },
+    {
+      "quote": "income_from 6360.00, income_to 6367.99, gis 697.49, topup 86.41, gistotal 783.90",
+      "request": {
+        "month": "2026-10",
+        "income": 6360
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 697.49",
+          "value": 697.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 86.41",
+          "value": 86.41
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 783.90",
+          "value": 783.9
+        }
+      ]
+    },
+    {
+      "quote": "income_from 7488.00, income_to 7511.99, gis 650.49, topup 62.41, gistotal 712.90",
+      "request": {
+        "month": "2026-10",
+        "income": 7488
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 650.49",
+          "value": 650.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 62.41",
+          "value": 62.41
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 712.90",
+          "value": 712.9
+        }
+      ]
+    },
+    {
+      "quote": "income_from 8624.00, income_to 8639.99, gis 603.49, topup 38.41, gistotal 641.90",
+      "request": {
+        "month": "2026-10",
+        "income": 8624
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 603.49",
+          "value": 603.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 38.41",
+          "value": 38.41
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 641.90",
+          "value": 641.9
+        }
+      ]
+    },
+    {
+      "quote": "income_from 9768.00, income_to 9775.99, gis 555.49, topup 15.41, gistotal 570.90",
+      "request": {
+        "month": "2026-10",
+        "income": 9768
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 555.49",
+          "value": 555.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 15.41",
+          "value": 15.41
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 570.90",
+          "value": 570.9
+        }
+      ]
+    },
+    {
+      "quote": "income_from 10488.00, income_to 10495.99, gis 525.49, topup 0.41, gistotal 525.90",
+      "request": {
+        "month": "2026-10",
+        "income": 10488
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 525.49",
+          "value": 525.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.41",
+          "value": 0.41
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 525.90",
+          "value": 525.9
+        }
+      ]
+    },
+    {
+      "quote": "income_from 10496.00, income_to 10511.99, gis 525.49, topup 0.00, gistotal 525.49",
+      "request": {
+        "month": "2026-10",
+        "income": 10496
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 525.49",
+          "value": 525.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 525.49",
+          "value": 525.49
+        }
+      ]
+    },
+    {
+      "quote": "income_from 11088.00, income_to 11111.99, gis 500.49, topup 0.00, gistotal 500.49",
+      "request": {
+        "month": "2026-10",
+        "income": 11088
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 500.49",
+          "value": 500.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 500.49",
+          "value": 500.49
+        }
+      ]
+    },
+    {
+      "quote": "income_from 12792.00, income_to 12815.99, gis 429.49, topup 0.00, gistotal 429.49",
+      "request": {
+        "month": "2026-10",
+        "income": 12792
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 429.49",
+          "value": 429.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 429.49",
+          "value": 429.49
+        }
+      ]
+    },
+    {
+      "quote": "income_from 14496.00, income_to 14519.99, gis 358.49, topup 0.00, gistotal 358.49",
+      "request": {
+        "month": "2026-10",
+        "income": 14496
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 358.49",
+          "value": 358.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 358.49",
+          "value": 358.49
+        }
+      ]
+    },
+    {
+      "quote": "income_from 16200.00, income_to 16223.99, gis 287.49, topup 0.00, gistotal 287.49",
+      "request": {
+        "month": "2026-10",
+        "income": 16200
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 287.49",
+          "value": 287.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 287.49",
+          "value": 287.49
+        }
+      ]
+    },
+    {
+      "quote": "income_from 17904.00, income_to 17927.99, gis 216.49, topup 0.00, gistotal 216.49",
+      "request": {
+        "month": "2026-10",
+        "income": 17904
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 216.49",
+          "value": 216.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 216.49",
+          "value": 216.49
+        }
+      ]
+    },
+    {
+      "quote": "income_from 19608.00, income_to 19631.99, gis 145.49, topup 0.00, gistotal 145.49",
+      "request": {
+        "month": "2026-10",
+        "income": 19608
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 145.49",
+          "value": 145.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 145.49",
+          "value": 145.49
+        }
+      ]
+    },
+    {
+      "quote": "income_from 21312.00, income_to 21335.99, gis 74.49, topup 0.00, gistotal 74.49",
+      "request": {
+        "month": "2026-10",
+        "income": 21312
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 74.49",
+          "value": 74.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 74.49",
+          "value": 74.49
+        }
+      ]
+    },
+    {
+      "quote": "income_from 23016.00, income_to 23039.99, gis 3.49, topup 0.00, gistotal 3.49",
+      "request": {
+        "month": "2026-10",
+        "income": 23016
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 3.49",
+          "value": 3.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 3.49",
+          "value": 3.49
+        }
+      ]
+    },
+    {
+      "quote": "income_from 23040.00, income_to 23063.99, gis 2.49, topup 0.00, gistotal 2.49",
+      "request": {
+        "month": "2026-10",
+        "income": 23040
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 2.49",
+          "value": 2.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 2.49",
+          "value": 2.49
+        }
+      ]
+    },
+    {
+      "quote": "income_from 23064.00, income_to 23087.99, gis 1.49, topup 0.00, gistotal 1.49",
+      "request": {
+        "month": "2026-10",
+        "income": 23064
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 1.49",
+          "value": 1.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 1.49",
+          "value": 1.49
+        }
+      ]
+    },
+    {
+      "quote": "income_from 23088.00, income_to 23111.99, gis 0.49, topup 0.00, gistotal 0.49",
+      "request": {
+        "month": "2026-10",
+        "income": 23088
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 0.49",
+          "value": 0.49
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 0.49",
+          "value": 0.49
+        }
+      ]
+    }
+  ]
+}

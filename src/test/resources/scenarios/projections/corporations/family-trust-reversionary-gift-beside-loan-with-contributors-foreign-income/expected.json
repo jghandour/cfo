@@ -1,0 +1,12 @@
+{
+  "years[year=2026].trusts.family-trust.nominal.investments": 99400,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalDividendTaxCredit": 456.92,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalTax": 389.51,
+  "years[year=2026].trusts.family-trust.nominal.tax.netIncome": 60.03,
+  "years[year=2026].trusts.family-trust.nominal.tax.provincial.tax": 149.68,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 2200,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalTaxOnTaxableIncome": 19.81,
+  "years[year=2026].trusts.family-trust.nominal.tax.foreignInvestmentIncome": 0.03,
+  "years[year=2026].trusts.family-trust.nominal.tax.totalIncome": 8800.03,
+  "years[year=2026].trusts.family-trust.nominal.tax.minimumTax.netAdjustedTaxableIncome": 1900.03
+}

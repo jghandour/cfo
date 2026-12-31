@@ -1,0 +1,168 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "IT-64R4 (Consolidated), Corporations: Association and Control (archived)",
+    "edition": "IT-64R4 (Consolidated), latest revision October 13, 2004",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it64r4-consolid/archived-corporations-association-control.html",
+    "read": "2026-11-11",
+    "section": "¶ 32, Looking through a trust – Paragraph 256(1.2)(f), Example"
+  },
+  "quote": "[Figure: Mr. X owns 100% of Corp. A and 25% of Corp. B; a Discretionary Trust, whose beneficiaries are X's Children (all over 18 yrs.) and whose sole trustee is X's Uncle, owns 75% of Corp. B; X's Uncle owns 100% of Corp. C.] Since X's children are the beneficiaries of the discretionary trust, they are each deemed by subparagraph 256(1.2)(f)(ii) to own all of the shares of Corporation B that are owned by the trust. Therefore, since each one of X's children controls Corporation B, Corporation A and Corporation B are associated with each other under paragraph 256(1)(c) (see ¶ 27). Also, since X's uncle is the sole trustee of the trust, he will control Corporation B. Therefore, Corporation B and Corporation C will be associated with each other under paragraph 256(1)(b). Corporation A and Corporation C will also be associated with each other by virtue of subsection 256(2) (assuming one of the two exceptions described in ¶ 8 does not apply).",
+  "notes": "The figure, transcribed in the stored bulletin, as voting common shares; two children, each related to Mr. X and to each other; the uncle related to none of them (s. 251(6)(a) connects by blood only a child or other descendant, or a brother or sister). The trust is an inter vivos one, so s. 256(4) doesn't apply; neither of ¶ 8's exceptions (s. 256(2)'s election) is made.",
+  "request": {
+    "year": 2026,
+    "individuals": [
+      {
+        "id": "mr-x"
+      },
+      {
+        "id": "child-1"
+      },
+      {
+        "id": "child-2"
+      },
+      {
+        "id": "uncle"
+      }
+    ],
+    "corporations": [
+      {
+        "id": "a",
+        "name": "Corp. A"
+      },
+      {
+        "id": "b",
+        "name": "Corp. B"
+      },
+      {
+        "id": "c",
+        "name": "Corp. C"
+      }
+    ],
+    "trusts": [
+      {
+        "id": "trust",
+        "beneficiaries": [
+          {
+            "id": "child-1"
+          },
+          {
+            "id": "child-2"
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "startDate": "2026-01-01",
+        "relatedIndividuals": [
+          {
+            "personIds": [
+              "mr-x",
+              "child-1"
+            ]
+          },
+          {
+            "personIds": [
+              "mr-x",
+              "child-2"
+            ]
+          },
+          {
+            "personIds": [
+              "child-1",
+              "child-2"
+            ]
+          }
+        ],
+        "corporations": [
+          {
+            "corporationId": "a",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "mr-x",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          },
+          {
+            "corporationId": "b",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "mr-x",
+                "shareClassId": "common",
+                "shares": 25
+              },
+              {
+                "holderId": "trust",
+                "shareClassId": "common",
+                "shares": 75
+              }
+            ]
+          },
+          {
+            "corporationId": "c",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "uncle",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          }
+        ],
+        "trustees": [
+          {
+            "trustId": "trust",
+            "trusteeIds": [
+              "uncle"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "Corporation A and Corporation C will also be associated with each other by virtue of subsection 256(2)",
+      "path": "associatedGroups",
+      "value": [
+        {
+          "corporationIds": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    }
+  ]
+}

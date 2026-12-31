@@ -1,0 +1,60 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "RC4065, Medical Expenses",
+    "edition": "RC4065(E) Rev. 25 (2025), page modified 2026-01-20",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4065/medical-expenses.html",
+    "read": "2026-11-27",
+    "stored": "rc4065-2026-01.txt",
+    "section": "Period for which you can claim these expenses, Example of medical expenses"
+  },
+  "notes": [
+    "Richard ($42,000 net income) and Pauline ($55,000 net income) have Jen (16) and Rob (19). Combined self/spouse/under-18 expenses are $2,500 + $2,000 + $1,800 = $6,300 on line 33099; Richard claiming all $6,300 gives $6,300 - 3%($42,000) = $5,040 allowable medical expenses on line 33200 (versus Pauline's $4,650)."
+  ],
+  "quote": "Richard and Pauline have two children, Jen and Rob. They have reviewed their medical expenses and decided that the 12-month period ending in 2025 they will use to calculate their claim is July 1, 2024 to June 30, 2025. They had the following expenses: Example of medical expenses Name Amount Richard $2,500 Pauline $2,000 Jen (their 16-year-old daughter) $1,800 Rob (their 19-year-old son) $1,300 Total medical expenses $7,600 Since Jen is under 18, Richard and Pauline can combine her medical expenses with theirs, for a total of $6,300. Either Richard or Pauline can claim this amount on line 33099 of their tax return (Step 5 – Federal tax). Since Rob is over 18, his medical expenses should be claimed on line 33199. Pauline’s net income (on line 23600 of her return) is $55,000. She calculates 3% of that amount, which is $1,650. Because the result is less than $2,834, she subtracts $1,650 from $6,300. The difference is $4,650, which is the amount she could claim on her tax return. Richard’s net income is $42,000. He calculates 3% of that amount, which is $1,260. Because the result is less than $2,834, he subtracts $1,260 from $6,300. The difference is $5,040, which is the amount he could claim on his tax return.",
+  "request": {
+    "year": 2025,
+    "couple": true,
+    "people": [
+      {
+        "id": "richard",
+        "name": "Richard",
+        "age": 45,
+        "interestAndInvestmentIncome": 42000,
+        "medicalExpenses": [
+          {"payerId": "richard", "amount": 2500}
+        ]
+      },
+      {
+        "id": "pauline",
+        "name": "Pauline",
+        "age": 45,
+        "interestAndInvestmentIncome": 55000,
+        "medicalExpenses": [
+          {"payerId": "richard", "amount": 2000}
+        ]
+      }
+    ],
+    "dependants": [
+      {
+        "id": "jen",
+        "age": 16,
+        "medicalExpenses": [
+          {"payerId": "richard", "amount": 1800}
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "person": "richard",
+      "line": "T1 33099",
+      "as": "$6,300"
+    },
+    {
+      "person": "richard",
+      "line": "T1 33200",
+      "as": "$5,040"
+    }
+  ]
+}

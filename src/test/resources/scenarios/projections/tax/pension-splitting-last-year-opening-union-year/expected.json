@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.splitPensionDeduction": 3999.91,
+  "years[year=2026].household.taxes.p2.nominal.income.electedSplitPensionAmount": 3999.91,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 4693.63,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 6682.66,
+  "years[year=2027].household.taxes.p1.nominal.splitPensionDeduction": 3999.91
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.netAssets": 100000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.totalTax": 0,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 1487.67,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 1487.67,
+  "years[year=2026].nominal.netWorth.total": 200000,
+  "years[year=2027].corporations.holdco.nominal.netAssets": 100000,
+  "years[year=2027].household.taxes.p2.nominal.income.sharesGainOrLoss": 10,
+  "summary.estates[nominal.personId=p2].nominal.shares": 10,
+  "summary.milestones[type=RETIREMENT].nominal.total": 200000
+}

@@ -1,0 +1,11 @@
+{
+  "years[year=2026].corporations.holdco.nominal.insuranceProceeds": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.additions.cda.lifeInsurance": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.cda.closing": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule33.taxableCapital": 0,
+  "years[year=2027].corporations.holdco.nominal.insuranceProceeds": 500000,
+  "years[year=2027].corporations.holdco.nominal.tax.additions.cda.lifeInsurance": 490000,
+  "years[year=2027].corporations.holdco.nominal.tax.cda.closing": 490000,
+  "years[year=2027].corporations.holdco.nominal.tax.cdaBeforeDividends[date=2027-01-30].balance": 490000,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule33.taxableCapital": 498800
+}

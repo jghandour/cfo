@@ -1,0 +1,93 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Guidance on the application of the split income rules for adults",
+    "edition": "page modified 2019-07-10",
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults.html",
+    "read": "2026-11-11",
+    "section": "Examples, Example 7: Sale to Child"
+  },
+  "notes": [
+    "The guidance gives no year and no amounts: each case is of 2026, a year the calculator offers (s. 120.4 has read the same for these rules since 2018 and reads no yearly figure for them), and each dividend is a fictional $10,000, grossed up.",
+    "The guidance wrote of the December 2017 proposals before Royal Assent; enacted, s. 120.4(1) says 'attained the age of 24 years before the year' for its 'age 25 or over' and 'attained the age of 17 years but not 24' for its 'between the age of 18 and 24', and (1.1)(c)(i) 'attained the age of 64 years before the year' for 'over 65'. Each age is typed as the person's age at the end of 2026 (born June 15).",
+    "Its general assumption, that each amount 'would otherwise be split income from a Related Business', is typed as each corporation carrying on a business (carriesOnBusiness) with a source individual owning 10% or more of its value or actively engaged in it; a shareholder's part the guidance doesn't give is typed and said so.",
+    "A trust's distribution of a corporation's dividend, designated under s. 104(19), is a taxable dividend on the trust's shares: typed as the corporation's dividend to a beneficiary with no shares of their own (votes and value nil), as the projection asks it (docs/model/trusts.md)."
+  ],
+  "cases": [
+    {
+      "name": "child",
+      "quote": "The following examples are intended to provide general guidance on how the Agency intends to administer the different Excluded Amounts. The examples assume that all of the taxpayers are residents of Canada at all relevant times and that the amounts received by the individual would otherwise be split income from a Related Business unless the payment is of an Excluded Amount. It is also assumed in the examples that, unless otherwise stated, shares of a corporation were not acquired as a consequence of the death of a person, and individuals between the age of 18 and 24 did not otherwise make a capital contribution to the Related Business with Arm’s Length Capital. Where relevant, the examples indicate where the payment could be considered more than one kind of Excluded Amounts but such additional comments are generally for illustrative purposes only and may depend on a review of the facts and circumstances of the particular case. Example 7: Sale to Child Facts - Opco carries on a successful active business. Parent is the founder of Opco’s business, is the sole shareholder and has managed the business since inception. - Child is over the age of 25 and has been working full-time as an executive at another corporation in a different industry. - Parent is retiring and would like Child to carry on the business. Prior to retirement, Parent worked in the business at least an average of 20 hours per week in each taxation year since the incorporation of Opco. - Parent sells all of his shares of Opco to Child for a fair market value purchase price. - The shares are qualified small business corporation shares. - Opco continues to carry on the business, now managed by Child. - Because the acquisition occurs in the middle of the taxation year, Child works in the business less than an average of 20 hours per week during the taxation year. - At the end of the taxation year in which the acquisition occurred, Opco pays a large dividend to Child. Conclusion The Proposals will not apply to the amounts paid to Parent or Child. Explanation: The amount received by Parent on the sale of the shares will be split income unless it is an Excluded Amount. In the circumstances, the amount received will be an Excluded Amount because the shares of Opco are qualified small business corporation shares. It is also the case that the taxable capital gain would be from an Excluded Business in respect of Parent. Parent is deemed to be Actively Engaged in the activities of the business because Parent worked in the business at least an average of 20 hours per week in each taxation year in any five prior taxation years. The Opco shares also qualify as Excluded Shares of Parent. The dividend paid to Child will be split income unless it is an Excluded Amount. In the circumstances, the dividend paid by Opco will be an Excluded Amount as the dividend received is from an Excluded Business in respect of Child. Child is Actively Engaged in the activities of the business based on the facts and circumstances and the work performed by Child. As well, for greater certainty, the dividend paid to Child could also have been an Excluded Amount as a Reasonable Return based on the Reasonableness Criteria and the amount at risk in Child’s acquisition and ownership of the business. The Opco shares also qualify as Excluded Shares of Child.",
+      "notes": [
+        "Child, 45 (the guidance: 'over the age of 25'), buys all of Parent's shares in the middle of the year (typed June 30) and works 'less than an average of 20 hours per week' (typed 10); Opco pays the dividend at the year end, Child holding all its votes and value. Parent owned and worked in the business until the sale: Child's source individual, 'at any time in the year' (s. 120.4(1) 'related business' (a)(ii), (c)). Opco's shares are qualified small business corporation shares; its business isn't named, typed as not services, as the guidance's excluded shares say.",
+        "The guidance's first reason, that Child is actively engaged on the facts though under 20 hours, the request can't express (docs/model/tosi.md, Not covered: active engagement shown otherwise than by the 20 hours); its 'The Opco shares also qualify as Excluded Shares of Child' it can. Parent's taxable capital gain on the sale ('excluded amount' (d)) the request can't take (it takes dividends only)."
+      ],
+      "request": {
+        "year": 2026,
+        "individual": {
+          "id": "child",
+          "birthDate": "1981-06-15",
+          "sourceIndividuals": [
+            "parent"
+          ],
+          "holdings": [
+            {
+              "corporationId": "opco",
+              "averageWeeklyHours": 10,
+              "votes": 1,
+              "value": 1
+            }
+          ]
+        },
+        "corporations": [
+          {
+            "id": "opco",
+            "servicesIncome": false,
+            "professionalCorporation": false,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": true,
+            "shareholders": [
+              {
+                "personId": "parent",
+                "value": 1,
+                "toDate": "2026-06-30"
+              },
+              {
+                "personId": "child",
+                "value": 1,
+                "fromDate": "2026-07-01"
+              }
+            ],
+            "activelyEngaged": [
+              "parent",
+              "child"
+            ]
+          }
+        ],
+        "dividends": [
+          {
+            "corporationId": "opco",
+            "taxableAmount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/dividends/0/excluded",
+          "quoted": "the dividend paid by Opco will be an Excluded Amount",
+          "value": true
+        },
+        {
+          "path": "/dividends/0/exclusion",
+          "quoted": "The Opco shares also qualify as Excluded Shares of Child",
+          "value": "EXCLUDED_SHARES"
+        },
+        {
+          "path": "/splitIncome",
+          "quoted": "the dividend paid by Opco will be an Excluded Amount",
+          "value": 0,
+          "reads": "none of it: the source gives no amount"
+        }
+      ]
+    }
+  ]
+}

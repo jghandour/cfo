@@ -1,0 +1,50 @@
+{
+  "slug": "estate-probate",
+  "entries": [
+    {
+      "id": "probate-pre-2020-application-rates",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "ESTATE_ADMINISTRATION_TAX_ACT", "section": "2(3)" },
+        { "act": "ESTATE_ADMINISTRATION_TAX_ACT", "section": "2(4)" },
+        { "act": "ESTATE_ADMINISTRATION_TAX_ACT", "section": "2(5)" },
+        { "act": "ESTATE_ADMINISTRATION_TAX_ACT", "section": "2(6)" }
+      ],
+      "formLines": [
+        { "form": "ON_ESTATE_INFORMATION_RETURN", "line": "8" }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "probateApplied only dates the deposit; the 2020-onward rate schedule (s. 2(6.1), nil on the first $50,000, $15 per $1,000 over $50,000) applies to every request and line 8 is omitted because it is always nil.",
+      "reason": "Plans start in 2026 or later and never apply for an estate certificate before January 1, 2020."
+    },
+    {
+      "id": "probate-subsequently-discovered-property",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "ESTATE_ADMINISTRATION_TAX_ACT", "section": "2(7)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses subsequently-discovered property; the estate is valued once at death.",
+      "reason": "A forward-looking household plan knows all assets at death and never files an amended return for newly discovered property."
+    },
+    {
+      "id": "probate-out-of-province-real-estate",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "A real estate asset whose provinceOrState is outside the deceased's province is excluded from valueOfEstate and reported on realEstateOutsideProvince; no probate tax is calculated in the situs jurisdiction.",
+      "reason": "Ancillary probate in another province or US state is outside the deceased's home-province probate calculation."
+    }
+  ]
+}

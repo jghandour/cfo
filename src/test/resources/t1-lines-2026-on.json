@@ -1,0 +1,78 @@
+{
+  "notes": [
+    "T1 lines 12100 to 13000 one at a time, then together, worked by hand for 2026 for a single Ontario resident aged 50 with no other income (so no CPP or EI, no Canada employment amount, no age amount, no LIFT credit, no minimum tax), from reference/tax/personal/2026/federal.json and on.json. TaxTips' calculator takes these lines as one other income, so this checks each apart. expected names the amounts of the response's people.p1.tax (a path under it), each within $1.",
+    "Each line's rule: 12100 interest is income from property (ITA s. 12(1)(c)), at its amount. 12600 net rental income is income from property less its expenses (s. 9(1)); a loss reduces total income (s. 3(d)). 12700 is the taxable capital gain, half the gain (s. 38(a)), from Schedule 3 line 19700. 12900 an RRSP withdrawal is income in full (s. 56(1)(h), s. 146(8)). 13000 other income, here a RRIF payment under 65, in full (s. 56(1)(t)). Total income (line 15000) is their sum; with no deductions it's net income (23600) and taxable income (26000).",
+    "Federal (Schedule 1): the brackets of s. 117(2), 14% to $58,523, 20.5% to $117,045, 26% to $181,440, 29% to $258,482; less the basic personal amount at 14% (s. 118(1)(c)): $16,452, reduced above $181,440 of net income toward $14,829 at $258,482. The top-up credit (s. 118(11)) is 7.14% of the credits past 14% of $58,523 ($8,193.22): none here. Net federal tax is line 42000.",
+    "Ontario (ON428): 5.05% to $53,891, 9.15% to $107,785, 11.16% to $150,000, 12.16% to $220,000; less the basic personal amount, $12,989 at 5.05% ($655.94). Surtax 20% of Ontario tax over $5,818 plus 36% over $7,446. Tax reduction (lines 74-80): 2 x $300 less Ontario tax, not below 0. Health premium on taxable income: 6% over $20,000 to $300, $300 + 6% over $36,000 to $450, $450 + 25% over $48,000 to $600, $600 + 25% over $72,000 to $750, $750 + 25% over $200,000 to $900. provincial/total is Ontario tax with the premium (line 42800).",
+    "Each line is to the cent, half up, as the return is filed."
+  ],
+  "cases": [
+    {
+      "name": "line 12100 interest and other investment income",
+      "request": {"year": 2026, "people": [{"id": "p1", "age": 50, "interestAndInvestmentIncome": 40000}]},
+      "working": [
+        "Taxable income $40,000.",
+        "Federal: 14% x 40,000 = 5,600.00, less 14% x 16,452 = 2,303.28: 3,296.72.",
+        "Ontario: 5.05% x 40,000 = 2,020.00, less 655.94: 1,364.06; no surtax; reduction 600 - 1,364.06 < 0, none; premium 300 + 6% x 4,000 = 540, capped at 450: 1,814.06.",
+        "Total 5,110.78."
+      ],
+      "expected": {"totalIncome": 40000, "taxableIncome": 40000, "netFederalTax": 3296.72, "provincial/total": 1814.06, "totalTax": 5110.78}
+    },
+    {
+      "name": "line 12600 net rental income",
+      "request": {"year": 2026, "people": [{"id": "p1", "age": 50, "rentalIncome": 22000}]},
+      "working": [
+        "Taxable income $22,000.",
+        "Federal: 14% x 22,000 = 3,080.00, less 2,303.28: 776.72.",
+        "Ontario: 5.05% x 22,000 = 1,111.00, less 655.94: 455.06; no surtax; reduction 600 - 455.06 = 144.94: 310.12; premium 6% x 2,000 = 120: 430.12.",
+        "Total 1,206.84."
+      ],
+      "expected": {"totalIncome": 22000, "taxableIncome": 22000, "netFederalTax": 776.72, "provincial/total": 430.12, "totalTax": 1206.84}
+    },
+    {
+      "name": "line 12700 taxable capital gains",
+      "request": {"year": 2026, "people": [{"id": "p1", "age": 50, "sharesGainOrLoss": 120000}]},
+      "working": [
+        "Taxable capital gain 1/2 x 120,000 = 60,000; taxable income $60,000. Minimum tax: adjusted taxable income 60,000 + 60,000 = 120,000, under the $181,440 exemption.",
+        "Federal: 14% x 58,523 = 8,193.22 + 20.5% x 1,477 = 302.785: 8,496.01 (half up), less 2,303.28: 6,192.73.",
+        "Ontario: 5.05% x 53,891 = 2,721.4955 + 9.15% x 6,109 = 558.9735: 3,280.47, less 655.94: 2,624.53; no surtax or reduction; premium 450 + 25% x 12,000, capped at 600: 3,224.53.",
+        "Total 9,417.26."
+      ],
+      "expected": {"totalIncome": 60000, "taxableCapitalGains": 60000, "taxableIncome": 60000, "netFederalTax": 6192.73, "provincial/total": 3224.53, "totalTax": 9417.26}
+    },
+    {
+      "name": "line 12900 RRSP income",
+      "request": {"year": 2026, "people": [{"id": "p1", "age": 50, "rrspIncome": 100000}]},
+      "working": [
+        "Taxable income $100,000.",
+        "Federal: 8,193.22 + 20.5% x 41,477 = 8,502.785: 16,696.01, less 2,303.28: 14,392.73.",
+        "Ontario: 2,721.4955 + 9.15% x 46,109 = 4,218.9735: 6,940.47, less 655.94: 6,284.53; surtax 20% x (6,284.53 - 5,818) = 93.31: 6,377.84; premium 600 + 25% x 28,000, capped at 750: 7,127.84.",
+        "Total 21,520.57."
+      ],
+      "expected": {"totalIncome": 100000, "taxableIncome": 100000, "netFederalTax": 14392.73, "provincial/total": 7127.84, "totalTax": 21520.57}
+    },
+    {
+      "name": "line 13000 other income",
+      "request": {"year": 2026, "people": [{"id": "p1", "age": 50, "otherIncome": 200000}]},
+      "working": [
+        "Taxable income $200,000.",
+        "Federal: 8,193.22 + 20.5% x 58,522 = 11,997.01 + 26% x 64,395 = 16,742.70 + 29% x 18,560 = 5,382.40: 42,315.33. Basic personal amount 16,452 - 1,623 x 18,560 / 77,042 = 16,061.01, at 14% 2,248.54: 40,066.79.",
+        "Ontario: 2,721.4955 + 9.15% x 53,894 = 4,931.301 + 11.16% x 42,215 = 4,711.194 + 12.16% x 50,000 = 6,080: 18,443.99, less 655.94: 17,788.05; surtax 20% x 11,970.05 = 2,394.01 + 36% x 10,342.05 = 3,723.14: 23,905.20; premium 750 + 25% x 0: 24,655.20.",
+        "Total 64,721.99."
+      ],
+      "expected": {"totalIncome": 200000, "taxableIncome": 200000, "netFederalTax": 40066.79, "provincial/total": 24655.20, "totalTax": 64721.99}
+    },
+    {
+      "name": "lines 12100 to 13000 together, with a rental loss",
+      "request": {"year": 2026, "people": [{"id": "p1", "age": 50, "interestAndInvestmentIncome": 15000, "rentalIncome": -5000,
+        "sharesGainOrLoss": 30000, "rrspIncome": 40000, "otherIncome": 15000}]},
+      "working": [
+        "Total income 15,000 - 5,000 + 1/2 x 30,000 + 40,000 + 15,000 = 80,000. Minimum tax: 80,000 + 15,000 = 95,000, under the exemption.",
+        "Federal: 8,193.22 + 20.5% x 21,477 = 4,402.785: 12,596.01, less 2,303.28: 10,292.73.",
+        "Ontario: 2,721.4955 + 9.15% x 26,109 = 2,388.9735: 5,110.47, less 655.94: 4,454.53; no surtax or reduction; premium 600 + 25% x 8,000, capped at 750: 5,204.53.",
+        "Total 15,497.26."
+      ],
+      "expected": {"totalIncome": 80000, "taxableCapitalGains": 15000, "taxableIncome": 80000, "netFederalTax": 10292.73, "provincial/total": 5204.53, "totalTax": 15497.26}
+    }
+  ]
+}

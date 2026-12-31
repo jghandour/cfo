@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "errors": [
+    {
+      "field": "filed[unknownCorp]",
+      "message": "must match a corporation in taxReturn.corporations"
+    }
+  ],
+  "status": 400,
+  "title": "Bad Request"
+}

@@ -1,0 +1,108 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 61
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0,
+    "chequingReturnRate": 0,
+    "savingsReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "sweep",
+        "name": "Sweep chequing",
+        "amount": {
+          "_type": "BALANCE"
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-31"
+        },
+        "fromAccountId": "chequing",
+        "toAccountId": "savings"
+      },
+      {
+        "id": "empty-rrsp",
+        "name": "Empty the RRSP",
+        "amount": {
+          "_type": "BALANCE"
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-06-30"
+        },
+        "fromAccountId": "rrsp",
+        "toAccountId": "savings"
+      },
+      {
+        "id": "sell-investments",
+        "name": "Sell the investments",
+        "amount": {
+          "_type": "BALANCE"
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-09-30"
+        },
+        "fromAccountId": "investments",
+        "toAccountId": "savings"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 10000,
+      "minimumBalance": 2000
+    },
+    {
+      "id": "savings",
+      "name": "Savings",
+      "_type": "SAVINGS",
+      "ownerId": "p1",
+      "balance": 0
+    },
+    {
+      "id": "rrsp",
+      "name": "RRSP",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 50000,
+        "annualReturnRate": 0
+      }
+    },
+    {
+      "id": "investments",
+      "name": "Investments",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 40000,
+        "adjustedCostBase": 30000,
+        "annualReturnRate": 0
+      }
+    }
+  ]
+}

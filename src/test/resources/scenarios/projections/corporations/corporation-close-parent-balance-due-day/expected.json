@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.activeBusinessIncome": 50000,
+  "years[year=2026].corporations.subco.nominal.activeBusinessIncome": 200000,
+  "years[year=2026].corporations.subco.nominal.tax.payments.instalments[dueDate=2026-12-31].dueDate": "2026-12-31",
+  "years[year=2026].corporations.subco.nominal.tax.provincial.businessLimit": 450000,
+  "years[year=2026].corporations.subco.nominal.tax.taxableIncome": 200000,
+  "years[year=2027].corporations.holdco.nominal.activeBusinessIncome": 50000,
+  "years[year=2027].corporations.holdco.nominal.tax.payments.balanceDue.dueDate": "2028-02-29",
+  "years[year=2027].corporations.holdco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2027].corporations.subco.nominal.tax.payments.balanceDue.dueDate": "2028-03-31",
+  "years[year=2027].corporations.subco.nominal.tax.provincial.businessLimit": 500000
+}

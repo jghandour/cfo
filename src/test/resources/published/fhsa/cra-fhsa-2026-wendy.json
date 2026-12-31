@@ -1,0 +1,37 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Participating in your FHSAs",
+    "edition": "2026",
+    "section": "Example – Finding your FHSA participation room on your notice of assessment (Wendy)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html",
+    "read": "2026-12-01"
+  },
+  "quote": "Wendy opened her first FHSA in June 2026. Wendy's FHSA participation room for 2026 was $8,000 because this was the first year she opened an FHSA. Wendy did not make any contributions to her FHSA or transfers from her RRSP to her FHSA in 2026. Her FHSA participation room for 2027 was $16,000.",
+  "cases": [
+    {
+      "name": "2026",
+      "request": {
+        "year": 2026,
+        "birthDate": "1995-01-01",
+        "firstOpenedYear": 2026
+      },
+      "expected": {
+        "excessTax.participationRoom": { "value": 8000, "as": "$8,000" },
+        "excessTax.nextParticipationRoomCarryforward": { "value": 8000, "as": "$8,000" }
+      }
+    },
+    {
+      "name": "2027",
+      "request": {
+        "year": 2027,
+        "birthDate": "1995-01-01",
+        "firstOpenedYear": 2026,
+        "fhsaCarryforward": 8000
+      },
+      "expected": {
+        "excessTax.participationRoom": { "value": 16000, "as": "$16,000" }
+      }
+    }
+  ]
+}

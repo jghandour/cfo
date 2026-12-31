@@ -1,0 +1,745 @@
+{
+  "startDate": "2026-01-01",
+  "sweeps": [
+    {
+      "_type": "ASSUMPTION",
+      "assumption": "ANNUAL_RETURN_RATE",
+      "rates": [
+        0,
+        0.03,
+        0.04,
+        0.05,
+        0.06,
+        0.07,
+        0.08,
+        0.09
+      ]
+    },
+    {
+      "_type": "ASSUMPTION",
+      "assumption": "INFLATION_RATE",
+      "rates": [
+        0,
+        0.01,
+        0.015,
+        0.02,
+        0.025,
+        0.03,
+        0.035,
+        0.04
+      ]
+    },
+    {
+      "_type": "ASSUMPTION",
+      "assumption": "WAGE_GROWTH_RATE",
+      "rates": [
+        0,
+        0.01,
+        0.02,
+        0.025,
+        0.03,
+        0.035,
+        0.04,
+        0.05
+      ]
+    },
+    {
+      "_type": "LAW",
+      "cases": [
+        {
+          "_type": "PRESET",
+          "preset": "CAPITAL_GAINS_TWO_THIRDS"
+        }
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "own": {
+        "_type": "RETIREMENT_DATE",
+        "dates": [
+          "2027-01-01"
+        ],
+        "personId": "p1"
+      },
+      "values": {
+        "_type": "RETIREMENT_DATE",
+        "dates": [
+          "2026-01-01",
+          "2028-01-01",
+          "2029-01-01",
+          "2030-01-01",
+          "2031-01-01",
+          "2032-01-01"
+        ],
+        "personId": "p1"
+      },
+      "ownAt": 1
+    },
+    {
+      "own": {
+        "_type": "OAS_START_AGE",
+        "ages": [
+          65
+        ],
+        "personId": "p1"
+      },
+      "values": {
+        "_type": "OAS_START_AGE",
+        "ages": [
+          66,
+          67,
+          68,
+          69,
+          70
+        ],
+        "personId": "p1"
+      },
+      "ownAt": 0
+    },
+    {
+      "own": {
+        "_type": "RETIREMENT_DATE",
+        "dates": [
+          "2027-01-01"
+        ],
+        "personId": "p2"
+      },
+      "values": {
+        "_type": "RETIREMENT_DATE",
+        "dates": [
+          "2026-01-01",
+          "2028-01-01",
+          "2029-01-01",
+          "2030-01-01",
+          "2031-01-01",
+          "2032-01-01"
+        ],
+        "personId": "p2"
+      },
+      "ownAt": 1
+    },
+    {
+      "own": {
+        "_type": "OAS_START_AGE",
+        "ages": [
+          65
+        ],
+        "personId": "p2"
+      },
+      "values": {
+        "_type": "OAS_START_AGE",
+        "ages": [
+          66,
+          67,
+          68,
+          69,
+          70
+        ],
+        "personId": "p2"
+      },
+      "ownAt": 0
+    },
+    {
+      "own": {
+        "_type": "DRAWDOWN_SPLIT",
+        "splits": [
+          "IN_ORDER"
+        ]
+      },
+      "values": {
+        "_type": "DRAWDOWN_SPLIT",
+        "splits": [
+          "EQUALIZE",
+          "PROPORTIONAL"
+        ]
+      }
+    },
+    {
+      "own": {
+        "_type": "SOURCE_ORDER"
+      },
+      "values": {
+        "_type": "SOURCE_ORDER",
+        "orders": [
+          {
+            "rule": "NON_REGISTERED_FIRST",
+            "sources": [
+              {
+                "_type": "ACCOUNT",
+                "accountId": "chequing"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "investments"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "tfsa"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "rrsp"
+              }
+            ]
+          },
+          {
+            "rule": "REGISTERED_FIRST",
+            "sources": [
+              {
+                "_type": "ACCOUNT",
+                "accountId": "chequing"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "rrsp"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "tfsa"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "investments"
+              }
+            ]
+          },
+          {
+            "rule": "TAX_FREE_LAST",
+            "sources": [
+              {
+                "_type": "ACCOUNT",
+                "accountId": "chequing"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "rrsp"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "investments"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "tfsa"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "own": {
+        "_type": "STRATEGY"
+      },
+      "values": {
+        "_type": "STRATEGY",
+        "presets": [
+          {
+            "sources": [
+              {
+                "_type": "ACCOUNT",
+                "accountId": "chequing"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "investments"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "rrsp"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "tfsa"
+              }
+            ],
+            "split": "EQUALIZE",
+            "strategy": "BALANCED"
+          },
+          {
+            "incomeTargets": [
+              {
+                "ends": {
+                  "_type": "PENSION_START",
+                  "pension": "OAS",
+                  "personId": "p1"
+                },
+                "floor": {
+                  "_type": "FEDERAL_BRACKET",
+                  "bracket": 1
+                },
+                "id": "rrsp-meltdown-p1",
+                "personId": "p1",
+                "starts": {
+                  "_type": "RETIREMENT",
+                  "personId": "p1"
+                }
+              }
+            ],
+            "sources": [
+              {
+                "_type": "ACCOUNT",
+                "accountId": "chequing"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "rrsp"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "investments"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "tfsa"
+              }
+            ],
+            "split": "EQUALIZE",
+            "strategy": "RRSP_MELTDOWN"
+          },
+          {
+            "incomeTargets": [
+              {
+                "floor": {
+                  "_type": "FEDERAL_BRACKET",
+                  "bracket": 1
+                },
+                "id": "fill-the-bracket-p1",
+                "personId": "p1",
+                "starts": {
+                  "_type": "RETIREMENT",
+                  "personId": "p1"
+                }
+              }
+            ],
+            "sources": [
+              {
+                "_type": "ACCOUNT",
+                "accountId": "chequing"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "investments"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "rrsp"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "tfsa"
+              }
+            ],
+            "split": "EQUALIZE",
+            "strategy": "FILL_THE_BRACKET"
+          },
+          {
+            "incomeTargets": [
+              {
+                "ceiling": {
+                  "_type": "OAS_RECOVERY_THRESHOLD"
+                },
+                "id": "under-the-oas-recovery-threshold-p1",
+                "personId": "p1",
+                "starts": {
+                  "_type": "PENSION_START",
+                  "pension": "OAS",
+                  "personId": "p1"
+                }
+              },
+              {
+                "ceiling": {
+                  "_type": "OAS_RECOVERY_THRESHOLD"
+                },
+                "id": "under-the-oas-recovery-threshold-p2",
+                "personId": "p2",
+                "starts": {
+                  "_type": "PENSION_START",
+                  "pension": "OAS",
+                  "personId": "p2"
+                }
+              }
+            ],
+            "sources": [
+              {
+                "_type": "ACCOUNT",
+                "accountId": "chequing"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "investments"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "rrsp"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "tfsa"
+              }
+            ],
+            "split": "EQUALIZE",
+            "strategy": "UNDER_THE_OAS_RECOVERY_THRESHOLD"
+          },
+          {
+            "gisCeiling": {
+              "ceiling": {
+                "_type": "GIS_THRESHOLD"
+              },
+              "starts": {
+                "_type": "PENSION_START",
+                "pension": "OAS",
+                "personId": "p1"
+              }
+            },
+            "sources": [
+              {
+                "_type": "ACCOUNT",
+                "accountId": "chequing"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "investments"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "tfsa"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "rrsp"
+              }
+            ],
+            "split": "EQUALIZE",
+            "strategy": "UNDER_THE_GIS_THRESHOLD"
+          },
+          {
+            "sources": [
+              {
+                "_type": "ACCOUNT",
+                "accountId": "chequing"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "investments"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "rrsp"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "tfsa"
+              }
+            ],
+            "split": "PROPORTIONAL",
+            "strategy": "PROPORTIONAL"
+          },
+          {
+            "incomeTargets": [
+              {
+                "ends": {
+                  "_type": "YEAR_AFTER",
+                  "event": {
+                    "_type": "AGE",
+                    "age": 71,
+                    "personId": "p1"
+                  }
+                },
+                "floor": {
+                  "_type": "FEDERAL_BRACKET",
+                  "bracket": 1
+                },
+                "id": "rrsp-meltdown-to-71-p1",
+                "personId": "p1",
+                "starts": {
+                  "_type": "RETIREMENT",
+                  "personId": "p1"
+                }
+              }
+            ],
+            "sources": [
+              {
+                "_type": "ACCOUNT",
+                "accountId": "chequing"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "rrsp"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "investments"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "tfsa"
+              }
+            ],
+            "split": "EQUALIZE",
+            "strategy": "RRSP_MELTDOWN_TO_71"
+          },
+          {
+            "incomeTargets": [
+              {
+                "floor": {
+                  "_type": "FEDERAL_BRACKET",
+                  "bracket": 2
+                },
+                "id": "empty-rrsps-before-death-p1",
+                "personId": "p1",
+                "starts": {
+                  "_type": "RETIREMENT",
+                  "personId": "p1"
+                }
+              }
+            ],
+            "sources": [
+              {
+                "_type": "ACCOUNT",
+                "accountId": "chequing"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "rrsp"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "investments"
+              },
+              {
+                "_type": "ACCOUNT",
+                "accountId": "tfsa"
+              }
+            ],
+            "split": "EQUALIZE",
+            "strategy": "EMPTY_RRSPS_BEFORE_DEATH"
+          }
+        ]
+      }
+    },
+    {
+      "own": {
+        "_type": "RRSP_DEDUCTION_FLOOR",
+        "floors": [
+          0
+        ],
+        "personId": "p1",
+        "none": [
+          true
+        ]
+      },
+      "values": {
+        "_type": "RRSP_DEDUCTION_FLOOR",
+        "floors": [
+          18929,
+          20000,
+          24870,
+          36000,
+          38500,
+          53891,
+          58523,
+          94901,
+          95323,
+          107785,
+          111809,
+          117045,
+          150000,
+          181440,
+          220000,
+          258482
+        ],
+        "personId": "p1",
+        "none": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "ownAt": 0
+    },
+    {
+      "own": {
+        "_type": "RRSP_DEDUCTION_FLOOR",
+        "floors": [
+          0
+        ],
+        "personId": "p2",
+        "none": [
+          true
+        ]
+      },
+      "values": {
+        "_type": "RRSP_DEDUCTION_FLOOR",
+        "floors": [
+          18929,
+          20000,
+          24870,
+          36000,
+          38500,
+          53891,
+          58523,
+          94901,
+          95323,
+          107785,
+          111809,
+          117045,
+          150000,
+          181440,
+          220000,
+          258482
+        ],
+        "personId": "p2",
+        "none": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "ownAt": 0
+    },
+    {
+      "own": {
+        "_type": "RRIF_CONVERSION",
+        "accountId": "rrsp"
+      },
+      "values": {
+        "_type": "RRIF_CONVERSION",
+        "accountId": "rrsp",
+        "converts": [
+          {
+            "_type": "RETIREMENT",
+            "personId": "p1"
+          },
+          {
+            "_type": "AGE",
+            "age": 65,
+            "personId": "p1"
+          }
+        ]
+      }
+    },
+    {
+      "own": {
+        "_type": "PENSION_SPLIT_SHARE",
+        "fromId": "p1"
+      },
+      "values": {
+        "_type": "PENSION_SPLIT_SHARE",
+        "fromId": "p1",
+        "shares": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "stepShare": 0.05
+      }
+    },
+    {
+      "own": {
+        "_type": "PENSION_SPLIT_SHARE",
+        "fromId": "p2"
+      },
+      "values": {
+        "_type": "PENSION_SPLIT_SHARE",
+        "fromId": "p2",
+        "shares": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "stepShare": 0.05
+      }
+    },
+    {
+      "own": {
+        "_type": "GAINS_REALIZED",
+        "accountId": "investments",
+        "realizings": [
+          {
+            "_type": "NEVER"
+          }
+        ]
+      },
+      "values": {
+        "_type": "GAINS_REALIZED",
+        "accountId": "investments",
+        "realizings": [
+          {
+            "_type": "EACH",
+            "gains": {
+              "amount": {
+                "_type": "UNREALIZED_GAINS"
+              }
+            }
+          },
+          {
+            "_type": "EACH",
+            "gains": {
+              "amount": {
+                "_type": "UNREALIZED_GAINS"
+              },
+              "ends": {
+                "_type": "AGE",
+                "age": 65,
+                "personId": "p2"
+              },
+              "starts": {
+                "_type": "RETIREMENT",
+                "personId": "p2"
+              }
+            }
+          },
+          {
+            "_type": "EACH",
+            "gains": {
+              "amount": {
+                "_type": "UNREALIZED_GAINS"
+              },
+              "ends": {
+                "_type": "AGE",
+                "age": 71,
+                "personId": "p2"
+              },
+              "starts": {
+                "_type": "RETIREMENT",
+                "personId": "p2"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

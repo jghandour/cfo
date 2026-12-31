@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.portfolio": 11033.45,
+  "years[year=2026].household.income.nominal.salary": 47388.62,
+  "years[year=2026].nominal.taxWithheld": 5810.7,
+  "years[year=2026].corporations.opco.nominal.netAssets": -12611.37,
+  "years[year=2026].corporations.opco.nominal.payrollRemittancesOwing": 11033.44,
+  "years[year=2027].household.taxes.p1.nominal.netIncome": 12611.38,
+  "years[year=2026].corporations.opco.nominal.salariesOwing": 12611.38,
+  "years[year=2026].nominal.payrollDeductions": 2611.37,
+  "years[year=2026].corporations.opco.nominal.payroll": 49999.99,
+  "years[year=2026].corporations.opco.nominal.sales": 8966.55
+}

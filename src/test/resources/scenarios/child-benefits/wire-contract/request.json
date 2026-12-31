@@ -1,0 +1,21 @@
+{
+  "benefitYear": 2026,
+  "netIncome": 30000,
+  "children": [
+    {
+      "name": "Jamie",
+      "birthDate": "2015-04-10",
+      "disabilityTaxCreditYears": [
+        2027
+      ]
+    },
+    {
+      "name": "Kim",
+      "birthDate": "2020-02-02",
+      "died": "2026-11-10",
+      "disabilityTaxCreditYears": [
+        2026
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "years[year=2026].household.accounts.rrif.nominal.personal.minimumWithdrawal": 10000,
+  "years[year=2026].household.accounts.rrif.nominal.personal.taxedAtDeath": 180000,
+  "years[year=2026].household.taxes.p1.nominal.income.pensionIncome": 10000
+}

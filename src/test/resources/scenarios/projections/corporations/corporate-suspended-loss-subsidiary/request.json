@@ -1,0 +1,160 @@
+{
+  "startDate": "2026-01-01",
+  "harvestLosses": false,
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 50
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "subco-sale",
+        "name": "SubCo sells its XEQT",
+        "amount": {
+          "_type": "FIXED",
+          "value": 20000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "fromAccountId": "subco-a",
+        "toAccountId": "subco-chequing"
+      },
+      {
+        "id": "holdco-buy",
+        "name": "HoldCo buys XEQT",
+        "amount": {
+          "_type": "FIXED",
+          "value": 20000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-10"
+        },
+        "fromAccountId": "holdco-chequing",
+        "toAccountId": "holdco-d"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 20000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-c",
+          "name": "Investments C",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "c-equity",
+                "name": "S&P 500 ETF",
+                "security": "VFV",
+                "balance": 50000,
+                "adjustedCostBase": 10000,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "holdco-d",
+          "name": "Investments D",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "d-equity",
+                "name": "All-equity ETF",
+                "security": "XEQT",
+                "balance": 0,
+                "adjustedCostBase": 0,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "subco",
+      "name": "SubCo",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "holdco"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "subco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 10000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "subco-a",
+          "name": "Investments A",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "a-equity",
+                "name": "All-equity ETF",
+                "security": "XEQT",
+                "balance": 20000,
+                "adjustedCostBase": 30000,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

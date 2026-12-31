@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-investments.income": 498.08,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-investments.realizedGain": -498.08,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-investments.withdrawals": 10000,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-savings.closing": 10000,
+  "years[year=2026].corporations.holdco.nominal.realizedGain": -498.08,
+  "years[year=2026].corporations.holdco.nominal.tax.dividendsToRecoverRdtoh.eligible": 498.26,
+  "years[year=2026].corporations.holdco.nominal.tax.netIncome": 498,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule53.grip": 498,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0
+}

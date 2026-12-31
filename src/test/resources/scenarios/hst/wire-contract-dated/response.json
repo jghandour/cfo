@@ -1,0 +1,172 @@
+{
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "HST"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "HST_REPORTING"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "fiscalYear": {
+    "end": "2026-12-31",
+    "start": "2026-01-01"
+  },
+  "province": "ON",
+  "quick": {
+    "collected": 7458,
+    "eligible": true,
+    "fiscalYearRevenue": 113000,
+    "inEffectNextYear": true,
+    "kept": 2292,
+    "netTax": 10578,
+    "regularPeriodsNetTax": 3120,
+    "remittanceRate": 0.088,
+    "remittedOnRevenue": 7458,
+    "salesAndOtherRevenue": 84750,
+    "totalTaxAndAdjustments": 7458,
+    "adjustmentsDeducted": 0,
+    "ineligibleSuppliesTax": 0,
+    "inputTaxCredits": 0,
+    "totalCreditsAndAdjustments": 0,
+    "adjustmentsAdded": 0
+  },
+  "quickMethodElection": {
+    "inEffectFrom": "2026-04-01",
+    "totalThresholdAmount": 113000
+  },
+  "quickMethodSaving": {
+    "amount": 1902,
+    "saves": true
+  },
+  "rate": 0.13,
+  "regular": {
+    "collected": 13000,
+    "inputTaxCredits": 520,
+    "netTax": 12480,
+    "salesAndOtherRevenue": 100000,
+    "totalCreditsAndAdjustments": 520,
+    "totalTaxAndAdjustments": 13000,
+    "adjustmentsAdded": 0,
+    "adjustmentsDeducted": 0
+  },
+  "reporting": {
+    "annual": {
+      "end": "2026-12-31",
+      "instalment": 2644.5,
+      "instalmentDueMonthsAfterQuarter": 1,
+      "instalments": [
+        {
+          "amount": 2644.5,
+          "dueDate": "2026-04-30",
+          "paymentDate": "2026-04-30"
+        },
+        {
+          "amount": 2644.5,
+          "dueDate": "2026-07-30",
+          "paymentDate": "2026-07-30"
+        },
+        {
+          "amount": 2644.5,
+          "dueDate": "2026-10-30",
+          "paymentDate": "2026-10-30"
+        },
+        {
+          "amount": 2644.5,
+          "dueDate": "2027-01-31",
+          "paymentDate": "2027-02-01"
+        }
+      ],
+      "instalmentsPaid": 10578,
+      "instalmentsRequired": true,
+      "netTax": 10578,
+      "returnDue": {
+        "dueDate": "2027-03-31",
+        "paymentDate": "2027-03-31"
+      },
+      "returnDueMonthsAfterPeriod": 3,
+      "totalOtherCredits": 10578,
+      "amountOwing": 0,
+      "balance": 0,
+      "balanceAfterOtherDebits": 0,
+      "refundClaimed": 0
+    },
+    "netTax": 10578,
+    "period": "QUARTERLY",
+    "periods": [
+      {
+        "end": "2026-03-31",
+        "period": "QUARTERLY",
+        "returnDue": {
+          "dueDate": "2026-04-30",
+          "paymentDate": "2026-04-30"
+        },
+        "start": "2026-01-01",
+        "fromMonth": 1,
+        "toMonth": 3
+      },
+      {
+        "end": "2026-06-30",
+        "period": "QUARTERLY",
+        "returnDue": {
+          "dueDate": "2026-07-30",
+          "paymentDate": "2026-07-30"
+        },
+        "start": "2026-04-01",
+        "fromMonth": 4,
+        "toMonth": 6
+      },
+      {
+        "end": "2026-09-30",
+        "period": "QUARTERLY",
+        "returnDue": {
+          "dueDate": "2026-10-30",
+          "paymentDate": "2026-10-30"
+        },
+        "start": "2026-07-01",
+        "fromMonth": 7,
+        "toMonth": 9
+      },
+      {
+        "end": "2026-12-31",
+        "period": "QUARTERLY",
+        "returnDue": {
+          "dueDate": "2027-01-31",
+          "paymentDate": "2027-02-01"
+        },
+        "start": "2026-10-01",
+        "fromMonth": 10,
+        "toMonth": 12
+      }
+    ],
+    "returnDueMonthsAfterPeriod": 1,
+    "electablePeriods": [
+      "ANNUAL",
+      "MONTHLY"
+    ],
+    "thresholdAmount": 100000
+  },
+  "simplified": {
+    "collected": 13000,
+    "eligible": true,
+    "inputTaxCredits": 520,
+    "netTax": 12480,
+    "purchasesIncludingTax": 4520,
+    "salesAndOtherRevenue": 100000,
+    "totalCreditsAndAdjustments": 520,
+    "totalTaxAndAdjustments": 13000,
+    "adjustmentsAdded": 0,
+    "adjustmentsDeducted": 0
+  }
+}

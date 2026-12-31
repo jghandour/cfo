@@ -1,0 +1,24 @@
+{
+  "remitting": {
+    "secondYearBefore": {
+      "required": -1,
+      "months": 1
+    }
+  },
+  "employees": [
+    {
+      "yearToDate": {
+        "cpp": -5
+      },
+      "pays": [
+        {
+          "year": 2026,
+          "frequency": "SINGLE",
+          "grossPay": -1,
+          "age": 10,
+          "provincialReductionDependants": -1
+        }
+      ]
+    }
+  ]
+}

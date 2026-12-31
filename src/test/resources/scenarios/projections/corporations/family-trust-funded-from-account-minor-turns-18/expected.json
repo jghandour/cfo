@@ -1,0 +1,11 @@
+{
+  "years[year=2026].trusts.family-trust.nominal.investments": 100000,
+  "years[year=2027].trusts.family-trust.nominal.investments": 100000,
+  "years[year=2026].nominal.income": 3000,
+  "years[year=2027].nominal.income": 3000,
+  "years[year=2026].trusts.family-trust.nominal.cash": 0,
+  "years[year=2027].trusts.family-trust.nominal.cash": 0,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 5000,
+  "years[year=2027].trusts.family-trust.nominal.tax.otherInvestmentIncome": 5000,
+  "summary.milestones[type=TODAY].nominal.household": 100000
+}

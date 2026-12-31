@@ -1,0 +1,114 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "T4012 T2 Corporation – Income Tax Guide",
+    "edition": "T4012(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-2-page-2-t2-return.html",
+    "read": "2026-11-11",
+    "section": "Chapter 2, Schedule 9, Related and Associated Corporations: When is a corporation associated? Condition 1"
+  },
+  "quote": "The corporations are associated if one corporation controls the other. Corp X owns 100% of the voting shares of Corp Y, which in turn owns 51% of the voting shares of Corp Z. Corp X is associated with Corp Y because it exerts direct control over it. Corp X is associated with Corp Z because it exerts indirect control over it.",
+  "notes": "Each corporation has one class, voting common shares; Corp Z's other 49% are held at arm's length (left out). Who holds Corp X isn't given: one person, Alex. s. 256(1)(a).",
+  "request": {
+    "year": 2026,
+    "individuals": [
+      {
+        "id": "alex"
+      }
+    ],
+    "corporations": [
+      {
+        "id": "x",
+        "name": "Corp X"
+      },
+      {
+        "id": "y",
+        "name": "Corp Y"
+      },
+      {
+        "id": "z",
+        "name": "Corp Z"
+      }
+    ],
+    "periods": [
+      {
+        "startDate": "2026-01-01",
+        "relatedIndividuals": [],
+        "corporations": [
+          {
+            "corporationId": "x",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "alex",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          },
+          {
+            "corporationId": "y",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "x",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          },
+          {
+            "corporationId": "z",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "y",
+                "shareClassId": "common",
+                "shares": 51
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "Corp X is associated with Corp Z",
+      "path": "associatedGroups",
+      "value": [
+        {
+          "corporationIds": [
+            "x",
+            "y",
+            "z"
+          ]
+        }
+      ]
+    }
+  ]
+}

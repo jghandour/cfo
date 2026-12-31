@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.taxableIncome": 50000,
+  "years[year=2026].household.dividends.p2.nominal.total": 5000,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 23100,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 23100,
+  "years[year=2026].household.taxes.p2.nominal.provincial.splitIncomeTax": 1416.57,
+  "years[year=2026].household.taxes.p2.nominal.provincial.tax": 726.57,
+  "years[year=2026].household.taxes.p2.nominal.provincial.total": 726.57,
+  "years[year=2027].corporations.holdco.nominal.tax.taxableIncome": 50000,
+  "years[year=2027].nominal.income": 10000,
+  "years[year=2027].nominal.sources.income": 10000
+}

@@ -1,0 +1,32 @@
+# Calculators whose differential reference model has been retired after passing
+# JaCoCo branch coverage (>= 95% on calculation and validation classes) and PIT
+# mutation testing (docs/testing.md, Coverage and mutation gates).
+#
+# One fully-qualified Calculator interface name per line. SpecificationRulesTest
+# checks that each entry is a live Calculator interface and has a non-specification
+# unit/property test suite in its package (plus PublishedExamplesTest where applicable).
+com.jagsits.financial.accounting.compliance.ComplianceCalculator
+com.jagsits.financial.accounting.gifi.GifiCalculator
+com.jagsits.financial.accounting.reconcile.ReconcileCalculator
+com.jagsits.financial.capital.CapitalPropertyCalculator
+com.jagsits.financial.corporate.association.AssociationCalculator
+com.jagsits.financial.estate.EstateIncomeTaxCalculator
+com.jagsits.financial.estate.ProbateCalculator
+com.jagsits.financial.estate.PropertyAtDeathCalculator
+com.jagsits.financial.estate.SharesAtDeathCalculator
+com.jagsits.financial.hst.HstCalculator
+com.jagsits.financial.personal.attribution.CorporateAttributionCalculator
+com.jagsits.financial.personal.attribution.SpousalAttributionCalculator
+com.jagsits.financial.personal.benefit.child.ChildBenefitCalculator
+com.jagsits.financial.personal.benefit.credit.SalesTaxCreditCalculator
+com.jagsits.financial.personal.benefit.oas.GisCalculator
+com.jagsits.financial.personal.benefit.oas.OasCalculator
+com.jagsits.financial.personal.registered.FhsaCalculator
+com.jagsits.financial.personal.registered.RespCalculator
+com.jagsits.financial.personal.registered.RrspCalculator
+com.jagsits.financial.personal.registered.TfsaCalculator
+com.jagsits.financial.personal.registered.WithdrawalLimitsCalculator
+com.jagsits.financial.personal.shareholder.ShareholderDebtCalculator
+com.jagsits.financial.personal.tosi.TosiCalculator
+com.jagsits.financial.realty.LandTransferTaxCalculator
+com.jagsits.financial.realty.RealPropertyCalculator

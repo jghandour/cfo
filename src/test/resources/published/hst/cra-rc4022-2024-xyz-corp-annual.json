@@ -1,0 +1,48 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4022, General Information for GST/HST Registrants",
+    "edition": "RC4022(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+    "read": "2026-11-01",
+    "section": "Reporting periods, When does your reporting period change?: \"Example\" (XYZ Corp, annual)"
+  },
+  "quote": "XYZ Corp is a registrant with an annual reporting period and a fiscal year end of December 31. In 2024, it had taxable sales of $500,000 in its first fiscal quarter, $750,000 in its second fiscal quarter, $1,000,000 in its third fiscal quarter, and $1,500,000 in its last fiscal quarter. XYZ Corp has a quarterly reporting period beginning January 1, 2025 , as it went over $1,500,000 in its 2024 fiscal year but not in its first two fiscal quarters of 2024.",
+  "notes": "As in ABC Corp's example, 2023's threshold amount isn't given: the request takes $1,000,000. 2025's quarterly period is the next year's request (its priorSupplies $3,750,000). The guide gives each quarter's sales: the request's months take each in the quarter's first month, which no figure checked here depends on (the thresholds read the quarters).",
+  "request": {
+    "sales": 3750000,
+    "priorSuppliesInCanada": 1000000,
+    "priorPeriod": "ANNUAL",
+    "months": [
+      {"sales": 500000},
+      {"sales": 0},
+      {"sales": 0},
+      {"sales": 750000},
+      {"sales": 0},
+      {"sales": 0},
+      {"sales": 1000000},
+      {"sales": 0},
+      {"sales": 0},
+      {"sales": 1500000},
+      {"sales": 0},
+      {"sales": 0}
+    ]
+  },
+  "expected": [
+    {
+      "as": "an annual reporting period",
+      "path": "reporting.period",
+      "value": "ANNUAL"
+    },
+    {
+      "as": "but not in its first two fiscal quarters of 2024",
+      "path": "reporting.annual.lastQuarter",
+      "value": null
+    },
+    {
+      "as": "a quarterly reporting period beginning January 1, 2025",
+      "path": "reporting.monthlyFromQuarter",
+      "value": null
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.netWorth.household": -16661.71,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 16661.71,
+  "years[year=2026].nominal.netWorth.corporations": 30000,
+  "years[year=2027].nominal.netWorth.corporations": 30000,
+  "years[year=2026].trusts.family-trust.nominal.cash": 120000,
+  "years[year=2027].trusts.family-trust.nominal.cash": 120000,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 138000,
+  "years[year=2026].corporations.opco.nominal.tax.partIVTax": 0,
+  "summary.milestones[type=END_OF_PLAN].nominal.corporations": 30000,
+  "summary.milestones[type=TODAY].nominal.corporations": 150000
+}

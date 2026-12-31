@@ -1,0 +1,25 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Tax on a bonus, retroactive pay increase or other non-periodic payment (T4127, chapter 4, Option 1): the year's tax (T1 + T2) on the annualized regular pay plus the year's non-periodic payments with this one, less the same without it.",
+      "Where the employee's total remuneration from the employer, the payment included, may reasonably be expected not to exceed $5,000 in the year, a flat rate of the payment instead (Income Tax Regulations s. 103(1)): the federal part, 'in any province, 10 per cent'. The test is on the remuneration, gross; where it's over $5,000, the federal part of the bonus method (s. 103(2)). T4127 deducts 15% outside Quebec on its own test, the year's income with the payment (A in the first step) $5,000 or less: the province's part and its test are the province's (payroll/non-periodic/<province>.json)."
+    ]
+  },
+  "lowIncome": {
+    "remunerationUpTo": 5000,
+    "rate": 0.10
+  },
+  "sources": [
+    {
+      "name": "Income Tax Regulations, C.R.C., c. 945, s. 103(1)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/FullText.html",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "CRA T4127 Payroll Deductions Formulas, 122nd edition (Jan 1, 2026), chapter 4: tax calculation formulas for bonuses, retroactive pay increases and other non-periodic payments",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+      "retrieved": "2026-10-30"
+    }
+  ]
+}

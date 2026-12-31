@@ -1,0 +1,637 @@
+{
+  "source": {
+    "publisher": "ESDC",
+    "document": "Old Age Security (OAS) - Table of Benefit Amounts by marital status and income level",
+    "edition": "October to December 2026, table5.xlsx (dataset modified 2026-09-29), cells to the cent",
+    "section": "Table 5 - Allowance for the Survivor",
+    "url": "https://open.canada.ca/data/en/dataset/dfa4daf1-669e-4514-82cd-982f27707ed0",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Each case is a row: income_from (the base calendar year 2025's income, without the OAS pension and the GIS, as the data dictionary says; a couple's combined) is the request's income, in October 2026.",
+    "Rows are picked: the first and last three, about every sixteenth, and either side of where the top-up ends or the amount steps up.",
+    "The survivor's own income (OAS Act s. 22(4), 22.1(3))."
+  ],
+  "cases": [
+    {
+      "quote": "income_from 0.00, income_to 47.99, alws 1549.77, topup 176.41, alwstotal 1726.18",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 1549.77",
+          "value": 1549.77
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 176.41",
+          "value": 176.41
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 1726.18",
+          "value": 1726.18
+        }
+      ]
+    },
+    {
+      "quote": "income_from 48.00, income_to 95.99, alws 1546.77, topup 176.41, alwstotal 1723.18",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 48
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 1546.77",
+          "value": 1546.77
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 176.41",
+          "value": 176.41
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 1723.18",
+          "value": 1723.18
+        }
+      ]
+    },
+    {
+      "quote": "income_from 96.00, income_to 143.99, alws 1543.77, topup 176.41, alwstotal 1720.18",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 96
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 1543.77",
+          "value": 1543.77
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 176.41",
+          "value": 176.41
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 1720.18",
+          "value": 1720.18
+        }
+      ]
+    },
+    {
+      "quote": "income_from 2832.00, income_to 2863.99, alws 1372.77, topup 159.41, alwstotal 1532.18",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 2832
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 1372.77",
+          "value": 1372.77
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 159.41",
+          "value": 159.41
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 1532.18",
+          "value": 1532.18
+        }
+      ]
+    },
+    {
+      "quote": "income_from 4656.00, income_to 4687.99, alws 1258.77, topup 121.41, alwstotal 1380.18",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 4656
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 1258.77",
+          "value": 1258.77
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 121.41",
+          "value": 121.41
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 1380.18",
+          "value": 1380.18
+        }
+      ]
+    },
+    {
+      "quote": "income_from 6480.00, income_to 6511.99, alws 1144.77, topup 83.41, alwstotal 1228.18",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 6480
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 1144.77",
+          "value": 1144.77
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 83.41",
+          "value": 83.41
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 1228.18",
+          "value": 1228.18
+        }
+      ]
+    },
+    {
+      "quote": "income_from 8304.00, income_to 8335.99, alws 1030.77, topup 45.41, alwstotal 1076.18",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 8304
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 1030.77",
+          "value": 1030.77
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 45.41",
+          "value": 45.41
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 1076.18",
+          "value": 1076.18
+        }
+      ]
+    },
+    {
+      "quote": "income_from 10128.00, income_to 10159.99, alws 916.77, topup 7.41, alwstotal 924.18",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 10128
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 916.77",
+          "value": 916.77
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 7.41",
+          "value": 7.41
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 924.18",
+          "value": 924.18
+        }
+      ]
+    },
+    {
+      "quote": "income_from 10464.00, income_to 10495.99, alws 895.77, topup 0.41, alwstotal 896.18",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 10464
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 895.77",
+          "value": 895.77
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 0.41",
+          "value": 0.41
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 896.18",
+          "value": 896.18
+        }
+      ]
+    },
+    {
+      "quote": "income_from 10496.00, income_to 10511.99, alws 895.77, topup 0.00, alwstotal 895.77",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 10496
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 895.77",
+          "value": 895.77
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 895.77",
+          "value": 895.77
+        }
+      ]
+    },
+    {
+      "quote": "income_from 12816.00, income_to 12839.99, alws 763.27, topup 0.00, alwstotal 763.27",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 12816
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 763.27",
+          "value": 763.27
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 763.27",
+          "value": 763.27
+        }
+      ]
+    },
+    {
+      "quote": "income_from 14640.00, income_to 14663.99, alws 687.27, topup 0.00, alwstotal 687.27",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 14640
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 687.27",
+          "value": 687.27
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 687.27",
+          "value": 687.27
+        }
+      ]
+    },
+    {
+      "quote": "income_from 16464.00, income_to 16487.99, alws 611.27, topup 0.00, alwstotal 611.27",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 16464
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 611.27",
+          "value": 611.27
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 611.27",
+          "value": 611.27
+        }
+      ]
+    },
+    {
+      "quote": "income_from 18288.00, income_to 18311.99, alws 535.27, topup 0.00, alwstotal 535.27",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 18288
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 535.27",
+          "value": 535.27
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 535.27",
+          "value": 535.27
+        }
+      ]
+    },
+    {
+      "quote": "income_from 20112.00, income_to 20135.99, alws 459.27, topup 0.00, alwstotal 459.27",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 20112
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 459.27",
+          "value": 459.27
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 459.27",
+          "value": 459.27
+        }
+      ]
+    },
+    {
+      "quote": "income_from 21936.00, income_to 21959.99, alws 383.27, topup 0.00, alwstotal 383.27",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 21936
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 383.27",
+          "value": 383.27
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 383.27",
+          "value": 383.27
+        }
+      ]
+    },
+    {
+      "quote": "income_from 23760.00, income_to 23783.99, alws 307.27, topup 0.00, alwstotal 307.27",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 23760
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 307.27",
+          "value": 307.27
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 307.27",
+          "value": 307.27
+        }
+      ]
+    },
+    {
+      "quote": "income_from 25584.00, income_to 25607.99, alws 231.27, topup 0.00, alwstotal 231.27",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 25584
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 231.27",
+          "value": 231.27
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 231.27",
+          "value": 231.27
+        }
+      ]
+    },
+    {
+      "quote": "income_from 27408.00, income_to 27431.99, alws 155.27, topup 0.00, alwstotal 155.27",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 27408
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 155.27",
+          "value": 155.27
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 155.27",
+          "value": 155.27
+        }
+      ]
+    },
+    {
+      "quote": "income_from 29232.00, income_to 29255.99, alws 79.27, topup 0.00, alwstotal 79.27",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 29232
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 79.27",
+          "value": 79.27
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 79.27",
+          "value": 79.27
+        }
+      ]
+    },
+    {
+      "quote": "income_from 31056.00, income_to 31079.99, alws 3.27, topup 0.00, alwstotal 3.27",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 31056
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 3.27",
+          "value": 3.27
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 3.27",
+          "value": 3.27
+        }
+      ]
+    },
+    {
+      "quote": "income_from 31080.00, income_to 31103.99, alws 2.27, topup 0.00, alwstotal 2.27",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 31080
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 2.27",
+          "value": 2.27
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 2.27",
+          "value": 2.27
+        }
+      ]
+    },
+    {
+      "quote": "income_from 31104.00, income_to 31127.99, alws 1.27, topup 0.00, alwstotal 1.27",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 31104
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 1.27",
+          "value": 1.27,
+          "law": {
+            "provision": "Old Age Security Regulations, C.R.C., c. 1246, s. 6",
+            "words": "Where a spouse, common-law partner or survivor is entitled under Part III of the Act to an allowance in an amount that does not exceed $2 monthly, an allowance of $2 is payable monthly to that spouse, common-law partner or survivor.",
+            "value": 2
+          }
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 1.27",
+          "value": 1.27,
+          "law": {
+            "provision": "Old Age Security Regulations, C.R.C., c. 1246, s. 6",
+            "words": "Where a spouse, common-law partner or survivor is entitled under Part III of the Act to an allowance in an amount that does not exceed $2 monthly, an allowance of $2 is payable monthly to that spouse, common-law partner or survivor.",
+            "value": 2
+          }
+        }
+      ]
+    },
+    {
+      "quote": "income_from 31128.00, income_to 31151.99, alws 0.27, topup 0.00, alwstotal 0.27",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 31128
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/base",
+          "quoted": "alws 0.27",
+          "value": 0.27,
+          "law": {
+            "provision": "Old Age Security Regulations, C.R.C., c. 1246, s. 6",
+            "words": "Where a spouse, common-law partner or survivor is entitled under Part III of the Act to an allowance in an amount that does not exceed $2 monthly, an allowance of $2 is payable monthly to that spouse, common-law partner or survivor.",
+            "value": 2
+          }
+        },
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "alwstotal 0.27",
+          "value": 0.27,
+          "law": {
+            "provision": "Old Age Security Regulations, C.R.C., c. 1246, s. 6",
+            "words": "Where a spouse, common-law partner or survivor is entitled under Part III of the Act to an allowance in an amount that does not exceed $2 monthly, an allowance of $2 is payable monthly to that spouse, common-law partner or survivor.",
+            "value": 2
+          }
+        }
+      ]
+    }
+  ]
+}

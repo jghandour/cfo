@@ -1,0 +1,67 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 61
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "taxYearEnd": "--06-30",
+      "instalments": "QUARTERLY",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "opening": {
+        "taxableIncome": 600000,
+        "federalTax": 90000,
+        "provincialTax": 69000,
+        "smallBusinessDeductionClaimed": false
+      },
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 200000
+        }
+      },
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 500000,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ]
+}

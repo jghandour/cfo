@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 19836.49,
+  "years[year=2027].household.accounts.investments.nominal.personal.gainAtDeath": -50000,
+  "years[year=2027].household.taxes.p1.nominal.income.realEstateGainOrLoss": 300000,
+  "years[year=2027].household.taxes.p1.nominal.taxableCapitalGains": 125000,
+  "years[year=2027].household.taxes.p1.nominal.allowableDonations": 90000,
+  "years[year=2027].household.taxes.p1.nominal.federalDonationCredit": 26070
+}

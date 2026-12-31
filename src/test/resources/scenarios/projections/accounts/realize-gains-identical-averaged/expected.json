@@ -1,0 +1,11 @@
+{
+  "years[year=2026].household.accounts.alex-a.nominal.harvestedGain": 350,
+  "years[year=2026].household.accounts.alex-b.nominal.harvestedGain": 350,
+  "years[year=2026].household.accounts.alex-a.nominal.adjustedCostBase": 1000,
+  "years[year=2026].household.accounts.alex-b.nominal.adjustedCostBase": 1000,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 700,
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 350,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.capitalGainsOrLosses": 700,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.taxableCapitalGains": 350,
+  "years[year=2026].corporations.holdco.nominal.tax.cda.closing": 350
+}

@@ -1,0 +1,71 @@
+{
+  "year": 2025,
+  "status": "verified",
+  "notes": {
+    "indexing": "2025's YMPE is the one CRA publishes, $71,300 (T4127 Table 8.3), its unrounded $71,343.40 the base the next year's chain starts from (s. 18(1)(c): the preceding year's 'calculated without reference to subsections (2) and (3)'); its YAMPE is 1.14 \u00d7 the YMPE, rounded down to $100 (s. 18.1(1)(b), (2)): $81,282, so $81,200.",
+    "general": [
+      "Self-employed pay both employee and employer shares (double the rates).",
+      "The employer contributes the same amount as the employee (employerFactor 1.0; CRA: 'you also have to pay the employer's share of CPP contributions')",
+      "Benefit amounts (maximum pension at 65, OAS) belong with the CPP/OAS step and are not captured here."
+    ],
+    "maxEmployeeContributions": {
+      "base": 3356.1,
+      "firstAdditional": 678.0,
+      "total": 4034.1,
+      "secondAdditional": 396.0
+    },
+    "employeeRates.total": 0.0595
+  },
+  "ympe": 71300,
+  "ympeBeforeRounding": 71343.4,
+  "yampe": 81200,
+  "contributionStartAge": 18,
+  "contributionEndAge": 70,
+  "stopElectionAge": 65,
+  "yampeFactor": 1.14,
+  "indexing": {
+    "ratioDecimals": null,
+    "roundTo": 100,
+    "rounding": "DOWN"
+  },
+  "basicExemption": 3500,
+  "employeeRates": {
+    "baseRate": 0.0495,
+    "firstAdditionalRate": 0.01,
+    "secondAdditionalRate": 0.04
+  },
+  "employerFactor": 1.0,
+  "actualBaseContributionShare": 0.831933,
+  "sources": [
+    {
+      "name": "CRA Schedule 8, 5000-S8 E (25) Part 3, line 9: the actual base contributions are box 16 \u00d7 83.1933%, the form's figure (the CPP Act sets what ss. 8(1) and (1.1) require, not how one deduction of both divides)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-s8/5000-s8-25e.pdf",
+      "retrieved": "2026-11-18"
+    },
+    {
+      "name": "CRA T4127 Payroll Deductions Formulas, 120th edition (Jan 1, 2025), Tables 8.3-8.6 (2025's YMPE $71,300 and its unrounded $71,343.40, the YAMPE $81,200, the basic exemption $3,500, the rates and maximums: base $3,356.10, first additional $678.00, second additional $396.00, total $4,034.10)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-25e.pdf",
+      "retrieved": "2026-11-06"
+    },
+    {
+      "name": "Interpretation Act s.30 and s.28 (an age, contributionStartAge's and contributionEndAge's, is attained at the commencement of the birthday's anniversary; one born February 29 reaches it on February 28 in a common year, as a period of months ends on a shorter month's last day)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-21/section-30.html",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "Canada Pension Plan s.18 (YMPE: preceding year's before rounding \u00d7 the wage ratio, the next multiple of $100 below) and s.18.1 (YAMPE: 1.14 \u00d7 the YMPE after 2025, the next multiple of $100 below)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-18.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Canada Pension Plan ss. 11.1(2) and 11.2, Schedules 1 and 2: the contribution rates (4.95%; the first additional 1% and the second 4% from 2024; employers the same)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/FullText.html",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Canada Pension Plan s. 12(1)(c): the election to stop contributing excludes pay received after the employee reaches 65 (stopElectionAge) while a retirement pension is payable",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-12.html",
+      "retrieved": "2026-11-01"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.netAssets": 956521.74,
+  "years[year=2026].corporations.holdco.nominal.tax.cda.closing": 10000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule89.balance": 10000,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 142544.77,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 43478.26,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 956521.74,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 50000,
+  "years[year=2026].household.taxes.p1.nominal.t5Slips[payerId=holdco].nonEligibleDividends": 43478.26,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 50000,
+  "years[year=2026].nominal.netWorth.household": 142544.77
+}

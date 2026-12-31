@@ -1,0 +1,117 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "sam",
+      "name": "Sam",
+      "birthDate": "1980-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 48
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "alex",
+      "name": "Alex",
+      "birthDate": "1958-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 70
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "alex",
+        "sam"
+      ],
+      "startDate": "1998-01-01",
+      "endDate": "2003-01-01",
+      "divorceDate": "2004-01-01"
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "sam"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "sam",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "family-trust",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100,
+              "adjustedCostBase": 100000
+            }
+          ]
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 60000,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ],
+  "trusts": [
+    {
+      "id": "family-trust",
+      "name": "Family trust",
+      "created": "2006-06-30",
+      "beneficiaries": [
+        {
+          "beneficiaryId": "sam"
+        }
+      ],
+      "rollout": {
+        "date": "2027-03-31",
+        "distributions": [
+          {
+            "personId": "sam",
+            "share": 1
+          }
+        ]
+      },
+      "contributions": [
+        {
+          "_type": "GIFT",
+          "id": "gift-1",
+          "date": "2006-06-30",
+          "amount": 100,
+          "corporationId": "opco",
+          "contributorDetermines": true,
+          "contributorId": "alex"
+        }
+      ]
+    }
+  ]
+}

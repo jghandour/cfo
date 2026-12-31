@@ -1,0 +1,103 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "IT-64R4 (Consolidated), Corporations: Association and Control (archived)",
+    "edition": "IT-64R4 (Consolidated), latest revision October 13, 2004",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it64r4-consolid/archived-corporations-association-control.html",
+    "read": "2026-11-11",
+    "section": "¶ 26, Simultaneous Control of a Corporation – Paragraph 256(1.2)(b), Example"
+  },
+  "quote": "[Figure: Mr. A owns 51% of Corporation A and 49% of Corporation B; Mr. B owns 49% of Corporation A and 51% of Corporation B.] Mr. A and Mr. B constitute a group that controls both Corporation A and Corporation B by virtue of paragraph 256(1.2)(b), even though each corporation is also controlled by one person. Therefore, the corporations are associated with each other under paragraph 256(1)(b) because they are controlled by the same group of persons.",
+  "notes": "The figure, transcribed in the stored bulletin, as voting common shares. Mr. A and Mr. B aren't related.",
+  "request": {
+    "year": 2026,
+    "individuals": [
+      {
+        "id": "mr-a"
+      },
+      {
+        "id": "mr-b"
+      }
+    ],
+    "corporations": [
+      {
+        "id": "a",
+        "name": "Corporation A"
+      },
+      {
+        "id": "b",
+        "name": "Corporation B"
+      }
+    ],
+    "periods": [
+      {
+        "startDate": "2026-01-01",
+        "relatedIndividuals": [],
+        "corporations": [
+          {
+            "corporationId": "a",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "mr-a",
+                "shareClassId": "common",
+                "shares": 51
+              },
+              {
+                "holderId": "mr-b",
+                "shareClassId": "common",
+                "shares": 49
+              }
+            ]
+          },
+          {
+            "corporationId": "b",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "mr-a",
+                "shareClassId": "common",
+                "shares": 49
+              },
+              {
+                "holderId": "mr-b",
+                "shareClassId": "common",
+                "shares": 51
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "the corporations are associated with each other under paragraph 256(1)(b)",
+      "path": "associatedGroups",
+      "value": [
+        {
+          "corporationIds": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    }
+  ]
+}

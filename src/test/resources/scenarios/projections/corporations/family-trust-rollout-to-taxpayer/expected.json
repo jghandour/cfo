@@ -1,0 +1,12 @@
+{
+  "years[year=2026].trusts.family-trust.nominal.balanceDueDay.dueDate": "2027-03-31",
+  "years[year=2026].household.taxes.p2.nominal.netIncome": 5750,
+  "years[year=2027].household.taxes.p2.nominal.netIncome": 4950,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalTaxOnTaxableIncome": 1897.5,
+  "years[year=2026].household.taxes.p2.nominal.federalCredits.spouse": 16452,
+  "years[year=2026].household.taxes.p2.nominal.provincial.taxOnTaxableIncome": 290.38,
+  "years[year=2026].nominal.income": 5000,
+  "years[year=2026].corporations.opco.nominal.cash": 10000,
+  "years[year=2027].corporations.opco.nominal.cash": 10000,
+  "years[year=2027].household.taxes.p2.nominal.income.sharesGainOrLoss": 9900
+}

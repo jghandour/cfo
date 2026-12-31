@@ -1,0 +1,16 @@
+{
+  "years[year=2026].household.governmentPensions.p1.nominal.cpp.disability": 10458.06,
+  "years[year=2026].household.taxes.p1.nominal.totalIncome": 40458.06,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 40316.81,
+  "years[year=2026].household.taxes.p1.nominal.cppDeduction": 141.25,
+  "years[year=2026].household.taxes.p1.nominal.provincial.credits.cppContributions": 699.19,
+  "years[year=2026].household.taxes.p1.nominal.provincial.credits.eiPremiums": 489,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 2964.58,
+  "years[year=2026].household.taxes.p1.nominal.provincial.liftCredit": 484.16,
+  "years[year=2026].household.taxes.p1.nominal.provincial.total": 1285.89,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 4250.47,
+  "years[year=2026].nominal.payOverpayments": 0.01,
+  "years[year=2026].nominal.taxWithheldBeforeStart": 1511.48,
+  "years[year=2026].nominal.taxWithheld": 3078.52,
+  "years[year=2026].nominal.taxOwing": -339.54
+}

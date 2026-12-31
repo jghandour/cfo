@@ -1,0 +1,42 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T7B-CORP, Corporation Instalment Guide 2025",
+    "edition": "T7B Corp.(E) Rev. 24, web edition",
+    "section": "Appendix 2 – Instalment base – Wind-ups [Regulation 5301(6)], the parent's 2026 tax year",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t7b-corp/corporation-instalment-guide.html",
+    "read": "2026-11-12",
+    "stored": "t7b-corp-2025.txt"
+  },
+  "quote": "The first instalment base amount for the parent's 2026 tax year is $23,500. This amount is the total of: - the parent's normal first instalment base amount of $20,000 - the subsidiary's first instalment base amount of $6,000 for its 2025 tax year, multiplied by the number of complete months (7) in the parent's 2025 tax year before the winding-up distribution divided by 12. Calculate this amount as follows: ($6,000 × 7) ÷ 12 = $3,500",
+  "notes": "The appendix's subsidiary wound up and dissolved on July 31, 2025, all its assets distributed to its parent; both years are calendar years. The parent's 2025 tax payable, $20,000, is its 2026 normal first instalment base (taken as federal, the opening's federalTax); the subsidiary's 2025 first instalment base is its 2024 tax, $6,000 (the opening's woundUpSubsidiaries, distributed 2025-07-31). The guide gives no taxable incomes or business limits (s. 88(1)(e.9)'s figures, which only the balance-due day reads): nil here. The 2026 year's business income, $200,000, only makes a tax above $3,000. The parent's 2025 figures in the appendix (Reg. 5301(6)(a) and (7), the year that includes the distribution) are cra-t7b-corp-2025-appendix-2-2025, run a year later. Last year's taxable income (the opening's, T2 line 360) is an input the example implies, not states: the small-CCPC test (ITA s. 157(1.2)(a)) reads it where instalments are due and paid quarterly or their frequency is left out; taken as this year's, the case's own figure, so the test reads it as it reads this year's.",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "parent",
+        "name": "Parent corporation",
+        "activeBusinessIncome": 200000,
+        "opening": {
+          "taxableIncome": 200000,
+          "federalTax": 20000,
+          "provincialTax": 0,
+          "woundUpSubsidiaries": [
+            {
+              "taxableIncome": 0,
+              "businessLimit": 0,
+              "distributionDate": "2025-07-31",
+              "firstInstalmentBase": 6000
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$23,500",
+      "path": "corporations.parent.payments.federalBase"
+    }
+  ]
+}

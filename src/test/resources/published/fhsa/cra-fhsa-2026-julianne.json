@@ -1,0 +1,27 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Participating in your FHSAs",
+    "edition": "2026",
+    "section": "Example – Participating to the maximum of your FHSA participation room (Julianne)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html",
+    "read": "2026-12-01"
+  },
+  "quote": "Julianne opened an FHSA in April 2026. Julianne's FHSA participation room for 2026 was $8,000 because this was the first year she opened an FHSA. In August 2026, Julianne decided to transfer $7,500 from her RRSPs to her FHSA. On December 2, 2026, Julianne contributed $500 to her FHSA. Julianne's total contributions of $500 and total transfers of $7,500 did not exceed her FHSA participation room for 2026.",
+  "request": {
+    "year": 2026,
+    "birthDate": "1995-01-01",
+    "firstOpenedYear": 2026,
+    "transfersFromRrsp": [
+      { "date": "2026-08-01", "amount": 7500 }
+    ],
+    "contributions": [
+      { "date": "2026-12-02", "amount": 500 }
+    ]
+  },
+  "expected": {
+    "excessTax.participationRoom": { "value": 8000, "as": "$8,000" },
+    "schedule15.deductionClaimed": { "value": 500, "as": "$500" },
+    "t4Fhsa.rrspTransfersIn": { "value": 7500, "as": "$7,500" }
+  }
+}

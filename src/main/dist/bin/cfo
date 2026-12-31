@@ -1,0 +1,247 @@
+#!/bin/sh
+# cfo: Canadian Family Office's API from a shell (docs/architecture.md, app). Each operation is a command, by its operationId,
+# from the table generated with the spec (commands.tsv). Needs sh and curl; Java for the app it starts when none answers.
+#
+#   cfo --list                                  the commands, their methods, paths and summaries
+#   cfo personal-tax -f request.json            a body from a file (-f - for stdin)
+#   cfo personal-tax-marginal-rates --year 2026 a query parameter
+#   cfo plans-put alex.json -f plan.json        a path variable, in the path's order
+#   cfo serve | cfo stop                        cfo's own app, in the foreground; stopped
+#   cfo help [--year 2026]                      the guide's sections: what each input means, as Markdown
+#   cfo help personal-tax                       the section documenting a command (or cfo help personal/personal-tax)
+#
+# The answer on stdout (--pretty through jq or python3 where one is installed). Exit 0 for a 2xx, 1 for a 400 (its
+# problem and errors on stderr), 2 for anything else. CFO_URL names the app to call; without it, cfo's own on CFO_PORT
+# (8765), started in the background when none answers and stopping itself after CFO_IDLE (PT30M) without a request.
+set -u
+
+here=$(cd "$(dirname "$0")" && pwd)
+if [ -f "$here/../lib/commands.tsv" ]; then
+    home=$(cd "$here/.." && pwd)
+    table=$home/lib/commands.tsv
+    jar=$home/lib/cfo.jar
+else
+    # The project: src/main/dist/bin.
+    home=$(cd "$here/../../../.." && pwd)
+    table=$home/src/main/resources/api/commands.tsv
+    jar=$(ls "$home"/target/cfo-*.jar 2>/dev/null | head -n 1)
+fi
+port=${CFO_PORT:-8765}
+state=${XDG_CACHE_HOME:-$HOME/.cache}/cfo
+java=${JAVA_HOME:+$JAVA_HOME/bin/}java
+
+fail() {
+    echo "cfo: $*" >&2
+    exit 2
+}
+
+if [ -n "${CFO_URL:-}" ]; then
+    base=${CFO_URL%/}
+    own=false
+else
+    base=http://localhost:$port
+    own=true
+fi
+
+answers() {
+    [ "$(curl -s -o /dev/null -w '%{http_code}' "$base/api/v1/projections/provinces")" = 200 ]
+}
+
+# The jar in the background, in the folder whose plans/ it reads; its pid kept only if it's the one that answers (two
+# started at once, the second can't take the port).
+start() {
+    [ -n "$jar" ] && [ -f "$jar" ] || fail "no app to start: run ./mvnw package, or set CFO_URL"
+    mkdir -p "$state"
+    (cd "$home" && exec nohup "$java" -jar "$jar" --server.port="$port" \
+        --financial.idle-shutdown="${CFO_IDLE:-PT30M}" >"$state/$port.log" 2>&1) &
+    started=$!
+    tries=0
+    until answers; do
+        tries=$((tries + 1))
+        [ "$tries" -le 120 ] || fail "the app didn't answer within a minute: $state/$port.log"
+        sleep 0.5
+    done
+    if kill -0 "$started" 2>/dev/null; then
+        echo "$started" >"$state/$port.pid"
+    fi
+}
+
+# The app answering, started when it's cfo's own and none does.
+ensure() {
+    if ! answers; then
+        $own || fail "no app answers at $base"
+        start
+    fi
+}
+
+# The answer in $out for the $status it came with: 2xx on stdout, a 400 on stderr, anything else exit 2.
+report() {
+    case $status in
+    2??)
+        if $pretty && [ -s "$out" ] && command -v jq >/dev/null 2>&1; then
+            jq . "$out"
+        elif $pretty && [ -s "$out" ] && command -v python3 >/dev/null 2>&1; then
+            python3 -m json.tool "$out"
+        else
+            cat "$out"
+        fi
+        exit 0
+        ;;
+    400)
+        cat "$out" >&2
+        echo >&2
+        exit 1
+        ;;
+    404)
+        cat "$out" >&2
+        fail "$method $path answered 404: nothing there, or the app at $base is another version's"
+        ;;
+    *)
+        cat "$out" >&2
+        fail "$method $path answered $status"
+        ;;
+    esac
+}
+
+# The guide: its sections (area/name and title), or the one named or documenting an operationId, as Markdown.
+help() {
+    year=
+    target=
+    while [ $# -gt 0 ]; do
+        case $1 in
+        --year)
+            [ $# -ge 2 ] || fail "--year needs a value"
+            year=$2
+            shift 2
+            ;;
+        --year=*)
+            year=${1#--year=}
+            shift
+            ;;
+        -*) fail "cfo help takes only --year" ;;
+        *)
+            [ -z "$target" ] || fail "cfo help takes one name"
+            target=$1
+            shift
+            ;;
+        esac
+    done
+    ensure
+    sections=$(curl -sS "$base/api/v1/guide?format=text") || fail "couldn't reach $base"
+    if [ -z "$target" ]; then
+        printf '%s\n' "$sections" | awk -F'\t' '{ printf "%-40s %s\n", $1, $2 }'
+        exit 0
+    fi
+    section=$(printf '%s\n' "$sections" | awk -F'\t' -v t="$target" '
+        $1 == t { print $1; exit }
+        { n = split($3, operations, ","); for (i = 1; i <= n; i++) if (operations[i] == t) { print $1; exit } }')
+    [ -n "$section" ] || fail "no section or command $target (cfo help)"
+    method=GET
+    path=/api/v1/guide/sections/$section
+    pretty=false
+    out=$(mktemp)
+    trap 'rm -f "$out"' EXIT
+    set -- -sS -o "$out" -w '%{http_code}' -X GET
+    if [ -n "$year" ]; then
+        set -- "$@" --url-query "year=$year"
+    fi
+    status=$(curl "$@" "$base$path") || fail "couldn't reach $base"
+    report
+}
+
+case ${1:-} in
+"" | -h | --help)
+    sed -n '2,15s/^# \{0,1\}//p' "$0"
+    exit 0
+    ;;
+--list)
+    awk -F'\t' '{ printf "%-50s %-6s %-60s %s\n", $1, $2, $3, $4 }' "$table"
+    exit 0
+    ;;
+help)
+    shift
+    help "$@"
+    ;;
+serve)
+    cd "$home" && exec "$java" -jar "$jar" --server.port="$port"
+    ;;
+stop)
+    pid=$(cat "$state/$port.pid" 2>/dev/null)
+    rm -f "$state/$port.pid"
+    # A pid left by an app that stopped itself may be another process's by now.
+    case $(ps -p "${pid:-0}" -o command= 2>/dev/null) in
+    *cfo.jar*|*cfo-*.jar*) kill "$pid" ;;
+    *) fail "cfo's app on $port isn't running" ;;
+    esac
+    exit 0
+    ;;
+esac
+
+command=$1
+shift
+line=$(awk -F'\t' -v c="$command" '$1 == c' "$table")
+[ -n "$line" ] || fail "no command $command (cfo --list)"
+method=$(printf '%s\n' "$line" | cut -f2)
+path=$(printf '%s\n' "$line" | cut -f3)
+
+body=
+pretty=false
+queries=
+while [ $# -gt 0 ]; do
+    case $1 in
+    -f)
+        [ $# -ge 2 ] || fail "-f needs a file (- for stdin)"
+        body=$2
+        shift 2
+        ;;
+    --pretty)
+        pretty=true
+        shift
+        ;;
+    --*=*)
+        queries="$queries${1#--}
+"
+        shift
+        ;;
+    --*)
+        [ $# -ge 2 ] || fail "$1 needs a value"
+        queries="$queries${1#--}=$2
+"
+        shift 2
+        ;;
+    *)
+        case $path in
+        *"{"*) path=${path%%\{*}$1${path#*\}} ;;
+        *) fail "$command takes no more arguments: $1" ;;
+        esac
+        shift
+        ;;
+    esac
+done
+case $path in
+*"{"*) fail "$command needs its path's $(printf '%s' "${path#*\{}" | cut -d'}' -f1)" ;;
+esac
+if [ -n "$body" ] && [ "$body" != - ] && [ ! -f "$body" ]; then
+    fail "no file $body"
+fi
+
+ensure
+
+out=$(mktemp)
+trap 'rm -f "$out"' EXIT
+set -- -sS -o "$out" -w '%{http_code}' -X "$method"
+if [ -n "$queries" ]; then
+    old=$IFS
+    IFS='
+'
+    for query in $queries; do
+        set -- "$@" --url-query "$query"
+    done
+    IFS=$old
+fi
+if [ -n "$body" ]; then
+    set -- "$@" -H 'Content-Type: application/json' --data-binary "@$body"
+fi
+status=$(curl "$@" "$base$path") || fail "couldn't reach $base"
+
+report

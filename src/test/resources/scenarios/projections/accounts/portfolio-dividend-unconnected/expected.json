@@ -1,0 +1,7 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.partIV.portfolio.opco.taxableDividends": 5000,
+  "years[year=2026].corporations.holdco.nominal.tax.adjustedAggregateInvestmentIncome": 5000,
+  "years[year=2027].corporations.holdco.nominal.tax.partIV.connected.opco.taxableDividends": 5000,
+  "years[year=2027].corporations.holdco.nominal.tax.partIV.connected.opco.partIV": 0,
+  "years[year=2027].corporations.holdco.nominal.tax.totalTax": 0
+}

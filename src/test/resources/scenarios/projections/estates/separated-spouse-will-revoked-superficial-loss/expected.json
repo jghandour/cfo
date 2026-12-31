@@ -1,0 +1,9 @@
+{
+  "years[year=2026].household.accounts.xeqt.nominal.realizedGain": -5000,
+  "years[year=2026].corporations.holdco.nominal.adjustedCostBase": 15000,
+  "years[year=2026].nominal.personalTax": 53992.29,
+  "years[year=2027].nominal.reassessedTax": 1124.24,
+  "summary.estates[nominal.personId=p1].nominal.shares": 20000,
+  "summary.estates[nominal.personId=p1].nominal.sharesFinalReturnTax": -4496.96,
+  "summary.estates[nominal.personId=p1].nominal.sharesEstateTax": 1847.73
+}

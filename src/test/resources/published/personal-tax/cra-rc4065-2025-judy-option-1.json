@@ -1,0 +1,68 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "RC4065, Medical Expenses",
+    "edition": "RC4065(E) Rev. 25 (2025), page modified 2026-01-20",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4065/medical-expenses.html",
+    "read": "2026-11-27",
+    "stored": "rc4065-2026-01.txt",
+    "section": "Choosing what is more beneficial, Option 1 – Judy's tax return"
+  },
+  "notes": [
+    "Judy, 57, has $45,000 of pension income, approved T2201, and $24,000 share of salaries/wages for attendant care at a retirement home. Option 1 claims $10,000 under s. 118.2(2)(b.1) with the disability amount ($10,138), leaving $1,172.03 of basic federal tax."
+  ],
+  "quote": "Her first option is to claim $10,000 of her share of the salaries and wages as medical expenses on line 33099 and claim the disability amount of $10,138 on line 31600. Under this option, she would have to pay $1,172.03 in federal tax. Option 1 – Judy's tax return (Step 5 – Federal tax) Line number 1 Basic personal amount (line 30000) 16,129 dollars 00 cents 1 Line number 2 Pension income amount (line 31400) + 2,000 dollars 00 cents 2 Line number 3 Disability amount (for self) (line 31600) + 10,138 dollars 00 cents 3 Total amounts of medical expenses paid (line 33099) 10,000 dollars 00 cents Subtract $2,834 or 3% of line 23600 of your tax return, whichever is less − 1,350 dollars 00 cents Line number 4 Medical expenses for self = 8,650 dollars 00 cents Move total amount to next column▶ 8,650 dollars 00 cents 4 Line number 5 Add the amounts = 36,917 dollars 00 cents 5 Federal non-refundable tax credits × 14.5% Line number 6 = 5,352 dollars 97 cents 6 Since the taxable income is $57,375 or less: Your taxable income from line 26000 of your tax return 45,000 dollars 00 cents Multiply by 14.5% × 14.5% Line number 7 Federal tax on taxable income = 6,525 dollars 00 cents Move total amount to next column▶ 6,525 dollars 00 cents 7 Line number 8 Subtract federal non-refundable tax credits (amount from line 6) − 5,352 dollars 97 cents 8 Line number 9 = 1,172 dollars 03 cents 9 Basic federal tax (amount from line 9). If negative, enter \"0.\" = 1,172 dollars 03 cents",
+  "request": {
+    "year": 2025,
+    "people": [
+      {
+        "id": "judy",
+        "name": "Judy",
+        "age": 57,
+        "pensionPlanIncome": 45000,
+        "disability": true,
+        "medicalExpenses": [
+          {"payerId": "judy", "amount": 24000, "kind": "ATTENDANT_CARE_CAP"}
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "person": "judy",
+      "line": "T1 31600",
+      "as": "$10,138"
+    },
+    {
+      "person": "judy",
+      "line": "T1 33099",
+      "as": "$10,000"
+    },
+    {
+      "person": "judy",
+      "line": "T1 33200",
+      "as": "8,650 dollars 00 cents",
+      "value": 8650,
+      "reads": "allowable medical expenses after 3% of $45,000 ($1,350)"
+    },
+    {
+      "person": "judy",
+      "line": "T1 33500",
+      "as": "36,917 dollars 00 cents",
+      "value": 36917,
+      "reads": "total federal credit amounts ($16,129 + $2,000 + $10,138 + $8,650)"
+    },
+    {
+      "person": "judy",
+      "line": "T1 33800",
+      "as": "5,352 dollars 97 cents",
+      "value": 5352.97,
+      "reads": "14.5% of $36,917"
+    },
+    {
+      "person": "judy",
+      "line": "T1 42000",
+      "as": "$1,172.03"
+    }
+  ]
+}

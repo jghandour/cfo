@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.deposits": 100,
+  "years[year=2026].corporations.holdco.nominal.freeze.value": 200000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.totalTax": 0,
+  "years[year=2026].nominal.shortfall": 100,
+  "years[year=2027].corporations.holdco.nominal.freeze.value": 200000,
+  "years[year=2027].household.taxes.p2.nominal.income.sharesGainOrLoss": -100,
+  "years[year=2027].household.taxes.p2.nominal.netCapitalLosses.2027": 50,
+  "summary.milestones[type=RETIREMENT].date": "2026-12-31",
+  "summary.retirementStartDate": "2026-12-31"
+}

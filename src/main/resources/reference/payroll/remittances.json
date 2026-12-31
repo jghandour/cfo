@@ -1,0 +1,55 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "The average monthly withholding amount (AMWA) is the total of a calendar year's remittances (employee and employer CPP, EI, and income tax withheld) divided by the months, at most twelve, for which the employer or a corporation associated with it was required to remit (Reg. 108(1.2)), from the calendar year before the previous one, the associated corporations' remittances counted with the employer's.",
+      "Quarterly remitting also needs a perfect compliance history (and 12 months open for an employer that isn't new); a new small employer qualifies with a monthly withholding amount under $1,000. CRA tells an eligible employer; otherwise it's a regular remitter.",
+      "Accelerated threshold 1: AMWA of $25,000 to $99,999.99; threshold 2: $100,000 or more (remitted through a Canadian financial institution)."
+    ]
+  },
+  "newEmployerMonthlyWithholdingBelow": 1000,
+  "remitterTypes": [
+    {
+      "type": "QUARTERLY",
+      "averageMonthlyWithholdingBelow": 3000,
+      "due": "the 15th day of the month after each quarter (April 15, July 15, October 15, January 15)"
+    },
+    {
+      "type": "REGULAR",
+      "averageMonthlyWithholdingBelow": 25000,
+      "due": "the 15th day of the month after the month the pay was made"
+    },
+    {
+      "type": "ACCELERATED_THRESHOLD_1",
+      "averageMonthlyWithholdingBelow": 100000,
+      "due": "pays in the first 15 days of a month: the 25th of that month; pays after the 15th: the 10th of the next month"
+    },
+    {
+      "type": "ACCELERATED_THRESHOLD_2",
+      "averageMonthlyWithholdingBelow": null,
+      "due": "the 3rd day, not including a Saturday or holiday (holidays/federal.json), after the end of each period of the month in which the pay was made: the 1st to the 7th, the 8th to the 14th, the 15th to the 21st, and the 22nd to its last day"
+    }
+  ],
+  "sources": [
+    {
+      "name": "CRA - When to remit (pay) source deductions: due dates by remitter type",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/remitting-source-deductions/how-when-remit-due-dates.html",
+      "retrieved": "2026-10-27"
+    },
+    {
+      "name": "CRA - Remitting source deductions: remitter types",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/remitting-source-deductions/how-when-remit-more-information.html",
+      "retrieved": "2026-10-11"
+    },
+    {
+      "name": "CRA T4001 Employers' Guide - Payroll Deductions and Remittances",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4001.html",
+      "retrieved": "2026-10-11"
+    },
+    {
+      "name": "Income Tax Regulations, C.R.C., c. 945, ss. 108(1.1) to (1.13) and 110(1) (the remitter types by average monthly withholding amount; the prescribed persons)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-108.html",
+      "retrieved": "2026-11-06"
+    }
+  ]
+}

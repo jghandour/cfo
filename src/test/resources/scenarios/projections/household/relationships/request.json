@@ -1,0 +1,76 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2029-12-31",
+      "lifeExpectancy": 63
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1968-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 61
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kid",
+      "name": "Kid",
+      "birthDate": "2015-01-01",
+      "disabilityTaxCredit": true
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ],
+      "startDate": "2027-06-01",
+      "endDate": "2029-03-01"
+    },
+    {
+      "_type": "PARENT",
+      "parentId": "p2",
+      "childId": "kid"
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "incomes": [
+    {
+      "_type": "SALARY",
+      "id": "salary",
+      "personId": "p1",
+      "amount": {
+        "_type": "FIXED",
+        "value": 60000
+      }
+    }
+  ],
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0
+    }
+  ]
+}

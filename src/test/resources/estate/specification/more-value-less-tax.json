@@ -1,0 +1,582 @@
+{
+  "corporations": [
+    {
+      "activeBusinessIncome": 0,
+      "amortization": 0,
+      "artificialEligibleDesignation": false,
+      "balanceSheet": {
+        "bondsAndMortgages": 0,
+        "bondsOfOtherCorporations": 0,
+        "capitalStock": 0,
+        "contributedSurplus": 0,
+        "deferredForeignExchangeGains": 0,
+        "deferredForeignExchangeLosses": 0,
+        "deferredTaxDebit": 0,
+        "deficit": 0,
+        "dividendsDeclaredUnpaid": 0,
+        "dividendsReceivable": 0,
+        "financialInstitutionLongTermDebt": 0,
+        "loansAndAdvances": 0,
+        "loansToOtherCorporations": 0,
+        "otherIndebtedness": 0,
+        "otherSurpluses": 0,
+        "reserves": 0,
+        "retainedEarnings": 0,
+        "sharesOfOtherCorporations": 0
+      },
+      "capitalCostAllowance": 0,
+      "claims": {
+        "carryBack": {
+          "capitalLossToFirstYear": 0,
+          "capitalLossToSecondYear": 0,
+          "capitalLossToThirdYear": 0,
+          "netCapitalLossToFirstYear": 0,
+          "netCapitalLossToSecondYear": 0,
+          "netCapitalLossToThirdYear": 0,
+          "nonCapitalLossForPartIVToFirstYear": 0,
+          "nonCapitalLossForPartIVToSecondYear": 0,
+          "nonCapitalLossForPartIVToThirdYear": 0,
+          "nonCapitalLossToFirstYear": 0,
+          "nonCapitalLossToSecondYear": 0,
+          "nonCapitalLossToThirdYear": 0
+        },
+        "foreignNonBusinessIncomeTaxDeducted": 0,
+        "nonCapitalLossesForPartIV": 0
+      },
+      "dividendsPaid": {
+        "capital": 0,
+        "eligible": 0,
+        "nonEligible": 0,
+        "total": 0
+      },
+      "donations": 0,
+      "excessiveDesignationElected": 0,
+      "id": "subsidiary",
+      "incomeTaxes": 0,
+      "instalments": "MONTHLY",
+      "investmentIncome": {
+        "activeAssetCapitalGains": 0,
+        "capitalGains": 0,
+        "expenses": 0,
+        "foreignNonBusinessIncome": 0,
+        "foreignNonBusinessTaxPaid": 0,
+        "giftedSecuritiesCapitalGains": 0,
+        "interest": 0,
+        "lifeInsurancePolicyIncome": 0,
+        "mealsAndEntertainment": 0,
+        "rentalIncome": 0
+      },
+      "longHaulTruckDriverMeals": 0,
+      "mealsAndEntertainment": 0,
+      "nonCapitalLossesCarriedBack": 0,
+      "opening": {
+        "adjustedAggregateInvestmentIncome": 0,
+        "associated": false,
+        "dividendRefundFromEligibleRdtoh": 0,
+        "dividendRefundFromNonEligibleRdtoh": 0,
+        "earlierYearsAdjustedAggregateInvestmentIncome": 0,
+        "eligibleDividendsPaid": 0,
+        "excessiveEligibleDividendDesignations": 0,
+        "federalTax": 0,
+        "noTaxationYearEndedLastCalendarYear": false,
+        "nonCapitalLosses": 0,
+        "notional": {
+          "cda": 181293.83,
+          "cdaCapitalDividendsPaid": 0,
+          "cdaCapitalDividendsReceived": 0,
+          "cdaLifeInsurance": 0,
+          "cdaNetGains": 181293.83,
+          "eligibleRdtoh": 0,
+          "grip": 131,
+          "nonEligibleRdtoh": 896
+        },
+        "partIIITaxOwing": 0,
+        "provincialTax": 0,
+        "smallBusinessDeductionClaimed": false,
+        "taxOwing": 0,
+        "taxableCapital": 0
+      },
+      "personalServicesBusiness": {
+        "expensesNotAllowed": 0,
+        "incorporatedEmployee": false,
+        "moreThanFiveFullTimeEmployees": false,
+        "paidByAssociatedCorporation": false
+      },
+      "province": "ON",
+      "taxYearEnd": "2037-10-09",
+      "taxYearStart": "2037-01-01",
+      "windUp": {
+        "cash": 11781.69,
+        "distributedOnWindingUp": true,
+        "investments": 8179.39,
+        "investmentsCostBase": 5485.43,
+        "lifeInsurancePolicies": [
+          {
+            "adjustedCostBasis": 216536.15,
+            "cashSurrenderValue": 12391.83,
+            "fairMarketValue": 12950.1
+          }
+        ],
+        "paidUpCapital": 0,
+        "shareClasses": [
+          {
+            "id": "common",
+            "issuedShares": 100,
+            "paidUpCapital": 0
+          }
+        ],
+        "shareholders": [
+          {
+            "corporationId": "corporation",
+            "holdings": [
+              {
+                "adjustedCostBase": 12496.72,
+                "dividendsReceived": 42509.04,
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          }
+        ],
+        "taxPaid": 0
+      }
+    },
+    {
+      "activeBusinessIncome": 1959.27,
+      "amortization": 0,
+      "artificialEligibleDesignation": false,
+      "balanceSheet": {
+        "bondsAndMortgages": 0,
+        "bondsOfOtherCorporations": 0,
+        "capitalStock": 0,
+        "contributedSurplus": 0,
+        "deferredForeignExchangeGains": 0,
+        "deferredForeignExchangeLosses": 0,
+        "deferredTaxDebit": 0,
+        "deficit": 0,
+        "dividendsDeclaredUnpaid": 0,
+        "dividendsReceivable": 0,
+        "financialInstitutionLongTermDebt": 0,
+        "loansAndAdvances": 0,
+        "loansToOtherCorporations": 0,
+        "otherIndebtedness": 0,
+        "otherSurpluses": 0,
+        "reserves": 0,
+        "retainedEarnings": 0,
+        "sharesOfOtherCorporations": 0
+      },
+      "capitalCostAllowance": 0,
+      "claims": {
+        "carryBack": {
+          "capitalLossToFirstYear": 0,
+          "capitalLossToSecondYear": 0,
+          "capitalLossToThirdYear": 0,
+          "netCapitalLossToFirstYear": 0,
+          "netCapitalLossToSecondYear": 0,
+          "netCapitalLossToThirdYear": 0,
+          "nonCapitalLossForPartIVToFirstYear": 0,
+          "nonCapitalLossForPartIVToSecondYear": 0,
+          "nonCapitalLossForPartIVToThirdYear": 0,
+          "nonCapitalLossToFirstYear": 0,
+          "nonCapitalLossToSecondYear": 0,
+          "nonCapitalLossToThirdYear": 0
+        },
+        "foreignNonBusinessIncomeTaxDeducted": 0,
+        "nonCapitalLossesForPartIV": 0
+      },
+      "dividendsPaid": {
+        "capital": 0,
+        "eligible": 0,
+        "nonEligible": 44838.61,
+        "total": 44838.61
+      },
+      "donations": 0,
+      "excessiveDesignationElected": 0,
+      "id": "corporation",
+      "incomeTaxes": 0,
+      "instalments": "MONTHLY",
+      "investmentIncome": {
+        "activeAssetCapitalGains": 0,
+        "capitalGains": 0,
+        "expenses": 0,
+        "foreignNonBusinessIncome": 0,
+        "foreignNonBusinessTaxPaid": 0,
+        "giftedSecuritiesCapitalGains": 0,
+        "interest": 749.04,
+        "lifeInsurancePolicyIncome": 0,
+        "mealsAndEntertainment": 0,
+        "rentalIncome": 0
+      },
+      "longHaulTruckDriverMeals": 0,
+      "mealsAndEntertainment": 0,
+      "nonCapitalLossesCarriedBack": 0,
+      "opening": {
+        "adjustedAggregateInvestmentIncome": 0,
+        "associated": false,
+        "dividendRefundFromEligibleRdtoh": 0,
+        "dividendRefundFromNonEligibleRdtoh": 0,
+        "earlierYearsAdjustedAggregateInvestmentIncome": 0,
+        "eligibleDividendsPaid": 0,
+        "excessiveEligibleDividendDesignations": 0,
+        "federalTax": 0,
+        "noTaxationYearEndedLastCalendarYear": false,
+        "nonCapitalLosses": 0,
+        "notional": {
+          "cda": 1010.39,
+          "cdaCapitalDividendsPaid": 0,
+          "cdaCapitalDividendsReceived": 0,
+          "cdaLifeInsurance": 0,
+          "cdaNetGains": 1010.39,
+          "eligibleRdtoh": 75109,
+          "grip": 0,
+          "nonEligibleRdtoh": 0
+        },
+        "partIIITaxOwing": 0,
+        "provincialTax": 0,
+        "smallBusinessDeductionClaimed": false,
+        "taxOwing": 0,
+        "taxableCapital": 0
+      },
+      "personalServicesBusiness": {
+        "expensesNotAllowed": 0,
+        "incorporatedEmployee": false,
+        "moreThanFiveFullTimeEmployees": false,
+        "paidByAssociatedCorporation": false
+      },
+      "province": "ON",
+      "taxYearEnd": "2037-10-09",
+      "taxYearStart": "2037-01-01",
+      "windUp": {
+        "cash": 0,
+        "distributedOnWindingUp": false,
+        "investments": 12893.62,
+        "investmentsCostBase": 5426.31,
+        "paidUpCapital": 100979.15,
+        "subsidiaries": [
+          {
+            "corporationId": "subsidiary",
+            "dividendsReceived": 0,
+            "propertyDistributed": false
+          }
+        ],
+        "taxPaid": 0
+      }
+    }
+  ],
+  "estates": [
+    {
+      "deceasedId": "person",
+      "donations": 0,
+      "donationsClaimedInYearBefore": 0,
+      "eligibleDividends": 0,
+      "nonEligibleDividends": 0,
+      "otherIncome": 884.26
+    }
+  ],
+  "finalReturnElections": [
+    {
+      "deceasedId": "person",
+      "elections": {
+        "people": [
+          {
+            "claimsProvincialSpouseAmount": false,
+            "claimsSpouseAmount": false,
+            "foreignNonBusinessIncomeTaxDeducted": 0,
+            "foreignTaxCreditClaimed": 0,
+            "giftsClaimed": 0,
+            "id": "person",
+            "lossCarryback": {},
+            "minimumTaxCarryoverClaimed": 0,
+            "netCapitalLossForYearClaimed": 0,
+            "netCapitalLossesClaimed": 0.01,
+            "nonCapitalLossesClaimed": 0
+          }
+        ]
+      },
+      "way": "DOUBLE_TAX"
+    },
+    {
+      "deceasedId": "person",
+      "elections": {
+        "people": [
+          {
+            "claimsProvincialSpouseAmount": false,
+            "claimsSpouseAmount": false,
+            "foreignNonBusinessIncomeTaxDeducted": 0,
+            "foreignTaxCreditClaimed": 0,
+            "giftsClaimed": 0,
+            "id": "person",
+            "lossCarryback": {},
+            "minimumTaxCarryoverClaimed": 0,
+            "netCapitalLossForYearClaimed": 0,
+            "netCapitalLossesClaimed": 0,
+            "nonCapitalLossesClaimed": 0
+          }
+        ]
+      },
+      "way": "LOSS_CARRY_BACK"
+    },
+    {
+      "deceasedId": "person",
+      "elections": {
+        "people": [
+          {
+            "claimsProvincialSpouseAmount": false,
+            "claimsSpouseAmount": false,
+            "foreignNonBusinessIncomeTaxDeducted": 0,
+            "foreignTaxCreditClaimed": 0,
+            "giftsClaimed": 0,
+            "id": "person",
+            "lossCarryback": {},
+            "minimumTaxCarryoverClaimed": 0,
+            "netCapitalLossForYearClaimed": 0,
+            "netCapitalLossesClaimed": 0,
+            "nonCapitalLossesClaimed": 0
+          }
+        ]
+      },
+      "way": "FIFTY_PERCENT_SOLUTION"
+    },
+    {
+      "deceasedId": "person",
+      "elections": {
+        "people": [
+          {
+            "claimsProvincialSpouseAmount": false,
+            "claimsSpouseAmount": false,
+            "foreignNonBusinessIncomeTaxDeducted": 0,
+            "foreignTaxCreditClaimed": 0,
+            "giftsClaimed": 0,
+            "id": "person",
+            "lossCarryback": {},
+            "minimumTaxCarryoverClaimed": 0,
+            "netCapitalLossForYearClaimed": 0,
+            "netCapitalLossesClaimed": 0,
+            "nonCapitalLossesClaimed": 0
+          }
+        ]
+      },
+      "way": "PIPELINE"
+    },
+    {
+      "elections": {
+        "people": [
+          {
+            "claimsProvincialSpouseAmount": false,
+            "claimsSpouseAmount": false,
+            "foreignNonBusinessIncomeTaxDeducted": 0,
+            "foreignTaxCreditClaimed": 0,
+            "giftsClaimed": 0,
+            "id": "person",
+            "lossCarryback": {},
+            "minimumTaxCarryoverClaimed": 0,
+            "netCapitalLossForYearClaimed": 0,
+            "netCapitalLossesClaimed": 0.02,
+            "nonCapitalLossesClaimed": 0
+          }
+        ]
+      }
+    }
+  ],
+  "finalReturns": {
+    "couple": false,
+    "donations": 0,
+    "inflationRate": 0,
+    "monthsMarried": 12,
+    "people": [
+      {
+        "advancedWorkersBenefitDisabilitySupplement": 0,
+        "age": 42,
+        "basicAdvancedWorkersBenefit": 0,
+        "bondsGainOrLoss": 0,
+        "capitalLossesTransferred": 0,
+        "carryingCharges": 0,
+        "commissionEmployeeExpenses": 0,
+        "cppBenefits": 0,
+        "cppDisabilityBenefits": 0,
+        "cppOverpayment": 0,
+        "dateOfDeath": "2034-10-10",
+        "diesNextYear": false,
+        "disability": false,
+        "disabilitySupportsDeduction": 0,
+        "eiExempt": false,
+        "eiOverpayment": 0,
+        "eligibleTuitionFees": 0,
+        "employmentExpenses": 0,
+        "employmentIncome": 0,
+        "employmentIncomeOwedAtDeath": 0,
+        "estateGifts": 0,
+        "fhsaDeduction": 0,
+        "fhsaIncome": 0,
+        "fhsaOtherIncome": 0,
+        "foreignCarryingCharges": 0,
+        "foreignNonBusinessIncome": 0,
+        "foreignNonBusinessIncomeTaxDeducted": 0,
+        "foreignNonBusinessTaxPaid": 0,
+        "fullTimeStudentOver13Weeks": false,
+        "giftedSecuritiesCapitalGains": 0,
+        "giftsMadeByThem": 0,
+        "homeBuyersAmount": 0,
+        "id": "person",
+        "incomeTaxDeducted": 0,
+        "infirm": false,
+        "instalmentBasesLastYear": {
+          "partI": 0,
+          "partI2": 0,
+          "partX5": 0,
+          "provincial": 0
+        },
+        "instalmentBasesYearBefore": {
+          "partI": 0,
+          "partI2": 0,
+          "partX5": 0,
+          "provincial": 0
+        },
+        "instalmentsPaid": 0,
+        "interestAndInvestmentIncome": 0,
+        "lossCarryback": {},
+        "minimumTaxCarryoverClaimed": 0,
+        "movingExpenses": 0,
+        "netCapitalLosses": {
+          "2024": 0.02
+        },
+        "netFederalSupplements": 0,
+        "netTaxOwingLastYear": 0,
+        "netTaxOwingYearBefore": 0,
+        "oasPension": 0,
+        "otherIncome": 115605.29,
+        "ownGifts": 0,
+        "payDeductions": {
+          "baseCppContributions": 0,
+          "eiPremiums": 0,
+          "enhancedCppContributions": 0
+        },
+        "pensionPlanIncome": 0,
+        "personalUseGain": 0,
+        "pre1986CapitalLossBalance": 0,
+        "province": "ON",
+        "provincialTuitionCarriedForward": 0,
+        "realEstateGainOrLoss": 0,
+        "rentalIncome": 0,
+        "rentalTerminalLossTransferred": 0,
+        "respAipAdditionalTax": 0,
+        "rrifPayments": 0,
+        "rrspDeduction": 0,
+        "rrspIncome": 0,
+        "selfEmployedContributionsLastYear": 0,
+        "selfEmployedContributionsYearBefore": 0,
+        "shareholderLoanRepaid": 0,
+        "sharesGainOrLoss": 200000,
+        "slipCapitalGains": 0,
+        "splitEligibleDividends": 0,
+        "splitNonEligibleDividends": 0,
+        "splitOtherIncome": 0,
+        "splitPensionDeductionLastYear": 0,
+        "supportsSpouse": false,
+        "t5Slips": [
+          {
+            "capitalGainsDividends": 0,
+            "eligibleDividends": 0,
+            "foreignIncome": 0,
+            "foreignTaxPaid": 0,
+            "interest": 0,
+            "nonEligibleDividends": 0,
+            "payerId": "payer"
+          }
+        ],
+        "terminalLossTransferred": 0,
+        "trustCapitalGains": 0,
+        "tuitionCarriedForward": 0,
+        "tuitionDesignated": 0,
+        "unionDues": 0,
+        "usSocialSecurityBenefits": 0,
+        "usSocialSecurityBenefitsSinceBefore1996": false,
+        "usSocialSecurityBenefitsStateTaxed": 0,
+        "usSocialSecurityStateTaxPaid": 0,
+        "weeksSupportingPersonUnavailable": 0
+      }
+    ],
+    "policy": {
+      "finalReturnClaims": "LEAST_TAX",
+      "foreignTaxCredit": "IN_FULL",
+      "foreignTaxDeduction": "CREDIT_FIRST",
+      "giftsCarriedBack": "YEAR_OF_DEATH_FIRST",
+      "giftsClaimed": "LEAST_TAX",
+      "householdClaims": "LEAST_TAX",
+      "lossCarryBack": "MOST_TAX_A_DOLLAR_FIRST",
+      "lossesClaimed": "MOST_THE_YEAR_CAN_USE",
+      "pensionSplit": {
+        "_type": "LEAST_TAX"
+      },
+      "provincialChoice": "LARGEST_AMOUNTS_FIRST",
+      "rightsOrThingsReturn": "LEAST_TAX",
+      "separateReturnClaims": "LEAST_TAX"
+    },
+    "year": 2034
+  },
+  "holdings": [
+    {
+      "capitalDividendsReceived": 0,
+      "capitalDividendsReceivedByTheEstate": 0,
+      "corporationId": "corporation",
+      "holderId": "person",
+      "passesTo": "ESTATE",
+      "payoutShare": 1,
+      "pipeline": {
+        "capitalGainsDeductionClaimed": 0,
+        "distributedOnWindingUp": true,
+        "note": 0,
+        "outlaysAndExpenses": 93054.36,
+        "paidUpCapital": 49372.93,
+        "propertyDistributed": false,
+        "purchaserCorporationId": "pipeline",
+        "valuationDayExcess": 326184.54
+      },
+      "sharesAdjustedCostBase": 1773237.35,
+      "taxableDividendsReceived": 0,
+      "taxableDividendsReceivedByTheEstate": 0,
+      "vestedIndefeasibly": true,
+      "way": "PIPELINE"
+    }
+  ],
+  "inflationRate": 0,
+  "lifeInsurancePolicies": [
+    {
+      "adjustedCostBasis": 214462.18,
+      "cashSurrenderValue": 2475.23,
+      "corporationId": "subsidiary",
+      "insuredId": "insured",
+      "notAtArmsLengthWith": [
+        "person"
+      ]
+    }
+  ],
+  "otherHoldings": [
+    {
+      "corporationId": "subsidiary",
+      "family": false,
+      "holderCorporationId": "corporation",
+      "payoutShare": 1
+    }
+  ],
+  "policy": {
+    "fiftyPercentSolutionCapitalDividend": "MOST_TO_ESTATE",
+    "finalReturns": "AS_THE_PERSONAL_TAX",
+    "lossCarriedBack": "MOST_TO_ESTATE",
+    "pipelineNote": "MOST_TO_ESTATE",
+    "propertyDistributed": "MOST_TO_HEIRS",
+    "redemptionCapitalDividend": "MOST_TO_ESTATE",
+    "redemptionEligibleDividend": "UP_TO_THE_ROOM",
+    "subsection70_5ElectedShares": "NOT_ELECTED",
+    "wayOut": "MOST_TO_HEIRS",
+    "windUps": "AS_THE_CORPORATE_TAX"
+  },
+  "subsidiariesWoundUp": [
+    {
+      "corporationId": "subsidiary",
+      "propertyDistributed": false
+    }
+  ],
+  "windUpYear": 2037,
+  "year": 2034
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.roomRemaining": -2000,
+  "years[year=2026].household.contributionRoom.p2.nominal.rrsp.roomRemaining": -1000,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.overContributionTax": 0,
+  "years[year=2027].household.contributionRoom.p1.nominal.rrsp.overContributionTax": 90,
+  "years[year=2027].household.contributionRoom.p2.nominal.rrsp.overContributionTax": 0,
+  "years[year=2026].household.accounts.tfsa-sam-1.nominal.closing": 600,
+  "years[year=2026].household.accounts.tfsa-sam-2.nominal.closing": 400,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 80000,
+  "years[year=2027].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2027].household.taxes.p2.nominal.totalTax": 0
+}

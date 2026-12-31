@@ -1,0 +1,109 @@
+{
+  "aipTax": {
+    "additionalTax": 0,
+    "rrspRolloverReduction": 0,
+    "taxableAip": 0,
+    "totalAip": 0
+  },
+  "eapApportionment": {
+    "cesgPortion": 0,
+    "clbPortion": 0,
+    "grantRepayment": 0,
+    "incomePortion": 0,
+    "provincialGrantPortion": 0,
+    "totalEap": 0,
+    "clbRepayment": 0
+  },
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "RESP"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "grants": {
+    "additionalCesg": 0,
+    "assistedContributions": 0,
+    "basicCesg": 0,
+    "basicCesgRoomAvailable": 500,
+    "clb": 0,
+    "clbAdminFee": 0,
+    "contributionForFullBasicCesg": 0,
+    "lifetimeCesgEnd": 0,
+    "lifetimeClbEnd": 0,
+    "provincialGrant": 0,
+    "totalCesg": 0,
+    "totalGrants": 0,
+    "unusedBasicCesgRoomEnd": 500,
+    "yearsWithMin100BeforeAge16End": 1
+  },
+  "overContributionTax": {
+    "months": [
+      {
+        "month": 1,
+        "monthEndExcess": 0
+      },
+      {
+        "month": 2,
+        "monthEndExcess": 0
+      },
+      {
+        "month": 3,
+        "monthEndExcess": 666.67
+      },
+      {
+        "month": 4,
+        "monthEndExcess": 666.67
+      },
+      {
+        "month": 5,
+        "monthEndExcess": 666.67
+      },
+      {
+        "month": 6,
+        "monthEndExcess": 1115.15
+      },
+      {
+        "month": 7,
+        "monthEndExcess": 1115.15
+      },
+      {
+        "month": 8,
+        "monthEndExcess": 1115.15
+      },
+      {
+        "month": 9,
+        "monthEndExcess": 1115.15
+      },
+      {
+        "month": 10,
+        "monthEndExcess": 1115.15
+      },
+      {
+        "month": 11,
+        "monthEndExcess": 1115.15
+      },
+      {
+        "month": 12,
+        "monthEndExcess": 1115.15
+      }
+    ],
+    "tax": 98.06,
+    "totalExcess": 9806.06,
+    "yearEndExcess": 1115.15
+  },
+  "planLimits": {
+    "contributionPeriodEnd": 2046,
+    "contributionsInYear": 4000,
+    "eapThirteenWeekLimit": 4000,
+    "eapTwelveMonthLimit": 8000,
+    "lifetimeContributionsEnd": 51600,
+    "remainingLifetimeRoom": 0,
+    "terminationYear": 2050,
+    "withinContributionPeriod": true
+  },
+  "year": 2026
+}

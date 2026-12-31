@@ -1,0 +1,55 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Small business deduction rules (Budget 2018: Equality + Growth, passive investment income)",
+    "edition": "page details 2021-06-26",
+    "section": "Question 4, How will a CCPC's passive income business limit reduction be calculated?, Example 2",
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/budget-2018-equality-growth-strong-middle-class/passive-investment-income/small-business-deduction-rules.html",
+    "read": "2026-11-07",
+    "stored": "cra-budget-2018-small-business-deduction-rules-2021-06.txt"
+  },
+  "quote": "Example 2 Same facts as Example 1 above, except that ABC Company is associated with XYZ Company, which had $55,000 of adjusted aggregate investment income in its December 31, 2019, taxation year. The entire business limit for the 2020 taxation year was allocated to ABC Company. ABC Company’s passive income business limit reduction for its 2020 taxation year is determined as follows: = $500,000/$500,000 x 5(($75,000+$55,000) - $50,000) = 1 x 5($80,000) =$400,000 Consequently, ABC Company’s business limit for its December 31, 2020, taxation year will be reduced from $500,000 to $100,000 (i.e., $500,000 - $400,000).",
+  "notes": "Example 1's facts (ABC Company's $75,000 for its 2019 year, the 2020 limit it grinds), run for 2026 as Example 1 says why. Associated, the two are one group (associatedGroup), and the whole limit allocated to ABC is ABC's Schedule 23 percentage, 100%, and XYZ's nil. Line 417 is the group's adjusted aggregate investment income, the two companies' added (T2 note 7: \"the total adjusted aggregate investment income of the corporation and all associated corporations\").",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "abc",
+        "name": "ABC Company",
+        "associatedGroup": "abc-xyz",
+        "businessLimitShare": 1,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 75000
+        }
+      },
+      {
+        "id": "xyz",
+        "name": "XYZ Company",
+        "associatedGroup": "abc-xyz",
+        "businessLimitShare": 0,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 55000
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "($75,000+$55,000)",
+      "value": 130000,
+      "path": "corporations.abc.smallBusinessDeduction.businessLimit.adjustedAggregateInvestmentIncome"
+    },
+    {
+      "as": "$400,000",
+      "path": "corporations.abc.smallBusinessDeduction.businessLimit.reduction"
+    },
+    {
+      "as": "$500,000",
+      "path": "corporations.abc.smallBusinessDeduction.businessLimit.businessLimit"
+    },
+    {
+      "as": "$100,000",
+      "path": "corporations.abc.smallBusinessDeduction.businessLimit.reducedBusinessLimit"
+    }
+  ]
+}

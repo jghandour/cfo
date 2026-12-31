@@ -1,0 +1,58 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/td1on-ws/td1on-ws-26e.pdf
+Form: TD1ON-WS
+Version: TD1ON-WS E (26)
+Downloaded: 2026-11-08
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text: the 2026 worksheet for TD1ON's partial amounts.
+----------------------------------------------------------------------
+
+=== page 1
+Protected B when completed
+TD1ON-WSWorksheet for the 2026 Ontario
+Personal Tax Credits Return
+Fill out this worksheet if you want to calculate partial claims for the following amounts on Form TD1ON, 2026 Ontario Personal Tax 
+Credits Return.
+Do not give your filled out worksheet to your employer or payer. Keep it for your records.
+Line 2 of Form TD1ON – Age amount
+If you will be 65 or older on December 31, 2026, and your estimated net income will be between $47,210 and $89,490, calculate your partial 
+amount as follows:
+1Maximum amount
+2Your estimated net income for the year
+3Base amount –
+4Line 2 minus line 3 (if negative, enter "0") =
+5Applicable rate ×
+6Line 4 multiplied by line 5 = Ż–
+7
+Line 1 minus line 6
+Enter this amount on line 2 of Form TD1ON. =
+Line 5 of Form TD1ON – Spouse or common-law partner amount
+If your spouse's or common-law partner's estimated net income for the year (including the income earned before and during the 
+marriage or common-law relationship) will be between $1,103 and $12,132, calculate your partial amount as follows:
+1Base amount
+2Your spouse's or common-law partner's estimated net income for the year –
+3
+Line 1 minus line 2 (maximum $11,029, if negative, enter "0") 
+Enter this amount on line 5 of Form TD1ON. =
+Line 6 of Form TD1ON – Amount for an eligible dependant
+If your dependant's estimated net income for the year will be between $1,103 and $12,132, calculate your partial amount as follows:
+1Base amount
+2Your eligible dependant's estimated net income for the year –
+3
+Line 1 minus line 2 (maximum $11,029, if negative, enter "0") 
+Enter this amount on line 6 of Form TD1ON. =
+Line 7 of Form TD1ON – Ontario caregiver amount
+If your dependant's estimated net income for the year will be between $20,944 and $27,066, calculate your partial amount as follows:
+1Base amount
+2Your dependant's estimated net income for the year –
+3Line 1 minus line 2 (maximum $6,122, if negative, enter "0") =
+4Enter the amount claimed for this dependant at line 6 of Form TD1ON. –
+5
+Line 3 minus line 4 (if negative, enter "0") 
+Enter this amount on line 7 of Form TD1ON. =
+TD1ON-WS E (26) (Ce formulaire est disponible en français.)
+ 6,342.00
+ 47,210.00
+15%
+ 12,132.00
+ 12,132.00
+ 27,066.00

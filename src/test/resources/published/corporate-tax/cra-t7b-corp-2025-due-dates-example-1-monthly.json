@@ -1,0 +1,40 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T7B-CORP, Corporation Instalment Guide 2025",
+    "edition": "T7B Corp.(E) Rev. 24, web edition",
+    "section": "Due dates, Instalment due dates, Example 1 (monthly)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t7b-corp/corporation-instalment-guide.html",
+    "read": "2026-11-11",
+    "stored": "t7b-corp-2025.txt"
+  },
+  "quote": "Example 1 Start of tax year: January 1, 2025 End of tax year: December 31, 2025 Each of the monthly instalment payments is due by the last day of each month during the tax year. The first payment is due by January 31, 2025. The last payment is due by December 31, 2025.",
+  "notes": "The guide's 2025 calendar year, run as 2026's (the calculator's first year): the last day of each month, January 31 to December 31 (January 31, 2026 is a Saturday, not a holiday under the Interpretation Act s. 35, so it stands). The example gives no tax: the case takes $120,000 of last year's federal tax (option 2's base) and $200,000 of business income, so instalments are due (s. 157(2.1)).",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "corp",
+        "name": "Corporation",
+        "activeBusinessIncome": 200000,
+        "instalments": "MONTHLY",
+        "opening": {
+          "federalTax": 120000,
+          "provincialTax": 0
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "The first payment is due by January 31, 2025",
+      "value": "2026-01-31",
+      "path": "corporations.corp.payments.instalments[0].dueDate"
+    },
+    {
+      "as": "The last payment is due by December 31, 2025",
+      "value": "2026-12-31",
+      "path": "corporations.corp.payments.instalments[11].dueDate"
+    }
+  ]
+}

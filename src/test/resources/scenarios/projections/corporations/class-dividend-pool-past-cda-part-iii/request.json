@@ -1,0 +1,122 @@
+{
+  "startDate": "2026-01-01",
+  "harvestLosses": false,
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 51
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "sell-xeqt",
+        "name": "Sell XEQT",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "fromAccountId": "holdco-a",
+        "toAccountId": "holdco-chequing"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true,
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        }
+      ],
+      "opening": {
+        "notional": {
+          "cda": 10000
+        }
+      },
+      "dividends": [
+        {
+          "id": "cda-to-alex",
+          "name": "CDA to Alex",
+          "shareClassId": "common",
+          "amount": {
+            "_type": "CAPITAL_DIVIDEND_ACCOUNT"
+          },
+          "type": "CAPITAL",
+          "frequency": "SINGLE",
+          "starts": {
+            "_type": "DATE",
+            "date": "2026-07-01"
+          }
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 20000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-a",
+          "name": "Investments A",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "a-equity",
+                "name": "All-equity ETF",
+                "security": "XEQT",
+                "balance": 10000,
+                "adjustedCostBase": 14000,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

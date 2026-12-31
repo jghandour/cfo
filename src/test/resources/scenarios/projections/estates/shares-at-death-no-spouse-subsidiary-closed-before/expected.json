@@ -1,0 +1,8 @@
+{
+  "years[year=2026].corporations.opco.nominal.dividendsPaid.toCorporations.nonEligible": 20000,
+  "years[year=2026].corporations.holdco.nominal.tax.taxableDividendsDeductible": 20000,
+  "years[year=2026].corporations.holdco.nominal.netAssets": 120000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 120000,
+  "years[year=2026].household.taxes.p1.nominal.income.capitalLossesTransferred": 120000,
+  "summary.estates[nominal.personId=p2].nominal.probate.tax": 15
+}

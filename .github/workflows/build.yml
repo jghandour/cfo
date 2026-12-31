@@ -1,0 +1,49 @@
+# Pushes to main and pull requests: a short check, since a private repository's free runners are 2 vCPUs and 2,000
+# minutes a month. The formatters' checks, a clean compile (javac, Error Prone, NullAway) and the tests tagged `rules`
+# (the structural ones: ArchUnit, conventions, citations, provinces, the guide's figures) and `contract` (the live
+# OpenAPI spec, commands.tsv and the MCP server): about 2 minutes on the owner's machine. The whole suite
+# is tools/check.sh's, run before every push (AGENTS.md); CI never stands in for it. A change to the docs alone runs
+# nothing, and a newer push cancels the run of the one before it.
+name: Build
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['docs/**', '**/*.md']
+  pull_request:
+    paths-ignore: ['docs/**', '**/*.md']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      # The JDK .sdkmanrc names (java=25-oracle); the Maven repository is cached between runs.
+      - uses: actions/setup-java@v6
+        with:
+          distribution: oracle
+          java-version: '25'
+          cache: maven
+
+      # Spotless and the Markdown formatter format on a local build (process-sources); here they only check.
+      - name: Test
+        run: >-
+          ./mvnw --batch-mode --no-transfer-progress -Dspotless.apply.skip=true -Dmarkdown.mode=check
+          -DforkCount=2 '-Dtest.groups=rules | contract' spotless:check clean test
+
+      - name: Keep the test reports
+        if: failure()
+        uses: actions/upload-artifact@v7
+        with:
+          name: surefire-reports
+          path: target/surefire-reports
+          retention-days: 7

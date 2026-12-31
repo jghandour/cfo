@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.closing": 100000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule1.taxableCapitalGains": 50000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": 100000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.taxableCapitalGains": 50000,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2027].corporations.holdco.nominal.tax.capitalDividendElections[payable=2027-09-01].payable": "2027-09-01",
+  "years[year=2027].corporations.holdco.nominal.tax.schedule89.capitalDividendsPayable[date=2027-03-01].capitalDividends": 30000,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule89.capitalDividendsPayable[date=2027-09-01].date": "2027-09-01",
+  "years[year=2027].corporations.holdco.nominal.tax.totalTax": 0,
+  "years[year=2027].household.spending.nominal.march": 30000
+}

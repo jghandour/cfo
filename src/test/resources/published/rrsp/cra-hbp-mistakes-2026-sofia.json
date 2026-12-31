@@ -1,0 +1,37 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "The Home Buyers' Plan (HBP): Understanding eligibility and withdrawals",
+    "edition": "page modified 2026-02-17",
+    "section": "Common mistake #1: You do not meet the first-time home buyer criteria",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/avoid-common-home-buyers-plan-mistakes.html",
+    "read": "2026-11-14",
+    "stored": "cra-hbp-mistakes-2026-02.txt"
+  },
+  "quote": "Sofia sold her home in 2022 and has been renting ever since. In 2025, she uses the HBP to withdraw $60,000 from her RRSP to buy a new home. Sofia is not eligible to make an HBP withdrawal because at some point in the previous four years, she lived in a home that she owned. Since she is not considered a first-time home buyer, the $60,000 will be treated as a regular RRSP withdrawal. This means: the $60,000 is added to Sofia’s taxable income for 2025",
+  "notes": "The home she owned and lived in until its sale in 2022 is an owner-occupied home (s. 146.01(2)(a.1)) in the period from the start of the fourth calendar year before the withdrawal, January 1, 2021, to its 31st day before (s. 146.01(1) \"regular eligible amount\" (e)): the request's ownerOccupiedHome, which gives the condition, not the home's dates (the page's \"should have waited until 2027\" is those dates, not a figure the request can take). The birth date and the day are not in the source.",
+  "request": {
+    "year": 2025,
+    "birthDate": "1990-01-01",
+    "withdrawals": [
+      {
+        "_type": "HOME_BUYERS_PLAN",
+        "date": "2025-05-01",
+        "amount": 60000,
+        "ownerOccupiedHome": true
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "the $60,000 is added to Sofia’s taxable income for 2025",
+      "path": "withdrawals[0].income",
+      "value": 60000
+    },
+    {
+      "as": "Sofia is not eligible to make an HBP withdrawal",
+      "path": "withdrawals[0].homeBuyersPlanAmount",
+      "value": 0
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "source": {
+    "publisher": "ESDC",
+    "document": "Old Age Security payment amounts",
+    "edition": "page modified 2026-09-29",
+    "section": "Maximum payments and income thresholds - October to December 2026: Guaranteed Income Supplement (65+), Allowance (60 to 64), Allowance for the Survivor (60 to 64)",
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Each situation's maximum at no income, and none at its threshold: the income is the couple's combined where the page says so, the pensioner's here and the spouse's none. A response leaves an amount of nothing out, so a figure of 0 is an amount left out.",
+    "The page's \"less than $42,768\" for a pensioner whose spouse receives the Allowance is where the Allowance ends (the spouse then receives neither, Table 3's case, to $55,392), so it is checked on the spouse's Allowance, the pensioner's GIS being Part II's less the Allowance there (OAS Act s. 22(6), Table 4)."
+  ],
+  "cases": [
+    {
+      "quote": "Your situation | Your annual net income must be | Maximum monthly payment amount | I am single, widowed or divorced | less than $23,112 | up to $1,138.90",
+      "request": {
+        "month": "2026-10",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/monthly/total",
+          "quoted": "up to $1,138.90",
+          "value": 1138.9
+        }
+      ]
+    },
+    {
+      "quote": "Your situation | Your annual net income must be | Maximum monthly payment amount | I am single, widowed or divorced | less than $23,112 | up to $1,138.90",
+      "reads": "no GIS from $23,112",
+      "request": {
+        "month": "2026-10",
+        "income": 23112
+      },
+      "expected": [
+        {
+          "path": "/monthly/total",
+          "quoted": "less than $23,112",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "quote": "I have a spouse/common-law partner who receives a full OAS pension | less than $30,528 (combined income of couple) | up to $685.56",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/monthly/total",
+          "quoted": "up to $685.56",
+          "value": 685.56
+        }
+      ]
+    },
+    {
+      "quote": "I have a spouse/common-law partner who receives a full OAS pension | less than $30,528 (combined income of couple) | up to $685.56",
+      "reads": "no GIS from $30,528",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 30528
+      },
+      "expected": [
+        {
+          "path": "/monthly/total",
+          "quoted": "less than $30,528",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "quote": "I have a spouse/common-law partner who receives the Allowance | less than $42,768 (combined income of couple) | up to $685.56",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/monthly/total",
+          "quoted": "up to $685.56",
+          "value": 685.56
+        }
+      ]
+    },
+    {
+      "quote": "I have a spouse/common-law partner who does not receive an OAS pension or Allowance | less than $55,392 (combined income of couple) | up to $1,138.90",
+      "request": {
+        "month": "2026-10",
+        "spouse": "WITHOUT_OAS",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/monthly/total",
+          "quoted": "up to $1,138.90",
+          "value": 1138.9
+        }
+      ]
+    },
+    {
+      "quote": "I have a spouse/common-law partner who does not receive an OAS pension or Allowance | less than $55,392 (combined income of couple) | up to $1,138.90",
+      "reads": "no GIS from $55,392",
+      "request": {
+        "month": "2026-10",
+        "spouse": "WITHOUT_OAS",
+        "income": 55392
+      },
+      "expected": [
+        {
+          "path": "/monthly/total",
+          "quoted": "less than $55,392",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "quote": "Your situation | Your annual net income plus the annual net income of your spouse/common-law partner must be | Maximum monthly payment amount | I have a spouse/common-law partner who receives the GIS and the full OAS pension | less than $42,768 (combined income of couple) | up to $1,448.06",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "up to $1,448.06",
+          "value": 1448.06
+        }
+      ]
+    },
+    {
+      "quote": "Your situation | Your annual net income plus the annual net income of your spouse/common-law partner must be | Maximum monthly payment amount | I have a spouse/common-law partner who receives the GIS and the full OAS pension | less than $42,768 (combined income of couple) | up to $1,448.06",
+      "reads": "no Allowance from $42,768",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 42768
+      },
+      "expected": [
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "less than $42,768",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "quote": "Your situation | Your annual net income must be | Maximum monthly payment amount | I am a surviving spouse or common-law partner | less than $31,152 | up to $1,726.18",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "up to $1,726.18",
+          "value": 1726.18
+        }
+      ]
+    },
+    {
+      "quote": "Your situation | Your annual net income must be | Maximum monthly payment amount | I am a surviving spouse or common-law partner | less than $31,152 | up to $1,726.18",
+      "reads": "no Allowance for the Survivor from $31,152",
+      "request": {
+        "month": "2026-10",
+        "applicant": "SURVIVOR",
+        "income": 31152
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "less than $31,152",
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

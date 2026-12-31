@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.deducted": 3000,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.roomRemaining": 7000,
+  "years[year=2026].household.taxes.p1.nominal.rrspDeduction": 3000,
+  "years[year=2027].household.taxes.p1.nominal.income.rrspIncome": 0,
+  "years[year=2028].household.taxes.p2.nominal.income.rrspIncome": 3047.62,
+  "years[year=2029].household.taxes.p2.nominal.income.rrspIncome": 3047.62
+}

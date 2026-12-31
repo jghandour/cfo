@@ -1,0 +1,6 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 3500,
+  "years[year=2026].nominal.reassessedTax": 296.5,
+  "years[year=2026].nominal.taxOwing": 296.5,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 1020
+}

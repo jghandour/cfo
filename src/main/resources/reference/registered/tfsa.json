@@ -1,0 +1,67 @@
+{
+  "status": "verified",
+  "notes": {
+    "rules.death": "A spouse can be named successor holder (account continues, no room used). Other beneficiaries receive the value at death tax-free, but growth after death is taxable (docs/model/property-at-death.md).",
+    "rules.eligibility": "Canadian resident with a valid SIN, age 18 or older. Room accrues from 2009 or the year the person turns 18, whichever is later.",
+    "rules.indexation": "The $5,000 2009 limit is adjusted for each year after 2009 as s. 117.1 does (the CPI ratio to three decimals, from last year's unrounded amount) and rounded to the nearest $500 (indexing; ITA s. 207.01(1), TFSA dollar limit).",
+    "rules.indexedLimit": "The unrounded limit: $5,000 (2009) × each year's indexation factor (CRA, the same as the tax brackets': 0.6% for 2010, then 1.4, 2.8, 2.0, 0.9, 1.7, 1.3, 1.4, 1.5, 2.2, 1.9, 1.0, 2.4, 6.3, 4.7, 2.7, 2.0 and 2.6% for 2027: $7,371.7249182253, so $7,500). Rounded to $500 it reproduces every published limit (2015's $10,000 was legislated, and indexing continued from the indexed amount). Years after the published ones grow it with plan inflation and round.",
+  "rules.nonResidents": "No room accrues while non-resident; contributions made while non-resident are taxed at 1% per month.",
+    "rules.roomCarriesForward": true,
+    "rules.taxation": "Growth and withdrawals are tax-free and don't affect income-tested benefits (OAS, GIS).",
+    "rules.withdrawalsRestored": "Withdrawals are added back to contribution room on January 1 of the following year.",
+    "rules.overContributionTax.note": "1% per month on the highest excess amount in each month."
+  },
+  "annualLimit": {
+    "2009": 5000,
+    "2010": 5000,
+    "2011": 5000,
+    "2012": 5000,
+    "2013": 5500,
+    "2014": 5500,
+    "2015": 10000,
+    "2016": 5500,
+    "2017": 5500,
+    "2018": 5500,
+    "2019": 6000,
+    "2020": 6000,
+    "2021": 6000,
+    "2022": 6000,
+    "2023": 6500,
+    "2024": 7000,
+    "2025": 7000,
+    "2026": 7000,
+    "2027": 7500
+  },
+  "rules": {
+    "minimumAge": 18,
+    "indexing": {
+      "ratioDecimals": 3,
+      "roundTo": 500,
+      "rounding": "HALF_UP"
+    },
+    "indexedLimit": {
+      "year": 2027,
+      "amount": 7371.7249182253
+    },
+    "overContributionTax": {
+      "perMonthRate": 0.01
+    }
+  },
+  "sources": [
+    {
+      "name": "CRA - Calculate your TFSA contribution room",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/contributing/calculate-room.html",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "CRA - Indexation adjustment for personal income tax and benefit amounts (2024-2027 limits and factors; stored: forms/cra-indexation-2027-2026-11.txt) and CRA's limits page ($7,500 for 2027; forms/cra-limits-2026-12.txt)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "Income Tax Act s. 207.01(1), \"TFSA dollar limit\": $5,000 for 2009, adjusted as s. 117.1 does and rounded to $500 after 2015",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-207.01.html",
+      "retrieved": "2026-10-29"
+    }
+  ]
+}

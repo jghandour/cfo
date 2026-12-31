@@ -1,0 +1,7 @@
+{
+  "sales": 1200000,
+  "businessType": "SERVICES",
+  "taxableExpenses": 100000,
+  "priorSupplies": 1200000,
+  "simplifiedMethodElected": true
+}

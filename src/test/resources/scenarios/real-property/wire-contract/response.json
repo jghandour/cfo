@@ -1,0 +1,57 @@
+{
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "REAL_PROPERTY_RULES"
+      }
+    ]
+  },
+  "year": 2026,
+  "ownerType": "INDIVIDUAL",
+  "dispositions": [
+    {
+      "propertyId": "home",
+      "type": "HOUSING_UNIT",
+      "personalUse": true,
+      "proceedsOfDisposition": 900000,
+      "adjustedCostBase": 500000,
+      "outlaysAndExpenses": 40000,
+      "capitalGain": 0,
+      "flippedProperty": false,
+      "businessIncome": 0,
+      "principalResidenceExemption": {
+        "gainBeforeExemption": 360000,
+        "yearsOwned": 11,
+        "yearsDesignated": [
+          2016,
+          2017,
+          2018,
+          2019,
+          2020,
+          2021,
+          2022,
+          2023,
+          2024,
+          2025
+        ],
+        "numerator": 11,
+        "exemption": 360000
+      },
+      "landReallocated": 0
+    }
+  ],
+  "realEstateProceeds": 0,
+  "realEstateGain": 0,
+  "personalUseGain": 0,
+  "designationBox": "ALL_OR_ALL_BUT_ONE_YEAR",
+  "flippedPropertyBusinessIncome": 0,
+  "elections": [
+    {
+      "election": "T2091(IND)",
+      "option": "home:[2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]",
+      "policy": "MOST_GAIN_PER_YEAR_FIRST"
+    }
+  ]
+}

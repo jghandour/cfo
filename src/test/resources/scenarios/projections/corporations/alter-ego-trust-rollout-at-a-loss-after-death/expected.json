@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.accounts.opco-investments.closing": 60000,
+  "years[year=2026].corporations.opco.nominal.adjustedCostBase": 75000,
+  "years[year=2026].corporations.opco.nominal.netAssets": 60000,
+  "years[year=2026].corporations.opco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].corporations.opco.nominal.tax.totalTax": 0,
+  "years[year=2027].corporations.opco.nominal.accounts.opco-investments.closing": 48000,
+  "years[year=2027].corporations.opco.nominal.adjustedCostBase": 75000,
+  "years[year=2027].corporations.opco.nominal.netAssets": 48000,
+  "years[year=2027].corporations.opco.nominal.portfolioGrowth": -12000,
+  "years[year=2028].trusts.alter-ego-trust.nominal.tax.netCapitalLoss": 6000
+}

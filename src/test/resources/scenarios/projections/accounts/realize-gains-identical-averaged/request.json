@@ -1,0 +1,176 @@
+{
+  "startDate": "2026-01-01",
+  "harvestLosses": false,
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 51
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "alex-a",
+      "name": "Investments A",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "alex-a-units",
+            "name": "All-equity ETF",
+            "security": "XEQT",
+            "balance": 1000,
+            "adjustedCostBase": 400,
+            "annualReturnRate": 0
+          }
+        ]
+      },
+      "realizeGains": {
+        "amount": {
+          "_type": "UNREALIZED_GAINS"
+        },
+        "ends": {
+          "_type": "DATE",
+          "date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "alex-b",
+      "name": "Investments B",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "alex-b-units",
+            "name": "All-equity ETF",
+            "security": "XEQT",
+            "balance": 1000,
+            "adjustedCostBase": 900,
+            "annualReturnRate": 0
+          }
+        ]
+      },
+      "realizeGains": {
+        "amount": {
+          "_type": "UNREALIZED_GAINS"
+        },
+        "ends": {
+          "_type": "DATE",
+          "date": "2026-12-31"
+        }
+      }
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true,
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-a",
+          "name": "Investments A",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "holdco-a-units",
+                "name": "All-equity ETF",
+                "security": "XEQT",
+                "balance": 1000,
+                "adjustedCostBase": 400,
+                "annualReturnRate": 0
+              }
+            ]
+          },
+          "realizeGains": {
+            "amount": {
+              "_type": "UNREALIZED_GAINS"
+            },
+            "ends": {
+              "_type": "DATE",
+              "date": "2026-12-31"
+            }
+          }
+        },
+        {
+          "id": "holdco-b",
+          "name": "Investments B",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "holdco-b-units",
+                "name": "All-equity ETF",
+                "security": "XEQT",
+                "balance": 1000,
+                "adjustedCostBase": 900,
+                "annualReturnRate": 0
+              }
+            ]
+          },
+          "realizeGains": {
+            "amount": {
+              "_type": "UNREALIZED_GAINS"
+            },
+            "ends": {
+              "_type": "DATE",
+              "date": "2026-12-31"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

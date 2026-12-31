@@ -1,0 +1,53 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Income Tax Folio S3-F1-C1, Shareholder Loans and Debts",
+    "edition": "effective April 10, 2025 (page modified 2025-04-10)",
+    "section": "Whether a repayment is made as part of a series of loans or other transactions and repayments, Example 5",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/folio-1-shares-shareholders-security-transactions/income-tax-folio-s3-f1-c1-shareholder-loans-debts.html",
+    "read": "2026-11-11"
+  },
+  "quote": "Example 5 The following example illustrates a situation involving a series of loans or other transactions and repayments for purposes of subsection 15(2.6). Facts Bernard is the sole shareholder of Company E, which has a tax year that ends on December 31 each year. On June 30, Year 1, Bernard borrowed $30,000 from Company E. On December 28, Year 2, Bernard repaid the $30,000 loan, using the proceeds of a short-term loan he obtained from a bank. On January 6, Year 3, Bernard borrowed $30,000 from Company E and used the $30,000 to repay the short-term bank loan. None of the exceptions to subsection 15(2) applied at the time the Year 1 loan was made. Tax consequences While all of the particular facts would have to be considered, the $30,000 repayment at the end of Year 2 would generally be considered to have been sourced from the $30,000 re-borrowing from Company E on January 6, Year 3. This means that the Year 2 repayment and the Year 3 re-borrowing would generally be viewed as forming part of a series of loans or other transactions and repayments. Accordingly, the exception in subsection 15(2.6) would not apply to the $30,000 loan amount. The $30,000 Year 1 loan amount would be included in Bernard’s income for Year 1 under subsection 15(2). Bernard must amend his personal tax return for Year 1 if he did not include the $30,000 loan amount in his Year 1 income when he originally filed his tax return for that year.",
+  "notes": "Year 1 is typed as 2025, the folio's edition year. The December 28, Year 2 repayment is sourced from the January 6, Year 3 re-borrowing, so both are part of a series of loans or other transactions and repayments (s. 15(2.6)): the repayment is marked partOfASeries, and the re-borrowing is an advance dated that day marked the same (no new loan: the debt runs on, as Example 7 has it for Paul's Years 5 and 6). The run starts on Year 1's first day and ends on the re-borrowing's. The folio gives no interest figure.",
+  "request": {
+    "startDate": "2025-01-01",
+    "endDate": "2027-01-06",
+    "advances": [
+      {
+        "year": 2025,
+        "date": "2025-06-30",
+        "amount": 30000
+      },
+      {
+        "year": 2027,
+        "date": "2027-01-06",
+        "amount": 30000,
+        "partOfASeries": true
+      }
+    ],
+    "repayments": [
+      {
+        "date": "2026-12-28",
+        "amount": 30000,
+        "partOfASeries": true
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "On June 30, Year 1, Bernard borrowed $30,000",
+      "path": "advances[0].amount",
+      "value": 30000
+    },
+    {
+      "as": "the exception in subsection 15(2.6) would not apply to the $30,000 loan amount",
+      "path": "advances[0].windowCloses",
+      "value": "2026-12-31"
+    },
+    {
+      "as": "The $30,000 Year 1 loan amount would be included in Bernard’s income for Year 1 under subsection 15(2)",
+      "path": "advances[0].included",
+      "value": 30000
+    }
+  ]
+}

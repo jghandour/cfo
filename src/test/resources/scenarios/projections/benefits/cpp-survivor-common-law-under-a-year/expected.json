@@ -1,0 +1,6 @@
+{
+  "years[year=2027].household.governmentPensions.p2.nominal.cpp.survivor": 0,
+  "years[year=2027].household.governmentPensions.p2.nominal.cpp.deathBenefit": 5000,
+  "years[year=2027].household.taxes.p2.nominal.taxableIncome": 5000,
+  "years[year=2027].household.taxes.p2.nominal.totalTax": 0
+}

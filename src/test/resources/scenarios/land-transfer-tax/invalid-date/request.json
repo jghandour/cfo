@@ -1,0 +1,9 @@
+{
+  "province": "ON",
+  "date": "2016-12-31",
+  "valueOfTheConsideration": 500000,
+  "provincial": {
+    "_type": "ON",
+    "singleFamilyResidences": 1
+  }
+}

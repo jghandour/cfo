@@ -1,0 +1,131 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 51
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 51
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ],
+      "startDate": "2000-06-01"
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 100000,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "alexco",
+      "name": "Alex Consulting",
+      "shareholders": [
+        {
+          "holderId": "p1"
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 300000
+        }
+      },
+      "accounts": [
+        {
+          "id": "alexco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    },
+    {
+      "id": "samco",
+      "name": "Sam Designs",
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        },
+        {
+          "id": "preferred",
+          "_type": "PREFERRED",
+          "redemptionValue": 100000,
+          "paidUpCapital": 100000
+        }
+      ],
+      "shareholders": [
+        {
+          "holderId": "p2",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        },
+        {
+          "holderId": "p1",
+          "holdings": [
+            {
+              "shareClassId": "preferred",
+              "shares": 1000
+            }
+          ]
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 250000
+        }
+      },
+      "accounts": [
+        {
+          "id": "samco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 1000000,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ]
+}

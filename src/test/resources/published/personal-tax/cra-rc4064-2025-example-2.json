@@ -1,0 +1,53 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "RC4064, Disability-Related Information",
+    "edition": "RC4064(E) Rev. 25 (2025), page modified 2026-01-20",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4064/disability-related-information.html",
+    "read": "2026-11-14",
+    "stored": "rc4064-2026-01.txt",
+    "section": "Canada caregiver amount, Supporting documents, Example 2"
+  },
+  "notes": [
+    "The example is in words, of 2025 (the guide's year): each figure is a line the words say is claimed or not, its amount the 2025 one CRA prints (T1 5006-R E (25) line 30000 '$16,129', line 30499 '× $2,687'; CRA's indexation page, the caregiver amount for other infirm dependants '$8,601'). What the example leaves out is typed as fictional: each claimant earns $60,000 of employment income and no dependant has income, so no amount is reduced by income ('Based on ... income').",
+    "Mike is single (separated, no spouse in the request), keeps the home Paul lives in and claims the eligible dependant amount for him."
+  ],
+  "quote": "Example 2 Paul, age 10, has an infirmity and is eligible for the DTC. Because of his infirmity, Paul needs significant help from his father, Mike, for his personal needs. Since Paul is eligible for the DTC, Mike does not need to send a signed statement from a medical practitioner. Mike, who is separated, meets the criteria to claim an amount for an eligible dependant on line 30400 of his tax return (Step 5 – Federal tax) for Paul. He cannot include the Canada caregiver amount when calculating the amount on line 30400. However, he can claim the Canada caregiver amount on line 30500.",
+  "request": {
+    "year": 2025,
+    "people": [
+      {
+        "id": "mike",
+        "name": "Mike",
+        "age": 40,
+        "employmentIncome": 60000
+      }
+    ],
+    "dependants": [
+      {
+        "age": 10,
+        "infirm": true,
+        "disabilityTaxCredit": true,
+        "claimantIds": [
+          "mike"
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "person": "mike",
+      "line": "T1 30400",
+      "as": "He cannot include the Canada caregiver amount when calculating the amount on line 30400",
+      "value": 16129,
+      "reads": "the eligible dependant amount without the Canada caregiver amount: $16,129 less Paul's nil income (ITA s. 118(1)(b)(iv), the caregiver part only for a dependant who isn't the claimant's child)"
+    },
+    {
+      "person": "mike",
+      "line": "T1 30500",
+      "as": "he can claim the Canada caregiver amount on line 30500",
+      "value": 2687,
+      "reads": "one child × $2,687 (ITA s. 118(1)(b.1))"
+    }
+  ]
+}

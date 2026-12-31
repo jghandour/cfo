@@ -1,0 +1,547 @@
+{
+  "slug": "personal-registered-withdrawal-limits",
+  "entries": [
+    {
+      "id": "withdrawal-limits-fund-registration-trust-and-annuity-contracts",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(1) \"annuitant\""
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(1) \"carrier\""
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(1) \"property held\""
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(1) \"qualified investment\""
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(1) \"registered retirement income fund\""
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(2)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(3)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(3.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(4)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(7)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(9)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(10)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(11)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(12)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(15)"
+        },
+        {
+          "act": "INCOME_TAX_REGULATIONS",
+          "section": "7308(1)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses a fund's registration, its carrier, its trust's own tax, a non-qualified investment, property used as security, a fund amended out of registration, or an annuity contract the fund holds: the balance given is the fair market value of the property the minimum's formula counts (s. 146.3(1) \"minimum amount\", A), no annuity contract's payments are added to it (the formula's C), and every fund is a registered fund holding qualified investments. Nothing is refused.",
+      "reason": "A household's plan holds registered funds in qualified investments, none of them an annuity contract inside the fund."
+    },
+    {
+      "id": "withdrawal-limits-minimum-for-other-purposes-in-an-adjusted-year",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(1.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(1.2)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(1.3)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(1.5)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The minimum given for 2020 is the one s. 146.3(1.4) adjusts, 75% of the factor's. The amount that stays the minimum for the attribution of a spousal fund's payments and for withholding (s. 146.3(1.5); for 2015, the factors as they read in 2014, s. 146.3(1.3)) isn't given: the calculators that read a minimum take the one their request states. 2008 (s. 146.3(1.1), (1.2)) is before the first year the factors are stored for, so it is refused with every earlier year (FromFirstFactorsYear).",
+      "reason": "A plan starts after 2020; the adjusted years are worked for a past year's request alone."
+    },
+    {
+      "id": "withdrawal-limits-fund-at-death-and-transfers",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(6)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(6.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(6.2)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(6.3)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(6.4)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(14)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(14.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(14.2)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses the last annuitant's death or a transfer out of the fund (on a breakdown, to a PRPP or RPP): the property-at-death calculator works a fund at a death, and a transfer changes no minimum (the carrier keeps the year's to pay it). The year's limits are worked as if none applied.",
+      "reason": "The limits are a year's, on the January 1 balance; what becomes of the fund is another calculator's or the projection's."
+    },
+    {
+      "id": "withdrawal-limits-contract-terms-consents-and-the-fund-at-death",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20(1)(b)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20(1)(c)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20(2)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20(3)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20(5)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.1(1)(a)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.1(1)(b)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.1(1)(c)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.1(1)(g)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.1(1)(i)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.1(1)(j)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.1(1)(k)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.1(2)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.3(1)(a)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.3(1)(b)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.3(1)(c)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.3(1)(h)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.3(1)(i)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.3(1)(j)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.3(1)(k)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.3(2)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 1"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 2"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 3"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 5(2)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 5(3)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 5(4)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 5(5)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 7"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 7.1"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 8(6)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 8(7)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 9(4)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 9(5)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 9(6)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 10(4)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 11(4)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 12"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 13"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 14"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 15"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 16"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 17"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 1"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 2"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 3"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 4"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 5"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 5.1"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 6(4)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 6(5)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 6(6)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 7(4)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 8(4)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 9"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 10"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 11"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 12"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 13"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 14"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses who may buy a locked-in account, its contract's terms, the spouse's consent or waiver and the declarations and statements an application carries, the notices of the amount to be paid in a year, the valuation of the accounts by their latest statements, what the money may be transferred to, the account at its owner's death, or a contract's amendment and the information given the owner. The facts an unlocking turns on are given as facts (the physician's statement, the date of departure, the accounts' total), the year's payment is the caller's within the limits given, and nothing is refused.",
+      "reason": "These are the financial institution's and the owner's papers; the calculator works the limits and the ways out the legislation sets."
+    },
+    {
+      "id": "withdrawal-limits-financial-hardship-unlocking",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20(1)(d)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20(1.1)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.1(1)(m)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.3(1)(m)"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 11.1"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 11.2"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 11.3"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 1.1, 11.4"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 8.1"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 8.2"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 8.3"
+        },
+        {
+          "act": "ONTARIO_PENSION_BENEFITS_REGULATION",
+          "section": "Schedule 3, 8.4"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses a withdrawal on financial hardship (medical expenses, arrears of rent or a debt on the home, first and last months' rent, low income): the response's unlocking has no such way out.",
+      "reason": "Each is granted case by case on the year's circumstances, which a plan doesn't foresee."
+    },
+    {
+      "id": "withdrawal-limits-restricted-locked-in-savings-plan",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.2(1)(a)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.2(1)(b)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.2(1)(c)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.2(1)(d)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.2(1)(e)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.2(1)(f)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.2(2)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.2(3)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.2(4)"
+        },
+        {
+          "act": "PENSION_BENEFITS_STANDARDS_REGULATIONS",
+          "section": "20.2(5)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No kind of account is a restricted locked-in savings plan (PBSR s. 20.2, what a restricted life income fund's money moves back into before its holder must have a fund): the federal kinds are a life income fund and a restricted life income fund, and a locked-in RRSP's ways out are asked with the balance it is about to bring into its fund.",
+      "reason": "A household's plan converts its locked-in accounts to funds and doesn't move a fund's money back."
+    },
+    {
+      "id": "withdrawal-limits-restricted-funds-origin-taken-as-given",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field says whether a federal restricted life income fund was created from a pension benefit credit, a locked-in RRSP, a life income fund or a PRPP (PBSR s. 20.3(1)(n)(i)) rather than from another restricted fund or a restricted locked-in savings plan: it is taken as created from one of the four, so the one-time transfer isn't denied on that ground.",
+      "reason": "A fund the plan converts from a locked-in RRSP is one of the four."
+    },
+    {
+      "id": "withdrawal-limits-other-provinces-pension-law",
+      "status": "DEFERRED",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": "Other provinces",
+      "behavior": "A locked-in account under another province's pension law has no rules stored: the jurisdictions offered are the federal one and Ontario's, and a request naming another is refused on its field.",
+      "reason": "Ontario's rules are the only province's in so far; each other province's come with it."
+    }
+  ]
+}

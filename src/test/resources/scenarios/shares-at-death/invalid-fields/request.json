@@ -1,0 +1,28 @@
+{
+  "year": 2026,
+  "finalReturns": {
+    "people": [
+      {
+        "dateOfDeath": "2026-06-15",
+        "age": 80
+      }
+    ]
+  },
+  "corporations": [
+    {
+      "id": "holdco",
+      "dividendsReceived": [
+        {
+          "fromCorporationId": "holdco"
+        }
+      ]
+    }
+  ],
+  "holdings": [
+    {
+      "corporationId": "holdco",
+      "sharesAdjustedCostBase": -1,
+      "sharesFairMarketValue": -2
+    }
+  ]
+}

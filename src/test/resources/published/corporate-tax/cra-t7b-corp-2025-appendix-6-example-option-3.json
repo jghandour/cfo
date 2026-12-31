@@ -1,0 +1,53 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T7B-CORP, Corporation Instalment Guide 2025",
+    "edition": "T7B Corp.(E) Rev. 24, web edition",
+    "section": "Appendix 6, Worksheet 3, Example (Corporation F), option 3",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t7b-corp/corporation-instalment-guide.html",
+    "read": "2026-11-22",
+    "stored": "t7b-corp-2025.txt"
+  },
+  "quote": "Corporation F has estimated its tax for 2025 at $240,000. The actual taxes for 2024 and 2023 are $240,000 and $36,000, respectively. Using Worksheet 3, we will determine the most advantageous option. Worksheet 3 – Calculating your quarterly instalment payments for 2025 - Use this worksheet to calculate your 2025 quarterly instalment payments for an eligible Canadian-controlled private corporation (CCPC). If you are not eligible to make quarterly instalment payments, use Worksheet 2. - To find out if you are eligible to make quarterly instalment payments, see the T7B-Corp, Corporation Instalment Guide. - Use the estimates calculated from Worksheet 1 to complete this worksheet. If you had tax payable for 2025, complete option 2; if you had tax payable for 2024, complete option 3. - Instalment payments are due on the last day of every complete quarter of your corporation's tax year. See the T7B-Corp for more information on due dates and payments. - This worksheet does not have to be filed with your T2, Corporation Income Tax Return. Option 1 – 2025 example 3 Total estimated 2025 federal tax payableFootnote 1l (amount H from Worksheet 1) | 240,000 | 1A Estimated 2025 net provincial and territorial tax payable before refundable creditsFootnote 2l (amount I from Worksheet 1) | | 1B Total estimated 2025 tax payable (amount J from Worksheet 1) | 240,000 | 1C Total estimated refundable tax credits for 2025 (amount K from Worksheet 1) | | 1D Option 1 instalment base amount (amount 1C minus amount 1D) | 240,000 | 1E Four quarterly payments due under option 1 (amount 1E divided by 4) | 60,000 | 1F Option 2 - 2024example 3 Total 2024 federal tax payable Footnote 1l (total of lines 700, 720, 724, 727 from your T2 return for 2024) | 240,000 | 2A 2024 net provincial and territorial tax payable before refundable creditsFootnote 2l (line 760 from your T2 return for 2024) | | 2B Total 2024 tax payable (amount 2A plus amount 2B) | 240,000 | 2C Total estimated refundable tax credits for 2025 (amount K from Worksheet 1) | | 2D Option 2 instalment base amount (amount 2C minus amount 2D) | 240,000 | 2E Four quarterly payments due under option 2 (amount 2E divided by 4) | 60,000 | 2F Option 3 – 2023 example 3 Total 2023 federal tax payable (total of lines 700, 720, 724, 727 from your T2 return for 2023) | 36,000 | 3A 2023 net provincial and territorial tax payable before refundable credits (line 760 from your T2 return for 2023) | | 3B Total 2023 tax payable (amount 3A plus amount 3B) | 36,000 | 3C Total estimated refundable tax credits for 2023 (amount K from Worksheet 1) | | 3D Option 3 instalment base amount (amount 3C minus amount 3D) | 36,000 | 3E First payment due under option 3 (amount 3E divided by 4) | 9,000 | 3F Option 2 instalment base amount (amount 2E) | 240,000 | 3G First payment due under option 3 (amount 3F) | 9,000 | 3H Difference (amount 3G minus amount 3H) | 231,000 | 3I Remaining 3 quarterly payments due under option 3 (amount 3I divided by 3) | 77,000 | 3J Summary Under option 1, $60,000 is due each quarter of the tax year. Under option 2, $60,000 is due each quarter of the tax year. Under option 3, $9,000 is due for the first quarter of the tax year, then $77,000 is due each quarter for the remaining three quarters of the tax year. Note You can use the option that results in the least amount payable by instalments. Any remaining unpaid tax is payable on or before the balance-due day. We will charge interest if you use option 1 and the estimated tax is lower than the year's actual tax and the tax calculated using option 2 or 3. Footnote 1l If the total of Parts I, VI, VI.1 and XIII.1 tax is $3,000 or less for either 2025 (amount 1A) or 2024 (amount 2A), you do not have to make instalment payments on this amount for 2025. Return to footnote1l referrer Footnote 2l This amount is net of provincial and territorial non-refundable credits. If the provincial and territorial tax before refundable credits is $3,000 or less for either 2025 (amount 1B) or 2024 (amount 2B), you do not have to make instalment payments on this amount for 2025. Return to footnote2l referrer Option 3 is the most advantageous of the three options. Therefore, Corporation F will have to remit an instalment payment of $9,000 for the first quarter and $77,000 for each of the last three quarters.",
+  "notes": "Option 3, s. 157(1.1)(a)(iii): the first quarter 1/4 of the second instalment base (2023's tax, $36,000, the opening's secondInstalmentBase), each later quarter 1/3 of the first base ($240,000) less it. The request is its option-2 sibling's (cra-t7b-corp-2025-appendix-6-example.json) with the option and the second base added. Last year's taxable income (the opening's, T2 line 360) is an input the example implies, not states: the small-CCPC test (ITA s. 157(1.2)(a)) reads it where instalments are due and paid quarterly or their frequency is left out; taken as this year's, the case's own figure, so the test reads it as it reads this year's.",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "f",
+        "name": "Corporation F",
+        "activeBusinessIncome": 1800000,
+        "instalments": "QUARTERLY",
+        "opening": {
+          "taxableIncome": 1800000,
+          "federalTax": 240000,
+          "provincialTax": 0,
+          "secondInstalmentBase": 36000
+        },
+        "instalmentOption": "SECOND_AND_FIRST_INSTALMENT_BASES"
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$9,000 is due for the first quarter",
+      "value": 9000,
+      "path": "corporations.f.payments.instalments[0].amount"
+    },
+    {
+      "as": "then $77,000 is due each quarter for the remaining three quarters",
+      "value": 77000,
+      "path": "corporations.f.payments.instalments[1].amount"
+    },
+    {
+      "as": "then $77,000 is due each quarter for the remaining three quarters",
+      "value": 77000,
+      "path": "corporations.f.payments.instalments[2].amount"
+    },
+    {
+      "as": "then $77,000 is due each quarter for the remaining three quarters",
+      "value": 77000,
+      "path": "corporations.f.payments.instalments[3].amount"
+    }
+  ]
+}

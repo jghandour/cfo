@@ -1,0 +1,86 @@
+{
+  "startDate": "2029-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2029-01-01",
+      "lifeExpectancy": 64
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2029-01-01",
+      "lifeExpectancy": 64
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 10000,
+          "annualReturnRate": 0
+        }
+      ],
+      "opening": {
+        "federalTax": 27000,
+        "provincialTax": 9000,
+        "taxOwing": 1000
+      },
+      "unpaidInstalments": [
+        {
+          "dueDate": "2029-01-02",
+          "amount": 3000
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ]
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": {
+      "lockedInAccounts": [
+        "LIRA",
+        "LIF"
+      ],
+      "governedBy": "Pension legislation of the jurisdiction where the pension was earned, not where the owner lives.",
+      "liraConversion": "Like an RRSP, a LIRA must be converted (to a LIF or life annuity) by December 31 of the year the owner turns 71.",
+      "minimum": "Same as RRIFs (see rrif-minimum-rates.json).",
+      "maximum": "See lif/<year>/<jurisdiction>.json."
+    },
+    "regulator": "OSFI (Pension Benefits Standards Act)",
+    "funds": "The two funds the Regulations tell apart, named as they name them: a life income fund (s. 20.1) and a restricted life income fund (s. 20.3). Only the restricted one has the one-time transfer (s. 20.3(1)(n); fund); s. 20.1(1)(f) reads money from \"another life income fund of the holder\", s. 20.3(1)(g) from \"another restricted life income fund of the holder\". Neither bars the transfer for money from a variable benefit account or under family law.",
+    "unlocking.oneTime50Percent": "A restricted LIF (RLIF) set up in or after the calendar year the holder reaches 55 (minAge, minAgeTest REACHED_IN_YEAR: a plain s. 20.1 LIF has no such transfer, so a younger holder has none) can move 50% of its funds to an RRSP or RRIF within 60 days (Pension Benefits Standards Regulations, 1985, s. 20.3(1)(n)): the year asked is the one the fund is established in (the transfer in), and the 50% is of \"the funds in that fund\" on the day of the transfer (base FUNDS_IN_FUND: the present tense, where s. 20.3(1)(d)(ii) says \"on the day on which the initial amount is transferred into the fund\" when it means the opening amount), in one transfer.",
+    "unlocking.other": [
+      "Financial hardship (up to 50% of the YMPE per year, s. 20(1)(d), 20.1(1)(m)): case by case, not planned"
+    ],
+    "unlocking.shortenedLifeExpectancy": "Where a physician certifies that, owing to mental or physical disability, the holder's life expectancy is likely to be shortened considerably, the funds may be paid to the holder in a lump sum (s. 20(4) for a locked-in RRSP, 20.1(3) for a LIF).",
+    "unlocking.nonResidencyMonths": "A holder who has ceased to be a resident of Canada for at least two years may withdraw any amount (s. 20(1)(e) for a locked-in RRSP, 20.1(1)(n) for a LIF).",
+    "unlocking.smallBalance": "From the calendar year the holder reaches 55 (minAgeTest), all federal locked-in plans total at most 50% of the YMPE for the year (s. 20(1)(f), 20.1(1)(l), and 20.3(1)(l) for a restricted LIF; ympeShare; $37,300 in 2026). The funds \"may be paid to the holder in a lump sum\": nothing else (transferAllowed false), so they are income when received (ITA s. 146(8), 146.3(5)); the ITA's tax-free moves need a transfer the plan's terms don't provide (docs/model/withdrawal-limits.md, Readings). A total of exactly 50% is within it (includesThreshold), though Schedule V's Form 3 attests \"less than 50%\": the section's condition stands.",
+    "lifMaximum": "In the year the fund is set up, the maximum is multiplied by the months remaining in that year and divided by 12, a part month counting as one (s. 20.1(1)(e), 20.3(1)(f): firstYearProrated); on the part that, at the time the fund was established, had been held earlier that year in another fund of the holder of its own kind, the maximum is zero (fromAnotherLif NOTHING_ON_IT_IN_FIRST_YEAR, on the request's fromAnotherLifAtSetUp): for a life income fund, funds that \"had been held in another life income fund of the holder earlier in the calendar year\" (s. 20.1(1)(f)); for a restricted one, \"in another restricted life income fund of the holder\" (s. 20.3(1)(g)). Money from the other kind (a life income fund's moved into a new restricted one, s. 20.1(1)(g)(i)) or from someone else's fund isn't that part: the maximum on it is the formula's, as on any money the fund was set up with. Money from another fund after it was set up isn't in the balance the maximum is on, so the request's fromAnotherLif isn't read.",
+  "lifEarliestAge": "None: a locked-in RRSP can be transferred to a LIF at any age (s. 20(1)(a)(iv); OSFI: no minimum age for the transfer options of PBSA s. 26), so 0."
+  },
+  "funds": ["LIFE_INCOME_FUND", "RESTRICTED_LIFE_INCOME_FUND"],
+  "lifEarliestAge": 0,
+  "lifEarliestFromPensionDate": false,
+  "lifMaximum": {
+    "firstYearProrated": true,
+    "fromAnotherLif": "NOTHING_ON_IT_IN_FIRST_YEAR"
+  },
+  "unlocking": {
+    "smallBalance": {
+      "minAge": 55,
+      "minAgeTest": "REACHED_IN_YEAR",
+      "ympeShare": 0.5,
+      "includesThreshold": true,
+      "transferAllowed": false
+    },
+    "nonResidencyMonths": 24,
+    "shortenedLifeExpectancyAllowsPart": false,
+    "nonResidencyAllowsPart": true,
+    "oneTimeUnlock": {
+      "share": 0.5,
+      "base": "FUNDS_IN_FUND",
+      "windowDays": 60,
+      "fund": "RESTRICTED_LIFE_INCOME_FUND",
+      "deniedForMoneyFromAnotherLif": false,
+      "allowedForMoneyFromAnotherLifUnderFamilyLaw": false,
+      "deniedForVariableBenefitAccount": false,
+      "deniedForTransferRequiredIntoLifeIncomeFund": false,
+      "minAge": 55,
+      "minAgeTest": "REACHED_IN_YEAR"
+    }
+  },
+  "sources": [
+    {
+      "name": "Pension Benefits Standards Regulations, 1985, ss. 20, 20.1, 20.3: locked-in RRSPs, LIFs and restricted LIFs",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/FullText.html",
+      "retrieved": "2026-10-31"
+    },
+    {
+      "name": "OSFI - No age limit for the purchase of a LIF or an immediate annuity",
+      "url": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/no-age-limit-purchase-lif-or-immediate-annuity",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "name": "OSFI - Life income funds, restricted life income funds and variable benefit accounts",
+      "url": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "TaxTips.ca - LIF and LRIF minimum and maximum withdrawals",
+      "url": "https://www.taxtips.ca/pensions/rpp/lif-and-lrif-minimum-and-maximum-withdrawals.htm",
+      "retrieved": "2026-10-10"
+    }
+  ]
+}

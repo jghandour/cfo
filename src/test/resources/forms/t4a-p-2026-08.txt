@@ -1,0 +1,47 @@
+Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html
+Form: T4A_P
+Version: CRA page modified 2026-08-25
+Downloaded: 2026-11-05
+Note: This is not the official version. It is a plain-text copy of the page's main text as the CRA publishes it on canada.ca, extracted for checking this project's form lines; for the official page, see canada.ca, which is authoritative.
+Contents: the page's main text (its navigation, header and footer left out), non-breaking spaces as spaces.
+----------------------------------------------------------------------
+
+T4A(P) Statement of Canada Pension Plan Benefits
+For detailed information on the amounts shown in the boxes of your T4A(P) slip, see the corresponding box number below the following image:
+T4A(P) slip image
+Tax Information Slips Online Service
+With Service Canada's Tax information slips online service, you can access your T4A(P) slip earlier, and file your income tax return sooner.
+If you are a registered Indian, or entitled to be registered as an Indian under the Indian Act, your personal property, including income, is exempt from tax when it is situated on a reserve. See Form T90.
+Box 13 – Onset or effective date
+For a disability benefit, this is the date Service Canada determined that you were disabled for Canada Pension Plan (CPP) purposes.
+For a retirement benefit, this is the date the benefit became payable.
+Box 14 – Retirement benefit
+This amount is already included in the amount shown in box 20.
+Box 15 – Survivor benefit
+This amount is already included in the amount shown in box 20.
+For more information, go to Line 11400 – CPP or QPP benefits and see box 15.
+Box 16 – Disability benefit
+Enter this amount on line 11410 of your return.
+This amount is already included in box 20. Do not add it to your income on your return.
+For more information, go to Line 11400 – CPP or QPP benefits and see box 16.
+Box 17 – Child benefit
+This amount is already included in box 20.
+For more information, go to Line 11400 – CPP or QPP benefits and see box 17.
+Box 18 – Death benefit
+This amount is already included in box 20. Do not report this amount if you are filing for a deceased person. If you received this amount and you are a beneficiary of the deceased person's estate, report the amount on line 13000 of your own return unless a T3 – Trust Income Tax and Information Return is being filed for the estate.
+For more information, go to Line 11400 – CPP or QPP benefits and see box 18.
+Box 19 – Post-retirement benefit
+This amount is already included in box 20.
+Box 20 – Taxable CPP benefits
+Enter this amount on line 11400 of your return.
+Box 20 includes any benefits shown in boxes 14, 15, 16, 17, 18, and 19. Do not add the amounts from those boxes to your income on your return. It also includes any recovery of CPP overpayments or payments for arrears.
+Box 21 – Number of months – disability
+Number of months excluded from your CPP contributory period due to disability.
+Box 22 – Income tax deducted
+Enter this amount on line 43700 of your return.
+Box 23 – Number of months – retirement
+Number of months that you received CPP retirement benefits.
+Specific information for individuals who are 60 to 70 years of age
+If you are an individual who is 60 to 70 years of age, read Canada Pension Plan(CPP) contributions for CPP working beneficiaries.
+Page details
+2026-08-25

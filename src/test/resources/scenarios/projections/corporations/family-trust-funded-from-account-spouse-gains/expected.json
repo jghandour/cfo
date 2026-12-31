@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 207.19,
+  "years[year=2026].household.taxes.p2.nominal.netIncome": 792.81,
+  "years[year=2026].trusts.family-trust.nominal.tax.netIncome": 212.5,
+  "years[year=2026].trusts.family-trust.nominal.tax.taxableCapitalGains": 1212.5,
+  "years[year=2026].trusts.family-trust.nominal.tax.slips[name=Alex].capitalGains": 414.38,
+  "years[year=2026].trusts.family-trust.nominal.investments": 117000,
+  "years[year=2026].nominal.income": 3000,
+  "years[year=2026].trusts.family-trust.nominal.cash": 0,
+  "years[year=2026].trusts.family-trust.nominal.schedule1.capitalGainsOrLosses": 2425,
+  "years[year=2026].trusts.family-trust.nominal.tax.minimumTax.netAdjustedTaxableIncome": 425
+}

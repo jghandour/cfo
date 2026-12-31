@@ -1,0 +1,12 @@
+{
+  "years[year=2027].trusts.family-trust.nominal.investments": 114400,
+  "years[year=2027].trusts.family-trust.nominal.tax.slips[name=Alex].capitalGains": 2319.64,
+  "years[year=2027].trusts.family-trust.nominal.tax.slips[name=Sam].capitalGains": 2080.36,
+  "years[year=2027].nominal.income": 6600,
+  "years[year=2027].trusts.family-trust.nominal.tax.taxableIncome": 120,
+  "years[year=2027].trusts.family-trust.nominal.tax.federalTaxOnTaxableIncome": 39.6,
+  "years[year=2027].trusts.family-trust.nominal.tax.provincial.taxOnTaxableIncome": 24.64,
+  "years[year=2026].household.accounts.investments.nominal.adjustedCostBase": 110000,
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 1000,
+  "years[year=2027].trusts.family-trust.nominal.cash": 0
+}

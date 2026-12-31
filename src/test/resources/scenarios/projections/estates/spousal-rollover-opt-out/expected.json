@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 105000,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 13114.45,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 20122.92,
+  "summary.estates[nominal.personId=p1].nominal.primaryWill": 600000,
+  "summary.estates[nominal.personId=p1].nominal.realEstateGain": 140000,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 8250,
+  "summary.estates[nominal.personId=p2].nominal.realEstateGain": 44000,
+  "summary.estates[nominal.personId=p2].nominal.probate.tax": 9570
+}

@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.contributionRoom.p1.nominal.tfsa.contributed": 5000,
+  "years[year=2027].household.contributionRoom.p1.nominal.tfsa.newRoom": 7500,
+  "years[year=2027].household.contributionRoom.p1.nominal.tfsa.roomRemaining": 7500,
+  "years[year=2028].household.contributionRoom.p1.nominal.tfsa.newRoom": 11500,
+  "years[year=2028].household.contributionRoom.p1.nominal.tfsa.roomRemaining": 19000
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.netAssets": 37000,
+  "years[year=2026].corporations.holdco.nominal.tax.netIncome": 60000,
+  "years[year=2026].corporations.holdco.nominal.tax.partIVTax": 23000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule1.netIncome": 60000,
+  "years[year=2026].corporations.holdco.nominal.tax.totalTax": 23000,
+  "years[year=2026].corporations.opco.nominal.tax.netTax": -23000,
+  "years[year=2026].corporations.opco.nominal.tax.nonEligibleRdtoh.closing": 27000,
+  "years[year=2026].corporations.opco.nominal.tax.payments.balance": -23000,
+  "years[year=2026].corporations.opco.nominal.tax.totalTax": 0,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0
+}

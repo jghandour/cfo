@@ -1,0 +1,798 @@
+{
+  "asOfYear": 2026,
+  "engine": {
+    "tables": [
+      {
+        "estimatedFrom": 2028,
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CPP",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CPP_PENSION"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "YMPE_HISTORY"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "estimates": [
+    {
+      "real": {
+        "monthly": 340.18,
+        "yearly": 4082.16
+      },
+      "pension": {
+        "_type": "EARNINGS",
+        "adjustmentFactor": 0.64,
+        "base": 444.78,
+        "firstAdditional": 68.28,
+        "firstPayment": "2050-07",
+        "mpea": 76700,
+        "nominal": {
+          "monthly": 340.18,
+          "yearly": 4082.16
+        },
+        "secondAdditional": 18.47,
+        "startAge": 60
+      }
+    },
+    {
+      "breakEvenVs60": {
+        "nominal": {
+          "age": 72.33333333333333,
+          "date": "2062-09"
+        },
+        "real": {
+          "age": 72.33333333333333,
+          "date": "2062-09"
+        }
+      },
+      "real": {
+        "monthly": 370.5,
+        "yearly": 4446
+      },
+      "pension": {
+        "_type": "EARNINGS",
+        "adjustmentFactor": 0.712,
+        "base": 433.61,
+        "firstAdditional": 68.28,
+        "firstPayment": "2051-07",
+        "mpea": 76700,
+        "nominal": {
+          "monthly": 370.5,
+          "yearly": 4446
+        },
+        "secondAdditional": 18.47,
+        "startAge": 61
+      }
+    },
+    {
+      "breakEvenVs60": {
+        "nominal": {
+          "age": 73.58333333333333,
+          "date": "2063-12"
+        },
+        "real": {
+          "age": 73.58333333333333,
+          "date": "2063-12"
+        }
+      },
+      "real": {
+        "monthly": 399.63,
+        "yearly": 4795.56
+      },
+      "pension": {
+        "_type": "EARNINGS",
+        "adjustmentFactor": 0.784,
+        "base": 422.98,
+        "firstAdditional": 68.28,
+        "firstPayment": "2052-07",
+        "mpea": 76700,
+        "nominal": {
+          "monthly": 399.63,
+          "yearly": 4795.56
+        },
+        "secondAdditional": 18.47,
+        "startAge": 62
+      }
+    },
+    {
+      "breakEvenVs60": {
+        "nominal": {
+          "age": 74.75,
+          "date": "2065-02"
+        },
+        "real": {
+          "age": 74.75,
+          "date": "2065-02"
+        }
+      },
+      "real": {
+        "monthly": 427.67,
+        "yearly": 5132.04
+      },
+      "pension": {
+        "_type": "EARNINGS",
+        "adjustmentFactor": 0.856,
+        "base": 412.86,
+        "firstAdditional": 68.28,
+        "firstPayment": "2053-07",
+        "mpea": 76700,
+        "nominal": {
+          "monthly": 427.67,
+          "yearly": 5132.04
+        },
+        "secondAdditional": 18.47,
+        "startAge": 63
+      }
+    },
+    {
+      "breakEvenVs60": {
+        "nominal": {
+          "age": 76,
+          "date": "2066-05"
+        },
+        "real": {
+          "age": 76,
+          "date": "2066-05"
+        }
+      },
+      "real": {
+        "monthly": 454.68,
+        "yearly": 5456.16
+      },
+      "pension": {
+        "_type": "EARNINGS",
+        "adjustmentFactor": 0.928,
+        "base": 403.21,
+        "firstAdditional": 68.28,
+        "firstPayment": "2054-07",
+        "mpea": 76700,
+        "nominal": {
+          "monthly": 454.68,
+          "yearly": 5456.16
+        },
+        "secondAdditional": 18.47,
+        "startAge": 64
+      }
+    },
+    {
+      "breakEvenVs60": {
+        "nominal": {
+          "age": 77.25,
+          "date": "2067-08"
+        },
+        "real": {
+          "age": 77.25,
+          "date": "2067-08"
+        }
+      },
+      "real": {
+        "monthly": 480.76,
+        "yearly": 5769.12
+      },
+      "pension": {
+        "_type": "EARNINGS",
+        "adjustmentFactor": 1,
+        "base": 394.01,
+        "firstAdditional": 68.28,
+        "firstPayment": "2055-07",
+        "mpea": 76700,
+        "nominal": {
+          "monthly": 480.76,
+          "yearly": 5769.12
+        },
+        "secondAdditional": 18.47,
+        "startAge": 65,
+        "years": [
+          {
+            "countedMonths": 0,
+            "excluded": "DROPOUT",
+            "months": 6,
+            "year": 2008,
+            "ympe": 22450,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 0,
+            "excluded": "DROPOUT",
+            "months": 12,
+            "year": 2009,
+            "ympe": 46300,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 0,
+            "excluded": "DROPOUT",
+            "months": 12,
+            "year": 2010,
+            "ympe": 47200,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 0,
+            "excluded": "DROPOUT",
+            "months": 12,
+            "year": 2011,
+            "ympe": 48300,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 0,
+            "excluded": "DROPOUT",
+            "months": 12,
+            "year": 2012,
+            "ympe": 50100,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 0,
+            "excluded": "DROPOUT",
+            "months": 12,
+            "year": 2013,
+            "ympe": 51100,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 0,
+            "excluded": "DROPOUT",
+            "months": 12,
+            "year": 2014,
+            "ympe": 52500,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "earnings": 100000,
+            "months": 12,
+            "year": 2015,
+            "ympe": 53600,
+            "ympeShare": 1
+          },
+          {
+            "countedMonths": 12,
+            "earnings": 100000,
+            "months": 12,
+            "year": 2016,
+            "ympe": 54900,
+            "ympeShare": 1
+          },
+          {
+            "countedMonths": 12,
+            "earnings": 100000,
+            "months": 12,
+            "year": 2017,
+            "ympe": 55300,
+            "ympeShare": 1
+          },
+          {
+            "countedMonths": 12,
+            "earnings": 100000,
+            "months": 12,
+            "year": 2018,
+            "ympe": 55900,
+            "ympeShare": 1
+          },
+          {
+            "countedMonths": 0,
+            "excluded": "CHILD_REARING",
+            "months": 12,
+            "year": 2019,
+            "ympe": 57400,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 0,
+            "excluded": "CHILD_REARING",
+            "months": 12,
+            "year": 2020,
+            "ympe": 58700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 0,
+            "excluded": "CHILD_REARING",
+            "months": 12,
+            "year": 2021,
+            "ympe": 61600,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "earnings": 100000,
+            "months": 12,
+            "year": 2022,
+            "ympe": 64900,
+            "ympeShare": 1
+          },
+          {
+            "countedMonths": 12,
+            "earnings": 100000,
+            "months": 12,
+            "year": 2023,
+            "ympe": 66600,
+            "ympeShare": 1
+          },
+          {
+            "countedMonths": 12,
+            "earnings": 100000,
+            "months": 12,
+            "year": 2024,
+            "ympe": 68500,
+            "ympeShare": 1
+          },
+          {
+            "countedMonths": 12,
+            "earnings": 100000,
+            "months": 12,
+            "year": 2025,
+            "ympe": 71300,
+            "ympeShare": 1
+          },
+          {
+            "countedMonths": 12,
+            "earnings": 100000,
+            "months": 12,
+            "year": 2026,
+            "ympe": 74600,
+            "ympeShare": 1
+          },
+          {
+            "countedMonths": 0,
+            "excluded": "DROPOUT",
+            "months": 12,
+            "year": 2027,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2028,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2029,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2030,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2031,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2032,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2033,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2034,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2035,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2036,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2037,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2038,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2039,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2040,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2041,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2042,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2043,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2044,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2045,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2046,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2047,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2048,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2049,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2050,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2051,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2052,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2053,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 12,
+            "months": 12,
+            "year": 2054,
+            "ympe": 76700,
+            "earnings": 0,
+            "ympeShare": 0
+          },
+          {
+            "countedMonths": 6,
+            "months": 6,
+            "year": 2055,
+            "ympe": 38350,
+            "earnings": 0,
+            "ympeShare": 0
+          }
+        ]
+      }
+    },
+    {
+      "breakEvenVs60": {
+        "nominal": {
+          "age": 77.41666666666667,
+          "date": "2067-10"
+        },
+        "real": {
+          "age": 77.41666666666667,
+          "date": "2067-10"
+        }
+      },
+      "breakEvenVs65": {
+        "nominal": {
+          "age": 78,
+          "date": "2068-05"
+        },
+        "real": {
+          "age": 78,
+          "date": "2068-05"
+        }
+      },
+      "real": {
+        "monthly": 521.14,
+        "yearly": 6253.68
+      },
+      "pension": {
+        "_type": "EARNINGS",
+        "adjustmentFactor": 1.084,
+        "base": 394.01,
+        "firstAdditional": 68.28,
+        "firstPayment": "2056-07",
+        "mpea": 76700,
+        "nominal": {
+          "monthly": 521.14,
+          "yearly": 6253.68
+        },
+        "secondAdditional": 18.47,
+        "startAge": 66
+      }
+    },
+    {
+      "breakEvenVs60": {
+        "nominal": {
+          "age": 77.91666666666667,
+          "date": "2068-04"
+        },
+        "real": {
+          "age": 77.91666666666667,
+          "date": "2068-04"
+        }
+      },
+      "breakEvenVs65": {
+        "nominal": {
+          "age": 79,
+          "date": "2069-05"
+        },
+        "real": {
+          "age": 79,
+          "date": "2069-05"
+        }
+      },
+      "real": {
+        "monthly": 561.53,
+        "yearly": 6738.36
+      },
+      "pension": {
+        "_type": "EARNINGS",
+        "adjustmentFactor": 1.168,
+        "base": 394.01,
+        "firstAdditional": 68.28,
+        "firstPayment": "2057-07",
+        "mpea": 76700,
+        "nominal": {
+          "monthly": 561.53,
+          "yearly": 6738.36
+        },
+        "secondAdditional": 18.47,
+        "startAge": 67
+      }
+    },
+    {
+      "breakEvenVs60": {
+        "nominal": {
+          "age": 78.5,
+          "date": "2068-11"
+        },
+        "real": {
+          "age": 78.5,
+          "date": "2068-11"
+        }
+      },
+      "breakEvenVs65": {
+        "nominal": {
+          "age": 80,
+          "date": "2070-05"
+        },
+        "real": {
+          "age": 80,
+          "date": "2070-05"
+        }
+      },
+      "real": {
+        "monthly": 601.91,
+        "yearly": 7222.92
+      },
+      "pension": {
+        "_type": "EARNINGS",
+        "adjustmentFactor": 1.252,
+        "base": 394.01,
+        "firstAdditional": 68.28,
+        "firstPayment": "2058-07",
+        "mpea": 76700,
+        "nominal": {
+          "monthly": 601.91,
+          "yearly": 7222.92
+        },
+        "secondAdditional": 18.47,
+        "startAge": 68
+      }
+    },
+    {
+      "breakEvenVs60": {
+        "nominal": {
+          "age": 79.25,
+          "date": "2069-08"
+        },
+        "real": {
+          "age": 79.25,
+          "date": "2069-08"
+        }
+      },
+      "breakEvenVs65": {
+        "nominal": {
+          "age": 81,
+          "date": "2071-05"
+        },
+        "real": {
+          "age": 81,
+          "date": "2071-05"
+        }
+      },
+      "real": {
+        "monthly": 642.3,
+        "yearly": 7707.6
+      },
+      "pension": {
+        "_type": "EARNINGS",
+        "adjustmentFactor": 1.336,
+        "base": 394.01,
+        "firstAdditional": 68.28,
+        "firstPayment": "2059-07",
+        "mpea": 76700,
+        "nominal": {
+          "monthly": 642.3,
+          "yearly": 7707.6
+        },
+        "secondAdditional": 18.47,
+        "startAge": 69
+      }
+    },
+    {
+      "breakEvenVs60": {
+        "nominal": {
+          "age": 80.08333333333333,
+          "date": "2070-06"
+        },
+        "real": {
+          "age": 80.08333333333333,
+          "date": "2070-06"
+        }
+      },
+      "breakEvenVs65": {
+        "nominal": {
+          "age": 82,
+          "date": "2072-05"
+        },
+        "real": {
+          "age": 82,
+          "date": "2072-05"
+        }
+      },
+      "real": {
+        "monthly": 682.68,
+        "yearly": 8192.16
+      },
+      "pension": {
+        "_type": "EARNINGS",
+        "adjustmentFactor": 1.42,
+        "base": 394.01,
+        "firstAdditional": 68.28,
+        "firstPayment": "2060-07",
+        "mpea": 76700,
+        "nominal": {
+          "monthly": 682.68,
+          "yearly": 8192.16
+        },
+        "secondAdditional": 18.47,
+        "startAge": 70
+      }
+    }
+  ],
+  "_type": "EACH_AGE",
+  "earliestAge": 60,
+  "latestAge": 70,
+  "standardAge": 65
+}

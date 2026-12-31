@@ -1,0 +1,46 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Ontario's part of the tax withheld at source on a lump-sum RRSP withdrawal (and a RRIF withdrawal above the minimum), added to the federal part (registered/rrsp.json, Income Tax Regulations s. 103(4)). The Taxation Act, 2007 s. 137(1) applies the Income Tax Act's s. 153(1) for Ontario's tax, subject to the Minister of Finance's regulations; O. Reg. 138/17 s. 2 sets the amount as CRA's publications determine it, RC4157 among them. RC4157's lump-sum rates are 'federal and provincial or territorial composite rates': 10% up to $5,000, 20% over $5,000 up to $15,000 and 30% over $15,000, on the whole payment. Ontario's part is those less the federal 7%, 13% and 20%: 3%, 7% and 10%."
+    ]
+  },
+  "withdrawalWithholding": {
+    "tiers": [
+      {
+        "upTo": 5000,
+        "rate": 0.03
+      },
+      {
+        "upTo": 15000,
+        "rate": 0.07
+      },
+      {
+        "upTo": null,
+        "rate": 0.1
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Taxation Act, 2007, S.O. 2007, c. 11, Sch. A, s. 137(1): the Income Tax Act's withholding applies for Ontario's tax",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "O. Reg. 138/17 (Withholding Tax) s. 2: the amount CRA's publications determine, RC4157 among them",
+      "url": "https://www.ontario.ca/laws/regulation/170138",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "CRA - RC4157, Deducting Income Tax on Pension and Other Income: withholding rates for lump-sum payments (composite, Rev. 26)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4157/deducting-income-tax-on-pension-other-income-filing-t4a-slip-summary.html",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "CRA - Tax rates on withdrawals (RRSPs)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+      "retrieved": "2026-10-10"
+    }
+  ]
+}

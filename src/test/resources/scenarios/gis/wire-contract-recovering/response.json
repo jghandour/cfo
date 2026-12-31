@@ -1,0 +1,235 @@
+{
+  "annual": {
+    "base": 11359.89,
+    "topUp": 2082.09,
+    "total": 13441.98
+  },
+  "countedIncome": 0,
+  "employmentExemption": 0,
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "OAS",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "GIS_SUPPLEMENT",
+        "year": 2025
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "GIS_SUPPLEMENT",
+        "year": 2026
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "month": "2026-01",
+  "monthly": {
+    "base": 937,
+    "topUp": 171.74,
+    "total": 1108.74
+  },
+  "months": [
+    {
+      "gis": {
+        "base": 937,
+        "topUp": 171.74,
+        "total": 1108.74
+      },
+      "month": "2026-01",
+      "provincialSupplement": 90,
+      "withheld": {
+        "allowance": 0,
+        "pension": 0,
+        "provincialSupplement": 90,
+        "supplement": 0
+      }
+    },
+    {
+      "gis": {
+        "base": 937,
+        "topUp": 171.74,
+        "total": 1108.74
+      },
+      "month": "2026-02",
+      "provincialSupplement": 90,
+      "withheld": {
+        "allowance": 0,
+        "pension": 0,
+        "provincialSupplement": 90,
+        "supplement": 0
+      }
+    },
+    {
+      "gis": {
+        "base": 937,
+        "topUp": 171.74,
+        "total": 1108.74
+      },
+      "month": "2026-03",
+      "provincialSupplement": 90,
+      "withheld": {
+        "allowance": 0,
+        "pension": 0,
+        "provincialSupplement": 90,
+        "supplement": 0
+      }
+    },
+    {
+      "gis": {
+        "base": 937.94,
+        "topUp": 171.91,
+        "total": 1109.85
+      },
+      "month": "2026-04",
+      "provincialSupplement": 90,
+      "withheld": {
+        "allowance": 0,
+        "pension": 0,
+        "provincialSupplement": 90,
+        "supplement": 0
+      }
+    },
+    {
+      "gis": {
+        "base": 937.94,
+        "topUp": 171.91,
+        "total": 1109.85
+      },
+      "month": "2026-05",
+      "provincialSupplement": 90,
+      "withheld": {
+        "allowance": 0,
+        "pension": 0,
+        "provincialSupplement": 90,
+        "supplement": 0
+      }
+    },
+    {
+      "gis": {
+        "base": 937.94,
+        "topUp": 171.91,
+        "total": 1109.85
+      },
+      "month": "2026-06",
+      "provincialSupplement": 90,
+      "withheld": {
+        "allowance": 0,
+        "pension": 0,
+        "provincialSupplement": 90,
+        "supplement": 0
+      }
+    },
+    {
+      "gis": {
+        "base": 949.2,
+        "topUp": 173.97,
+        "total": 1123.17
+      },
+      "month": "2026-07",
+      "provincialSupplement": 92,
+      "withheld": {
+        "allowance": 0,
+        "pension": 0,
+        "provincialSupplement": 92,
+        "supplement": 0
+      }
+    },
+    {
+      "gis": {
+        "base": 949.2,
+        "topUp": 173.97,
+        "total": 1123.17
+      },
+      "month": "2026-08",
+      "provincialSupplement": 92,
+      "withheld": {
+        "allowance": 0,
+        "pension": 0,
+        "provincialSupplement": 92,
+        "supplement": 0
+      }
+    },
+    {
+      "gis": {
+        "base": 949.2,
+        "topUp": 173.97,
+        "total": 1123.17
+      },
+      "month": "2026-09",
+      "provincialSupplement": 92,
+      "withheld": {
+        "allowance": 0,
+        "pension": 0,
+        "provincialSupplement": 92,
+        "supplement": 0
+      }
+    },
+    {
+      "gis": {
+        "base": 962.49,
+        "topUp": 176.41,
+        "total": 1138.9
+      },
+      "month": "2026-10",
+      "provincialSupplement": 92,
+      "withheld": {
+        "allowance": 0,
+        "pension": 0,
+        "provincialSupplement": 92,
+        "supplement": 0
+      }
+    },
+    {
+      "gis": {
+        "base": 962.49,
+        "topUp": 176.41,
+        "total": 1138.9
+      },
+      "month": "2026-11",
+      "provincialSupplement": 92,
+      "withheld": {
+        "allowance": 0,
+        "pension": 0,
+        "provincialSupplement": 92,
+        "supplement": 0
+      }
+    },
+    {
+      "gis": {
+        "base": 962.49,
+        "topUp": 176.41,
+        "total": 1138.9
+      },
+      "month": "2026-12",
+      "provincialSupplement": 92,
+      "withheld": {
+        "allowance": 0,
+        "pension": 0,
+        "provincialSupplement": 92,
+        "supplement": 0
+      }
+    }
+  ],
+  "provincialSupplement": {
+    "annual": 1092,
+    "monthly": 90
+  },
+  "recovering": {
+    "federal": 0,
+    "provincial": [
+      {
+        "amount": 908,
+        "begun": true,
+        "deductionBy": "2025-06"
+      }
+    ]
+  },
+  "year": 2026
+}

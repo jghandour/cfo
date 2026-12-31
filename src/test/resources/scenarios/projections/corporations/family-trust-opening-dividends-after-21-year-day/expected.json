@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.cash": 20100,
+  "years[year=2027].trusts.family-trust.nominal.cash": 100,
+  "years[year=2027].nominal.income": 20000,
+  "years[year=2027].trusts.family-trust.nominal.tax.netCapitalLoss": 15000,
+  "years[year=2026].trusts.family-trust.nominal.cash": 0,
+  "years[year=2027].corporations.opco.nominal.cash": 0,
+  "years[year=2027].corporations.opco.nominal.accounts.opco-chequing.withdrawals": 20100,
+  "summary.totals.nominal.income": 20000,
+  "summary.milestones[type=END_OF_PLAN].nominal.familyShares": 100,
+  "summary.milestones[type=TODAY].nominal.corporations": 20100
+}

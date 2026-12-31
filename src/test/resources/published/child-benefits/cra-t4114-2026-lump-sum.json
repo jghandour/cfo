@@ -1,0 +1,87 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4114 Canada child benefit and related federal, provincial, and territorial programs",
+    "edition": "2026 (for the payments from July 2026 to June 2027)",
+    "section": "When your benefit is paid",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "ITA s. 122.61(2): where the first month with an overpayment under $20 has one, those reasonably expected in the later months of its base year are deemed to arise in it.",
+    "One child of 6 to 17 at an adjusted family net income of $200,000: $6,883 − ($3,123 + 3.2% × $117,153) = $11.10 a year, under $20 a month, so all of it in July 2026 (months/0) and none after.",
+    "The case is illustrative: the source gives only the rule, so its family (one child of 6 to 17 at $200,000) and its year ($11.10) are typed here, not the source's; its expected figures are the rule's (all of the year in July, none after)."
+  ],
+  "quote": "The CRA generally pays your benefit on the 20th of each month. However, if your monthly amount is less than $20, you will get one lump-sum payment on July 20, 2026 or at a later date, to cover the entire payment period from July 2026 to June 2027.",
+  "request": {
+    "benefitYear": 2026,
+    "netIncome": 200000,
+    "children": [
+      {
+        "birthDate": "2015-01-15"
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/months/0/monthly/canadaChildBenefit",
+      "equals": "/annual/canadaChildBenefit",
+      "quoted": "one lump-sum payment on July 20, 2026 or at a later date, to cover the entire payment period from July 2026 to June 2027"
+    },
+    {
+      "path": "/months/1/monthly/canadaChildBenefit",
+      "value": 0,
+      "quoted": "one lump-sum payment"
+    },
+    {
+      "path": "/months/2/monthly/canadaChildBenefit",
+      "value": 0,
+      "quoted": "one lump-sum payment"
+    },
+    {
+      "path": "/months/3/monthly/canadaChildBenefit",
+      "value": 0,
+      "quoted": "one lump-sum payment"
+    },
+    {
+      "path": "/months/4/monthly/canadaChildBenefit",
+      "value": 0,
+      "quoted": "one lump-sum payment"
+    },
+    {
+      "path": "/months/5/monthly/canadaChildBenefit",
+      "value": 0,
+      "quoted": "one lump-sum payment"
+    },
+    {
+      "path": "/months/6/monthly/canadaChildBenefit",
+      "value": 0,
+      "quoted": "one lump-sum payment"
+    },
+    {
+      "path": "/months/7/monthly/canadaChildBenefit",
+      "value": 0,
+      "quoted": "one lump-sum payment"
+    },
+    {
+      "path": "/months/8/monthly/canadaChildBenefit",
+      "value": 0,
+      "quoted": "one lump-sum payment"
+    },
+    {
+      "path": "/months/9/monthly/canadaChildBenefit",
+      "value": 0,
+      "quoted": "one lump-sum payment"
+    },
+    {
+      "path": "/months/10/monthly/canadaChildBenefit",
+      "value": 0,
+      "quoted": "one lump-sum payment"
+    },
+    {
+      "path": "/months/11/monthly/canadaChildBenefit",
+      "value": 0,
+      "quoted": "one lump-sum payment"
+    }
+  ]
+}

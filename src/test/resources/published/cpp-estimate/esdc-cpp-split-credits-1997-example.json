@@ -1,0 +1,134 @@
+{
+  "source": {
+    "publisher": "ESDC",
+    "document": "Divorced or separated: Splitting Canada Pension Plan credits",
+    "edition": "page details as read",
+    "section": "Example (Tables 1 and 2: John and Maria)",
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-split-credits.html",
+    "read": "2026-10-31"
+  },
+  "quote": "Maria and John started living together in 1985 ... They were married in 1987. ... Following their separation in 1997, John contacted the CPP to apply for a division of pension credits for the time he and Maria lived together. Their earnings from 1985 to 1996 were added together and divided equally between them ... The last calendar year a couple is together is always excluded from the division. Table 1: 1985 $23,400 $14,200 | 1986 $25,800 $14,600 | 1987 $25,900 $14,700 | 1988 $26,500 $9,600 | 1989 $27,700 $0 | 1990 $28,900 $0 | 1991 $30,500 $0 | 1992 $32,200 $23,500 | 1993 $22,500 $33,400 | 1994 $0 $34,400 | 1995 $0 $34,900 | 1996 $18,300 $35,400 Table 2: 1985 $18,800 $18,800 | 1986 $20,200 $20,200 | 1987 $20,300 $20,300 | 1988 $18,050 $18,050 | 1989 $13,850 $13,850 | 1990 $14,450 $14,450 | 1991 $15,250 $15,250 | 1992 $27,850 $27,850 | 1993 $27,950 $27,950 | 1994 $17,200 $17,200 | 1995 $17,450 $17,450 | 1996 $26,850 $26,850",
+  "notes": [
+    "The source gives neither birth date: John's is taken as December 10, 1966 (18 in December 1984, so his contributory period begins with January 1985 and the years list with 1985), Maria's as May 20, 1965; the division is of the years 1985 to 1996 (Table 1's), the year of the separation left out (Regulations s. 78.1(1)(b)). Each year's figure is the base unadjusted pensionable earnings the division attributes to John, as his Statement of Contributions shows them."
+  ],
+  "request": {
+    "birthDate": "1966-12-10",
+    "source": {
+      "_type": "EARNINGS",
+      "earnings": {
+        "1985": 23400,
+        "1986": 25800,
+        "1987": 25900,
+        "1988": 26500,
+        "1989": 27700,
+        "1990": 28900,
+        "1991": 30500,
+        "1992": 32200,
+        "1993": 22500,
+        "1994": 0,
+        "1995": 0,
+        "1996": 18300
+      },
+      "divisions": [
+        {
+          "from": 1985,
+          "to": 1996,
+          "spouseBirthDate": "1965-05-20",
+          "spouseEarnings": {
+            "1985": 14200,
+            "1986": 14600,
+            "1987": 14700,
+            "1988": 9600,
+            "1989": 0,
+            "1990": 0,
+            "1991": 0,
+            "1992": 23500,
+            "1993": 33400,
+            "1994": 34400,
+            "1995": 34900,
+            "1996": 35400
+          }
+        }
+      ]
+    },
+    "inflationRate": 0,
+    "asOfYear": 2026,
+    "starts": {
+      "_type": "EACH_AGE"
+    }
+  },
+  "expected": [
+    {
+      "path": "/estimates/5/pension/years/0/earnings",
+      "value": 18800.0,
+      "quoted": "1985 $18,800",
+      "reads": "John's record after the division, year 1985"
+    },
+    {
+      "path": "/estimates/5/pension/years/1/earnings",
+      "value": 20200.0,
+      "quoted": "1986 $20,200",
+      "reads": "John's record after the division, year 1986"
+    },
+    {
+      "path": "/estimates/5/pension/years/2/earnings",
+      "value": 20300.0,
+      "quoted": "1987 $20,300",
+      "reads": "John's record after the division, year 1987"
+    },
+    {
+      "path": "/estimates/5/pension/years/3/earnings",
+      "value": 18050.0,
+      "quoted": "1988 $18,050",
+      "reads": "John's record after the division, year 1988"
+    },
+    {
+      "path": "/estimates/5/pension/years/4/earnings",
+      "value": 13850.0,
+      "quoted": "1989 $13,850",
+      "reads": "John's record after the division, year 1989"
+    },
+    {
+      "path": "/estimates/5/pension/years/5/earnings",
+      "value": 14450.0,
+      "quoted": "1990 $14,450",
+      "reads": "John's record after the division, year 1990"
+    },
+    {
+      "path": "/estimates/5/pension/years/6/earnings",
+      "value": 15250.0,
+      "quoted": "1991 $15,250",
+      "reads": "John's record after the division, year 1991"
+    },
+    {
+      "path": "/estimates/5/pension/years/7/earnings",
+      "value": 27850.0,
+      "quoted": "1992 $27,850",
+      "reads": "John's record after the division, year 1992"
+    },
+    {
+      "path": "/estimates/5/pension/years/8/earnings",
+      "value": 27950.0,
+      "quoted": "1993 $27,950",
+      "reads": "John's record after the division, year 1993"
+    },
+    {
+      "path": "/estimates/5/pension/years/9/earnings",
+      "value": 17200.0,
+      "quoted": "1994 $17,200",
+      "reads": "John's record after the division, year 1994"
+    },
+    {
+      "path": "/estimates/5/pension/years/10/earnings",
+      "value": 17450.0,
+      "quoted": "1995 $17,450",
+      "reads": "John's record after the division, year 1995"
+    },
+    {
+      "path": "/estimates/5/pension/years/11/earnings",
+      "value": 26850.0,
+      "quoted": "1996 $26,850",
+      "reads": "John's record after the division, year 1996"
+    }
+  ]
+}

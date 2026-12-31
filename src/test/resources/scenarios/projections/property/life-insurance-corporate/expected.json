@@ -1,0 +1,8 @@
+{
+  "years[year=2027].corporations.holdco.nominal.insuranceProceeds": 500000,
+  "years[year=2027].corporations.holdco.nominal.netAssets": 597600,
+  "years[year=2027].corporations.holdco.nominal.tax.cda.additions": 490000,
+  "years[year=2027].corporations.holdco.nominal.tax.cda.closing": 490000,
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 97600,
+  "summary.estates[nominal.personId=p1].nominal.shares": 597600
+}

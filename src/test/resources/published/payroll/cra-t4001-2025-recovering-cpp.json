@@ -1,0 +1,110 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4001 Employers' Guide - Payroll Deductions and Remittances",
+    "edition": "2025 (the web edition read 2026-11-01)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4001/employers-guide-payroll-deductions-remittances.html",
+    "read": "2026-11-01",
+    "section": "Chapter 2, \"Recovering CPP contributions\", Example"
+  },
+  "notes": [
+    "The example's year isn't named: its earlier amounts are 2025's, recovered from 2026's pays, each earlier payment dated its month's last pay day (the example gives months). Each pay's gross is set so 2026's rates give the current column: (706.79 - 291.66) x 5.95% = $24.70, (713.51 - 291.66) x 5.95% = $25.10; each pay's cash bears its own deductions and the recovery."
+  ],
+  "quote": "You did not deduct or remit CPP contributions that should have been deducted as follows: Month September October November December Total CPP $23.40 $23.40 $24.10 $24.70 $95.60 ... The following year, you can recover the employee’s contribution of $95.60 as follows: ... April | $24.70 + | $23.40 (for September) = | $48.10 | May | $24.70 + | $23.40 (for October) = | $48.10 | June | $25.10 + | $24.10 (for November) = | $49.20 | July | $25.10 + | $24.70 (for December) = | $49.80 | ... The recovered amount does not affect the current year-to-date CPP contributions.",
+  "request": {
+    "employees": [
+      {
+        "deductionsNotRecovered": [
+          {
+            "payDate": "2025-09-30",
+            "cpp": 23.40
+          },
+          {
+            "payDate": "2025-10-31",
+            "cpp": 23.40
+          },
+          {
+            "payDate": "2025-11-28",
+            "cpp": 24.10
+          },
+          {
+            "payDate": "2025-12-31",
+            "cpp": 24.70
+          }
+        ],
+        "pays": [
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "payDate": "2026-04-30",
+            "grossPay": 706.79,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "payDate": "2026-05-29",
+            "grossPay": 706.79,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "payDate": "2026-06-30",
+            "grossPay": 713.51,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "payDate": "2026-07-31",
+            "grossPay": 713.51,
+            "age": 40
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/employees/0/pays/0/cpp",
+      "value": 24.70,
+      "quoted": "April | $24.70 +"
+    },
+    {
+      "path": "/employees/0/pays/0/cppRecovered/amount",
+      "value": 23.40,
+      "quoted": "$23.40 (for September)"
+    },
+    {
+      "path": "/employees/0/pays/1/cpp",
+      "value": 24.70,
+      "quoted": "May | $24.70 +"
+    },
+    {
+      "path": "/employees/0/pays/1/cppRecovered/amount",
+      "value": 23.40,
+      "quoted": "$23.40 (for October)"
+    },
+    {
+      "path": "/employees/0/pays/2/cpp",
+      "value": 25.10,
+      "quoted": "June | $25.10 +"
+    },
+    {
+      "path": "/employees/0/pays/2/cppRecovered/amount",
+      "value": 24.10,
+      "quoted": "$24.10 (for November)"
+    },
+    {
+      "path": "/employees/0/pays/3/cpp",
+      "value": 25.10,
+      "quoted": "July | $25.10 +"
+    },
+    {
+      "path": "/employees/0/pays/3/cppRecovered/amount",
+      "value": 24.70,
+      "quoted": "$24.70 (for December)"
+    }
+  ]
+}

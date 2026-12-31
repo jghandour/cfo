@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.taxOwing": 0,
+  "years[year=2028].nominal.taxOwing": 0,
+  "years[year=2037].corporations.opco.nominal.tax.payments.instalments[dueDate=2037-12-31].paymentDate": "2037-12-31",
+  "years[year=2036].corporations.opco.nominal.payrollTax": 585,
+  "years[year=2036].corporations.opco.nominal.payrollTaxOwing": 585,
+  "years[year=2036].nominal.income": 1100000,
+  "years[year=2037].trace.corporations.opco[10].amount": 585,
+  "years[year=2036].corporations.opco.nominal.tax.provincial.businessLimitSubtotal": 477672,
+  "years[year=2036].corporations.opco.nominal.tax.provincial.taxableCapitalReduction": 22328,
+  "years[year=2036].corporations.opco.nominal.tax.smallBusinessDeduction.businessLimit.largeCorporationAmount": 4019
+}

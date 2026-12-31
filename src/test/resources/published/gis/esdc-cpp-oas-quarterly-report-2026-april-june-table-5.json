@@ -1,0 +1,279 @@
+{
+  "source": {
+    "publisher": "ESDC",
+    "document": "Canada Pension Plan and Old Age Security quarterly report",
+    "edition": "April to June 2026",
+    "section": "Table 5 - OAS amounts - April to June 2026: maximum monthly amount, annual income level cut-off, annual income level cut-off for top-ups",
+    "url": "https://www.canada.ca/en/employment-social-development/programs/pensions/pension/statistics/2026-quarterly-april-june.html",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Each benefit's maximum at no income, nothing at its cut-off, and no top-up at the top-up's cut-off, in the quarter's first month; the income is the pensioner's (a couple's combined, the spouse's none). A response leaves an amount of nothing out, so a figure of 0 is an amount left out.",
+    "A pensioner whose spouse receives the Allowance has GIS past the cut-off the table gives (the Allowance's): Part II's supplement less the Allowance, then Table 3's case (OAS Act s. 22(5), (6)); only the maximum and the top-up's cut-off are checked for it."
+  ],
+  "cases": [
+    {
+      "quote": "Guaranteed Income Supplement (GIS): Single person who receives an OAS pension | $1,109.85 | $22,512 | $10,256",
+      "request": {
+        "month": "2026-04",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/monthly/total",
+          "quoted": "$1,109.85",
+          "value": 1109.85
+        }
+      ]
+    },
+    {
+      "quote": "Guaranteed Income Supplement (GIS): Single person who receives an OAS pension | $1,109.85 | $22,512 | $10,256",
+      "reads": "none from $22,512",
+      "request": {
+        "month": "2026-04",
+        "income": 22512
+      },
+      "expected": [
+        {
+          "path": "/monthly/total",
+          "quoted": "$22,512",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "quote": "Guaranteed Income Supplement (GIS): Single person who receives an OAS pension | $1,109.85 | $22,512 | $10,256",
+      "reads": "no top-up from $10,256",
+      "request": {
+        "month": "2026-04",
+        "income": 10256
+      },
+      "expected": [
+        {
+          "path": "/monthly/topUp",
+          "quoted": "$10,256",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "quote": "GIS: Spouse/common-law partner of someone who does not receive an OAS pension or Allowance | $1,109.85 | $53,952 | $20,512",
+      "request": {
+        "month": "2026-04",
+        "spouse": "WITHOUT_OAS",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/monthly/total",
+          "quoted": "$1,109.85",
+          "value": 1109.85
+        }
+      ]
+    },
+    {
+      "quote": "GIS: Spouse/common-law partner of someone who does not receive an OAS pension or Allowance | $1,109.85 | $53,952 | $20,512",
+      "reads": "none from $53,952",
+      "request": {
+        "month": "2026-04",
+        "spouse": "WITHOUT_OAS",
+        "income": 53952
+      },
+      "expected": [
+        {
+          "path": "/monthly/total",
+          "quoted": "$53,952",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "quote": "GIS: Spouse/common-law partner of someone who does not receive an OAS pension or Allowance | $1,109.85 | $53,952 | $20,512",
+      "reads": "no top-up from $20,512",
+      "request": {
+        "month": "2026-04",
+        "spouse": "WITHOUT_OAS",
+        "income": 20512
+      },
+      "expected": [
+        {
+          "path": "/monthly/topUp",
+          "quoted": "$20,512",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "quote": "GIS: Spouse/common-law partner of someone who receives an OAS pension | $668.08 | $29,760 | $8,704",
+      "request": {
+        "month": "2026-04",
+        "spouse": "RECEIVES_OAS",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/monthly/total",
+          "quoted": "$668.08",
+          "value": 668.08
+        }
+      ]
+    },
+    {
+      "quote": "GIS: Spouse/common-law partner of someone who receives an OAS pension | $668.08 | $29,760 | $8,704",
+      "reads": "none from $29,760",
+      "request": {
+        "month": "2026-04",
+        "spouse": "RECEIVES_OAS",
+        "income": 29760
+      },
+      "expected": [
+        {
+          "path": "/monthly/total",
+          "quoted": "$29,760",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "quote": "GIS: Spouse/common-law partner of someone who receives an OAS pension | $668.08 | $29,760 | $8,704",
+      "reads": "no top-up from $8,704",
+      "request": {
+        "month": "2026-04",
+        "spouse": "RECEIVES_OAS",
+        "income": 8704
+      },
+      "expected": [
+        {
+          "path": "/monthly/topUp",
+          "quoted": "$8,704",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "quote": "GIS: Spouse/common-law partner of someone who is an Allowance recipient | $668.08 | $41,664 | $8,704",
+      "request": {
+        "month": "2026-04",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/monthly/total",
+          "quoted": "$668.08",
+          "value": 668.08
+        }
+      ]
+    },
+    {
+      "quote": "GIS: Spouse/common-law partner of someone who is an Allowance recipient | $668.08 | $41,664 | $8,704",
+      "reads": "no top-up from $8,704",
+      "request": {
+        "month": "2026-04",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 8704
+      },
+      "expected": [
+        {
+          "path": "/monthly/topUp",
+          "quoted": "$8,704",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "quote": "Allowance | $1,411.13 | $41,664 | $8,704",
+      "request": {
+        "month": "2026-04",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "$1,411.13",
+          "value": 1411.13
+        }
+      ]
+    },
+    {
+      "quote": "Allowance | $1,411.13 | $41,664 | $8,704",
+      "reads": "none from $41,664",
+      "request": {
+        "month": "2026-04",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 41664
+      },
+      "expected": [
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "$41,664",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "quote": "Allowance | $1,411.13 | $41,664 | $8,704",
+      "reads": "no top-up from $8,704",
+      "request": {
+        "month": "2026-04",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 8704
+      },
+      "expected": [
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "$8,704",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "quote": "Allowance for the Survivor | $1,682.15 | $30,336 | $10,256",
+      "request": {
+        "month": "2026-04",
+        "applicant": "SURVIVOR",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "$1,682.15",
+          "value": 1682.15
+        }
+      ]
+    },
+    {
+      "quote": "Allowance for the Survivor | $1,682.15 | $30,336 | $10,256",
+      "reads": "none from $30,336",
+      "request": {
+        "month": "2026-04",
+        "applicant": "SURVIVOR",
+        "income": 30336
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/total",
+          "quoted": "$30,336",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "quote": "Allowance for the Survivor | $1,682.15 | $30,336 | $10,256",
+      "reads": "no top-up from $10,256",
+      "request": {
+        "month": "2026-04",
+        "applicant": "SURVIVOR",
+        "income": 10256
+      },
+      "expected": [
+        {
+          "path": "/survivorAllowance/monthly/topUp",
+          "quoted": "$10,256",
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

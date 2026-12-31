@@ -1,0 +1,168 @@
+{
+  "deemedDisposition": {
+    "date": "2026-09-30"
+  },
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CAPITAL_PROPERTY_RULES"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "holdings": [
+    {
+      "costAmount": 0,
+      "name": "opco"
+    }
+  ],
+  "instalments": {
+    "instalments": [
+      {
+        "currentYear": 16059,
+        "dueDate": "2026-03-15",
+        "noCalculation": 0,
+        "paymentDate": "2026-03-16",
+        "priorYear": 0,
+        "reminders": 0,
+        "contributions": {
+          "currentYear": 0,
+          "noCalculation": 0,
+          "priorYear": 0,
+          "reminders": 0
+        }
+      },
+      {
+        "currentYear": 16059,
+        "dueDate": "2026-06-15",
+        "noCalculation": 0,
+        "paymentDate": "2026-06-15",
+        "priorYear": 0,
+        "reminders": 0,
+        "contributions": {
+          "currentYear": 0,
+          "noCalculation": 0,
+          "priorYear": 0,
+          "reminders": 0
+        }
+      },
+      {
+        "currentYear": 16059,
+        "dueDate": "2026-09-15",
+        "noCalculation": 0,
+        "paymentDate": "2026-09-15",
+        "priorYear": 0,
+        "reminders": 0,
+        "contributions": {
+          "currentYear": 0,
+          "noCalculation": 0,
+          "priorYear": 0,
+          "reminders": 0
+        }
+      },
+      {
+        "currentYear": 16059,
+        "dueDate": "2026-12-15",
+        "noCalculation": 0,
+        "paymentDate": "2026-12-15",
+        "priorYear": 0,
+        "reminders": 0,
+        "contributions": {
+          "currentYear": 0,
+          "noCalculation": 0,
+          "priorYear": 0,
+          "reminders": 0
+        }
+      }
+    ],
+    "precedingYearsOverThreshold": false,
+    "required": false,
+    "selfEmployedContributionsByInstalments": false
+  },
+  "tax": {
+    "actualDividends": 0,
+    "carryingCharges": 0,
+    "dividendGrossUp": 0,
+    "donationsCarriedForward": 0,
+    "donationsClaimed": 0,
+    "federalDividendTaxCredit": 0,
+    "federalDonationCredit": 0,
+    "federalForeignTaxCredit": 0,
+    "federalTax": 39600,
+    "federalTaxOnTaxableIncome": 39600,
+    "foreignInvestmentIncome": 0,
+    "foreignNonBusinessIncomeTaxDeducted": 0,
+    "foreignTaxDeduction": 0,
+    "incomeAllocations": 0,
+    "incomeDesignated": 0,
+    "minimumTax": {
+      "additionalTaxes": 0,
+      "carryoverApplied": 0,
+      "carryoverExpired": 0,
+      "carryoverForNextYear": 0,
+      "minimumAmount": 28700,
+      "netAdjustedTaxableIncome": 140000,
+      "specialForeignTaxCredit": 0
+    },
+    "netCapitalLoss": 0,
+    "netCapitalLossDeduction": 0,
+    "netIncome": 120000,
+    "nonCapitalLossDeduction": 0,
+    "provincial": {
+      "_type": "ON",
+      "additionalTax": 0,
+      "dividendTaxCredit": 0,
+      "donationCredit": 0,
+      "foreignTaxCredit": 0,
+      "minimumTaxCarryover": 0,
+      "surtax": 0,
+      "tax": 24636,
+      "taxOnTaxableIncome": 24636
+    },
+    "taxableCapitalGains": 20000,
+    "taxableIncome": 120000,
+    "totalIncome": 120000,
+    "totalTax": 64236,
+    "amountsPaidOrPayable": 0,
+    "deductionsFromNetIncome": 0,
+    "deductionsFromTotalIncome": 0,
+    "incomeAfterAllocations": 120000,
+    "incomeBeforeAllocations": 120000,
+    "otherDeductionsFromTotalIncome": 0,
+    "otherIncome": 0,
+    "otherInvestmentIncome": 100000
+  },
+  "windingUps": [
+    {
+      "date": "2026-06-30",
+      "gain": -10000,
+      "name": "opco",
+      "proceeds": 100,
+      "stopLoss": 20000
+    }
+  ],
+  "year": 2026,
+  "schedule1": {
+    "capitalGainsOrLosses": 50000,
+    "informationSlipsCapitalGains": 0
+  },
+  "step5": {
+    "balanceOwingOrRefund": 64236,
+    "instalmentsPaid": 0,
+    "totalTax": 64236
+  }
+}

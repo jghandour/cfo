@@ -1,0 +1,66 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1980-01-01",
+      "retirementDate": "2025-12-31",
+      "lifeExpectancy": 48
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 20000
+    },
+    {
+      "id": "lira",
+      "name": "LIRA",
+      "_type": "LIRA",
+      "ownerId": "p1",
+      "lockedInJurisdiction": "FED",
+      "lockedInFund": "RESTRICTED_LIFE_INCOME_FUND",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 87000
+      }
+    },
+    {
+      "id": "rrsp",
+      "name": "RRSP",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 0
+      }
+    }
+  ],
+  "drawdown": {
+    "conversions": [
+      {
+        "_type": "LIF",
+        "accountId": "lira",
+        "converts": {
+          "_type": "DATE",
+          "date": "2026-12-31"
+        },
+        "unlockToId": "rrsp"
+      }
+    ]
+  }
+}

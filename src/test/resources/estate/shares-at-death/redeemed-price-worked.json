@@ -1,0 +1,64 @@
+{
+  "year": 2026,
+  "finalReturns": {
+    "people": [
+      {
+        "dateOfDeath": "2026-12-31",
+        "id": "alex",
+        "name": "Alex",
+        "age": 80
+      }
+    ]
+  },
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "windUp": {
+        "cash": 1000000,
+        "paidUpCapital": 1000
+      },
+      "lifeInsurance": [
+        {
+          "id": "policy-on-alex",
+          "date": "2026-12-31",
+          "proceeds": 200000,
+          "adjustedCostBasis": 20000
+        }
+      ]
+    }
+  ],
+  "holdings": [
+    {
+      "holderId": "alex",
+      "corporationId": "opco",
+      "shares": 300,
+      "issuedShares": 1000,
+      "sharesAdjustedCostBase": 300,
+      "sharesPaidUpCapital": 300,
+      "way": "LOSS_CARRY_BACK",
+      "redemption": {
+        "date": "2027-01-01",
+        "subsection83_2Elected": true,
+        "affiliatedImmediatelyAfter": false
+      }
+    }
+  ],
+  "otherHoldings": [
+    {
+      "corporationId": "opco",
+      "shares": 700,
+      "issuedShares": 1000,
+      "sharesPaidUpCapital": 700
+    }
+  ],
+  "lifeInsurancePolicies": [
+    {
+      "corporationId": "opco",
+      "insuredId": "alex",
+      "cashSurrenderValue": 12000,
+      "adjustedCostBasis": 20000,
+      "lifeInsuranceId": "policy-on-alex"
+    }
+  ]
+}

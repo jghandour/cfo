@@ -1,0 +1,457 @@
+{
+  "source": {
+    "publisher": "Finance Canada",
+    "document": "Budget 2015, Budget Plan, Annex 5: Tax Measures: Supplementary Information",
+    "edition": "April 21, 2015",
+    "section": "Minimum Withdrawal Factors for Registered Retirement Income Funds, Table A5.2 Existing and New RRIF Factors (the New Factor column)",
+    "url": "https://www.budget.canada.ca/2015/docs/plan/anx5-1-eng.html",
+    "read": "2026-10-31, through the Internet Archive's copy of 2017-11-02"
+  },
+  "notes": [
+    "Each row's new factor, the prescribed factor for the age at the start of the year (Income Tax Regulations s. 7308(4), as Budget 2015 amended it): \"The new RRIF factors will apply for the 2015 and subsequent taxation years\", so each case is 2015's, the age on January 1, on a balance of $100,000."
+  ],
+  "cases": [
+    {
+      "quote": "71 7.38 5.28",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 71,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.0528,
+          "quoted": "5.28",
+          "reads": "5.28% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "72 7.48 5.40",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 72,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.054,
+          "quoted": "5.40",
+          "reads": "5.40% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "73 7.59 5.53",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 73,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.0553,
+          "quoted": "5.53",
+          "reads": "5.53% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "74 7.71 5.67",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 74,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.0567,
+          "quoted": "5.67",
+          "reads": "5.67% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "75 7.85 5.82",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 75,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.0582,
+          "quoted": "5.82",
+          "reads": "5.82% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "76 7.99 5.98",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 76,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.0598,
+          "quoted": "5.98",
+          "reads": "5.98% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "77 8.15 6.17",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 77,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.0617,
+          "quoted": "6.17",
+          "reads": "6.17% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "78 8.33 6.36",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 78,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.0636,
+          "quoted": "6.36",
+          "reads": "6.36% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "79 8.53 6.58",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 79,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.0658,
+          "quoted": "6.58",
+          "reads": "6.58% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "80 8.75 6.82",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 80,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.0682,
+          "quoted": "6.82",
+          "reads": "6.82% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "81 8.99 7.08",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 81,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.0708,
+          "quoted": "7.08",
+          "reads": "7.08% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "82 9.27 7.38",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 82,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.0738,
+          "quoted": "7.38",
+          "reads": "7.38% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "83 9.58 7.71",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 83,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.0771,
+          "quoted": "7.71",
+          "reads": "7.71% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "84 9.93 8.08",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 84,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.0808,
+          "quoted": "8.08",
+          "reads": "8.08% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "85 10.33 8.51",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 85,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.0851,
+          "quoted": "8.51",
+          "reads": "8.51% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "86 10.79 8.99",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 86,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.0899,
+          "quoted": "8.99",
+          "reads": "8.99% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "87 11.33 9.55",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 87,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.0955,
+          "quoted": "9.55",
+          "reads": "9.55% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "88 11.96 10.21",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 88,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.1021,
+          "quoted": "10.21",
+          "reads": "10.21% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "89 12.71 10.99",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 89,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.1099,
+          "quoted": "10.99",
+          "reads": "10.99% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "90 13.62 11.92",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 90,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.1192,
+          "quoted": "11.92",
+          "reads": "11.92% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "91 14.73 13.06",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 91,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.1306,
+          "quoted": "13.06",
+          "reads": "13.06% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "92 16.12 14.49",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 92,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.1449,
+          "quoted": "14.49",
+          "reads": "14.49% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "93 17.92 16.34",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 93,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.1634,
+          "quoted": "16.34",
+          "reads": "16.34% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "94 20.00 18.79",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 94,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.1879,
+          "quoted": "18.79",
+          "reads": "18.79% as a share of the balance"
+        }
+      ]
+    },
+    {
+      "quote": "95 & over 20.00 20.00",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 95,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.2,
+          "quoted": "95 & over 20.00",
+          "reads": "20.00% as a share of the balance, at 95"
+        }
+      ]
+    },
+    {
+      "quote": "95 & over 20.00 20.00",
+      "request": {
+        "year": 2015,
+        "_type": "RRIF",
+        "age": 104,
+        "balance": 100000
+      },
+      "expected": [
+        {
+          "path": "/minimum/rate",
+          "value": 0.2,
+          "quoted": "95 & over 20.00",
+          "reads": "20.00% as a share of the balance, at 104"
+        }
+      ]
+    }
+  ]
+}

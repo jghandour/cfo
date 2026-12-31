@@ -1,0 +1,15 @@
+{
+  "status": "verified",
+  "sources": [
+    {
+      "name": "Test",
+      "url": "https://example.com",
+      "retrieved": "2026-10-18"
+    }
+  ],
+  "notes": {
+    "general": "A test file for strict reading."
+  },
+  "limit": 5000,
+  "upTo": null
+}

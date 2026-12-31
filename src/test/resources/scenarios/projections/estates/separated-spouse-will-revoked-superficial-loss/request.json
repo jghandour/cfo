@@ -1,0 +1,186 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 60
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 61
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ],
+      "startDate": "2000-01-01",
+      "endDate": "2022-06-30"
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "loss-sale",
+        "name": "Loss sale",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-11-20"
+        },
+        "fromAccountId": "xeqt",
+        "toAccountId": "alex-chequing"
+      },
+      {
+        "id": "holdco-buys",
+        "name": "HoldCo buys",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-11-25"
+        },
+        "fromAccountId": "holdco-chequing",
+        "toAccountId": "holdco-investments"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p2",
+      "balance": 0
+    },
+    {
+      "id": "alex-chequing",
+      "name": "Alex's chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "xeqt",
+      "name": "XEQT account",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "xeqt-equity",
+            "name": "All-equity ETF",
+            "balance": 10000,
+            "annualReturnRate": 0,
+            "security": "XEQT",
+            "adjustedCostBase": 15000
+          }
+        ]
+      }
+    }
+  ],
+  "properties": [
+    {
+      "id": "land",
+      "name": "Land",
+      "type": "LAND",
+      "ownerId": "p1",
+      "value": 600000,
+      "adjustedCostBase": 200000,
+      "growth": {
+        "_type": "RATE",
+        "rate": 0.1
+      }
+    },
+    {
+      "id": "rental",
+      "name": "Rental",
+      "type": "RENTAL",
+      "ownerId": "p1",
+      "value": 400000,
+      "adjustedCostBase": 500000,
+      "growth": {
+        "_type": "RATE",
+        "rate": 0
+      }
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        }
+      ],
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100,
+              "adjustedCostBase": 20000
+            }
+          ]
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 20000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "holdco-equity",
+                "name": "All-equity ETF",
+                "balance": 0,
+                "annualReturnRate": 0,
+                "security": "XEQT",
+                "adjustedCostBase": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "employees": [
+    {
+      "name": "Sam",
+      "disabledMonths": [
+        3
+      ],
+      "deductionsNotRecovered": [
+        {
+          "payDate": "2025-03-14",
+          "cpp": 100
+        }
+      ]
+    }
+  ]
+}

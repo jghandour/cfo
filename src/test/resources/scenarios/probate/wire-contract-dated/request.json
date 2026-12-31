@@ -1,0 +1,12 @@
+{
+  "assets": [
+    {
+      "_type": "BANK_ACCOUNT",
+      "name": "Savings",
+      "balance": 150000
+    }
+  ],
+  "probateApplied": "2026-03-02",
+  "probateGranted": "2026-04-15",
+  "deposit": 1500
+}

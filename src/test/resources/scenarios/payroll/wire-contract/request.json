@@ -1,0 +1,67 @@
+{
+  "remitting": {
+    "secondYearBefore": {
+      "required": 30000,
+      "months": 1
+    }
+  },
+  "payrollTax": {
+    "groups": [
+      {
+        "remuneration": 120000,
+        "allocated": 0
+      }
+    ]
+  },
+  "employees": [
+    {
+      "yearToDate": {
+        "pensionableEarnings": 70000,
+        "cpp": 4043.55,
+        "eiPremiums": 1123.07
+      },
+      "pays": [
+        {
+          "year": 2026,
+          "frequency": "MONTHLY",
+          "grossPay": 10000,
+          "age": 50,
+          "federalClaim": 18000,
+          "additionalTax": 50
+        },
+        {
+          "year": 2026,
+          "frequency": "MONTHLY",
+          "grossPay": 10000,
+          "age": 50,
+          "federalClaim": 18000,
+          "additionalTax": 50
+        },
+        {
+          "year": 2026,
+          "frequency": "MONTHLY",
+          "grossPay": 10000,
+          "age": 50,
+          "federalClaim": 18000,
+          "additionalTax": 50
+        },
+        {
+          "year": 2026,
+          "frequency": "MONTHLY",
+          "grossPay": 10000,
+          "age": 50,
+          "federalClaim": 18000,
+          "additionalTax": 50
+        },
+        {
+          "year": 2026,
+          "frequency": "MONTHLY",
+          "grossPay": 10000,
+          "age": 50,
+          "federalClaim": 18000,
+          "additionalTax": 50
+        }
+      ]
+    }
+  ]
+}

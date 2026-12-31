@@ -1,0 +1,141 @@
+{
+  "associatedGroups": [
+    {
+      "corporationIds": [
+        "holdco",
+        "opco"
+      ]
+    }
+  ],
+  "corporations": {
+    "holdco": {
+      "affiliatedPersons": [
+        "alex",
+        "fixed-trust",
+        "opco"
+      ],
+      "associated": true,
+      "businessLimitNil": false,
+      "controlledBy": [
+        [
+          "alex"
+        ]
+      ],
+      "relatedCorporations": [
+        "sideco"
+      ],
+      "relatedIndividuals": [
+        "alex",
+        "sam"
+      ],
+      "schedule9": [
+        {
+          "commonShares": 0,
+          "commonSharesShare": 0,
+          "corporationId": "opco",
+          "preferredShares": 0,
+          "preferredSharesShare": 0,
+          "relationship": "ASSOCIATED"
+        },
+        {
+          "commonShares": 0,
+          "commonSharesShare": 0,
+          "corporationId": "sideco",
+          "preferredShares": 0,
+          "preferredSharesShare": 0,
+          "relationship": "RELATED"
+        }
+      ],
+      "associatedAtYearEnd": [
+        "opco"
+      ],
+      "notAtArmsLengthPersons": [
+        "alex",
+        "sam",
+        "sideco",
+        "fixed-trust"
+      ]
+    },
+    "opco": {
+      "affiliatedPersons": [
+        "fixed-trust",
+        "holdco"
+      ],
+      "associated": true,
+      "businessLimitNil": false,
+      "controlledBy": [
+        [
+          "fixed-trust"
+        ]
+      ],
+      "schedule9": [
+        {
+          "commonShares": 0,
+          "commonSharesShare": 0,
+          "corporationId": "holdco",
+          "preferredShares": 0,
+          "preferredSharesShare": 0,
+          "relationship": "ASSOCIATED"
+        }
+      ],
+      "associatedAtYearEnd": [
+        "holdco"
+      ],
+      "relatedTrusts": [
+        "fixed-trust"
+      ],
+      "notAtArmsLengthPersons": [
+        "fixed-trust"
+      ]
+    },
+    "sideco": {
+      "affiliatedPersons": [
+        "sam"
+      ],
+      "associated": false,
+      "businessLimitNil": false,
+      "controlledBy": [
+        [
+          "sam"
+        ]
+      ],
+      "relatedCorporations": [
+        "holdco"
+      ],
+      "relatedIndividuals": [
+        "alex",
+        "sam"
+      ],
+      "schedule9": [
+        {
+          "commonShares": 0,
+          "commonSharesShare": 0,
+          "corporationId": "holdco",
+          "preferredShares": 0,
+          "preferredSharesShare": 0,
+          "relationship": "RELATED"
+        }
+      ],
+      "notAtArmsLengthPersons": [
+        "alex",
+        "sam",
+        "holdco",
+        "fixed-trust"
+      ]
+    }
+  },
+  "engine": {
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "relatedIndividuals": {
+    "alex": [
+      "sam"
+    ],
+    "sam": [
+      "alex"
+    ]
+  },
+  "year": 2026,
+  "taxYearEnd": "2026-12-31",
+  "taxYearStart": "2026-01-01"
+}

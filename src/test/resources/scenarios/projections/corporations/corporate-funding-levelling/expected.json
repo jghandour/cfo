@@ -1,0 +1,11 @@
+{
+  "years[year=2026].household.accounts.chequing.nominal.withdrawals": 16000,
+  "years[year=2026].household.dividends.p1.nominal.byPayer.holdco.total": 3000,
+  "years[year=2026].household.spending.nominal.car-repair": 6000,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 13000,
+  "years[year=2026].household.taxes.p1.nominal.t5Slips[payerId=holdco].nonEligibleDividends": 3000,
+  "years[year=2026].household.taxes.p2.nominal.income.nonEligibleDividends": 13000,
+  "years[year=2026].nominal.income": 10000,
+  "years[year=2026].nominal.netWorth.household": 10000,
+  "years[year=2026].nominal.withdrawals": 16000
+}

@@ -1,0 +1,110 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Canada child benefit (ITA s. 122.61) for the benefit year July 2025 to June 2026, on 2024 adjusted family net income (AFNI): the same structure as 2026's file. The year is named by the July it starts; January to June of a calendar year belong to the year before.",
+      "Per child under 18, the maximum for its age (under 6, or 6 to 17), reduced on AFNI over the first threshold at the first rate for the number of children up to the second threshold, then at the second rate above it: above the second threshold the reduction is the Act's own amount (s. 122.61(1) Q(c)) plus the second rate on income over it. Child disability benefit, for each child eligible for the disability tax credit: the maximum, reduced on AFNI over its threshold at 3.2% (one such child) or 5.7% (two or more).",
+      "Paid at once (s. 122.61(2)): where a month's overpayment, (A + M)/12, is under $20 (lumpSumUnder, not indexed), those expected of the base year's later months are deemed to arise in it.",
+      "The amounts are CRA's for base year 2024 (its payment amounts page for base years 2022 to 2024, read 2026-11-06): $7,997 and $6,748, the thresholds $37,487 and $81,222, the reductions above the second $3,061, $5,904, $8,310 and $10,059, and the child disability benefit $3,411 over $81,222. They are s. 122.61(1)'s amounts as enacted for July 2016 ($6,400, $5,400, $30,000, $65,000, $2,450, $4,725, $6,650, $8,050, $2,730), indexed each July from 2018 by s. 122.61(5) with CRA's published increases (1.5%, 2.2%, 1.9%, 1.0%, 2.4%, 6.3%, 4.7% and 2.7%), each on the year before's amount before s. 122.61(7)'s rounding: the unrounded amounts here, which round to CRA's. Worked forward from the Act's amounts, as the reference model does (ChildBenefitLaw.federal). Only ss. 122.61(1.01) (May 2020) and (1.2) (2021's young child supplement) add to the chain, for those months alone.",
+      "deathResidenceTestFrom: s. 122.62(10)(c), a person deemed an eligible individual in respect of a child who has died must be resident in Canada at the deemed month's beginning, for months that begin after August 31, 2025 (S.C. 2026, c. 3, s. 44(2)); before it, (10) had only (a) and (b). s. 122.62(9) to (12) apply to deaths after 2024 (S.C. 2024, c. 17, s. 31(2)), which deem no month before July 2025's benefit year: deathsDeemedAfter, the last day before them. Statutory ages and period: youngChildUnderAge (6, s. 122.61(1) E(a)), eligibleChildUnderAge (18, s. 122.6 \"qualified dependant\" (a)), deemedMonthsAfterDeath (6, s. 122.62(9)(b))."
+    ]
+  },
+  "year": 2025,
+  "canadaChildBenefit": {
+    "lumpSumUnder": 20,
+    "maximumUnder6": 7997,
+    "maximum6To17": 6748,
+    "firstThreshold": 37487,
+    "secondThreshold": 81222,
+    "reductions": [
+      {
+        "children": 1,
+        "firstRate": 0.07,
+        "firstPhaseReduction": 3061,
+        "secondRate": 0.032
+      },
+      {
+        "children": 2,
+        "firstRate": 0.135,
+        "firstPhaseReduction": 5904,
+        "secondRate": 0.057
+      },
+      {
+        "children": 3,
+        "firstRate": 0.19,
+        "firstPhaseReduction": 8310,
+        "secondRate": 0.08
+      },
+      {
+        "children": 4,
+        "firstRate": 0.23,
+        "firstPhaseReduction": 10059,
+        "secondRate": 0.095
+      }
+    ]
+  },
+  "childDisabilityBenefit": {
+    "maximum": 3411,
+    "threshold": 81222,
+    "oneChildRate": 0.032,
+    "moreChildrenRate": 0.057
+  },
+  "deathResidenceTestFrom": "2025-09",
+  "deathsDeemedAfter": "2024-12-31",
+  "youngChildUnderAge": 6,
+  "eligibleChildUnderAge": 18,
+  "deemedMonthsAfterDeath": 6,
+  "indexing": {
+    "ratioDecimals": 3,
+    "roundTo": 1,
+    "rounding": "HALF_UP"
+  },
+  "unrounded": {
+    "canadaChildBenefit": {
+      "maximumUnder6": 7997.2894742222,
+      "maximum6To17": 6747.712993875,
+      "firstThreshold": 37487.2944104165,
+      "secondThreshold": 81222.471222569,
+      "reductions": [
+        {
+          "firstPhaseReduction": 3061.4623768507
+        },
+        {
+          "firstPhaseReduction": 5904.2488696406
+        },
+        {
+          "firstPhaseReduction": 8309.683594309
+        },
+        {
+          "firstPhaseReduction": 10059.0906667951
+        }
+      ]
+    },
+    "childDisabilityBenefit": {
+      "maximum": 3411.3437913479,
+      "threshold": 81222.471222569
+    }
+  },
+  "sources": [
+    {
+      "name": "CRA - Canada child benefit: payment amounts (base years 2022 to 2024; 2024 for July 2025 to June 2026)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/canada-child-benefit-ccb-payment-amounts.html",
+      "retrieved": "2026-11-06"
+    },
+    {
+      "name": "CRA - Indexation adjustment for personal income tax and benefit amounts (indexation increase per year, 2017 to 2026: the Internet Archive's copies of 2019-12-20 and 2023-01-01, and the current page)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "Income Tax Act, s. 122.6 \"qualified dependant\" (under 18), s. 122.61(1) (the Canada child benefit and child disability benefit; under 6), s. 122.62(5) to (7) (the adjusted income after a change of cohabiting status), and s. 122.62(9) (six deemed months after death)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "name": "Budget Implementation Act, 2024, No. 1 (S.C. 2024, c. 17), s. 31 (s. 122.62(9) to (12), deaths after 2024); Budget 2025 Implementation Act, No. 1 (S.C. 2026, c. 3), s. 44 (s. 122.62(10)(c), months beginning after August 31, 2025)",
+      "url": "https://laws-lois.justice.gc.ca/eng/annualstatutes/",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}

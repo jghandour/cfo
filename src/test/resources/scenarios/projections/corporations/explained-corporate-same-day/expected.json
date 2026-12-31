@@ -1,0 +1,12 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.sharesWay": "LOSS_CARRY_BACK",
+  "years[year=2026].corporations.holdco.nominal.sales": 1800,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 93558,
+  "years[year=2026].corporations.holdco.nominal.tax.nonCapitalLoss": 751,
+  "years[year=2026].nominal.sharesFinalReturnTax": 0,
+  "years[year=2026].nominal.taxOwing": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule1.taxableCapitalGains": 449,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": 897,
+  "years[year=2026].corporations.holdco.nominal.tax.additions.cda.capitalGains": 450,
+  "summary.estates[nominal.personId=p1].nominal.secondaryWill": 93558
+}

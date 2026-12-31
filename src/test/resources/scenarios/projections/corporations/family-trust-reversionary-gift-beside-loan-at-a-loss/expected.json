@@ -1,0 +1,12 @@
+{
+  "years[year=2026].trusts.family-trust.nominal.cash": -2500,
+  "years[year=2027].trusts.family-trust.nominal.cash": -7500,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 2300,
+  "years[year=2027].nominal.income": 5000,
+  "years[year=2026].household.taxes.p2.nominal.netIncome": 5000,
+  "years[year=2026].corporations.opco.nominal.tax.netTax": 0,
+  "years[year=2026].trusts.family-trust.nominal.tax.nonCapitalLosses.2026-12-31": 2700,
+  "years[year=2027].trusts.family-trust.nominal.tax.nonCapitalLosses.2026-12-31": 2700,
+  "years[year=2026].household.taxes.p2.nominal.federalTaxOnTaxableIncome": 700,
+  "years[year=2026].trusts.family-trust.nominal.tax.actualDividends": 4000
+}

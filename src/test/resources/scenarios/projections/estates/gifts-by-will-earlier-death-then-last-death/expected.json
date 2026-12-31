@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 98873,
+  "years[year=2027].household.giftCarryBacks.p1.nominal.gifts": 37380.88,
+  "years[year=2027].household.giftCarryBacks.p1.nominal.refund": 14969.95,
+  "summary.estates[nominal.personId=p1].nominal.shares": 300000,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 4500,
+  "summary.estates[nominal.personId=p2].nominal.charitableGiftsByWill": 60000
+}

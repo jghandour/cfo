@@ -1,0 +1,118 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1986-01-01",
+      "retirementDate": "2027-01-01",
+      "lifeExpectancy": 41
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1986-01-01",
+      "retirementDate": "2027-01-01",
+      "lifeExpectancy": 41,
+      "infirm": true
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "k1",
+      "name": "Jordan",
+      "birthDate": "2023-05-01"
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "k2",
+      "name": "Casey",
+      "birthDate": "2017-05-01"
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ]
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "care",
+        "name": "Daycare",
+        "amount": {
+          "_type": "FIXED",
+          "value": 15000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-06-01"
+        },
+        "credit": "CHILD_CARE",
+        "forPersonId": "k1",
+        "fromAccountId": "chequing"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 50000,
+      "annualReturnRate": 0
+    }
+  ],
+  "incomes": [
+    {
+      "id": "s1",
+      "name": "Salary",
+      "personId": "p1",
+      "_type": "SALARY",
+      "amount": {
+        "_type": "FIXED",
+        "value": 80000
+      },
+      "frequency": "SINGLE",
+      "daysInPayPeriod": 365,
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-01-15"
+      }
+    },
+    {
+      "id": "s2",
+      "name": "Salary",
+      "personId": "p2",
+      "_type": "SALARY",
+      "amount": {
+        "_type": "FIXED",
+        "value": 30000
+      },
+      "frequency": "SINGLE",
+      "daysInPayPeriod": 365,
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-01-15"
+      }
+    }
+  ]
+}

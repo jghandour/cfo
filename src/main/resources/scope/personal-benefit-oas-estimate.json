@@ -1,0 +1,104 @@
+{
+  "slug": "personal-benefit-oas-estimate",
+  "entries": [
+    {
+      "id": "oas-non-us-social-security-agreements",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.personal.benefit.oas.KnownAgreements$Validator",
+      "roadmap": null,
+      "behavior": "Any agreementPeriod or periodAbroad naming a country other than the United States is refused on its country field; third-state totalization is not modelled.",
+      "reason": "Only Canada and the United States are in scope for household plans."
+    },
+    {
+      "id": "oas-incarceration-suspension-and-deferral",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "OLD_AGE_SECURITY_ACT", "section": "5(3)" },
+        { "act": "OLD_AGE_SECURITY_ACT", "section": "7.1(4)(c)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses periods of incarceration; suspension and deferral exclusion under s. 7.1(4)(c) are evaluated for periods abroad only.",
+      "reason": "Household financial plans do not model incarceration."
+    },
+    {
+      "id": "oas-non-resident-part-xiii-withholding",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "180.2(4)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The OAS estimate computes the domestic Part I.2 recovery tax (s. 180.2(2)) and does not compute Part XIII non-resident withholding tax or s. 180.2(4) recovery withholding.",
+      "reason": "Non-resident tax and Part XIII withholding are out of scope."
+    },
+    {
+      "id": "oas-sponsorship-undertaking",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        { "form": "ISP_3550", "line": "B3" }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses an IRPA sponsorship undertaking (ISP-3550 B3); residence eligibility is evaluated without sponsorship exclusions.",
+      "reason": "Household plans do not model immigration sponsorship undertakings."
+    },
+    {
+      "id": "oas-slip-overpayment-and-voluntary-withholding",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        { "form": "T4A_OAS", "line": "19" },
+        { "form": "T4A_OAS", "line": "20" },
+        { "form": "T4A_OAS", "line": "22" }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Prior-period overpayment recovery (T4A(OAS) box 20) and voluntary income tax withholding (box 22) are not modelled, so gross pension paid (box 19) equals box 18 taxable pension paid.",
+      "reason": "The calculator models current-year entitlement and Part I.2 recovery tax without prior-period overpayment clawbacks or voluntary withholding."
+    },
+    {
+      "id": "oas-quebec-income-tax-deducted",
+      "status": "DEFERRED",
+      "provisions": [],
+      "formLines": [
+        { "form": "T4A_OAS", "line": "23" }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": "Other provinces",
+      "behavior": "Quebec income tax deducted on T4A(OAS) box 23 is not modelled.",
+      "reason": "Only Ontario's provincial rules are modelled so far."
+    },
+    {
+      "id": "oas-planning-standalone-only-fields",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.personal.benefit.oas.OasEstimateRequest.otherNetIncome"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "In the projection, OAS recovery tax (Part I.2) is calculated by the personal tax calculator on actual projected income rather than via OasEstimateRequest.otherNetIncome. Standalone callers set every field.",
+      "reason": "The projection computes OAS clawback from full household tax returns; otherNetIncome is a flat standalone preview input."
+    }
+  ]
+}

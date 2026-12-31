@@ -1,0 +1,55 @@
+{
+  "expenses": {
+    "annualTotal": 18000,
+    "oneTimeTotal": 5000,
+    "annualByGroup": {
+      "groups": {
+        "Home": 12200,
+        "Food": 5200
+      },
+      "ungrouped": 600
+    },
+    "oneTimeByGroup": {
+      "groups": {
+        "Home": 5000
+      },
+      "ungrouped": 0
+    },
+    "lines": [
+      {
+        "annualAmount": 12000,
+        "id": "rent",
+        "oneTime": false,
+        "paymentsPerYear": 12
+      },
+      {
+        "annualAmount": 5200,
+        "id": "groceries",
+        "oneTime": false,
+        "paymentsPerYear": 52
+      },
+      {
+        "annualAmount": 200,
+        "id": "insurance",
+        "oneTime": false,
+        "paymentsPerYear": 1
+      },
+      {
+        "annualAmount": 600,
+        "id": "phone",
+        "oneTime": false,
+        "paymentsPerYear": 12
+      },
+      {
+        "annualAmount": 5000,
+        "id": "roof",
+        "oneTime": true,
+        "paymentsPerYear": 1
+      }
+    ]
+  },
+  "transfers": {
+    "annualTotal": 0,
+    "oneTimeTotal": 0
+  }
+}

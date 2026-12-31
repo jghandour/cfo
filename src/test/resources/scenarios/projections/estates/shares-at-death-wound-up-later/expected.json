@@ -1,0 +1,6 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.income": 4000,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.closing": 84000,
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 83220,
+  "summary.estates[nominal.personId=p1].nominal.sharesFinalReturnTax": 0
+}

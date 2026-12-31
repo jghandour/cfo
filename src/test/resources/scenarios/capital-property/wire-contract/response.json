@@ -1,0 +1,103 @@
+{
+  "dispositions": [
+    {
+      "accountId": "holdco-cash",
+      "adjustedCostBase": 1000,
+      "date": "2026-03-01",
+      "ownerId": "holdco",
+      "proceeds": 500,
+      "security": "XEQT",
+      "suspendedLoss": 500,
+      "units": 100,
+      "type": "SHARE",
+      "gainOrLoss": 0,
+      "outlays": 0,
+      "superficialLoss": 0,
+      "lessDividendsReceived": 0
+    },
+    {
+      "accountId": "alex-cash",
+      "adjustedCostBase": 208,
+      "date": "2026-09-01",
+      "gainOrLoss": 52,
+      "ownerId": "alex",
+      "proceeds": 260,
+      "security": "XEQT",
+      "units": 40,
+      "type": "SHARE",
+      "outlays": 0,
+      "superficialLoss": 0,
+      "suspendedLoss": 0,
+      "lessDividendsReceived": 0
+    },
+    {
+      "accountId": "alex-cash",
+      "adjustedCostBase": 312,
+      "date": "2026-10-15",
+      "gainOrLoss": 88,
+      "ownerId": "alex",
+      "proceeds": 400,
+      "security": "XEQT",
+      "units": 60,
+      "type": "SHARE",
+      "outlays": 0,
+      "superficialLoss": 0,
+      "suspendedLoss": 0,
+      "lessDividendsReceived": 0
+    }
+  ],
+  "engine": {
+    "version": "0.0.1-SNAPSHOT",
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CAPITAL_PROPERTY_RULES"
+      }
+    ]
+  },
+  "schedule3": [
+    {
+      "personId": "alex",
+      "year": 2026,
+      "sharesGainOrLoss": 140,
+      "sharesProceeds": 660,
+      "bondsGainOrLoss": 0,
+      "bondsProceeds": 0
+    }
+  ],
+  "schedule6": [
+    {
+      "corporationId": "holdco",
+      "suspendedLossesRealized": 500,
+      "year": 2026,
+      "section112Adjustment": 0,
+      "sharesGainOrLoss": -500,
+      "bondsGainOrLoss": 0,
+      "otherGainOrLoss": 0,
+      "capitalGainsOrLosses": -500,
+      "taxYearEnd": "2026-12-31"
+    }
+  ],
+  "suspendedLosses": [
+    {
+      "disposedOn": "2026-03-01",
+      "loss": 500,
+      "security": "XEQT",
+      "realizations": [
+        {
+          "date": "2026-09-01",
+          "loss": 200,
+          "transferorId": "holdco"
+        },
+        {
+          "date": "2026-10-15",
+          "loss": 300,
+          "transferorId": "holdco"
+        }
+      ],
+      "transferorId": "holdco",
+      "type": "SHARE"
+    }
+  ]
+}

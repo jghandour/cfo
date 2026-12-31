@@ -1,0 +1,12 @@
+{
+  "years[year=2027].corporations.opco.nominal.cash": 195100,
+  "years[year=2026].corporations.opco.nominal.tax.schedule53.grip": 0,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 5000,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 40000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 195100,
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 40000,
+  "years[year=2027].corporations.opco.nominal.freeze.value": 150000,
+  "years[year=2027].household.accounts.chequing.nominal.withdrawals": 100,
+  "summary.freezes[nominal.corporationId=opco].nominal.value": 150000,
+  "years[year=2027].corporations.opco.nominal.tax.schedule33.deductions": 5000
+}

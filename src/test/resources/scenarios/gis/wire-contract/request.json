@@ -1,0 +1,23 @@
+{
+  "month": "2026-11",
+  "income": 20000,
+  "estimatedIncome": {
+    "event": "PENSION_REDUCED",
+    "month": "2026-09",
+    "pensionIncome": 1200,
+    "otherEmploymentIncome": 1100,
+    "eiPremiums": 16.40,
+    "cppContributions": 59.50,
+    "enhancedCppContributions": 24.10,
+    "otherBaseYearIncome": 400
+  },
+  "provincialEstimatedIncome": {
+    "_type": "ON",
+    "event": "PENSION_REDUCED",
+    "month": "2026-09",
+    "employmentIncome": 1000,
+    "otherIncome": 400,
+    "definedIncome": 7951.34,
+    "privatePensionLoss": true
+  }
+}

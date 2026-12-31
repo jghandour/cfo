@@ -1,0 +1,17 @@
+{
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "LAND_TRANSFER_TAX"
+      }
+    ]
+  },
+  "province": "ON",
+  "tax": 11475,
+  "refund": 0,
+  "municipalTax": 0,
+  "municipalRefund": 0,
+  "payable": 11475
+}

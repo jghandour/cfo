@@ -1,0 +1,95 @@
+{
+  "source": {
+    "publisher": "ESDC",
+    "document": "Canada Pension Plan Post-Retirement Benefit (PRB): How much could you receive",
+    "edition": "page details 2026-09-29",
+    "section": "How much could you receive",
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+    "read": "2026-10-31"
+  },
+  "quote": "In 2026, the maximum new Post-Retirement Benefit for someone aged 65 is $54.69, reflecting someone who reached the CPP earnings limit and made maximum contributions in 2025.",
+  "notes": [
+    "Aged 65 on January 1, 2026 (born in December 1960), the retirement pension paid since January 2025, earning more than the YAMPE in 2025. The page's next example (\"if your earnings were half of the maximum earnings limit, you will receive a Post-Retirement Benefit that is half of the maximum ($27.35)\") isn't a computation the Act gives: half the YMPE earns half the base and first additional portions and none of the second (s. 59.1(5)), so it isn't here."
+  ],
+  "request": {
+    "birthDate": "1960-12-15",
+    "source": {
+      "_type": "EARNINGS",
+      "earnings": {
+        "1977": 200000,
+        "1978": 200000,
+        "1979": 200000,
+        "1980": 200000,
+        "1981": 200000,
+        "1982": 200000,
+        "1983": 200000,
+        "1984": 200000,
+        "1985": 200000,
+        "1986": 200000,
+        "1987": 200000,
+        "1988": 200000,
+        "1989": 200000,
+        "1990": 200000,
+        "1991": 200000,
+        "1992": 200000,
+        "1993": 200000,
+        "1994": 200000,
+        "1995": 200000,
+        "1996": 200000,
+        "1997": 200000,
+        "1998": 200000,
+        "1999": 200000,
+        "2000": 200000,
+        "2001": 200000,
+        "2002": 200000,
+        "2003": 200000,
+        "2004": 200000,
+        "2005": 200000,
+        "2006": 200000,
+        "2007": 200000,
+        "2008": 200000,
+        "2009": 200000,
+        "2010": 200000,
+        "2011": 200000,
+        "2012": 200000,
+        "2013": 200000,
+        "2014": 200000,
+        "2015": 200000,
+        "2016": 200000,
+        "2017": 200000,
+        "2018": 200000,
+        "2019": 200000,
+        "2020": 200000,
+        "2021": 200000,
+        "2022": 200000,
+        "2023": 200000,
+        "2024": 200000
+      }
+    },
+    "inflationRate": 0.025,
+    "asOfYear": 2026,
+    "starts": {
+      "_type": "ONE_START",
+      "firstPayment": "2025-01",
+      "scheduleUntil": "2026-12",
+      "postRetirementEarnings": [
+        {
+          "year": 2025,
+          "earnings": 200000
+        }
+      ]
+    }
+  },
+  "expected": [
+    {
+      "path": "/postRetirementBenefits/0/year",
+      "value": 2025,
+      "quoted": "2025"
+    },
+    {
+      "path": "/postRetirementBenefits/0/monthly",
+      "value": 54.69,
+      "quoted": "$54.69"
+    }
+  ]
+}

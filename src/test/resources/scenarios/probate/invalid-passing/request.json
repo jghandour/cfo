@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "_type": "OTHER",
+      "name": "Shares",
+      "fairMarketValue": 1000,
+      "passesBy": "TERTIARY_WILL"
+    }
+  ]
+}

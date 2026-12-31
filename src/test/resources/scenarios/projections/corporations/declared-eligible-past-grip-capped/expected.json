@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.schedule53.grip": 20000,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.total": 16452,
+  "years[year=2026].household.taxes.p1.nominal.federalTax": 681.43,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 681.43,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 73600,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 73600,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 1431.43,
+  "years[year=2026].nominal.income": 60000,
+  "years[year=2026].nominal.personalTax": 1431.43,
+  "years[year=2026].nominal.sources.income": 60000
+}

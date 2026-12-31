@@ -1,0 +1,21 @@
+Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/report-repayments-on-your-income-tax-benefit-return.html
+Form: CRA_HBP_REPORT_REPAYMENTS
+Version: page modified 2026-01-20
+Downloaded: 2026-11-14
+Note: This is not the official version. It is a plain-text copy of the page's main text as the CRA publishes it on canada.ca, extracted for checking this project's published examples and sources; for the official page, see canada.ca, which is authoritative.
+Contents: the page's main text (its navigation, header and footer left out), tables' cells joined with ' | ', non-breaking spaces as spaces.
+----------------------------------------------------------------------
+
+How to report Home Buyers' Plan repayments on your income tax and benefit return
+Starting in the year you make your first withdrawal from your RRSPs under the Home Buyers' Plan (HBP), you have to fill out and send the Canada Revenue Agency (CRA) an income tax and benefit return every year until you have repaid all of your withdrawals or included them in your income. You have to fill out and send the CRA an income tax and benefit return even if you have declared bankruptcy or do not owe any tax.
+Fill out Schedule 7, RRSP, PRPP, and SPP Contributions and Transfers, and HBP and LLP Activities (for all), and attach it to your income tax and benefit return. This schedule will also show the CRA your total withdrawals and repayments under the HBP in the year:
+In the year of your first withdrawal, fill out Part E of Schedule 7.
+In the year after the year of your first withdrawal, and in subsequent years, fill out Part B of Schedule 7.
+This schedule will help you and the CRA keep track of your repayments in future years. Do not report these amounts on line 12900 of your income tax and benefit return. Also, do not include any RRSP contributions designated as an HBP repayment on line 20800 of your income tax and benefit return.
+Note
+If you are filing your income tax and benefit return electronically, keep all your supporting documents for six years in case the CRA asks to see them later.
+Forms and Publications
+Form T1036, Home Buyers' Plan (HBP) Request to Withdraw Funds from an RRSP
+Form RC471, Home Buyers' Plan (HBP) – Cancellation
+Page details
+2026-01-20

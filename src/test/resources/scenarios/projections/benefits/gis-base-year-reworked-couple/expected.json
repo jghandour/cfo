@@ -1,0 +1,15 @@
+{
+  "years[year=2027].household.governmentPensions.p1.nominal.gis.base": 3078.66,
+  "years[year=2027].household.governmentPensions.p1.nominal.gis.topUp": 181.14,
+  "years[year=2027].household.governmentPensions.p1.nominal.provincialGisSupplement": 189,
+  "years[year=2027].household.governmentPensions.p2.nominal.gis.base": 3078.66,
+  "years[year=2027].household.governmentPensions.p2.nominal.gis.topUp": 181.14,
+  "years[year=2027].household.governmentPensions.p2.nominal.provincialGisSupplement": 189,
+  "years[year=2028].household.governmentPensions.p1.nominal.gis.base": 5767.32,
+  "years[year=2028].household.governmentPensions.p1.nominal.gis.topUp": 169.14,
+  "years[year=2028].household.governmentPensions.p1.nominal.provincialGisSupplement": 27,
+  "years[year=2028].household.governmentPensions.p2.nominal.gis.base": 5767.32,
+  "years[year=2028].household.governmentPensions.p2.nominal.gis.topUp": 169.14,
+  "years[year=2028].household.governmentPensions.p2.nominal.provincialGisSupplement": 201,
+  "years[year=2028].household.accounts.chequing.nominal.withdrawals": 1106.28
+}

@@ -1,0 +1,81 @@
+{
+  "dollarLimit": 7000,
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "TFSA"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "excessTax": 63,
+  "months": [
+    {
+      "highestExcess": 0,
+      "month": 1,
+      "tax": 0
+    },
+    {
+      "highestExcess": 0,
+      "month": 2,
+      "tax": 0
+    },
+    {
+      "highestExcess": 0,
+      "month": 3,
+      "tax": 0
+    },
+    {
+      "highestExcess": 0,
+      "month": 4,
+      "tax": 0
+    },
+    {
+      "highestExcess": 0,
+      "month": 5,
+      "tax": 0
+    },
+    {
+      "highestExcess": 0,
+      "month": 6,
+      "tax": 0
+    },
+    {
+      "highestExcess": 0,
+      "month": 7,
+      "tax": 0
+    },
+    {
+      "highestExcess": 0,
+      "month": 8,
+      "tax": 0
+    },
+    {
+      "highestExcess": 0,
+      "month": 9,
+      "tax": 0
+    },
+    {
+      "highestExcess": 2100,
+      "month": 10,
+      "tax": 21
+    },
+    {
+      "highestExcess": 2100,
+      "month": 11,
+      "tax": 21
+    },
+    {
+      "highestExcess": 2100,
+      "month": 12,
+      "tax": 21
+    }
+  ],
+  "restoredNextYear": 0,
+  "roomAtStartOfYear": 7000,
+  "totalExcess": 6300,
+  "unusedRoom": -2100,
+  "year": 2026
+}

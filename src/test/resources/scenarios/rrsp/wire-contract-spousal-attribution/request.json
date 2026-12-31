@@ -1,0 +1,30 @@
+{
+  "year": 2026,
+  "province": "ON",
+  "birthDate": "1960-03-01",
+  "withdrawals": [
+    {
+      "_type": "ORDINARY",
+      "date": "2026-06-10",
+      "amount": 2500,
+      "spousal": true
+    },
+    {
+      "_type": "ORDINARY",
+      "date": "2026-02-10",
+      "amount": 2500,
+      "spousal": true
+    },
+    {
+      "_type": "ORDINARY",
+      "date": "2026-08-10",
+      "amount": 1000
+    }
+  ],
+  "spousalPlans": {
+    "premiums": {
+      "2024": 3000,
+      "2026": 1000
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.tax.netTax": 132500,
+  "years[year=2026].corporations.opco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2026].corporations.opco.nominal.tax.totalTax": 132500,
+  "years[year=2026].nominal.netWorth.corporations": 367500,
+  "years[year=2026].nominal.netWorth.total": 367500,
+  "years[year=2027].corporations.opco.nominal.tax.federal.smallBusinessDeduction": 95000,
+  "years[year=2027].corporations.opco.nominal.tax.netTax": 56000,
+  "years[year=2027].corporations.opco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2027].corporations.opco.nominal.tax.totalTax": 56000,
+  "years[year=2027].nominal.netWorth.corporations": 811500
+}

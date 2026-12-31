@@ -1,0 +1,804 @@
+{
+  "slug": "personal-registered-resp",
+  "entries": [
+    {
+      "id": "resp-plan-registration-promoter-and-trust",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(1) \"beneficiary\""
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(1) \"designated provincial program\""
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(1) \"education savings plan\""
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(1) \"post-secondary educational institution\""
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(1) \"post-secondary school level\""
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(1) \"promoter\""
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(1) \"public primary caregiver\""
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(1) \"qualified investment\""
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(1) \"registered education savings plan\""
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(1) \"subscriber\""
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(1) \"trust\""
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2)(a)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2)(b)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2)(b.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2)(c)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2)(d)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2)(e)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2)(f)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2)(g)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2)(g.2)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2)(g.3)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2)(i.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2)(j)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2)(l)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2)(m)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2)(n)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2.3)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(3)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(4)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(4.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(5)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(6)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(7.2)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(12)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(12.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(12.2)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(13)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(13.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(14)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(15)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "204.9(1.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "204.94(1)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses a plan's registration or its revocation, its promoter, its trust and the trust's own tax, the investments it holds and the tax on one that isn't qualified (the amount s. 146.1(7.2) then excludes from income), the institution and the level of a beneficiary's program, a public primary caregiver as subscriber, or the plan's own terms on who may be a beneficiary (a family plan's relationship by blood or adoption, the Social Insurance Number, the notice to a beneficiary) and on its termination before March of the year after its first accumulated income payment (s. 146.1(2)(i.1)): every plan is a registered plan whose terms meet the conditions, a payment's program is as the request says, and the year is worked out as if none applied. Nothing is refused.",
+      "reason": "A household's plans are registered plans a promoter keeps to the conditions; what the plan's terms and its promoter answer for isn't a figure a calculator works out."
+    },
+    {
+      "id": "resp-transfers-and-replaced-beneficiaries",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(6.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "204.9(4)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "204.9(5)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "204.91(3)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "10(4)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "11(5)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "11(6)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "11(7)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "14"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "16(1)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "16(2)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "16(3)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "16(4)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "16(5)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "17(1)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "17(2)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "17(3)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "18(1)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "18(2)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2)(i.2)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses a transfer between plans (a non-resident's plan among them), a beneficiary replaced or added and the repayments that follow, a subscriber replaced on a breakdown, a beneficiary who joined a family plan after 21, or the sharing of grants among a plan's beneficiaries; nor the events of CESR s. 11(3) other than an accumulated income payment (the plan's termination, its registration revoked, an EAP to one who isn't a beneficiary). The request's contributions are payments made into the plan for the beneficiary, its lifetime figures and balances are given whole, and the year is worked out as if none applied. Nothing is refused.",
+      "reason": "A transfer or a replacement moves the plan's history between plans and people, which the request gives as the lifetime figures and balances it starts from."
+    },
+    {
+      "id": "resp-waivers-and-payments-after-enrolment-ends",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2.2)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2.21)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(2.22)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "204.91(2)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "9.1(1)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "9.1(2)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "7"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses the Minister's waiver of a condition (an accumulated income payment's, s. 146.1(2.2); the tax on an excess, s. 204.91(2); a grant's or a bond's requirements, CESA s. 9.1) or an educational assistance payment in the six months after enrolment ends (s. 146.1(2.21), (2.22)): an accumulated income payment the conditions don't permit is refused, the tax on an excess is the whole 1% a month, and an EAP is tested as of its own day with the program the request gives.",
+      "reason": "A waiver is the Minister's discretion, case by case; a payment after enrolment ends is given with the program it would have been paid for."
+    },
+    {
+      "id": "resp-grant-and-bond-application-and-administration",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "2(1) \"Canada Learning Bond\""
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "2(1) \"CES grant\""
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "2(1) \"prescribed\""
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "2(2)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "3"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "3.1"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "4"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "5(7)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "5(7.1)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "5(7.2)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "6(1.1)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "6(1.2)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "6(1.3)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "6(1.4)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "7.1"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "8"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "9"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "10"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "12(1)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "12(2)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "12(3)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "12(4)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "12.1"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "12.2"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "13"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "14"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "3"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "5(1)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "5(2)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "8"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "9"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "12(1)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "12(2)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "13"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "1 \"Act\""
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "1 \"CLB\""
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "1 \"common-law partner\""
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "1 \"EAP\""
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "1 \"RESP\""
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "1 \"trustee agreement\""
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "4(1)(a)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "4(1)(b)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "4(1)(e)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "4(1)(f)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "4(1)(g)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses the application for a grant or a bond and its time limits, the trustee's and the promoter's agreements with the Minister, the designation of the trust the additional amount is paid to, the Minister's enrolment of a child for a bond, the Social Insurance Numbers, a grant paid in a later year than its contribution's (CESR s. 3), a beneficiary made ineligible by a withdrawal of contributions made before 1998 (CESR s. 5), or a repayment of what was paid without entitlement: every grant and bond the Act allows is taken as applied for in time and paid in the year, into this plan.",
+      "reason": "The application and the accounts are the trustee's and the Minister's; the calculator works the amounts the Act allows."
+    },
+    {
+      "id": "resp-adjusted-income-and-primary-caregiver-taken-as-given",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "2(1) \"Canada child benefit\""
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "2(1) \"primary caregiver\""
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "5(6.1)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "5(6.2)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The adjusted income the Canada child benefit was determined on is given (adjustedFamilyIncome, benefitYearAdjustedFamilyIncome), not worked out here, and no field expresses a change of the beneficiary's primary caregiver during the year (CESA s. 5(6.1), (6.2)) or a beneficiary a special allowance under the Children's Special Allowances Act is payable for (ss. 5(4)(a)(i)(B), 6(2)(a)(ii)): the income given is taken as the one the Act names for the beneficiary. Nothing is refused.",
+      "reason": "The income is the Canada child benefit's own determination, the child benefit calculator's figure; a child in care isn't a beneficiary of a household's plan."
+    },
+    {
+      "id": "resp-rules-of-earlier-years",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "204.9(2)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "204.9(3)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "5(9)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "14.1(1)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_ACT",
+          "section": "14.1(2)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "4(1)(c)(iii)"
+        },
+        {
+          "act": "CANADA_EDUCATION_SAVINGS_REGULATIONS",
+          "section": "4(1)(c)(iv)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses an agreement entered into before February 21, 1990 or a refund from an unregistered plan of then (s. 204.9(2), (3)). The 16 and 17 rule as it stood for 1998 and 1999 (CESR s. 4(1)(c)(iii), (iv)), the additional amount's start in 2005 and the bond's applications for benefit years before July 2017 (CESA ss. 5(9), 14.1) are before the first year a request may be for: a year whose thresholds aren't stored is refused.",
+      "reason": "A household's plan is worked for the years its thresholds are stored for."
+    },
+    {
+      "id": "resp-forms-working-lines-given-by-their-result",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1172",
+          "line": "3"
+        },
+        {
+          "form": "T1172",
+          "line": "6"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Area 3 line 1"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Area 3 line 2"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 2 line 1"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 2 line 2"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 2 line 3"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 2 line 4"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 2 line 5"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 2 line 6"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 2 line 7"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 2 line 8"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 2 line 9"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 3 line 2"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 3 line 3"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 3 line 4"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 3 line 5"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 3 line 6"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 3 line 7"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 3 line 8"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 3 line 9"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 3 line 10"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 3 line 11"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 3 line 12"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 3 line 13"
+        },
+        {
+          "form": "T1E_OVP",
+          "line": "Part 3 line 14"
+        },
+        {
+          "form": "T4A",
+          "line": "122"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The response gives the forms' results, not each working line: Form T1172's lines 3 and 6 (the lesser of lines 1 and 2; the lifetime limit less what was used before) stand behind its line 7. Form T1E-OVP's Part 2 (the lifetime limit left at the beginning of the year) is worked from priorLifetimeContributions, and its Part 3's monthly lines from the dated contributions and withdrawals (lines 4 and 5, the subscriber's and the others', are contributions and otherContributions, told apart by bySubscriber); the month's excess remaining (lines 3 and 14) is the response's months, and Area 3's lines 1 and 2 (the previous year's and the year's shares subject to tax) are given together as its line 3. The T4A's box 122, the part of box 040 paid to another, isn't told apart.",
+      "reason": "Each is arithmetic on figures the request and the response already give."
+    },
+    {
+      "id": "resp-returns-and-assessment",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "204.93"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "204.94(3)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No return is produced: the response gives Form T1E-OVP's and Form T1172's figures, and the personal tax calculator takes the additional tax on accumulated income payments on line 41800, paid with the year's balance. Assessment, interest and penalties on either tax aren't worked out.",
+      "reason": "The calculator works a year's figures; filing and assessment are the Agency's."
+    },
+    {
+      "id": "resp-quebec-and-other-provinces",
+      "status": "DEFERRED",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1172",
+          "line": "14"
+        },
+        {
+          "form": "T1172",
+          "line": "15"
+        },
+        {
+          "form": "T1172",
+          "line": "16"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": "Other provinces",
+      "behavior": "No request field expresses a Quebec resident's adjustment of the additional tax (Form T1172 Part C; s. 204.94(2)'s 12%) or another province's education savings grant: a request naming a province other than Ontario is refused on its field, and Ontario pays no grant of its own.",
+      "reason": "Ontario's rules are the only ones in so far; each other province's come with it."
+    },
+    {
+      "id": "resp-rollover-to-an-rdsp",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(1.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.1(1.2)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses an accumulated income payment made to a registered disability savings plan under the election of s. 146.1(1.1) and (1.2): every accumulated income payment is the subscriber's, held to s. 146.1(2)(d.1)'s conditions and taxed.",
+      "reason": "Registered Disability Savings Plans (RDSP, ITA s. 146.4) are out of scope."
+    },
+    {
+      "id": "resp-deceased-subscribers-excess",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "204.91(4)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The standalone calculator works one subscriber's year with no separate flag identifying the subscriber as an estate (s. 204.91(4): the estate is deemed to be a continuation of the subscriber). In the projection, RespBook continues taxing a deceased subscriber's excess after death against subsequent withdrawals from the plan.",
+      "reason": "The calculator models subscriber excess symmetrically; the projection orchestrates the post-death continuation."
+    },
+    {
+      "id": "resp-residence-changing-in-the-year",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "residentInCanada is one fact for the whole year: resident, at each contribution, before each bond's payment and at each EAP (CESA s. 7(c), CESR s. 10(3)), and the year adds grant room; not resident, at none of them, and the year adds none (CESA s. 5(3) B leaves out a year throughout which the beneficiary wasn't resident). A beneficiary who becomes or ceases to be resident during the year can't be expressed. Nothing is refused.",
+      "reason": "A household's plan is for children resident in Canada throughout the year."
+    }
+  ]
+}

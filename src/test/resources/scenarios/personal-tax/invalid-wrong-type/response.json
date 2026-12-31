@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "people[0].age",
+      "message": "is not a valid value"
+    }
+  ]
+}

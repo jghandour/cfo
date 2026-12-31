@@ -1,0 +1,20 @@
+{
+  "taxReturn": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "holdco",
+        "activeBusinessIncome": 100000,
+        "investmentIncome": {
+          "interest": 20000
+        }
+      }
+    ]
+  },
+  "filed": {
+    "holdco": {
+      "netIncome": 120000,
+      "taxableIncome": 120000
+    }
+  }
+}

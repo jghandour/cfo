@@ -1,0 +1,127 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2025-12-31",
+      "lifeExpectancy": 61
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "family-trust",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 30000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "opco-debt",
+          "name": "Due from Alex",
+          "_type": "DUE_FROM_SHAREHOLDER",
+          "shareholderId": "p1",
+          "advances": [
+            {
+              "year": 2026,
+              "date": "2026-04-01",
+              "amount": 20000
+            }
+          ],
+          "repayments": [
+            {
+              "date": "2027-06-30",
+              "amount": 20000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100,
+              "adjustedCostBase": 100
+            }
+          ]
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON",
+          "paidUpCapital": 100
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ],
+  "trusts": [
+    {
+      "id": "family-trust",
+      "name": "Family trust",
+      "created": "2026-01-01",
+      "beneficiaries": [
+        {
+          "beneficiaryId": "holdco"
+        }
+      ]
+    }
+  ]
+}

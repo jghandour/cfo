@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 25371.88,
+  "years[year=2026].household.taxes.p2.nominal.taxableIncome": 15223.13,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 22062.5,
+  "years[year=2026].household.taxes.p1.nominal.t3Slips[payerId=family-trust].nonEligibleDividends": 4412.5,
+  "years[year=2026].household.taxes.p2.nominal.income.nonEligibleDividends": 13237.5,
+  "years[year=2026].nominal.income": 17650,
+  "years[year=2026].nominal.taxSettled": 300,
+  "years[year=2026].corporations.holdco.nominal.cash": 454700,
+  "years[year=2026].trusts.family-trust.nominal.cash": 2500,
+  "years[year=2026].household.taxes.p2.nominal.t3Slips[payerId=sams-trust].nonEligibleDividends": 8825
+}

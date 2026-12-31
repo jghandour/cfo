@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.income.nominal.salary": 120000,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.cppContributions": 3519.45,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.eiPremiums": 1123.07,
+  "years[year=2027].household.taxes.p1.nominal.provincial.tax": 0,
+  "years[year=2026].household.taxes.p1.nominal.provincial.healthPremium": 900,
+  "years[year=2026].household.taxes.p1.nominal.provincial.credits.basicPersonal": 12989,
+  "years[year=2026].nominal.sharesFinalReturnTax": 0,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.canadaEmployment": 1501,
+  "years[year=2026].household.taxes.p1.nominal.income.employmentIncome": 240000,
+  "years[year=2027].household.contributionRoom.p1.nominal.rrsp.newRoom": 35390
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.tax.cdaBeforeDividends[date=2026-02-01].balance": 5000,
+  "years[year=2026].corporations.opco.nominal.tax.cdaBeforeDividends[date=2026-12-20].balance": 5000,
+  "years[year=2026].corporations.opco.nominal.tax.netIncome": 15000,
+  "years[year=2026].corporations.opco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2026].corporations.opco.nominal.tax.schedule1.netIncome": 15000,
+  "years[year=2027].corporations.opco.nominal.tax.cdaBeforeDividends[date=2027-02-01].balance": 10000,
+  "years[year=2027].corporations.opco.nominal.tax.cdaBeforeDividends[date=2027-12-31].balance": 10000,
+  "years[year=2027].corporations.opco.nominal.tax.payments.balanceDue.dueDate": "2028-03-31",
+  "years[year=2027].corporations.opco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2028].corporations.opco.nominal.tax.payments.lastYearBalanceDue.dueDate": "2028-03-31"
+}

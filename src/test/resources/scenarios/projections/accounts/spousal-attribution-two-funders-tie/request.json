@@ -1,0 +1,112 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "sam",
+      "name": "Sam",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 62
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "alex",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 62
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "sam",
+    "transfers": [
+      {
+        "id": "gift",
+        "name": "Alex funds half of Sam's account",
+        "amount": {
+          "_type": "FIXED",
+          "value": 50000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-01-01"
+        },
+        "fromAccountId": "alex-chequing",
+        "toAccountId": "sam-broker"
+      },
+      {
+        "id": "sam-sells",
+        "name": "Sam sells it all",
+        "amount": {
+          "_type": "FIXED",
+          "value": 110000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-01"
+        },
+        "fromAccountId": "sam-broker",
+        "toAccountId": "sam-chequing"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "alex-chequing",
+      "name": "Alex's chequing",
+      "_type": "CHEQUING",
+      "ownerId": "alex",
+      "balance": 50000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "sam-chequing",
+      "name": "Sam's chequing",
+      "_type": "CHEQUING",
+      "ownerId": "sam",
+      "balance": 10000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "sam-broker",
+      "name": "Sam's broker",
+      "_type": "NON_REGISTERED",
+      "ownerId": "sam",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "sam-equity",
+            "name": "All-equity ETF",
+            "security": "XEQT",
+            "balance": 50000,
+            "annualReturnRate": 0.1,
+            "adjustedCostBase": 49999.99
+          }
+        ]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "sam",
+        "alex"
+      ]
+    }
+  ],
+  "supporterIds": [
+    "sam",
+    "alex"
+  ]
+}

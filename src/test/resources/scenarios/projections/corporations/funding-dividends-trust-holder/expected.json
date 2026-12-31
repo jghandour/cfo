@@ -1,0 +1,12 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.sharesWay": "FIFTY_PERCENT_SOLUTION",
+  "years[year=2026].corporations.holdco.nominal.cash": 300000,
+  "years[year=2026].trusts.family-trust.nominal.cash": 100000,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 150000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule89.capitalDividendsPayable[date=2026-01-01].capitalDividends": 200000,
+  "years[year=2026].nominal.spending": 100000,
+  "years[year=2026].household.taxes.p1.nominal.provincial.splitIncomeTax": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.capitalDividendElections[payable=2026-01-01].dividend": 200000,
+  "summary.estates[nominal.personId=p1].nominal.secondaryWill": 150000,
+  "summary.milestones[type=END_OF_PLAN].nominal.afterTaxEstate": 148989.41
+}

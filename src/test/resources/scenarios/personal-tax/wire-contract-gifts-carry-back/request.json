@@ -1,0 +1,28 @@
+{
+  "year": 2026,
+  "people": [
+    {
+      "id": "p1",
+      "name": "Alex",
+      "age": 60,
+      "interestAndInvestmentIncome": 40000,
+      "dateOfDeath": "2026-06-30",
+      "ownGifts": 90000
+    }
+  ],
+  "precedingYears": [
+    {
+      "year": 2025,
+      "people": [
+        {
+          "id": "p1",
+          "name": "Alex",
+          "age": 59,
+          "interestAndInvestmentIncome": 120000,
+          "ownGifts": 5000,
+          "giftsClaimed": 5000
+        }
+      ]
+    }
+  ]
+}

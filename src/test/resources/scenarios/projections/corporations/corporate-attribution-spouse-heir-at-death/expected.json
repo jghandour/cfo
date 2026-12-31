@@ -1,0 +1,9 @@
+{
+  "years[year=2026].corporations.opco.nominal.netAssets": 100000,
+  "years[year=2026].corporations.opco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].corporations.opco.nominal.tax.totalTax": 0,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 3000,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 3000,
+  "years[year=2027].household.taxes.p2.nominal.income.sharesGainOrLoss": 100000,
+  "summary.estates[nominal.personId=p1].nominal.date": "2026-12-31"
+}

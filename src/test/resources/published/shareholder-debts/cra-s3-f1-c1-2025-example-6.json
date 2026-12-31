@@ -1,0 +1,58 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Income Tax Folio S3-F1-C1, Shareholder Loans and Debts",
+    "edition": "effective April 10, 2025 (page modified 2025-04-10)",
+    "section": "Whether a repayment is made as part of a series of loans or other transactions and repayments, ¶1.86, Example 6",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/folio-1-shares-shareholders-security-transactions/income-tax-folio-s3-f1-c1-shareholder-loans-debts.html",
+    "read": "2026-11-11"
+  },
+  "quote": "Example 6 The following example illustrates the repayment of a shareholder loan by applying a dividend payable to the shareholder against the loan. Facts Anne is the sole shareholder of Company F, a corporation resident in Canada. Company F has a tax year that ends on December 31 each year. On January 1, Year 1, Anne borrowed $7,000 from Company F. On December 30, Year 2, Company F declared a $7,000 taxable dividend payable to Anne. On December 31, Year 2, the dividend payable to Anne was applied against Anne’s outstanding loan balance with Company F. On January 15, Year 3, Anne borrowed $2,000 from Company F. Tax consequences The $7,000 dividend applied against Anne’s outstanding shareholder loan is not part of a series of loans or other transactions and repayments for purposes of subsection 15(2.6). Since the loan was repaid within one year after the end of Company F’s tax year in which the loan was made, subsection 15(2.6) will apply and the $7,000 loan amount will not be included in Anne’s Year 1 income under subsection 15(2). Anne must amend her personal tax return for Year 1 if she included all or any portion of the $7,000 Year 1 loan in her income when she originally filed her tax return for that year. The $2,000 borrowing on January 15, Year 3 is considered a new borrowing and not part of a series of loans or other transactions and repayments that included the $7,000 loan in Year 1 and the $7,000 repayment on December 31, Year 2.",
+  "notes": "Year 1 is typed as 2025, the folio's edition year. The dividend applied against the loan is a repayment of its amount (¶1.82); the request takes repayments by amount and date, whatever pays them. The run ends on January 15, Year 3, the day of the new borrowing. The $2,000 is an advance dated that day, its own, with its own window (the year after Year 3's end): \"a new borrowing\", not part of a series with the $7,000 (s. 15(2.6)), so the $7,000's repayment stands. The folio gives no figure for whether the $2,000 is income (that turns on its repayment by December 31, Year 4) nor any interest figure.",
+  "request": {
+    "startDate": "2025-01-01",
+    "endDate": "2027-01-15",
+    "advances": [
+      {
+        "year": 2025,
+        "amount": 7000
+      },
+      {
+        "year": 2027,
+        "date": "2027-01-15",
+        "amount": 2000
+      }
+    ],
+    "repayments": [
+      {
+        "date": "2026-12-31",
+        "amount": 7000
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$7,000",
+      "path": "repayments[0].amount"
+    },
+    {
+      "as": "the loan was repaid within one year after the end of Company F’s tax year in which the loan was made",
+      "path": "advances[0].windowCloses",
+      "value": "2026-12-31"
+    },
+    {
+      "as": "the $7,000 loan amount will not be included in Anne’s Year 1 income under subsection 15(2)",
+      "path": "advances[0].included",
+      "value": 0
+    },
+    {
+      "as": "The $2,000 borrowing on January 15, Year 3 is considered a new borrowing",
+      "path": "advances[1].windowCloses",
+      "value": "2028-12-31"
+    },
+    {
+      "as": "$2,000",
+      "path": "advances[1].amount"
+    }
+  ]
+}

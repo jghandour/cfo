@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.netWorth.household": 58569.49,
+  "years[year=2027].nominal.netWorth.household": 58569.49,
+  "years[year=2027].trusts.family-trust.nominal.cash": 15677.81,
+  "years[year=2027].trusts.family-trust.nominal.taxPaid": 14322.19,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 1430.51,
+  "years[year=2026].trusts.family-trust.nominal.step5.totalTax": 14322.19,
+  "years[year=2026].household.taxes.p1.nominal.provincial.tax": 830.51,
+  "years[year=2027].nominal.taxSettled": 1430.51,
+  "years[year=2026].trusts.family-trust.nominal.balanceDueDay.dueDate": "2027-03-31",
+  "years[year=2026].trusts.family-trust.nominal.tax.netIncome": 34500
+}

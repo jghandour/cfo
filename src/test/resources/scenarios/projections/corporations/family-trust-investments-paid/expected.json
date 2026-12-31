@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 5260,
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 500,
+  "years[year=2027].household.taxes.p1.nominal.netIncome": 5260,
+  "years[year=2027].household.taxes.p1.nominal.taxableCapitalGains": 500,
+  "years[year=2026].trusts.family-trust.nominal.investments": 100000,
+  "years[year=2027].trusts.family-trust.nominal.investments": 100000,
+  "years[year=2026].household.taxes.p1.nominal.federalDividendTaxCredit": 414.55,
+  "years[year=2027].household.taxes.p1.nominal.federalDividendTaxCredit": 414.55,
+  "years[year=2026].nominal.income": 5000,
+  "years[year=2027].nominal.income": 5000
+}

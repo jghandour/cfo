@@ -1,0 +1,105 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1970-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 57
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 100,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100,
+              "adjustedCostBase": 160000,
+              "capitalDividendsReceivedBefore": 30000
+            }
+          ]
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON",
+          "paidUpCapital": 100
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 200000,
+          "annualReturnRate": 0
+        }
+      ],
+      "freeze": {
+        "freezes": {
+          "_type": "DATE",
+          "date": "2027-01-01"
+        },
+        "value": 150000,
+        "shareholders": [
+          {
+            "holderId": "p1",
+            "shares": 100,
+            "adjustedCostBase": 100
+          }
+        ]
+      },
+      "freezePayouts": {
+        "_type": "CLASSIC"
+      },
+      "dividends": [
+        {
+          "id": "dividend-2026",
+          "name": "Dividend",
+          "shareClassId": "common",
+          "amount": {
+            "_type": "FIXED",
+            "value": 5000
+          },
+          "type": "NON_ELIGIBLE",
+          "frequency": "YEARLY",
+          "starts": {
+            "_type": "DATE",
+            "date": "2026-06-30"
+          },
+          "ends": {
+            "_type": "DATE",
+            "date": "2026-06-30"
+          }
+        }
+      ]
+    }
+  ]
+}

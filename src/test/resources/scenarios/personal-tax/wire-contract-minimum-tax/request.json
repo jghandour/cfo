@@ -1,0 +1,13 @@
+{
+  "year": 2026,
+  "donations": 200000,
+  "people": [
+    {
+      "id": "p1",
+      "name": "Alex",
+      "age": 50,
+      "interestAndInvestmentIncome": 260000,
+      "giftedSecuritiesCapitalGains": 1000000
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 100000,
+  "years[year=2026].household.taxes.p1.nominal.t5Slips[payerId=holdco].nonEligibleDividends": 100000,
+  "years[year=2026].household.taxes.p2.nominal.netIncomeDeductions": 11500,
+  "years[year=2026].household.taxes.p2.nominal.splitIncome": 11500,
+  "years[year=2026].nominal.income": 10000,
+  "years[year=2026].nominal.sources.income": 10000
+}

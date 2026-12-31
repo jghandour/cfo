@@ -1,0 +1,32 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "T4013 T3 Trust Guide",
+    "edition": "2025 (web edition, modified 2026-02-27)",
+    "section": "Line 28, Income designated under subsections 104(13.1) and 104(13.2): Example",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4013/t3-trust-guide.html",
+    "read": "2026-11-10"
+  },
+  "quote": "A trusts income is $9,000 investment income of $6,000 and taxable capital gains of $3,000. Both are shared equally between the trust’s two beneficiaries, Josh and Ashley. The trust has losses from prior years to apply: a non-capital loss of $5,000 and a net capital loss , which is adjusted to $1,000 to reflect the current year’s capital gain inclusion rate. Therefore, the trustee decides to report $6,000 of income on the trust return. by designating $5,000 under subsection 104(13.1) and $1,000 of taxable capital gains under subsection 104(13.2), against which the losses are applied. Determine the amount designated under subsection 104(13.1) for Josh as follows: A ÷ B × C $3,000 ÷ $6,000 × $5,000 = $2,500 Therefore, the amount designated for Josh is $ 2,500. Because Ashley share equally, her calculation is the same. Determine the amount designated under subsection 104(13.2) for Josh as follows: A ÷ B × C $1,500 ÷ $3,000 × $1,000 = $500 Therefore, the amount designated for Josh is $500. Because Ashley shares equally, her calculation is the same.",
+  "notes": "The guide names a trust of no kind, so it is typed as an inter vivos trust (code 300, other trust); the designation is any trust's (s. 104(13.1) to (13.3)). The beneficiaries share the investment income ($3,000 each) and the capital gains ($6,000, so $1,500 taxable each) equally. The net capital loss is typed as the guide adjusts it to the year's inclusion rate ($1,000), the request's allowable part. The guide gives the non-capital loss as one \"from prior years\" with no loss year, so it is typed as the taxation year immediately preceding's (2024), which s. 111(1)(a) deducts as it does any of the 20 before (2026-12-14). The response has no per-beneficiary designation line, so the totals are asserted: the $5,000 and $1,000 of losses absorbed and the $6,000 designated (Josh's $2,500 + $500 and Ashley's the same, $6,000 together).",
+  "request": {
+    "year": 2025,
+    "trustType": "INTER_VIVOS_TRUST",
+    "capitalGains": 6000,
+    "investmentIncome": 6000,
+    "netCapitalLosses": {"2024-12-31": 1000},
+    "nonCapitalLosses": {
+      "2024-12-31": 5000
+    },
+    "policy": { "amountsDesignated": "MOST_THE_LOSSES_CAN_USE" },
+    "allocations": [
+      {"name": "Josh", "capitalGains": 3000, "otherIncome": 3000},
+      {"name": "Ashley", "capitalGains": 3000, "otherIncome": 3000}
+    ]
+  },
+  "expected": [
+    {"as": "$5,000", "path": "tax.nonCapitalLossDeduction"},
+    {"as": "$1,000", "path": "tax.netCapitalLossDeduction"},
+    {"as": "$6,000", "path": "tax.incomeDesignated"}
+  ]
+}

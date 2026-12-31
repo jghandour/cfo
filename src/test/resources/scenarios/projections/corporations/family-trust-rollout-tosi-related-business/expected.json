@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.taxOwing": 2506.39,
+  "years[year=2026].household.taxes.p2.nominal.federalTax": 1447.19,
+  "years[year=2026].household.taxes.p2.nominal.splitIncome": 6037.5,
+  "years[year=2026].household.taxes.p2.nominal.provincial.tax": 1059.2,
+  "years[year=2026].nominal.income": 5250,
+  "years[year=2026].corporations.opco.nominal.taxOwing": 117,
+  "years[year=2026].household.taxes.p1.nominal.federalSplitIncomeTax": 0,
+  "years[year=2026].household.income.nominal['opco.to-holders.p2']": 250,
+  "years[year=2026].trusts.family-trust.nominal.tax.totalIncome": 4750,
+  "years[year=2026].household.income.nominal['opco.to-holders.p2#2']": 5000
+}

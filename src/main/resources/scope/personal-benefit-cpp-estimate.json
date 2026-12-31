@@ -1,0 +1,37 @@
+{
+  "slug": "personal-benefit-cpp-estimate",
+  "entries": [
+    {
+      "id": "cpp-pre-1975-rules",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.personal.benefit.cpp.WithinModelledYears$Validator",
+      "roadmap": null,
+      "behavior": "Any CPP request reaching rules before 1975 is refused on its field (\"the CPP's earlier rules aren't modelled\").",
+      "reason": "Pre-1975 transitional CPP rules are outside the scope of current household plans."
+    },
+    {
+      "id": "cpp-unmodelled-historical-and-edge-provisions",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "CANADA_PENSION_PLAN", "section": "17(c)" },
+        { "act": "CANADA_PENSION_PLAN", "section": "17.1(c)" },
+        { "act": "CANADA_PENSION_PLAN", "section": "19(c)" },
+        { "act": "CANADA_PENSION_PLAN", "section": "57(2)(a)" },
+        { "act": "CANADA_PENSION_PLAN", "section": "57(2)(b)" },
+        { "act": "CANADA_PENSION_PLAN", "section": "65.1(4)" },
+        { "act": "CANADA_PENSION_PLAN", "section": "65.1(11)(e)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses a period apart within cohabitation for a survivor's pension (taken as unbroken from start to death), pre-1987 death benefit rules (s. 57(2)(a), (b)), cancellation of or agreement against a pension assignment (s. 65.1(4), (11)(e)), revoking a stop-contribution election mid-year (ss. 17(c), 17.1(c), 19(c)), pre-1998 disability minimum qualifying periods, or pensions started before 1987 (takes 1987's); nothing is refused.",
+      "reason": "Historical pre-1987/pre-1998 provisions and rare administrative elections are outside household financial planning."
+    }
+  ]
+}

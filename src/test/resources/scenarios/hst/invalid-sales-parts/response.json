@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "capitalAssetSales",
+      "message": "with realPropertySales, must not be more than sales, which includes both"
+    }
+  ]
+}

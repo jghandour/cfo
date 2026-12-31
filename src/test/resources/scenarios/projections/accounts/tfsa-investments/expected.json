@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.accounts.tfsa.nominal.growth": 500,
+  "years[year=2026].household.accounts.tfsa.nominal.income": 500,
+  "years[year=2026].household.accounts.tfsa.nominal.closing": 21000,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2026].nominal.netWorth.household": 22000
+}

@@ -1,0 +1,38 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Income Tax Folio S3-F1-C1, Shareholder Loans and Debts",
+    "edition": "effective April 10, 2025 (page modified 2025-04-10)",
+    "section": "Repayments, ¶1.80, Example 3",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/folio-1-shares-shareholders-security-transactions/income-tax-folio-s3-f1-c1-shareholder-loans-debts.html",
+    "read": "2026-11-11"
+  },
+  "quote": "Example 3 The following example illustrates how subsection 15(2.6) applies where a shareholder transfers property to a lending corporation to partially repay a shareholder loan. Facts Devon is the sole shareholder of Company C, which has a tax year that ends on December 31 each year. In Year 1, Devon borrowed $50,000 from Company C. None of the exceptions to subsection 15(2) applied at the time the loan was made. On June 14, Year 2, Devon transferred 500 shares of Mega Bank, a company traded on a prescribed stock exchange, to Company C. The shares closed at $70 per share on that date. The value of the shares was therefore $35,000. Devon advised the transfer agent for the shares of Mega Bank that he had transferred ownership of the shares to Company C. The minutes of Company C’s annual meeting approved the acquisition of the Mega Bank shares and the financial statements reported the shares as a property acquired at a cost of $35,000. After applying the $35,000 repayment, Devon’s shareholder loan balance on December 31, Year 2 was $50,000 ‑ $35,000 = $15,000. The share transfer was not part of a series of loans or other transactions and repayments. Tax consequences Subsection 15(2.6) excludes $35,000 of the loan from being included in Devon’s income under subsection 15(2) because the $35,000 repayment occurred within one year after the end of Company C’s tax year in which the loan was made. The exception in subsection 15(2.6) does not apply to the $15,000 portion of the loan that was not repaid by December 31, Year 2. This means that the $15,000 amount must be included in Devon’s Year 1 income under subsection 15(2). Devon must amend his personal tax return for Year 1 if he did not include the $15,000 in respect of the Year 1 loan in his income when he filed his original tax return for that year.",
+  "notes": "Year 1 is typed as 2025, the folio's edition year. The request takes what's owed on its start date by the year each part was lent, a start after which no earlier year is reassessed: it starts on January 1, Year 3, when the $35,000 repaid on June 14, Year 2 (within the window) is behind and the $15,000 the folio says Devon owed at December 31, Year 2 is still owed. The repayment by a transfer of shares is a repayment like any other at its fair market value (¶1.80); the request takes its amount, which is already behind the start. The folio gives no interest figure.",
+  "request": {
+    "startDate": "2027-01-01",
+    "endDate": "2027-12-31",
+    "advances": [
+      {
+        "year": 2025,
+        "amount": 15000
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$15,000",
+      "path": "advances[0].amount"
+    },
+    {
+      "as": "not repaid by December 31, Year 2",
+      "path": "advances[0].windowCloses",
+      "value": "2026-12-31"
+    },
+    {
+      "as": "the $15,000 amount must be included in Devon’s Year 1 income under subsection 15(2)",
+      "path": "advances[0].included",
+      "value": 15000
+    }
+  ]
+}

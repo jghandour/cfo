@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 13113.74,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 19836.49,
+  "summary.estates[nominal.personId=p1].nominal.charitableGiftsByWill": 60000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 120000,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.actualDividends": 50000,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.taxableIncome": 57500,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.federalDividendTaxCredit": 5192.31,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 3435
+}

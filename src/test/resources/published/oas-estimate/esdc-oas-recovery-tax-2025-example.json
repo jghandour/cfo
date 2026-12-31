@@ -1,0 +1,18 @@
+{
+  "source": {
+    "publisher": "Employment and Social Development Canada",
+    "document": "Old Age Security pension recovery tax",
+    "edition": "page modified 2026-09-29",
+    "section": "Calculate the repayment amount: \"Example\"",
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+    "read": "2026-10-31"
+  },
+  "quote": "Example: The threshold for 2025 is $93,454. If your income in 2025 was $100,000, then your repayment would be 15% of the difference between $100,000 and $93,454: $100,000 - $93,454 = $6,546 $6,546 x 0.15 = $981.90 You would have to repay $981.90 for the July 2026 to June 2027 period.",
+  "otherYear": "2025: its threshold ($93,454) is the 2025 income year's, before the first stored OAS table (2026), and the estimate works recovery on a year of the pension's payments with other income rather than a given total income. No request takes it: the case checks its figure against the quote only.",
+  "request": null,
+  "expected": [
+    {
+      "as": "$981.90"
+    }
+  ]
+}

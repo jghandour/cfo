@@ -1,0 +1,79 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 50,
+      "opening": {
+        "rrspRoom": 20000
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "incomes": [
+    {
+      "_type": "SALARY",
+      "id": "salary",
+      "name": "Salary",
+      "personId": "p1",
+      "amount": {
+        "_type": "FIXED",
+        "value": 12000
+      },
+      "frequency": "YEARLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-06-15"
+      }
+    },
+    {
+      "_type": "SALARY",
+      "id": "salary-rrsp",
+      "name": "Salary into an RRSP",
+      "personId": "p1",
+      "amount": {
+        "_type": "FIXED",
+        "value": 1000
+      },
+      "frequency": "MONTHLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-12-15"
+      },
+      "toAccountId": "rrsp"
+    }
+  ],
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "rrsp",
+      "name": "RRSP",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 0,
+        "annualReturnRate": 0
+      }
+    }
+  ]
+}

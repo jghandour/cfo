@@ -1,0 +1,26 @@
+{
+  "year": 2026,
+  "people": [
+    {
+      "id": "p1",
+      "name": "Alex",
+      "age": 59,
+      "employmentIncome": 16105,
+      "supportsSpouse": true
+    },
+    {
+      "id": "p2",
+      "name": "Sam",
+      "age": 88,
+      "rrifPayments": 15000,
+      "dateOfDeath": "2026-07-20",
+      "employmentIncomeOwedAtDeath": 29103.30,
+      "medicalExpenses": [
+        {
+          "payerId": "p2",
+          "amount": 2709.48
+        }
+      ]
+    }
+  ]
+}

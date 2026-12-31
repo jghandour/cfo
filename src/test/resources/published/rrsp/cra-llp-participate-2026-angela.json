@@ -1,0 +1,124 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Lifelong Learning Plan Withdrawals",
+    "edition": "page modified 2026-09-17",
+    "section": "When you can make LLP withdrawals: \"Example 3\" (Angela)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/participate.html",
+    "read": "2026-11-14",
+    "stored": "cra-llp-participate-2026-09.txt"
+  },
+  "quote": "Angela made an LLP withdrawal of $5,000 in 2016 because her spouse was enrolled full-time in a program that year. Her repayment period started in 2018 and she has been making a $500 repayment each year. In 2027, she decided to return to school and would like to make a withdrawal of $10,000. Such a withdrawal would not be eligible unless she made contributions to her RRSP, PRPP or SPP and chooses to fully repay the remaining $1,000 by making the designation in Part B on Schedule 7 of her 2026 income tax and benefit return. If she does so, she could then start a new participation period beginning in 2027 and designate herself as the student.",
+  "notes": "Her spouse the designated person, a qualifying student in 2016 only, so the repayment period begins in the participation period's third year, 2018 (s. 146.02(1) \"repayment period\" (a)(i)); $500 designated for each of 2018 to 2025 leaves $1,000 at the start of 2026, that year's minimum $1,000 / (10 − 8). With $1,000 designated for 2026 the balance is nil at the start of 2027, the old participation period ends before it and a new one begins with the $10,000 (\"participation period\"; \"eligible amount\" (e) and (i) look only at the new period). Without it (only 2026's $500 designated), 2027 is still in the old repayment period and the $10,000 is no eligible amount ((i)(i)). The birth date and the days are not in the source.",
+  "cases": [
+    {
+      "name": "2026, fully repaid",
+      "request": {
+        "year": 2026,
+        "birthDate": "1990-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 5000,
+          "repaymentsDesignated": 4000,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2016,
+          "qualifyingStudentYears": [
+            2016
+          ],
+          "designatedPerson": "SPOUSE"
+        },
+        "contributions": [
+          {
+            "date": "2026-06-01",
+            "amount": 1000,
+            "lifelongLearningPlanRepayment": 1000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$500",
+          "path": "lifelongLearningPlan.minimumRepayment"
+        },
+        {
+          "as": "$1,000",
+          "path": "lifelongLearningPlan.designatedRepayment"
+        },
+        {
+          "as": "fully repay the remaining $1,000",
+          "path": "lifelongLearningPlan.balanceAtYearEnd",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "2027, after it",
+      "request": {
+        "year": 2027,
+        "birthDate": "1990-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 5000,
+          "repaymentsDesignated": 5000,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2016,
+          "qualifyingStudentYears": [
+            2016
+          ],
+          "designatedPerson": "SPOUSE"
+        },
+        "withdrawals": [
+          {
+            "_type": "LIFELONG_LEARNING_PLAN",
+            "date": "2027-09-01",
+            "amount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$10,000",
+          "path": "withdrawals[0].lifelongLearningPlanAmount"
+        },
+        {
+          "as": "she could then start a new participation period beginning in 2027",
+          "path": "lifelongLearningPlan.participationPeriodStart",
+          "value": 2027
+        }
+      ]
+    },
+    {
+      "name": "2027, without it",
+      "request": {
+        "year": 2027,
+        "birthDate": "1990-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 5000,
+          "repaymentsDesignated": 4500,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2016,
+          "qualifyingStudentYears": [
+            2016
+          ],
+          "designatedPerson": "SPOUSE"
+        },
+        "withdrawals": [
+          {
+            "_type": "LIFELONG_LEARNING_PLAN",
+            "date": "2027-09-01",
+            "amount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$10,000",
+          "path": "withdrawals[0].income"
+        },
+        {
+          "as": "Such a withdrawal would not be eligible",
+          "path": "withdrawals[0].lifelongLearningPlanAmount",
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

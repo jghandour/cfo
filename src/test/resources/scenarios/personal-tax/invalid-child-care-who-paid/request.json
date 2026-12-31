@@ -1,0 +1,36 @@
+{
+  "year": 2026,
+  "couple": false,
+  "policy": {
+    "pensionSplit": {
+      "_type": "NOT_ELECTED"
+    }
+  },
+  "childCareElectedHigherIncomeId": "p1",
+  "people": [
+    {
+      "id": "p1",
+      "name": "Alex",
+      "age": 40,
+      "employmentIncome": 60000,
+      "childCarePayments": [
+        {
+          "dependantId": "unknown",
+          "amount": 8000
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "Sam",
+      "age": 38,
+      "employmentIncome": 60000
+    }
+  ],
+  "dependants": [
+    {
+      "id": "c1",
+      "age": 4
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T7B-CORP, Corporation Instalment Guide 2025",
+    "edition": "T7B Corp.(E) Rev. 24, web edition",
+    "section": "Due dates, Instalment due dates, Example 1 (quarterly)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t7b-corp/corporation-instalment-guide.html",
+    "read": "2026-11-11",
+    "stored": "t7b-corp-2025.txt"
+  },
+  "quote": "Example 1 Start of tax year: January 1, 2025 End of tax year: December 31, 2025 Each of the monthly instalment payments is due by the last day of each month during the tax year. The first payment is due by January 31, 2025. The last payment is due by December 31, 2025. If the corporation is allowed to make quarterly instalment payments, the payments are due on March 31, June 30, September 30, and December 31, 2025.",
+  "notes": "The guide's 2025 calendar year, run as 2026's. The example gives no tax: the case takes $120,000 of last year's federal tax and $200,000 of business income, paying quarterly. Last year's taxable income (the opening's, T2 line 360) is an input the example implies, not states: the small-CCPC test (ITA s. 157(1.2)(a)) reads it where instalments are due and paid quarterly or their frequency is left out; taken as this year's, the case's own figure, so the test reads it as it reads this year's.",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "corp",
+        "name": "Corporation",
+        "activeBusinessIncome": 200000,
+        "instalments": "QUARTERLY",
+        "opening": {
+          "taxableIncome": 200000,
+          "federalTax": 120000,
+          "provincialTax": 0
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "March 31",
+      "value": "2026-03-31",
+      "path": "corporations.corp.payments.instalments[0].dueDate"
+    },
+    {
+      "as": "June 30",
+      "value": "2026-06-30",
+      "path": "corporations.corp.payments.instalments[1].dueDate"
+    },
+    {
+      "as": "September 30",
+      "value": "2026-09-30",
+      "path": "corporations.corp.payments.instalments[2].dueDate"
+    },
+    {
+      "as": "September 30",
+      "value": "2026-10-01",
+      "path": "corporations.corp.payments.instalments[2].paymentDate",
+      "reads": "The guide (Paying on time): \"When the due date falls on a Saturday, Sunday, or public holiday recognized by the CRA, your payment is considered on time for calculating instalment interest and penalty if the CRA receives it on or before the next business day.\" September 30, 2026 is a holiday (Interpretation Act s. 35(1) \"holiday\": \"National Day for Truth and Reconciliation, which is observed on September 30\"), and s. 26: \"Where the time limited for the doing of a thing expires or falls on a holiday, the thing may be done on the day next following that is not a holiday.\" So the September 30 instalment may be paid on October 1, 2026, its paymentDate; its dueDate stays September 30."
+    },
+    {
+      "as": "December 31, 2025",
+      "value": "2026-12-31",
+      "path": "corporations.corp.payments.instalments[3].dueDate"
+    }
+  ]
+}

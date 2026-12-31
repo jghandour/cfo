@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco-a.nominal.accounts.holdco-a-chequing.closing": 81000,
+  "years[year=2026].corporations.holdco-a.nominal.tax.cda.closing": 7500,
+  "years[year=2026].corporations.holdco-a.nominal.tax.eligibleRdtoh.closing": 3750,
+  "years[year=2026].corporations.holdco-a.nominal.tax.grip.closing": 30000,
+  "years[year=2026].corporations.holdco-a.nominal.tax.nonEligibleRdtoh.closing": 2250,
+  "years[year=2026].corporations.holdco-a.nominal.tax.partIVTax": 6000,
+  "years[year=2026].corporations.holdco-a.nominal.tax.totalTax": 6000,
+  "years[year=2026].corporations.holdco-b.nominal.accounts.holdco-b-chequing.closing": 27000,
+  "years[year=2026].corporations.holdco-b.nominal.tax.partIVTax": 2000,
+  "years[year=2026].corporations.holdco-b.nominal.tax.totalTax": 2000
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.alexco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2026].corporations.alexco.nominal.tax.taxableIncome": 300000,
+  "years[year=2026].corporations.alexdesigns.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2026].corporations.alexdesigns.nominal.tax.taxableIncome": 250000,
+  "years[year=2027].corporations.alexco.nominal.tax.netTax": 33600,
+  "years[year=2027].corporations.alexco.nominal.tax.taxableIncome": 300000,
+  "years[year=2027].corporations.alexco.nominal.tax.totalTax": 33600,
+  "years[year=2027].corporations.alexdesigns.nominal.tax.netTax": 28000,
+  "years[year=2027].corporations.alexdesigns.nominal.tax.taxableIncome": 250000,
+  "years[year=2027].corporations.alexdesigns.nominal.tax.totalTax": 28000
+}

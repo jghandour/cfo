@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "corporations[0].accounts[1].repayment.afterMonths",
+      "message": "is not a recognized field"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "years[year=2026].household.accounts.broker.nominal.realizedGain": -10000,
+  "years[year=2026].household.accounts.tfsa.nominal.closing": 2000,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": -9000,
+  "years[year=2026].household.taxes.p1.nominal.netCapitalLosses.2026": 4500
+}

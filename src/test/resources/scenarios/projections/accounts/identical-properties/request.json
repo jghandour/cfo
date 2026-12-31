@@ -1,0 +1,86 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 61
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "renovation",
+        "name": "Renovation",
+        "amount": {
+          "_type": "FIXED",
+          "value": 20000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "fromAccountId": "broker-a"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "broker-a",
+      "name": "Broker A",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "a-equity",
+            "name": "All-equity ETF",
+            "security": "XEQT",
+            "balance": 100000,
+            "adjustedCostBase": 50000,
+            "annualReturnRate": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "broker-b",
+      "name": "Broker B",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "b-equity",
+            "name": "All-equity ETF",
+            "security": "XEQT",
+            "balance": 100000,
+            "adjustedCostBase": 90000,
+            "annualReturnRate": 0
+          }
+        ]
+      }
+    }
+  ]
+}

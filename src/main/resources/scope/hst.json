@@ -1,0 +1,410 @@
+{
+  "slug": "hst",
+  "entries": [
+    {
+      "id": "hst-charities-public-bodies-and-financial-institutions",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "148(1)(b)"
+        },
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "245(2)(a)(iii)"
+        },
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "245(2)(a)(iv)"
+        },
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "238(1)(a)(i)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The business is taken to be none of them: the small supplier limit is $30,000 (not a public service body's $50,000), no annual reporting period comes from being a charity or a listed financial institution, and a fiscal year's return is due three months after it. No field says otherwise, so nothing is refused.",
+      "reason": "Corporations are the household's own Canadian-controlled private corporations; charities, public institutions, qualifying non-profits and listed financial institutions each have rules of their own."
+    },
+    {
+      "id": "hst-exempt-supplies-and-mixed-use",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "141.01"
+        },
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "169(1)"
+        },
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "199"
+        },
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "206"
+        },
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "186"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Every purchase is taken as wholly for commercial activities and every sale as taxable: input tax credits are claimed in full (a passenger vehicle's to its capital cost limit, meals' with their addition), with no extent-of-use apportionment, change-of-use rule or holding corporation's deemed credit. The request has no field for exempt supplies.",
+      "reason": "A household's operating corporations make taxable supplies alone; exempt supplies and property or services used partly outside commercial activities are not met."
+    },
+    {
+      "id": "hst-imports-and-self-assessed-tax",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "212"
+        },
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "217"
+        },
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "218"
+        },
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "228(4)"
+        }
+      ],
+      "formLines": [
+        {
+          "form": "GST34",
+          "line": "205"
+        },
+        {
+          "form": "GST34",
+          "line": "405"
+        },
+        {
+          "form": "GST34",
+          "line": "113 B"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No tax is self-assessed: imports, imported taxable supplies and real property bought from a non-registrant or as a registrant have no field, so GST34 lines 205, 405 and 113 B are nil and left out. Real property the business sells to a registrant is the buyer's to self-assess (s. 221(2)(b)), which the request does take (realPropertySalesToRegistrants).",
+      "reason": "A household's corporations do not import goods or self-assess tax on real property."
+    },
+    {
+      "id": "hst-zero-rated-supplies-other-than-exports-and-basic-groceries",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "Schedule VI"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The request takes zero-rated exports (Schedule VI Part V) and basic groceries (Part III) alone; every other sale is taxed at the province's rate.",
+      "reason": "The other zero-rated classes (prescription drugs, medical devices, agriculture and fishing, travel and transportation services, international organizations) are not a household corporation's supplies."
+    },
+    {
+      "id": "hst-point-of-sale-rebates-and-publications",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "234(3)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No point-of-sale rebate is paid or credited (nothing is added to GST34 line 107 for one), and the quick method remits at the services or goods rate alone, without the 1.8% and 3.6% rates for qualifying publications.",
+      "reason": "Household corporations do not sell books, children's goods or qualifying publications under a provincial point-of-sale rebate."
+    },
+    {
+      "id": "hst-bad-debts",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "231"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Every sale's tax is taken as collected: no deduction for a bad debt written off (line 107) and no recovery added back (line 104).",
+      "reason": "A plan's sales are its yearly figures, with no receivables written off."
+    },
+    {
+      "id": "hst-leased-passenger-vehicles",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "235"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "A passenger vehicle is one bought as capital property, its credit on its capital cost limit (s. 201); a leased vehicle's lease costs over the deductible limit add nothing to line 104.",
+      "reason": "The request has no field for a vehicle's lease; a plan's vehicles are bought."
+    },
+    {
+      "id": "hst-rebates-claimed-on-the-return",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "GST34",
+          "line": "111"
+        },
+        {
+          "form": "GST34",
+          "line": "135"
+        },
+        {
+          "form": "GST34",
+          "line": "136"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Line 111 is nil and left out: no rebate (Forms GST189, GST66, GST524) is claimed on the return, and the builders' new housing rebate lines of an electronic return (135, 136) are not written.",
+      "reason": "Rebates are applications of their own, outside a year's net tax; a household's corporations are not builders."
+    },
+    {
+      "id": "hst-electronic-returns-reporting-period-lines-and-schedules",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "GST34",
+          "line": "90"
+        },
+        {
+          "form": "GST34",
+          "line": "91"
+        },
+        {
+          "form": "GST34",
+          "line": "102"
+        },
+        {
+          "form": "GST34",
+          "line": "116"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The response writes the paper return's lines 101 to 115; the electronic return's optional breakdown of line 101 for the reporting period's threshold amount (lines 90, 91 and 102) is not written (reporting.thresholdAmount gives the year's threshold amount), and Schedules A, B and C with line 116 (builders' transitional information and the recapture of input tax credits of large businesses) are left out.",
+      "reason": "Lines 90, 91 and 102 are optional (RC4022: \"If you choose not to do so, follow the line 101 instructions for filing a paper GST/HST return\"); the schedules apply to builders and to large businesses."
+    },
+    {
+      "id": "hst-agents-and-auctioneers",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "177"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Every supply is taken as made by the business itself; the request has no field for supplies made through an agent or an auctioneer.",
+      "reason": "Household corporations sell their own supplies directly."
+    },
+    {
+      "id": "hst-reporting-period-elections-taking-effect-within-the-year",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "246(2)"
+        },
+        {
+          "act": "STREAMLINED_ACCOUNTING_REGULATIONS",
+          "section": "21.2(1)(b)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "A reporting period is elected to take effect by the fiscal year's first day (electedPeriod) and the simplified method is in effect at the year's start or not (simplifiedMethodElected): after an annual period ends within the year its remaining quarters are quarterly (monthly from the quarter whose threshold amount is over $6,000,000), with no election of fiscal months from that quarter, and no election of the simplified method takes effect in a later quarter.",
+      "reason": "A year's request states the elections in effect at its start; an election made partway through a year is the next year's request."
+    },
+    {
+      "id": "hst-new-registrants",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "STREAMLINED_ACCOUNTING_REGULATIONS",
+          "section": "18(1)"
+        },
+        {
+          "act": "STREAMLINED_ACCOUNTING_REGULATIONS",
+          "section": "17(1) D(a)(i)"
+        },
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "251"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The business is taken as registered and engaged in commercial activities throughout the 365 days before the year: the quick method's election is tested on its threshold periods (s. 16(1)), with no election on a reasonable expectation, no stub reporting periods on registering, and the 1% credit only for an election in effect on the fiscal year's first day (D(a)(ii)).",
+      "reason": "A plan's business is carried on before it or for whole fiscal years; a new registrant's first periods are not modelled."
+    },
+    {
+      "id": "hst-individual-registrants-june-15-return",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "238(1)(a)(ii)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "A fiscal year's return is due three months after the year (s. 238(1)(a)(iii)) whoever the registrant is; the request has no field saying it is an individual whose filing-due date is June 15.",
+      "reason": "The calculator's registrants are the household's corporations."
+    },
+    {
+      "id": "hst-passenger-vehicle-bought-not-at-arms-length",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "13(7)(h)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "A passenger vehicle's credit is on the lesser of its cost and the capital cost limit of its year (ITA s. 13(7)(g), (i)); no field gives the seller's cost amount for one bought from a person not at arm's length.",
+      "reason": "A plan's vehicles are bought at arm's length."
+    },
+    {
+      "id": "hst-supplies-made-in-another-province",
+      "status": "DEFERRED",
+      "provisions": [
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "144.1"
+        },
+        {
+          "act": "EXCISE_TAX_ACT",
+          "section": "Schedule IX"
+        },
+        {
+          "act": "STREAMLINED_ACCOUNTING_REGULATIONS",
+          "section": "17(1) C(c)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": "Other provinces",
+      "behavior": "Every sale is taken as made in the request's one province at its rate; the place-of-supply rules and the quick method's rates for supplies made in another province are not applied, so nothing is refused. A request naming a province other than Ontario is refused on its field.",
+      "reason": "Another province's supplies wait with its rules."
+    },
+    {
+      "id": "hst-planning-standalone-only-fields",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.hst.HstRequest.associatedCapitalAssetSales",
+        "com.jagsits.financial.hst.HstRequest.associatedRealPropertySales",
+        "com.jagsits.financial.hst.HstRequest.associatedSuppliesInCanada",
+        "com.jagsits.financial.hst.HstRequest.basicGrocerySales",
+        "com.jagsits.financial.hst.HstRequest.basicThresholdSupplies",
+        "com.jagsits.financial.hst.HstRequest.capitalAssetSales",
+        "com.jagsits.financial.hst.HstRequest.capitalPurchases",
+        "com.jagsits.financial.hst.HstRequest.capitalRealPropertySales",
+        "com.jagsits.financial.hst.HstRequest.costOfPropertyForSale",
+        "com.jagsits.financial.hst.HstRequest.electedPeriod",
+        "com.jagsits.financial.hst.HstRequest.excludedBusiness",
+        "com.jagsits.financial.hst.HstRequest.exports",
+        "com.jagsits.financial.hst.HstRequest.longHaulTruckDriverMeals",
+        "com.jagsits.financial.hst.HstRequest.mealsAndEntertainment",
+        "com.jagsits.financial.hst.HstRequest.passengerVehicles",
+        "com.jagsits.financial.hst.HstRequest.policy",
+        "com.jagsits.financial.hst.HstRequest.priorMealsAddition",
+        "com.jagsits.financial.hst.HstRequest.priorNetTax",
+        "com.jagsits.financial.hst.HstRequest.priorPurchases",
+        "com.jagsits.financial.hst.HstRequest.priorQuickMethodRate",
+        "com.jagsits.financial.hst.HstRequest.priorRevenueEarlier",
+        "com.jagsits.financial.hst.HstRequest.priorSuppliesInCanada",
+        "com.jagsits.financial.hst.HstRequest.priorYearDays",
+        "com.jagsits.financial.hst.HstRequest.quickMethodElected",
+        "com.jagsits.financial.hst.HstRequest.quickRevocationDay",
+        "com.jagsits.financial.hst.HstRequest.realPropertyPurchases",
+        "com.jagsits.financial.hst.HstRequest.realPropertySales",
+        "com.jagsits.financial.hst.HstRequest.realPropertySalesToRegistrants",
+        "com.jagsits.financial.hst.HstRequest.simplifiedMethodElected",
+        "com.jagsits.financial.hst.HstRequest.zeroEmissionPassengerVehicles",
+        "com.jagsits.financial.hst.HstRequest$CalendarQuarter.overThresholdOn",
+        "com.jagsits.financial.hst.HstRequest$Month.associatedSupplies",
+        "com.jagsits.financial.hst.HstRequest$Month.associatedSuppliesInCanada",
+        "com.jagsits.financial.hst.HstRequest$Month.basicGrocerySales",
+        "com.jagsits.financial.hst.HstRequest$Month.capitalAssetSales",
+        "com.jagsits.financial.hst.HstRequest$Month.capitalPurchases",
+        "com.jagsits.financial.hst.HstRequest$Month.capitalRealPropertySales",
+        "com.jagsits.financial.hst.HstRequest$Month.exports",
+        "com.jagsits.financial.hst.HstRequest$Month.longHaulTruckDriverMeals",
+        "com.jagsits.financial.hst.HstRequest$Month.mealsAndEntertainment",
+        "com.jagsits.financial.hst.HstRequest$Month.realPropertyPurchases",
+        "com.jagsits.financial.hst.HstRequest$Month.realPropertySales",
+        "com.jagsits.financial.hst.HstRequest$Month.realPropertySalesToRegistrants",
+        "com.jagsits.financial.hst.HstRequest$ThresholdPeriod.days"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "In the projection a business's HST is its plan's yearly sales and running costs (planning.business.Hst), split by fiscal month as its business income accrues: monthly sales and taxable expenses populate HstRequest.months rather than standalone top-level annual/election/threshold-override fields, the associates' supplies are last fiscal year's, a small supplier's calendar quarter passes the limit as its supplies fall evenly, and a threshold period the election was tested on is a 365-day year.",
+      "reason": "The plan has no exports, basic groceries, real property or capital asset sales, meals, capital purchases or monthly associates' figures for a business, and its fiscal years are whole; standalone callers set every field."
+    }
+  ]
+}

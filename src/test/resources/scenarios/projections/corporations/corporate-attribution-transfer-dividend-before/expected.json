@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.totalTax": 0,
+  "years[year=2026].household.deemedInterest.nominal.p1": 354.11,
+  "years[year=2026].household.income.nominal['holdco.after-transfer.p1']": 1000,
+  "years[year=2026].household.taxes.p1.nominal.income.interestAndInvestmentIncome": 354.11,
+  "years[year=2026].household.taxes.p1.nominal.nonEligibleTaxableDividends": 2300,
+  "years[year=2026].household.taxes.p1.nominal.taxableDividends": 2300,
+  "years[year=2027].household.deemedInterest.nominal.p1": 3000,
+  "years[year=2027].household.taxes.p1.nominal.income.interestAndInvestmentIncome": 3000,
+  "years[year=2027].household.taxes.p1.nominal.taxableCapitalGains": 1000
+}

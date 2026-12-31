@@ -1,0 +1,43 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1980-01-01",
+      "retirementDate": "2028-01-01",
+      "lifeExpectancy": 48
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0.02,
+    "wageGrowthRate": 0.02,
+    "shelterRate": 0.02
+  },
+  "incomes": [
+    {
+      "_type": "SALARY",
+      "id": "salary",
+      "name": "Salary",
+      "personId": "p1",
+      "amount": {
+        "_type": "YAMPE"
+      },
+      "frequency": "YEARLY",
+      "pensionAdjustment": 5000
+    }
+  ],
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0
+    }
+  ]
+}

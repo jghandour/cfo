@@ -1,0 +1,190 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "The Act's fractions (38 1/3% = 23/60, 30 2/3% = 23/75, 10 2/3% = 8/75, 38 2/3% = 29/75) are stored as numerator and denominator and worked as fractions: an amount times the numerator, divided by the denominator once (s. 129(1), 129(4), 123.3, 186(1)(a)).",
+      "Part I by the T2's lines: 38% of taxable income (s. 123(1)), less the 10% federal abatement on taxable income earned in a province (s. 124(1)), the 19% small business deduction on the income eligible for it (s. 125(1.1)), the 13% general rate reduction on full rate taxable income (s. 123.4(2)), plus the CCPC's 10 2/3% additional refundable tax on aggregate investment income (s. 123.3, the lesser of it and taxable income less the small business income). The rates they net to: 9% small business, 15% general, 38 2/3% investment income."
+    ],
+    "capitalDividendAccount.lifeInsurance": "Death benefit received minus the policy's adjusted cost basis (ITA s.89(1) 'capital dividend account').",
+    "personalServicesBusinessRate": 0.33,
+    "investmentIncome.refundablePortion": "The refundable portion of Part I tax (s. 129(4), T2 line 450) is the least of: refundableRate × aggregate investment income less the foreign non-business tax credit above foreignIncomeAllowanceRate × foreign investment income; refundableRate × (taxable income − income eligible for the small business deduction − the foreign non-business tax credit / foreignTaxCreditDivisorRate (100/38⅔)); and Part I tax for the year. The foreign business income tax credit's term isn't modelled.",
+    "investmentIncome.foreignTaxCreditNote": "Non-business foreign tax credit (ITA s.126(1)(b)): the lesser of the foreign tax paid and the foreign income's share of net income (after the s. 112 deduction and net capital losses) × the tax otherwise payable (s. 126(7)(a): Part I after the abatement, with the s. 123.3 tax, before the small business deduction and a CCPC's general reduction). The refundable portion added to non-eligible RDTOH is 30 2/3% of aggregate investment income less the amount by which that credit exceeds 8% of foreign investment income (ITA s.129(4), non-eligible refundable dividend tax on hand, paragraph (a)).",
+    "businessLimitGrinds.taxableCapital.note": "Business limit reduced linearly to zero as associated taxable capital in Canada goes from $10M to $50M (ITA s.125(5.1)(a)).",
+    "businessLimitGrinds.passiveIncome.note": "Business limit reduced by D/$500,000 × 5(E − $50,000), D the business limit before it and E the associated group's adjusted aggregate investment income for the years ending in the prior calendar year: $5 per $1 over $50,000 of a $500,000 limit, zero at $150,000 whatever the limit (ITA s.125(5.1)(b)).",
+    "investmentIncome.note": "CCPC aggregate investment income: 28% (38% less 10% abatement) + 10 2/3% additional refundable tax (ITA s.123.3). 30 2/3% is added to non-eligible RDTOH.",
+    "partIII1TaxRate": "Part III.1 tax: 20% of an excessive eligible dividend designation (ITA s. 185.1(1)(a); T2 Schedule 55 line 190, T2 line 710), a CCPC's the eligible dividends past its GRIP at the year end (s. 89(1) 'excessive eligible dividend designation' (a)). A designation made to maintain or increase the GRIP artificially (paragraph (c) of the definition, the request's artificialEligibleDesignation) is the whole eligible dividend and bears partIII1ArtificialTaxRate more.",
+    "partIII1ArtificialTaxRate": "Part III.1's further 10% of an excessive eligible dividend designation arising because of paragraph (c) of the definition in s. 89(1) (ITA s. 185.1(1)(b)); no election under s. 185.1(2) takes it.",
+    "partIIITaxRate": "Part III tax: 3/5 of the excess of a dividend elected a capital dividend over the part of it the CDA immediately before it allows (ITA s. 184(2): \"a tax under this Part equal to 3/5 of the excess\"), unless the corporation elects to treat the excess as a separate taxable dividend (s. 184(3)).",
+    "grip.note": "GRIP addition = 72% of taxable income not eligible for the small business deduction or taxed as investment income (ITA s.89(1) 'general rate income pool').",
+    "donations": "Gifts to registered charities (ITA s. 110.1(1)(a)): deducted in computing taxable income, up to 75% of net income (Canadian dividends received included, before their s. 112 deduction); not into a loss (s. 111(8) doesn't add them to a non-capital loss). The rest carries forward five years. Gifts of qualifying securities (s. 38(a.1)) have zero taxable capital gain (so no 25% addition); other capital and depreciable property gifts (taxable capital gains and recapture) aren't modelled.",
+    "mealsAndEntertainmentDeductibleShare": "An amount paid for food, beverages or entertainment is deemed to be 50% of the lesser of what was paid and what's reasonable (ITA s. 67.1(1)); the rest is added back on T2 Schedule 1, line 121. Its exceptions (s. 67.1(2)) are deductible in full: food sold in the business (a), a charity's fundraiser (b), billed to a client (c), a taxable benefit (d), a remote work site or construction camp (e), (e.1), up to six events a year for all employees (f).",
+    "longHaulTruckDriverMealsDeductibleShare": "A long-haul truck driver's food and beverages during an eligible travel period (24 hours or more away from the place they report to, driving goods more than 160 km): 80% for amounts paid after 2010 (s. 67.1(1.1), (5)); the rest added back on Schedule 1, line 121.",
+    "substantiallyAllPropertyShare": "All or substantially all of a wound-up subsidiary's property distributed to its parent for instalment base carry-over (Income Tax Regulations s. 5301(6); Folio S4-F8-C1 ¶1.15 convention: 90% by value)."
+  },
+  "partI": {
+    "rate": 0.38,
+    "abatementRate": 0.1,
+    "smallBusinessDeductionRate": 0.19,
+    "generalReductionRate": 0.13,
+    "additionalRefundableTaxRate": {"numerator": 8, "denominator": 75},
+    "personalServicesRate": 0.05
+  },
+  "businessLimit": 500000,
+  "businessLimitGrinds": {
+    "taxableCapital": {
+      "from": 10000000,
+      "to": 50000000,
+      "largeCorporationRate": 0.00225
+    },
+    "passiveIncome": {
+      "threshold": 50000,
+      "reductionFactor": 5,
+      "businessLimitBase": 500000
+    }
+  },
+  "investmentIncome": {
+    "refundableRate": {"numerator": 23, "denominator": 75},
+    "foreignIncomeAllowanceRate": 0.08,
+    "foreignTaxCreditDivisorRate": {"numerator": 29, "denominator": 75}
+  },
+  "dividendRefundRate": {"numerator": 23, "denominator": 60},
+  "partIVTaxRate": {"numerator": 23, "denominator": 60},
+  "partIII1TaxRate": 0.2,
+  "partIII1ArtificialTaxRate": 0.1,
+  "partIIITaxRate": 0.6,
+  "grip": {
+    "generalRateIncomeShare": 0.72
+  },
+  "capitalDividendAccount": {
+    "capitalGainsNonTaxableShare": 0.5
+  },
+  "donations": {
+    "netIncomeLimitShare": 0.75,
+    "carryForwardYears": 5
+  },
+  "mealsAndEntertainmentDeductibleShare": 0.5,
+  "longHaulTruckDriverMealsDeductibleShare": 0.8,
+  "substantiallyAllPropertyShare": {"numerator": 9, "denominator": 10},
+  "sources": [
+    {
+      "name": "CRA - Corporation tax rates",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "TaxTips.ca - 2026 corporate income tax rates (cross-check: general, small business, business limit and CCPC investment income rates match)",
+      "url": "https://www.taxtips.ca/smallbusiness/corporatetax/corporate-tax-rates-2026.htm",
+      "retrieved": "2026-10-11"
+    },
+    {
+      "name": "Income Tax Act s.129(4): non-eligible refundable dividend tax on hand (30 2/3% of aggregate investment income less the foreign tax credit above 8% of foreign investment income)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-129.html",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "name": "Income Tax Act s.123: 38% of the amount taxable",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-123.html",
+      "retrieved": "2026-10-17"
+    },
+    {
+      "name": "Income Tax Act s.123.3: 10 2/3% additional refundable tax",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-123.3.html",
+      "retrieved": "2026-10-17"
+    },
+    {
+      "name": "Income Tax Act s.123.4: 13% general rate reduction percentage (after 2011)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-123.4.html",
+      "retrieved": "2026-10-17"
+    },
+    {
+      "name": "Income Tax Act s.124: 10% federal abatement",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-124.html",
+      "retrieved": "2026-10-17"
+    },
+    {
+      "name": "Income Tax Act s.125: 19% small business deduction (after 2018)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-125.html",
+      "retrieved": "2026-10-17"
+    },
+    {
+      "name": "Income Tax Act, s. 110.1 (deduction for gifts by corporations)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.1.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Income Tax Act, s. 67.1 (expenses for food, beverages and entertainment)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-67.1.html",
+      "retrieved": "2026-10-27"
+    },
+    {
+      "name": "CRA - T2 Schedule 1, Net Income (Loss) for Income Tax Purposes (2023 and later tax years), line 121",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2sch1/t2sch1-25e.pdf",
+      "retrieved": "2026-10-27"
+    },
+    {
+      "name": "Income Tax Act s. 185.1(1): Part III.1 tax, 20% of an excessive eligible dividend designation",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-185.1.html",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Income Tax Act s. 184(2): Part III tax, 3/5 of the excess of a capital dividend election",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-184.html",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "Income Tax Act s. 129(1): the dividend refund, 38 1/3% of taxable dividends (eligible and non-eligible) paid",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-129.html",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "Income Tax Act s. 186(1)(a): Part IV tax, 38 1/3% of assessable dividends from corporations not connected",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-186.html",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "Income Tax Act s. 89(1): general rate income pool (72% of full-rate income), eligible dividend, capital dividend account (the non-taxable half of capital gains)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-89.html",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "Income Tax Act s. 123.5: tax on personal services business income, 5%",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-123.5.html",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "Income Tax Act s. 181.2: taxable capital employed in Canada, which the business limit's grind reads (s. 125(5.1)(a))",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-181.2.html",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "Income Tax Act ss. 251(2), 256(1): related persons and associated corporations, the group that shares one business limit (s. 125(3))",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-256.html",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "Income Tax Act s. 18(1)(p): a personal services business's limited deductions, which s. 123.5's tax and the small business deduction's exclusion apply to",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-18.html",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "Income Tax Act s. 38: the taxable capital gain and allowable capital loss, one half of the gain or loss",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "Income Tax Act s. 257: a formula's negative result is nil (the business limit's reductions, s. 125(5.1))",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-257.html",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "Income Tax Regulations s. 402: a corporation's taxable income earned in a province, all of it where its one permanent establishment is there (the abatement, s. 124(1))",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-402.html",
+      "retrieved": "2026-11-07"
+    },
+    {
+      "name": "Income Tax Regulations s. 8601: the prescribed proportion of taxable capital employed in Canada (s. 181.2(1))",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-8601.html",
+      "retrieved": "2026-11-07"
+    }
+  ]
+}

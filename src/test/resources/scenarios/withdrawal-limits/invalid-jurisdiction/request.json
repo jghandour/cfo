@@ -1,0 +1,9 @@
+{
+  "year": 2026,
+  "_type": "LIF",
+  "age": 65,
+  "ageAtYearEnd": 66,
+  "balance": 100000,
+  "lastYearEarnings": 3000,
+  "jurisdiction": "BC"
+}

@@ -1,0 +1,6 @@
+{
+  "years[year=2027].household.governmentPensions.p1.nominal.provincialGisSupplement": 564,
+  "years[year=2028].household.governmentPensions.p1.nominal.provincialGisSupplement": 1134,
+  "years[year=2029].household.governmentPensions.p1.nominal.provincialGisSupplement": 1140,
+  "summary.estates[nominal.personId=p1].nominal.probate.provincial.returnDue.paymentDate": "2030-07-02"
+}

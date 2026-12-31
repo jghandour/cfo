@@ -1,0 +1,12 @@
+{
+  "years[year=2029].nominal.netWorth.corporations": 1880100,
+  "years[year=2027].corporations.holdco.nominal.freeze.remaining": 2000000,
+  "years[year=2027].household.taxes.p1.nominal.netIncome": 59835.62,
+  "years[year=2028].corporations.holdco.nominal.freeze.remaining": 2000000,
+  "years[year=2029].corporations.holdco.nominal.freeze.remaining": 2000000,
+  "summary.estates[nominal.personId=p1].nominal.secondaryWill": 1880100,
+  "years[year=2026].nominal.netWorth.corporations": 2000000,
+  "years[year=2026].nominal.sharesFinalReturnTax": 0,
+  "years[year=2027].household.taxes.p1.nominal.income.nonEligibleDividends": 40000,
+  "years[year=2028].household.taxes.p1.nominal.income.nonEligibleDividends": 40000
+}

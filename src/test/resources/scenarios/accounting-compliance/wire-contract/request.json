@@ -1,0 +1,20 @@
+{
+  "province": "ON",
+  "taxYearStart": "2026-01-01",
+  "taxYearEnd": "2026-12-31",
+  "specifiedForeignPropertyCost": 150000,
+  "hasShareholdersTenPercentOrMore": true,
+  "hasRelatedOrAssociatedCorporations": true,
+  "dividends": [
+    {
+      "type": "ELIGIBLE",
+      "payableDate": "2026-06-15",
+      "amount": 50000
+    },
+    {
+      "type": "CAPITAL",
+      "payableDate": "2026-09-01",
+      "amount": 25000
+    }
+  ]
+}

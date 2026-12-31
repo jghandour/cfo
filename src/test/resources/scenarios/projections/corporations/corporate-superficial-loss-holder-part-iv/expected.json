@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.netIncome": 10000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule1.netIncome": 10000,
+  "years[year=2026].corporations.opco.nominal.accounts.opco-fund.closing": 20000,
+  "years[year=2026].corporations.opco.nominal.accounts.opco-xeqt.closing": 20000,
+  "years[year=2026].corporations.opco.nominal.tax.cdaBeforeDividends[date=2026-02-01].balance": 5000,
+  "years[year=2026].corporations.opco.nominal.tax.cdaBeforeDividends[date=2026-12-20].balance": 4000,
+  "years[year=2026].corporations.opco.nominal.tax.cdaBeforeDividends[date=2026-12-31].balance": 4000,
+  "years[year=2027].corporations.opco.nominal.accounts.opco-xeqt.closing": 26000,
+  "years[year=2027].corporations.opco.nominal.netAssets": 109220,
+  "years[year=2028].corporations.opco.nominal.netAssets": 109220
+}

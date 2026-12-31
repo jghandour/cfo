@@ -1,0 +1,271 @@
+{
+  "benefitYear": 2025,
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "BENEFIT_PAYMENT_DATES"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "BENEFIT_PAYMENT_DATES"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "SALES_TAX_CREDITS",
+        "year": 2025
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "SALES_TAX_CREDITS",
+        "year": 2025
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "months": [
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 533,
+        "paid": 133.25,
+        "paymentDate": "2025-07-05"
+      },
+      "month": "2025-07",
+      "provincialBenefit": {
+        "_type": "ON",
+        "paid": 30.92,
+        "paidToSpouse": 0,
+        "paymentDate": "2025-07-09"
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 371,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": false
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 533,
+        "paid": 0
+      },
+      "month": "2025-08",
+      "provincialBenefit": {
+        "_type": "ON",
+        "paid": 30.91,
+        "paidToSpouse": 0,
+        "paymentDate": "2025-08-10"
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 371,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": false
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 533,
+        "paid": 0
+      },
+      "month": "2025-09",
+      "provincialBenefit": {
+        "_type": "ON",
+        "paid": 30.92,
+        "paidToSpouse": 0,
+        "paymentDate": "2025-09-10"
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 371,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": false
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 533,
+        "paid": 133.25,
+        "paymentDate": "2025-10-05"
+      },
+      "month": "2025-10",
+      "provincialBenefit": {
+        "_type": "ON",
+        "paid": 30.92,
+        "paidToSpouse": 0,
+        "paymentDate": "2025-10-08"
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 371,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": false
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 533,
+        "paid": 0
+      },
+      "month": "2025-11",
+      "provincialBenefit": {
+        "_type": "ON",
+        "paid": 30.91,
+        "paidToSpouse": 0,
+        "paymentDate": "2025-11-10"
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 371,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": false
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 533,
+        "paid": 0
+      },
+      "month": "2025-12",
+      "provincialBenefit": {
+        "_type": "ON",
+        "paid": 30.92,
+        "paidToSpouse": 0,
+        "paymentDate": "2025-12-10"
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 371,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": false
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "additionalPayment": 266.5,
+        "annual": 533,
+        "paid": 399.75,
+        "paymentDate": "2026-01-05"
+      },
+      "month": "2026-01",
+      "provincialBenefit": {
+        "_type": "ON",
+        "paid": 30.92,
+        "paidToSpouse": 0,
+        "paymentDate": "2026-01-09"
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 371,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": false
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 533,
+        "paid": 0
+      },
+      "month": "2026-02",
+      "provincialBenefit": {
+        "_type": "ON",
+        "paid": 30.91,
+        "paidToSpouse": 0,
+        "paymentDate": "2026-02-10"
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 371,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": false
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 533,
+        "paid": 0
+      },
+      "month": "2026-03",
+      "provincialBenefit": {
+        "_type": "ON",
+        "paid": 30.92,
+        "paidToSpouse": 0,
+        "paymentDate": "2026-03-10"
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 371,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": false
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 533,
+        "paid": 133.25,
+        "paymentDate": "2026-04-02"
+      },
+      "month": "2026-04",
+      "provincialBenefit": {
+        "_type": "ON",
+        "paid": 30.92,
+        "paidToSpouse": 0,
+        "paymentDate": "2026-04-10"
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 371,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": false
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 533,
+        "paid": 0
+      },
+      "month": "2026-05",
+      "provincialBenefit": {
+        "_type": "ON",
+        "paid": 30.91,
+        "paidToSpouse": 0,
+        "paymentDate": "2026-05-08"
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 371,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": false
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 533,
+        "paid": 0
+      },
+      "month": "2026-06",
+      "provincialBenefit": {
+        "_type": "ON",
+        "paid": 30.92,
+        "paidToSpouse": 0,
+        "paymentDate": "2026-06-10"
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 371,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": false
+    }
+  ],
+  "paid": {
+    "groceriesAndEssentials": 799.5,
+    "provincialBenefit": 371,
+    "total": 1170.5
+  },
+  "province": "ON"
+}

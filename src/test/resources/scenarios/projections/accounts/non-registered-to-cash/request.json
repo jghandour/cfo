@@ -1,0 +1,72 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 60
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 10000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "listed",
+      "name": "Listed brokerage",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "distributions": "TO_CASH",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "equity",
+            "name": "Equity fund",
+            "balance": 100000,
+            "adjustedCostBase": 90000,
+            "annualReturnRate": 0.05,
+            "yields": {
+              "eligibleDividendRate": 0.02
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "summary",
+      "name": "Summary brokerage",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "distributions": "TO_CASH",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 50000,
+        "adjustedCostBase": 50000,
+        "annualReturnRate": 0.06,
+        "cashBalance": 10000,
+        "cashReturnRate": 0.03,
+        "yields": {
+          "returnOfCapitalRate": 0.02
+        }
+      }
+    }
+  ]
+}

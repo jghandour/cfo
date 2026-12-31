@@ -1,0 +1,74 @@
+{
+  "year": 2026,
+  "finalReturns": {
+    "people": [
+      {
+        "dateOfDeath": "2026-12-31",
+        "id": "alex",
+        "name": "Alex",
+        "age": 80
+      }
+    ]
+  },
+  "corporations": [
+    {
+      "id": "freezeco",
+      "name": "FreezeCo",
+      "windUp": {
+        "cash": 1400000,
+        "paidUpCapital": 1100
+      },
+      "opening": {
+        "notional": {
+          "cda": 520000
+        }
+      }
+    }
+  ],
+  "fixedClaims": [
+    {
+      "id": "frozen",
+      "corporationId": "freezeco",
+      "redemptionValue": 500000
+    }
+  ],
+  "holdings": [
+    {
+      "holderId": "alex",
+      "corporationId": "freezeco",
+      "shares": 100,
+      "issuedShares": 1000,
+      "fixedClaimShares": [
+        {
+          "claimId": "frozen",
+          "share": 1,
+          "sharesAdjustedCostBase": 100,
+          "sharesPaidUpCapital": 100
+        }
+      ],
+      "sharesAdjustedCostBase": 200,
+      "sharesPaidUpCapital": 200,
+      "sharesFairMarketValue": 590000,
+      "way": "LOSS_CARRY_BACK",
+      "redemption": {
+        "date": "2027-01-01",
+        "subsection83_2Elected": true,
+        "affiliatedImmediatelyAfter": false
+      }
+    }
+  ],
+  "otherHoldings": [
+    {
+      "corporationId": "freezeco",
+      "shares": 900,
+      "issuedShares": 1000,
+      "sharesPaidUpCapital": 900
+    }
+  ],
+  "estates": [
+    {
+      "deceasedId": "alex",
+      "lossCarriedBack": 339850
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "years[year=2026].corporations.holdco.nominal.freeze.value": 200000,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 199000,
+  "years[year=2027].household.taxes.p1.nominal.taxableCapitalGains": 99500,
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 199000
+}

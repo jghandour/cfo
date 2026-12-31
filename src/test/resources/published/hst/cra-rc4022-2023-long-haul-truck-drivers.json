@@ -1,0 +1,26 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4022, General Information for GST/HST Registrants",
+    "edition": "RC4022(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+    "read": "2026-11-01",
+    "section": "Input tax credits, Meal and entertainment expenses, Long-haul truck drivers: \"Example\""
+  },
+  "quote": "You claimed ITCs totalling $100 for the GST/HST paid on food and beverage expenses during 2023. You calculate your adjustment as follows: Adjustment for expenses: $100 × 20% = $20",
+  "notes": "The guide gives the credits claimed, $100, not the expenses: the request takes $769.23 of food and beverages before HST at 13% ($99.9999, to the cent). It names no province and no sales; the request takes Ontario's rate and none. The adjustment goes on the first return of the next fiscal year for a quarterly filer (ETA s. 236(1.1)(c)); the calculator gives it with the year's lines.",
+  "request": {
+    "sales": 0,
+    "longHaulTruckDriverMeals": 769.23
+  },
+  "expected": [
+    {
+      "as": "$100",
+      "path": "regular.inputTaxCredits"
+    },
+    {
+      "as": "$20",
+      "path": "regular.adjustmentsAdded"
+    }
+  ]
+}

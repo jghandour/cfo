@@ -1,0 +1,95 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4032-ON Payroll Deductions Tables, Ontario",
+    "edition": "effective January 1, 2026 (Section A, t4032-on-1-26e.pdf)",
+    "url": "https://www.canada.ca/content/dam/cra-arc/migration/cra-arc/tx/bsnss/tpcs/pyrll/t4032/2026/t4032-on-1-26e.pdf",
+    "read": "2026-11-01",
+    "section": "Section A, \"Step-by-step calculation of tax deductions\", Example \"Pensionable Income Above YMPE\", pages A-14 and A-15"
+  },
+  "notes": [
+    "T4127's July 2026 edition (123rd) changes only British Columbia, Newfoundland and Labrador and Prince Edward Island, so the example holds for all of 2026.",
+    "No age given: 40 contributes. The year's maximum CPP ($4,230.45) and EI ($1,123.07) are reached, so the pay deducts neither.",
+    "As a year of payroll: this pay alone after its year to date; the example gives the year to date, not the pays left."
+  ],
+  "quote": "Example Pensionable Income Above YMPE This example applies to a person who earns $1,600.00 weekly and claims the basic personal amount. The maximum CPP contribution of $4,230.45 and the maximum EI premiums of $1,123.07 have been reached. In addition, this person has started contributing to CPP2 and has contributed $24.00 year-to-date. The year-to-date pensionable income is $75,200. The CPP2 contribution for this pay period is: ... = ($75,200 + $1,600 $75,200) x 0.04 = $64.00 ... (6) Annual taxable income (line 4 minus line 5) $ 79,872.00 ... (13) Total federal tax payable for the year (line 9 minus line 12) $ 9,406.39 ... (20) Total provincial tax payable for the year (line 16 minus line 19) $ 4,207.90 ... (23) Add Ontario health premium ... + 750.00 ... (26) Total provincial tax payable for the year (line 24 minus line 25) $ 4,957.90 ... (28) Tax deduction for the pay period: Divide the amount on line 27 by the number of pay periods in the year (52) $ 276.24",
+  "request": {
+    "employees": [
+      {
+        "yearToDate": {
+          "pensionableEarnings": 75200,
+          "cpp": 4230.45,
+          "secondAdditionalCpp": 24,
+          "eiPremiums": 1123.07
+        },
+        "pays": [
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1600,
+            "age": 40
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/employees/0/pays/0/cpp",
+      "value": 0,
+      "quoted": "The maximum CPP contribution of $4,230.45",
+      "reads": "reached: nil this pay"
+    },
+    {
+      "path": "/employees/0/pays/0/eiPremiums",
+      "value": 0,
+      "quoted": "the maximum EI premiums of $1,123.07 have been reached",
+      "reads": "nil this pay"
+    },
+    {
+      "path": "/employees/0/pays/0/secondAdditionalCpp",
+      "value": 64,
+      "quoted": "= $64.00"
+    },
+    {
+      "path": "/employees/0/pays/0/tax/annualTaxableIncome",
+      "value": 79872,
+      "quoted": "$ 79,872.00"
+    },
+    {
+      "path": "/employees/0/pays/0/tax/notionalTax",
+      "value": 9406.39,
+      "quoted": "$ 9,406.39",
+      "sourceMethod": {
+        "engine": 9787.27,
+        "method": "T4127's T1 is the tax on the annualized pay, A = 52 × ($1,600 − $64) = $79,872, less 14% of the basic personal amount ($16,452), the year's CPP and EI and the Canada employment amount. s. 102(1)(e)'s notional tax is on the range's mid-point × 52: the payment $1,536 is in Schedule I s. 1(b)(iv)'s $12 ranges from $970, the $1,534 to $1,545.99 range, mid-point $1,540, notional remuneration $80,080; $8,193.22 + 20.5% × $21,557 = $12,612.405, less 14% × (s. 2's mid-point $15,537 + EI at its maximum $1,123.07 + base CPP at its maximum $3,519.45) = $2,825.1328: $9,787.2722.",
+        "provision": "Income Tax Regulations s. 102(1), which ITA s. 153(1) prescribes (\"such amount as is determined in accordance with prescribed rules\"); T4127 has no federal legal status. (c): the notional remuneration is \"A × B where A is the amount that is deemed ... to be the mid-point of the applicable range of remuneration for the pay period, as provided in Schedule I\" and B \"the maximum number of such pay periods in that year\"; (d): \"the employee's personal credits for the year are deemed to be the mid-point of the range of amounts of personal credits ... as provided for in section 2 of Schedule I\"; (e): the notional tax deducts the personal credits, EI premiums and CPP contributions on the notional remuneration at the appropriate percentage, and nothing else; (i): \"rounding the amount ... to the nearest multiple of five cents\"."
+      }
+    },
+    {
+      "path": "/employees/0/pays/0/tax/basicProvincialTax",
+      "value": 4207.9,
+      "quoted": "$ 4,207.90"
+    },
+    {
+      "path": "/employees/0/pays/0/tax/provincialAdditionalTax",
+      "value": 750,
+      "quoted": "+ 750.00"
+    },
+    {
+      "path": "/employees/0/pays/0/tax/provincialTax",
+      "value": 4957.9,
+      "quoted": "$ 4,957.90"
+    },
+    {
+      "path": "/employees/0/pays/0/incomeTax",
+      "value": 276.24,
+      "quoted": "$ 276.24",
+      "sourceMethod": {
+        "engine": 283.54,
+        "method": "Ontario's part is T2 ÷ 52 to the cent under O. Reg. 138/17 s. 2; the federal part is s. 102(1)(i)'s $9,787.2722 ÷ 52 = $188.2168, $188.20 to the five cents, and Ontario's $4,957.90 ÷ 52 = $95.34 to the cent: $283.54.",
+        "provision": "Income Tax Regulations s. 102(1), which ITA s. 153(1) prescribes (\"such amount as is determined in accordance with prescribed rules\"); T4127 has no federal legal status. (c): the notional remuneration is \"A × B where A is the amount that is deemed ... to be the mid-point of the applicable range of remuneration for the pay period, as provided in Schedule I\" and B \"the maximum number of such pay periods in that year\"; (d): \"the employee's personal credits for the year are deemed to be the mid-point of the range of amounts of personal credits ... as provided for in section 2 of Schedule I\"; (e): the notional tax deducts the personal credits, EI premiums and CPP contributions on the notional remuneration at the appropriate percentage, and nothing else; (i): \"rounding the amount ... to the nearest multiple of five cents\". O. Reg. 138/17 s. 2 takes Ontario's withholding from T4127, whose T2 is Ontario's tax for the year, so Ontario's part of the pay is T2 ÷ 52."
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2028].trusts.joint-trust.nominal.tax.netCapitalLoss": 10000,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 20000,
+  "years[year=2028].household.taxes.p1.nominal.income.sharesGainOrLoss": 30000,
+  "years[year=2026].nominal.sharesFinalReturnTax": 0,
+  "years[year=2027].nominal.sharesFinalReturnTax": 0,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 10000,
+  "years[year=2028].household.taxes.p1.nominal.netIncome": 15000,
+  "years[year=2026].household.accounts.broker.nominal.adjustedCostBase": 40000,
+  "years[year=2026].household.accounts.gain.nominal.adjustedCostBase": 70000,
+  "years[year=2026].household.accounts.sam-investments.nominal.adjustedCostBase": 50000
+}

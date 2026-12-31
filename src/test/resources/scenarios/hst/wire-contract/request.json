@@ -1,0 +1,48 @@
+{
+  "sales": 4000000,
+  "realPropertySales": 400000,
+  "capitalAssetSales": 100000,
+  "businessType": "SERVICES",
+  "priorSupplies": 300000,
+  "priorRevenue": 300000,
+  "months": [
+    {
+      "sales": 1000000,
+      "realPropertySales": 400000
+    },
+    {
+      "sales": 0
+    },
+    {
+      "sales": 0
+    },
+    {
+      "sales": 1000000,
+      "capitalAssetSales": 100000
+    },
+    {
+      "sales": 0
+    },
+    {
+      "sales": 0
+    },
+    {
+      "sales": 1000000
+    },
+    {
+      "sales": 0
+    },
+    {
+      "sales": 0
+    },
+    {
+      "sales": 1000000
+    },
+    {
+      "sales": 0
+    },
+    {
+      "sales": 0
+    }
+  ]
+}

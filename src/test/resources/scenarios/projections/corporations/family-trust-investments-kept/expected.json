@@ -1,0 +1,12 @@
+{
+  "years[year=2027].trusts.family-trust.nominal.investments": 107767.29,
+  "years[year=2027].trusts.family-trust.nominal.taxPaid": 2392.78,
+  "years[year=2026].trusts.family-trust.nominal.step5.totalTax": 2392.78,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalDividendTaxCredit": 414.55,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalTax": 1486.25,
+  "years[year=2027].trusts.family-trust.nominal.tax.federalDividendTaxCredit": 427.82,
+  "years[year=2027].trusts.family-trust.nominal.tax.netIncome": 5944.4,
+  "years[year=2026].trusts.family-trust.nominal.tax.provincial.tax": 906.53,
+  "years[year=2027].trusts.family-trust.nominal.tax.provincial.tax": 935.55,
+  "years[year=2026].trusts.family-trust.nominal.balanceDueDay.dueDate": "2027-03-31"
+}

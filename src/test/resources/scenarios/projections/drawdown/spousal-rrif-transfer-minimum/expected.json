@@ -1,0 +1,11 @@
+{
+  "warnings[nominal.code=SPOUSAL_ATTRIBUTION].nominal.code": "SPOUSAL_ATTRIBUTION",
+  "years[year=2026].household.accounts.rrif.nominal.personal.minimumWithdrawal": 5400,
+  "years[year=2026].household.accounts.spousal.nominal.personal.minimumWithdrawal": 1080,
+  "years[year=2026].household.accounts.spousal.nominal.personal.transferredDirectly": 18920,
+  "years[year=2026].household.accounts.rrif.nominal.closing": 109520,
+  "years[year=2026].household.taxes.p1.nominal.income.pensionIncome": 3333.33,
+  "years[year=2026].household.taxes.p2.nominal.income.pensionIncome": 7146.67,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 0
+}

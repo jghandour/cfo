@@ -1,0 +1,12 @@
+{
+  "month": "2026-01",
+  "income": 0,
+  "personalInformation": {
+    "birthDate": "1964-06-01"
+  },
+  "spouseInformation": {
+    "birthDate": "1955-02-01",
+    "dateOfDeath": "2026-06-15",
+    "oasPensionFrom": "2020-03"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.federal.smallBusinessDeduction": 22800,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule89.capitalDividendsPayable[date=2026-01-01].capitalDividends": 40000,
+  "years[year=2026].corporations.holdco.nominal.tax.taxableIncome": 120000,
+  "years[year=2027].corporations.holdco.nominal.tax.federal.smallBusinessDeduction": 22800,
+  "years[year=2027].corporations.holdco.nominal.tax.netTax": 13440,
+  "years[year=2027].corporations.holdco.nominal.tax.payments.instalments[dueDate=2027-03-31].dueDate": "2027-03-31",
+  "years[year=2027].corporations.holdco.nominal.tax.provincial.smallBusinessDeduction": 11160,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule89.capitalDividendsPayable[date=2027-01-01].capitalDividends": 50000,
+  "years[year=2027].corporations.holdco.nominal.tax.taxableIncome": 120000,
+  "years[year=2027].corporations.holdco.nominal.tax.totalTax": 13440
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "personal-tosi",
+  "entries": [
+    {
+      "id": "tosi-non-dividend-split-income-and-capital-gains",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "120.4(1)" },
+        { "act": "INCOME_TAX_ACT", "section": "120.4(4)" },
+        { "act": "INCOME_TAX_ACT", "section": "120.4(5)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses split income other than taxable dividends from private corporations (interest on shareholder loans under s. 120.4(1) 'split income' (c), partnership/trust business income, or non-arm's-length minor share gains under ss. 120.4(4)-(5)), s. 160(4) transfers ('excluded amount' (b)), QSBC/farm/fishing property gains ((d)), property other than shares/trust interests deriving value from shares ((c)(i)(B)), or active engagement shown otherwise than by 20 hours/week (s. 120.4(1.1)(a)); the year is worked out as if none applied.",
+      "reason": "Household plans pay only private-corporation taxable dividends (with non-interest-bearing shareholder loans and private shares passing only at death under s. 70(5))."
+    },
+    {
+      "id": "tosi-external-related-businesses-and-pre-plan-engagement",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "120.4(1.1)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Related businesses are limited to the request's corporations (no external sole proprietorship, partnership, or unmodelled corporation under 'related business' (a)(i)/(b) or s. 120.4(1.1)(d)(i)), and pre-plan engagement in the projection is inferred only from entered hoursWorked and the active-holding convention.",
+      "reason": "Household plans model only the household's own corporations and their entered engagement records."
+    },
+    {
+      "id": "tosi-planning-standalone-fields",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "120.4(1)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.personal.tosi.TosiRequest$Corporation.activelyEngaged",
+        "com.jagsits.financial.personal.tosi.TosiRequest$Corporation.taxationYears",
+        "com.jagsits.financial.personal.tosi.TosiRequest$Dividend.derivedFrom",
+        "com.jagsits.financial.personal.tosi.TosiRequest$Holding.contributions",
+        "com.jagsits.financial.personal.tosi.TosiRequest$Holding.reasonableReturn",
+        "com.jagsits.financial.personal.tosi.TosiRequest$Holding.reasonableReturnOnArmsLengthCapital",
+        "com.jagsits.financial.personal.tosi.TosiRequest$Individual.disabilityAmount",
+        "com.jagsits.financial.personal.tosi.TosiRequest$Individual.fullTimeStudent"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "In the projection, engaged source individuals are supplied via Corporation.engagedPersons rather than the standalone activelyEngaged flag; ExcludedSharesFacts uses servicesIncome directly rather than taxationYears; dividends are evaluated per payer without derivedFrom; and safe-harbour contributions, reasonable returns, student status, and disability-amount status are not modelled in the plan (standalone callers can set all of them).",
+      "reason": "These fields either duplicate structured plan inputs (engagedPersons, servicesIncome) or represent judgmental/unmodelled plan inputs."
+    }
+  ]
+}

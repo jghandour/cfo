@@ -1,0 +1,57 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Ontario Energy and Property Tax Credit Questions and Answers",
+    "edition": "2026 benefit year, page details 2026-05-11",
+    "section": "Question 5",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-energy-property-tax-credit-questions-answers.html",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Alex (1980) rents for $100,000 in 2025 (occupancy cost $20,000, past both components' caps); Pat (1956, 69 at the end of 2025) owns, with $6,000 of property tax; no income.",
+    "The request's residence (rent, propertyTax, heldAtYearEnd, and Ontario's part, provincial: studentResidence, longTermCare, reserveEnergyCosts, northern, leftNorth, seniorHomeownersGrantForBaseYear, seniorHomeownersGrant; each the base year's) and the response's provincialBenefit (its energyAndPropertyTaxCredit, northernEnergyCredit and paid) are the engine's names for what the reference model's spec named first: a change of names, not of the source's figures.",
+    "The quote is the page's lines as read, joined; a figure's words are each in it."
+  ],
+  "cases": [
+    {
+      "quote": "$1,307 for non-seniors ($290 for the energy component plus $1,017 for the property tax component)",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0,
+          "residence": {
+            "rent": 100000
+          }
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 1307,
+          "quoted": "$1,307 for non-seniors"
+        }
+      ]
+    },
+    {
+      "quote": "$1,488 for seniors ($290 for the energy component plus $1,198 for the property tax component)",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1956-01-15",
+          "netIncome": 0,
+          "residence": {
+            "propertyTax": 6000
+          }
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 1488,
+          "quoted": "$1,488 for seniors"
+        }
+      ]
+    }
+  ]
+}

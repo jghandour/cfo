@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.taxWithheld": 42619.72,
+  "years[year=2026].corporations.opco.nominal.payrollRemittancesOwing": 0,
+  "years[year=2026].corporations.servco.nominal.payrollRemittancesOwing": 0,
+  "years[year=2026].nominal.income": 200000,
+  "years[year=2028].nominal.income": 100000,
+  "years[year=2026].corporations.opco.nominal.cash": 150000,
+  "years[year=2027].corporations.opco.nominal.cash": 150000,
+  "years[year=2028].corporations.opco.nominal.cash": 50000,
+  "years[year=2029].corporations.opco.nominal.cash": 50000,
+  "years[year=2026].corporations.opco.nominal.tax.netIncome": -100000
+}

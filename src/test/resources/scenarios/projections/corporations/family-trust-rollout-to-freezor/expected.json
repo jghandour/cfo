@@ -1,0 +1,12 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.sharesWay": "LOSS_CARRY_BACK",
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 867250.01,
+  "summary.estates[nominal.personId=p1].nominal.secondaryWill": 867375.01,
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 867250.01,
+  "years[year=2027].corporations.holdco.nominal.cash": 100,
+  "years[year=2026].trusts.family-trust.nominal.balanceDueDay.dueDate": "2027-03-31",
+  "years[year=2026].nominal.taxOwing": 0,
+  "years[year=2027].nominal.taxOwing": 0,
+  "years[year=2027].corporations.holdco.nominal.freeze.remaining": 545125,
+  "years[year=2026].corporations.holdco.nominal.adjustedCostBase": 1000000
+}

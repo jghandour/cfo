@@ -1,0 +1,188 @@
+{
+  "attributedToSpouse": 0,
+  "deduction": {
+    "carriedForward": 0,
+    "contributionsAvailable": 5000,
+    "deductible": 5000,
+    "deduction": 5000,
+    "repayments": 1000,
+    "unusedRoom": 5000,
+    "withdrawnWithin90Days": 0
+  },
+  "deductionLimit": {
+    "dollarLimit": 33810,
+    "lastYearEarnedIncome": 0,
+    "limit": 10000,
+    "newRoom": 0
+  },
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "RRSP"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "excess": {
+    "buffer": 2000,
+    "groupPlanAmountCarriedForward": 0,
+    "months": [
+      {
+        "allowed": 12000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "month": "2026-01",
+        "tax": 0,
+        "transitionalAmount": 0,
+        "undeductedPremiums": 3000
+      },
+      {
+        "allowed": 12000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "month": "2026-02",
+        "tax": 0,
+        "transitionalAmount": 0,
+        "undeductedPremiums": 3000
+      },
+      {
+        "allowed": 12000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "month": "2026-03",
+        "tax": 0,
+        "transitionalAmount": 0,
+        "undeductedPremiums": 3000
+      },
+      {
+        "allowed": 12000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "month": "2026-04",
+        "tax": 0,
+        "transitionalAmount": 0,
+        "undeductedPremiums": 3000
+      },
+      {
+        "allowed": 12000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "month": "2026-05",
+        "tax": 0,
+        "transitionalAmount": 0,
+        "undeductedPremiums": 3000
+      },
+      {
+        "allowed": 12000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "month": "2026-06",
+        "tax": 0,
+        "transitionalAmount": 0,
+        "undeductedPremiums": 3000
+      },
+      {
+        "allowed": 12000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "month": "2026-07",
+        "tax": 0,
+        "transitionalAmount": 0,
+        "undeductedPremiums": 3000
+      },
+      {
+        "allowed": 12000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "month": "2026-08",
+        "tax": 0,
+        "transitionalAmount": 0,
+        "undeductedPremiums": 3000
+      },
+      {
+        "allowed": 12000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "month": "2026-09",
+        "tax": 0,
+        "transitionalAmount": 0,
+        "undeductedPremiums": 3000
+      },
+      {
+        "allowed": 12000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "month": "2026-10",
+        "tax": 0,
+        "transitionalAmount": 0,
+        "undeductedPremiums": 3000
+      },
+      {
+        "allowed": 12000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "month": "2026-11",
+        "tax": 0,
+        "transitionalAmount": 0,
+        "undeductedPremiums": 3000
+      },
+      {
+        "allowed": 12000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "month": "2026-12",
+        "tax": 0,
+        "transitionalAmount": 0,
+        "undeductedPremiums": 3000
+      }
+    ],
+    "subjectToTax": 0,
+    "tax": 0,
+    "undeductedPremiumsCarriedForward": 0
+  },
+  "homeBuyersPlan": {
+    "balanceAtYearEnd": 27000,
+    "completionDate": "2020-10-01",
+    "deathIncome": 0,
+    "deemedReceivedBySpouse": 0,
+    "departureIncome": 0,
+    "designatedRepayment": 1000,
+    "eligibleAmounts": 0,
+    "minimumRepayment": 3000,
+    "repaymentYears": 5,
+    "shortfall": 2000
+  },
+  "nextYearDeductionLimit": {
+    "dollarLimit": 35390,
+    "lastYearEarnedIncome": 0,
+    "limit": 5000,
+    "newRoom": 0
+  },
+  "year": 2026,
+  "lifelongLearningPlan": {
+    "balanceAtYearEnd": 400,
+    "deathIncome": 0,
+    "deemedReceivedBySpouse": 0,
+    "departureIncome": 0,
+    "designatedPerson": "INDIVIDUAL",
+    "designatedRepayment": 0,
+    "eligibleAmounts": 400,
+    "minimumRepayment": 0,
+    "participationPeriodStart": 2026,
+    "repaymentYears": 0,
+    "shortfall": 0
+  },
+  "withdrawals": [
+    {
+      "amount": 400,
+      "attributedToSpouse": 0,
+      "date": "2026-03-15",
+      "homeBuyersPlanAmount": 0,
+      "income": 0,
+      "lifelongLearningPlanAmount": 400,
+      "withheld": 0
+    }
+  ]
+}

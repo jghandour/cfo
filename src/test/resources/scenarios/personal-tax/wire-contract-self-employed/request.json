@@ -1,0 +1,36 @@
+{
+  "year": 2026,
+  "people": [
+    {
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1980-06-15",
+      "interestAndInvestmentIncome": 1000,
+      "rrspDeduction": 3000,
+      "businesses": [
+        {
+          "name": "Alex Repairs",
+          "grossSales": 8000,
+          "repairsAndMaintenance": 2000
+        },
+        {
+          "name": "Alex Crafts",
+          "grossSales": 2000,
+          "rent": 12000
+        }
+      ],
+      "childCarePayments": [
+        {
+          "dependantId": "c1",
+          "amount": 3000
+        }
+      ]
+    }
+  ],
+  "dependants": [
+    {
+      "id": "c1",
+      "age": 5
+    }
+  ]
+}

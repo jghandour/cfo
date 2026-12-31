@@ -1,0 +1,50 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "CPP and OAS payment dates; the GIS is paid with OAS. Service Canada pays near the end of each month (earlier around holidays) and publishes each year's calendar.",
+      "A year not listed uses the latest listed year's day in the same month (at most the month's last day); weekends and holidays aren't adjusted.",
+      "childBenefitDates: CRA's for the Canada child benefit, with which it pays the Ontario child benefit; a year not listed the same way.",
+      "groceriesBenefitDates: CRA's for the Canada Groceries and Essentials Benefit (the GST/HST credit), quarterly.",
+      "workersBenefitAdvanceDates: CRA's for the advanced Canada workers benefit (ITA s. 122.72), in January, July and October; read on CRA's page 2026-11-09 (2026) and 2026-12-21 (2027).",
+      "A province's own benefits have their own file beside this one (on.json: the Ontario trillium benefit's)."
+    ]
+  },
+  "dates": {
+    "2026": ["2026-01-28", "2026-02-25", "2026-03-27", "2026-04-28", "2026-05-27", "2026-06-26",
+             "2026-07-29", "2026-08-27", "2026-09-25", "2026-10-28", "2026-11-26", "2026-12-22"],
+    "2027": ["2027-01-27", "2027-02-24", "2027-03-25", "2027-04-28", "2027-05-27", "2027-06-28",
+             "2027-07-28", "2027-08-27", "2027-09-27", "2027-10-27", "2027-11-26", "2027-12-22"]
+  },
+  "childBenefitDates": {
+    "2026": ["2026-01-20", "2026-02-20", "2026-03-20", "2026-04-20", "2026-05-20", "2026-06-19",
+             "2026-07-20", "2026-08-20", "2026-09-18", "2026-10-20", "2026-11-20", "2026-12-11"],
+    "2027": ["2027-01-20", "2027-02-19", "2027-03-19", "2027-04-20", "2027-05-20", "2027-06-18",
+             "2027-07-20", "2027-08-20", "2027-09-20", "2027-10-20", "2027-11-19", "2027-12-13"]
+  },
+  "groceriesBenefitDates": {
+    "2026": ["2026-01-05", "2026-04-02", "2026-07-03", "2026-10-05"],
+    "2027": ["2027-01-05", "2027-04-05", "2027-07-05", "2027-10-05"]
+  },
+  "workersBenefitAdvanceDates": {
+    "2026": ["2026-01-12", "2026-07-10", "2026-10-09"],
+    "2027": ["2027-01-12", "2027-07-12", "2027-10-12"]
+  },
+  "sources": [
+    {
+      "name": "ESDC - Canada Pension Plan and Old Age Security benefits payment dates 2026 (calendar 5564)",
+      "url": "https://www.canada.ca/content/dam/esdc-edsc/images/services/benefits/calendar/5564-Calendar%202026_CPP%20and%20OAS-EN.pdf",
+      "retrieved": "2026-10-14"
+    },
+    {
+      "name": "Canada.ca - Benefits payment dates (2026 and 2027)",
+      "url": "https://www.canada.ca/en/services/benefits/calendar.html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "CRA - Benefit payment dates (2026 and 2027, date modified 2026-12-18)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/benefit-payment-dates.html",
+      "retrieved": "2026-12-21"
+    }
+  ]
+}

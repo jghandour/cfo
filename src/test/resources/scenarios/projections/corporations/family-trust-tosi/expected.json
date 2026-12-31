@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.federalTax": 1806.96,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 3794.44,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 29244.38,
+  "years[year=2026].household.taxes.p2.nominal.provincial.splitIncomeTax": 14165.7,
+  "years[year=2026].household.taxes.p2.nominal.provincial.tax": 12105.15,
+  "years[year=2026].household.taxes.p2.nominal.federalSplitIncomeTax": 22770,
+  "years[year=2026].household.taxes.p1.nominal.provincial.dividendTaxCredit": 2060.55,
+  "years[year=2026].household.taxes.p1.nominal.provincial.total": 1987.48,
+  "years[year=2026].household.taxes.p2.nominal.provincial.total": 12705.15,
+  "years[year=2026].nominal.income": 120000
+}

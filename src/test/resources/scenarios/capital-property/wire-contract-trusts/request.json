@@ -1,0 +1,128 @@
+{
+  "people": [
+    {
+      "id": "alex"
+    },
+    {
+      "id": "sam"
+    },
+    {
+      "id": "kit"
+    }
+  ],
+  "corporations": [],
+  "trusts": [
+    {
+      "id": "alex-alter-ego-trust"
+    },
+    {
+      "id": "sam-family-trust"
+    },
+    {
+      "id": "kit-family-trust"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "alex-cash",
+      "ownerId": "alex"
+    },
+    {
+      "id": "alex-alter-ego-trust-cash",
+      "ownerId": "alex-alter-ego-trust"
+    },
+    {
+      "id": "sam-family-trust-cash",
+      "ownerId": "sam-family-trust"
+    },
+    {
+      "id": "kit-family-trust-cash",
+      "ownerId": "kit-family-trust"
+    }
+  ],
+  "holdings": [
+    {
+      "accountId": "alex-cash",
+      "security": "XEQT",
+      "date": "2026-02-27",
+      "units": 100
+    }
+  ],
+  "trades": [
+    {
+      "_type": "DISPOSITION",
+      "date": "2026-03-01",
+      "accountId": "alex-cash",
+      "security": "XEQT",
+      "units": 100,
+      "proceeds": 700,
+      "adjustedCostBase": 1000,
+      "outlays": 0
+    },
+    {
+      "_type": "ACQUISITION",
+      "date": "2026-03-15",
+      "accountId": "alex-alter-ego-trust-cash",
+      "security": "XEQT",
+      "units": 60
+    },
+    {
+      "_type": "ACQUISITION",
+      "date": "2026-03-20",
+      "accountId": "kit-family-trust-cash",
+      "security": "XEQT",
+      "units": 20
+    },
+    {
+      "_type": "ACQUISITION",
+      "date": "2026-03-25",
+      "accountId": "sam-family-trust-cash",
+      "security": "XEQT",
+      "units": 10
+    },
+    {
+      "_type": "DISPOSITION",
+      "date": "2026-04-10",
+      "accountId": "alex-alter-ego-trust-cash",
+      "security": "XEQT",
+      "units": 10,
+      "proceeds": 60,
+      "adjustedCostBase": 100,
+      "outlays": 0
+    }
+  ],
+  "affiliations": [
+    {
+      "year": 2026,
+      "spouses": [
+        {
+          "first": "alex",
+          "second": "sam"
+        }
+      ],
+      "corporations": [],
+      "trusts": [
+        {
+          "trustId": "alex-alter-ego-trust",
+          "majorityInterestBeneficiaryIds": [
+            "alex"
+          ]
+        },
+        {
+          "trustId": "sam-family-trust",
+          "majorityInterestBeneficiaryIds": [
+            "sam"
+          ]
+        },
+        {
+          "trustId": "kit-family-trust",
+          "majorityInterestBeneficiaryIds": [
+            "kit"
+          ]
+        }
+      ]
+    }
+  ],
+  "windingUps": [],
+  "suspendedLosses": []
+}

@@ -1,0 +1,588 @@
+{
+  "source": {
+    "publisher": "Ontario Ministry of Finance",
+    "document": "Ontario Guaranteed Annual Income System benefit rates",
+    "edition": "July 1, 2026 to September 30, 2026, Ages 65 to 74 benefit rates (XLSX)",
+    "section": "Table 4: 65 to 74 - Married Pensioner, Spouse 60-64",
+    "url": "https://data.ontario.ca/dataset/ontario-guaranteed-annual-income-system-benefit-rates",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Each case is a row: Annual Income Private (min.) (the base calendar year's income, as the GIS counts it; a couple's combined) is the request's income, the row's OAS the recipient's full monthly pension where the Act's case (c) reads it (s. 2(4)(c): 12 times the maximum pension).",
+    "Rows are picked: the first three and last two, about every twelfth, either side of where GAINS ends, and the first paying less than $2.50.",
+    "A row whose GAINS is over zero and under $2.50 is the table's; the Act pays $2.50 (s. 5(4), quoted beside it as the law's figure), which the engine is held to.",
+    "The table's GIS column is ESDC's amount for the quarter, as Ontario prints it beside GAINS."
+  ],
+  "cases": [
+    {
+      "quote": "Annual Income Private (min.) 0.00, Annual Income Private (max.) 47.99, GAINS 92.00, Pensioner - GIS 676.09, Spouse - Total 1428.06, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 0,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 92.00",
+          "value": 92
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 676.09",
+          "value": 676.09
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 1428.06",
+          "value": 1428.06
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 48.00, Annual Income Private (max.) 95.99, GAINS 92.00, Pensioner - GIS 676.09, Spouse - Total 1425.06, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 48,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 92.00",
+          "value": 92
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 676.09",
+          "value": 676.09
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 1425.06",
+          "value": 1425.06
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 96.00, Annual Income Private (max.) 143.99, GAINS 92.00, Pensioner - GIS 676.09, Spouse - Total 1422.06, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 96,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 92.00",
+          "value": 92
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 676.09",
+          "value": 676.09
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 1422.06",
+          "value": 1422.06
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 3696.00, Annual Income Private (max.) 3743.99, GAINS 92.00, Pensioner - GIS 676.09, Spouse - Total 1197.06, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 3696,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 92.00",
+          "value": 92
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 676.09",
+          "value": 676.09
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 1197.06",
+          "value": 1197.06
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 6288.00, Annual Income Private (max.) 6303.99, GAINS 92.00, Pensioner - GIS 653.09, Spouse - Total 1012.06, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 6288,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 92.00",
+          "value": 92
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 653.09",
+          "value": 653.09
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 1012.06",
+          "value": 1012.06
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 8736.00, Annual Income Private (max.) 8783.99, GAINS 92.00, Pensioner - GIS 627.09, Spouse - Total 833.06, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 8736,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 92.00",
+          "value": 92
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 627.09",
+          "value": 627.09
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 833.06",
+          "value": 833.06
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 12384.00, Annual Income Private (max.) 12431.99, GAINS 57.00, Pensioner - GIS 619.79, Spouse - Total 619.79, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 12384,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 57.00",
+          "value": 57
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 619.79",
+          "value": 619.79
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 619.79",
+          "value": 619.79
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 16080.00, Annual Income Private (max.) 16127.99, GAINS 18.50, Pensioner - GIS 542.79, Spouse - Total 542.79, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 16080,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 18.50",
+          "value": 18.5
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 542.79",
+          "value": 542.79
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 542.79",
+          "value": 542.79
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 17664.00, Annual Income Private (max.) 17711.99, GAINS 2.00, Pensioner - GIS 509.79, Spouse - Total 509.79, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 17664,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 2.00",
+          "value": 2,
+          "law": {
+            "provision": "Ontario Guaranteed Annual Income Act, R.S.O. 1990, c. O.17, s. 5(4)",
+            "words": "Where the increment to which a beneficiary is entitled in any month is more than zero and less than $2.50, the beneficiary shall be paid an increment in the amount of $2.50 for that month.",
+            "value": 2.5
+          }
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 509.79",
+          "value": 509.79
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 509.79",
+          "value": 509.79
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 17808.00, Annual Income Private (max.) 17855.99, GAINS 0.50, Pensioner - GIS 506.79, Spouse - Total 506.79, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 17808,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.50",
+          "value": 0.5,
+          "law": {
+            "provision": "Ontario Guaranteed Annual Income Act, R.S.O. 1990, c. O.17, s. 5(4)",
+            "words": "Where the increment to which a beneficiary is entitled in any month is more than zero and less than $2.50, the beneficiary shall be paid an increment in the amount of $2.50 for that month.",
+            "value": 2.5
+          }
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 506.79",
+          "value": 506.79
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 506.79",
+          "value": 506.79
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 17856.00, Annual Income Private (max.) 17903.99, GAINS 0.00, Pensioner - GIS 505.79, Spouse - Total 505.79, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 17856,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 505.79",
+          "value": 505.79
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 505.79",
+          "value": 505.79
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 19776.00, Annual Income Private (max.) 19823.99, GAINS 0.00, Pensioner - GIS 465.79, Spouse - Total 465.79, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 19776,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 465.79",
+          "value": 465.79
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 465.79",
+          "value": 465.79
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 23472.00, Annual Income Private (max.) 23519.99, GAINS 0.00, Pensioner - GIS 388.79, Spouse - Total 388.79, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 23472,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 388.79",
+          "value": 388.79
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 388.79",
+          "value": 388.79
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 27168.00, Annual Income Private (max.) 27215.99, GAINS 0.00, Pensioner - GIS 311.79, Spouse - Total 311.79, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 27168,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 311.79",
+          "value": 311.79
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 311.79",
+          "value": 311.79
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 30864.00, Annual Income Private (max.) 30911.99, GAINS 0.00, Pensioner - GIS 259.41, Spouse - Total 234.79, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 30864,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 259.41",
+          "value": 259.41
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 234.79",
+          "value": 234.79
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 34560.00, Annual Income Private (max.) 34607.99, GAINS 0.00, Pensioner - GIS 259.41, Spouse - Total 157.79, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 34560,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 259.41",
+          "value": 259.41
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 157.79",
+          "value": 157.79
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 38256.00, Annual Income Private (max.) 38303.99, GAINS 0.00, Pensioner - GIS 259.41, Spouse - Total 80.79, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 38256,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 259.41",
+          "value": 259.41
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 80.79",
+          "value": 80.79
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 41952.00, Annual Income Private (max.) 41999.99, GAINS 0.00, Pensioner - GIS 259.41, Spouse - Total 3.79, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 41952,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 259.41",
+          "value": 259.41
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 3.79",
+          "value": 3.79
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 42048.00, Annual Income Private (max.) 42095.99, GAINS 0.00, Pensioner - GIS 259.41, Spouse - Total 1.79, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 42048,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 259.41",
+          "value": 259.41,
+          "law": {
+            "provision": "Old Age Security Regulations, C.R.C., c. 1246, s. 6",
+            "words": "Where a spouse, common-law partner or survivor is entitled under Part III of the Act to an allowance in an amount that does not exceed $2 monthly, an allowance of $2 is payable monthly to that spouse, common-law partner or survivor.",
+            "value": 259.2
+          }
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 1.79",
+          "value": 1.79,
+          "law": {
+            "provision": "Old Age Security Regulations, C.R.C., c. 1246, s. 6",
+            "words": "Where a spouse, common-law partner or survivor is entitled under Part III of the Act to an allowance in an amount that does not exceed $2 monthly, an allowance of $2 is payable monthly to that spouse, common-law partner or survivor.",
+            "value": 2
+          }
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 42096.00, Annual Income Private (max.) 42143.99, GAINS 0.00, Pensioner - GIS 259.41, Spouse - Total 0.79, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 42096,
+        "fullOasPension": 751.97
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "Pensioner - GIS 259.41",
+          "value": 259.41,
+          "law": {
+            "provision": "Old Age Security Regulations, C.R.C., c. 1246, s. 6",
+            "words": "Where a spouse, common-law partner or survivor is entitled under Part III of the Act to an allowance in an amount that does not exceed $2 monthly, an allowance of $2 is payable monthly to that spouse, common-law partner or survivor.",
+            "value": 258.2
+          }
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "Spouse - Total 0.79",
+          "value": 0.79,
+          "law": {
+            "provision": "Old Age Security Regulations, C.R.C., c. 1246, s. 6",
+            "words": "Where a spouse, common-law partner or survivor is entitled under Part III of the Act to an allowance in an amount that does not exceed $2 monthly, an allowance of $2 is payable monthly to that spouse, common-law partner or survivor.",
+            "value": 2
+          }
+        }
+      ]
+    }
+  ]
+}

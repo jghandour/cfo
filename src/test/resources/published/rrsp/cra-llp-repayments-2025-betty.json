@@ -1,0 +1,52 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Repayments to your Registered Retirement Savings Plan under the Lifelong Learning Plan",
+    "edition": "page modified 2025-12-19",
+    "section": "How to make your repayments: \"Example\" (Betty)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/repayments-your-rrsp-under.html",
+    "read": "2026-11-14",
+    "stored": "cra-llp-repayments-2025-12.txt"
+  },
+  "quote": "Betty has an LLP balance of $7,500. Her repayment period is from 2025 to 2034. For her first repayment year, she needs to repay $750, which is 1/10 of the amount she withdrew. Betty contributes $6,000 to her RRSPs in 2025. To designate $750 as her 2025 repayment, she has to file Schedule 7 with her 2025 income tax and benefit return. Betty can deduct the remaining $5,250 she contributed if the RRSP deduction limit shown on her notice of assessment for 2024 is at least $5,250.",
+  "notes": "The page gives the balance and the repayment period, not the participation period: taken as begun in 2023 with her a qualifying student that year only, so the repayment period begins in its third year, 2025 (s. 146.02(1) \"repayment period\" (a)(i)). Her deduction limit for 2025 is given as last year's unused room of $5,250 with no new room. The birth date and the day are not in the source.",
+  "request": {
+    "year": 2025,
+    "birthDate": "1990-01-01",
+    "lifelongLearningPlan": {
+      "eligibleAmountsReceived": 7500,
+      "repaymentsDesignated": 0,
+      "amountsIncluded": 0,
+      "participationPeriodStart": 2023,
+      "qualifyingStudentYears": [
+        2023
+      ]
+    },
+    "unusedRoom": 5250,
+    "contributions": [
+      {
+        "date": "2025-06-01",
+        "amount": 6000,
+        "lifelongLearningPlanRepayment": 750
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$750",
+      "path": "lifelongLearningPlan.minimumRepayment"
+    },
+    {
+      "as": "$750",
+      "path": "lifelongLearningPlan.designatedRepayment"
+    },
+    {
+      "as": "2025",
+      "path": "lifelongLearningPlan.repaymentPeriodStart"
+    },
+    {
+      "as": "$5,250",
+      "path": "deduction.deductible"
+    }
+  ]
+}

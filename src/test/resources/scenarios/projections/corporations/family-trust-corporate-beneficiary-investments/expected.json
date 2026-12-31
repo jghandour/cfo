@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.income": 2500,
+  "years[year=2027].nominal.income": 2500,
+  "years[year=2026].corporations.holdco.nominal.tax.aggregateInvestmentIncome": 1250,
+  "years[year=2026].corporations.holdco.nominal.tax.partIVTax": 383,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 2630,
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 250,
+  "years[year=2026].trusts.family-trust.nominal.tax.taxableCapitalGains": 500,
+  "years[year=2027].corporations.holdco.nominal.tax.aggregateInvestmentIncome": 1250,
+  "years[year=2027].corporations.holdco.nominal.tax.partIVTax": 383,
+  "years[year=2027].trusts.family-trust.nominal.tax.taxableCapitalGains": 500
+}

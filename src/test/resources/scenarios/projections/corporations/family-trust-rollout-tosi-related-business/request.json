@@ -1,0 +1,145 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1970-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 57
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "2006-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 21
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "family-trust",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 95,
+              "adjustedCostBase": 95
+            }
+          ]
+        },
+        {
+          "holderId": "p2",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 5,
+              "adjustedCostBase": 5
+            }
+          ]
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        }
+      ],
+      "excludedSharesFacts": {
+        "servicesIncome": false,
+        "professionalCorporation": false
+      },
+      "dividends": [
+        {
+          "id": "to-holders",
+          "name": "To the holders",
+          "shareClassId": "common",
+          "amount": {
+            "_type": "FIXED",
+            "value": 5000
+          },
+          "type": "NON_ELIGIBLE",
+          "frequency": "SEMI_ANNUALLY",
+          "starts": {
+            "_type": "DATE",
+            "date": "2026-06-30"
+          },
+          "ends": {
+            "_type": "DATE",
+            "date": "2026-12-31"
+          }
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 20000,
+          "annualReturnRate": 0
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000
+        }
+      }
+    }
+  ],
+  "trusts": [
+    {
+      "id": "family-trust",
+      "name": "Family trust",
+      "created": "2026-01-01",
+      "beneficiaries": [
+        {
+          "beneficiaryId": "p1"
+        },
+        {
+          "beneficiaryId": "p2"
+        }
+      ],
+      "allocation": {
+        "_type": "KEEP"
+      },
+      "rollout": {
+        "date": "2026-09-30",
+        "distributions": [
+          {
+            "personId": "p2",
+            "share": 1
+          }
+        ]
+      }
+    }
+  ]
+}

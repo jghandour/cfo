@@ -1,0 +1,59 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Sam",
+      "birthDate": "1990-01-01",
+      "retirementDate": "2027-01-01",
+      "lifeExpectancy": 37
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0
+  },
+  "incomes": [
+    {
+      "_type": "SALARY",
+      "id": "salary",
+      "name": "Salary",
+      "personId": "p1",
+      "amount": {
+        "_type": "FIXED",
+        "value": 2000
+      },
+      "frequency": "BIWEEKLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-01-02"
+      },
+      "deductionsNotRecovered": [
+        {
+          "payDate": "2025-12-19",
+          "cpp": 50,
+          "eiPremiums": 10
+        },
+        {
+          "payDate": "2025-01-01",
+          "cpp": 30
+        }
+      ]
+    }
+  ],
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ]
+}

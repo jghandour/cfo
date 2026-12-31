@@ -1,0 +1,524 @@
+{
+  "bands": [
+    {
+      "fillTargets": [
+        {
+          "aboveRate": 0.241,
+          "income": 18929,
+          "rate": 0.14,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.301,
+          "income": 20000,
+          "rate": 0.241,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.1905,
+          "income": 24870,
+          "rate": 0.301,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.2505,
+          "income": 36000,
+          "rate": 0.1905,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.1905,
+          "income": 38500,
+          "rate": 0.2505,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.2315,
+          "income": 53891,
+          "rate": 0.1905,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.2965,
+          "income": 58523,
+          "rate": 0.2315,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.3148,
+          "income": 94901,
+          "rate": 0.2965,
+          "type": "BAND_TOP"
+        },
+        {
+          "income": 95323,
+          "type": "OAS_RECOVERY_THRESHOLD"
+        },
+        {
+          "aboveRate": 0.33892,
+          "income": 107785,
+          "rate": 0.3148,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.379096,
+          "income": 111809,
+          "rate": 0.33892,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.434096,
+          "income": 117045,
+          "rate": 0.379096,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.449696,
+          "income": 150000,
+          "rate": 0.434096,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.482645,
+          "income": 181440,
+          "rate": 0.449696,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.498245,
+          "income": 220000,
+          "rate": 0.482645,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.535296,
+          "income": 258482,
+          "rate": 0.498245,
+          "type": "BAND_TOP"
+        }
+      ]
+    },
+    {
+      "fillTargets": [
+        {
+          "aboveRate": 0.241,
+          "income": 25000,
+          "rate": 0.06,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.1905,
+          "income": 31212,
+          "rate": 0.241,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.2505,
+          "income": 36000,
+          "rate": 0.1905,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.1905,
+          "income": 38500,
+          "rate": 0.2505,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.219075,
+          "income": 46432,
+          "rate": 0.1905,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.260075,
+          "income": 53891,
+          "rate": 0.219075,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.325075,
+          "income": 58523,
+          "rate": 0.260075,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.3175,
+          "income": 89489,
+          "rate": 0.325075,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.3358,
+          "income": 94901,
+          "rate": 0.3175,
+          "type": "BAND_TOP"
+        },
+        {
+          "income": 95323,
+          "type": "OAS_RECOVERY_THRESHOLD"
+        },
+        {
+          "aboveRate": 0.33892,
+          "income": 107785,
+          "rate": 0.3358,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.379096,
+          "income": 111809,
+          "rate": 0.33892,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.434096,
+          "income": 117045,
+          "rate": 0.379096,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.449696,
+          "income": 150000,
+          "rate": 0.434096,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.482645,
+          "income": 181440,
+          "rate": 0.449696,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.498245,
+          "income": 220000,
+          "rate": 0.482645,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.535296,
+          "income": 258482,
+          "rate": 0.498245,
+          "type": "BAND_TOP"
+        }
+      ]
+    },
+    {
+      "fillTargets": [
+        {
+          "aboveRate": 0.241,
+          "income": 25000,
+          "rate": 0.06,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.1905,
+          "income": 31212,
+          "rate": 0.241,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.2505,
+          "income": 36000,
+          "rate": 0.1905,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.1905,
+          "income": 38500,
+          "rate": 0.2505,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.219075,
+          "income": 46432,
+          "rate": 0.1905,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.260075,
+          "income": 53891,
+          "rate": 0.219075,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.325075,
+          "income": 58523,
+          "rate": 0.260075,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.3175,
+          "income": 89489,
+          "rate": 0.325075,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.3358,
+          "income": 94901,
+          "rate": 0.3175,
+          "type": "BAND_TOP"
+        },
+        {
+          "income": 95323,
+          "type": "OAS_RECOVERY_THRESHOLD"
+        },
+        {
+          "aboveRate": 0.33892,
+          "income": 107785,
+          "rate": 0.3358,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.379096,
+          "income": 111809,
+          "rate": 0.33892,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.434096,
+          "income": 117045,
+          "rate": 0.379096,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.449696,
+          "income": 150000,
+          "rate": 0.434096,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.482645,
+          "income": 181440,
+          "rate": 0.449696,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.498245,
+          "income": 220000,
+          "rate": 0.482645,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.535296,
+          "income": 258482,
+          "rate": 0.498245,
+          "type": "BAND_TOP"
+        }
+      ]
+    },
+    {
+      "fillTargets": [
+        {
+          "aboveRate": 0.241,
+          "income": 18929,
+          "rate": 0.14,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.301,
+          "income": 20000,
+          "rate": 0.241,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.1905,
+          "income": 24870,
+          "rate": 0.301,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.2505,
+          "income": 36000,
+          "rate": 0.1905,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.1905,
+          "income": 38500,
+          "rate": 0.2505,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.2315,
+          "income": 53891,
+          "rate": 0.1905,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.2965,
+          "income": 58523,
+          "rate": 0.2315,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.3148,
+          "income": 94901,
+          "rate": 0.2965,
+          "type": "BAND_TOP"
+        },
+        {
+          "income": 95323,
+          "type": "OAS_RECOVERY_THRESHOLD"
+        },
+        {
+          "aboveRate": 0.33892,
+          "income": 107785,
+          "rate": 0.3148,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.379096,
+          "income": 111809,
+          "rate": 0.33892,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.434096,
+          "income": 117045,
+          "rate": 0.379096,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.449696,
+          "income": 150000,
+          "rate": 0.434096,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.482645,
+          "income": 181440,
+          "rate": 0.449696,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.498245,
+          "income": 220000,
+          "rate": 0.482645,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.535296,
+          "income": 258482,
+          "rate": 0.498245,
+          "type": "BAND_TOP"
+        }
+      ]
+    },
+    {
+      "fillTargets": [
+        {
+          "aboveRate": 0.241,
+          "income": 18929,
+          "rate": 0.14,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.301,
+          "income": 20000,
+          "rate": 0.241,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.1905,
+          "income": 24870,
+          "rate": 0.301,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.2505,
+          "income": 36000,
+          "rate": 0.1905,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.1905,
+          "income": 38500,
+          "rate": 0.2505,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.2315,
+          "income": 53891,
+          "rate": 0.1905,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.2965,
+          "income": 58523,
+          "rate": 0.2315,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.3148,
+          "income": 94901,
+          "rate": 0.2965,
+          "type": "BAND_TOP"
+        },
+        {
+          "income": 95323,
+          "type": "OAS_RECOVERY_THRESHOLD"
+        },
+        {
+          "aboveRate": 0.33892,
+          "income": 107785,
+          "rate": 0.3148,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.379096,
+          "income": 111809,
+          "rate": 0.33892,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.434096,
+          "income": 117045,
+          "rate": 0.379096,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.449696,
+          "income": 150000,
+          "rate": 0.434096,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.482645,
+          "income": 181440,
+          "rate": 0.449696,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.498245,
+          "income": 220000,
+          "rate": 0.482645,
+          "type": "BAND_TOP"
+        },
+        {
+          "aboveRate": 0.535296,
+          "income": 258482,
+          "rate": 0.498245,
+          "type": "BAND_TOP"
+        }
+      ]
+    },
+    {}
+  ],
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  }
+}

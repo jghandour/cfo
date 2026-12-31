@@ -1,0 +1,55 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Participating in your FHSAs",
+    "edition": "2026",
+    "section": "Example – Calculating your FHSA participation room carryforward (Vivi)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html",
+    "read": "2026-12-01"
+  },
+  "quote": "Vivi opened an FHSA in April 2026. Vivi's FHSA participation room for 2026 was $8,000 because this was the first year she opened an FHSA. Vivi contributed $11,000 to her FHSA on June 5, 2026. Vivi made a designated withdrawal of $500 on October 5, 2026. She also made a taxable withdrawal of $2,000 on November 5, 2026. Vivi's FHSA participation room carryforward for 2027 is $0. In 2027, Vivi's FHSA participation room is $7,500. Vivi contributed $2,000 to her FHSA on January 1, 2027. On June 1, 2027, she transferred $1,000 from her RRSP. Vivi's FHSA participation room carryforward for 2028 is $4,500.",
+  "cases": [
+    {
+      "name": "2026",
+      "request": {
+        "year": 2026,
+        "birthDate": "1995-01-01",
+        "firstOpenedYear": 2026,
+        "contributions": [
+          { "date": "2026-06-05", "amount": 11000 }
+        ],
+        "withdrawals": [
+          { "date": "2026-10-05", "amount": 500, "type": "DESIGNATED_WITHDRAWAL" },
+          { "date": "2026-11-05", "amount": 2000, "type": "TAXABLE" }
+        ]
+      },
+      "expected": {
+        "excessTax.participationRoom": { "value": 8000, "as": "$8,000" },
+        "excessTax.nextParticipationRoomCarryforward": { "value": 0, "as": "$0" }
+      }
+    },
+    {
+      "name": "2027",
+      "request": {
+        "year": 2027,
+        "birthDate": "1995-01-01",
+        "firstOpenedYear": 2026,
+        "priorYearEndExcess": 500,
+        "priorTotalAnnualLimits": 8000,
+        "priorTotalDeductions": 8000,
+        "priorAnnualLimitCarryoverB": 2500,
+        "unusedContributions": 2500,
+        "contributions": [
+          { "date": "2027-01-01", "amount": 2000 }
+        ],
+        "transfersFromRrsp": [
+          { "date": "2027-06-01", "amount": 1000 }
+        ]
+      },
+      "expected": {
+        "excessTax.participationRoom": { "value": 7500, "as": "$7,500" },
+        "excessTax.nextParticipationRoomCarryforward": { "value": 4500, "as": "$4,500" }
+      }
+    }
+  ]
+}

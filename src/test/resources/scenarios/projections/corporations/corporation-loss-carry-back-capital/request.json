@@ -1,0 +1,113 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 52
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true,
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 100000
+        }
+      },
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 500000,
+          "annualReturnRate": 0
+        }
+      ],
+      "opening": {
+        "taxableCapital": 10100000,
+        "federalTax": 9000,
+        "provincialTax": 3000,
+        "taxableIncome": 100000,
+        "businessLimit": 500000,
+        "smallBusinessDeductionClaimed": true
+      },
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        }
+      ],
+      "dividends": [
+        {
+          "id": "to-alex",
+          "name": "To Alex",
+          "shareClassId": "common",
+          "amount": {
+            "_type": "FIXED",
+            "value": 140000
+          },
+          "type": "NON_ELIGIBLE",
+          "frequency": "SINGLE",
+          "starts": {
+            "_type": "DATE",
+            "date": "2027-12-01"
+          }
+        }
+      ],
+      "runningCosts": [
+        {
+          "name": "Refit",
+          "amount": {
+            "_type": "FIXED",
+            "value": 150000
+          },
+          "starts": {
+            "_type": "DATE",
+            "date": "2027-01-01"
+          },
+          "ends": {
+            "_type": "DATE",
+            "date": "2027-12-31"
+          },
+          "deductibleFrom": "BUSINESS_INCOME"
+        }
+      ]
+    }
+  ]
+}

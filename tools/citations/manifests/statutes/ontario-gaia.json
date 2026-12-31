@@ -1,0 +1,26 @@
+{
+  "act": "ONTARIO_GUARANTEED_ANNUAL_INCOME_ACT",
+  "area": "personal-benefit-oas-gis",
+  "provisions": [
+    "1(1) \"defined income\"",
+    "1(1) \"income for the base calendar year\"",
+    "1.1(1)",
+    "1.1(3)",
+    "2(1)(c)",
+    "2(1)(d)",
+    "3(1.1)(b)",
+    "5(2)",
+    "6(2)",
+    "6(3)",
+    "6(4)(a)",
+    "6(4)(b)",
+    "6(5)(a)",
+    "6(5)(b)",
+    "6(6)",
+    "7(2)",
+    "8(1)",
+    "8(2)",
+    "8(2)(a)"
+  ],
+  "pending": []
+}

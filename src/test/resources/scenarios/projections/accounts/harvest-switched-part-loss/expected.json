@@ -1,0 +1,11 @@
+{
+  "years[year=2026].household.accounts.invest.nominal.realizedGain": 450,
+  "years[year=2026].household.accounts.invest.nominal.harvestedLoss": 450,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 0,
+  "years[year=2027].household.accounts.invest.nominal.realizedGain": 904.5,
+  "years[year=2027].household.accounts.invest.nominal.harvestedLoss": 863.54,
+  "years[year=2027].household.accounts.invest.nominal.investments.bonds.value": 6961.96,
+  "years[year=2027].household.accounts.invest.nominal.investments.bonds.adjustedCostBase": 7326.46,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 40.96,
+  "years[year=2027].household.taxes.p1.nominal.taxableCapitalGains": 20.48
+}

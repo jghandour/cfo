@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.accounts.lira-alex.nominal.closing": 0,
+  "years[year=2026].household.accounts.rrsp-alex.nominal.deposits": 25000,
+  "years[year=2026].household.accounts.lira-sam.nominal.closing": 0,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 2103.28,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 2103.28,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 55793.44
+}

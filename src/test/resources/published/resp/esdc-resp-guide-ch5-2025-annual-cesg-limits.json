@@ -1,0 +1,111 @@
+{
+  "source": {
+    "publisher": "Employment and Social Development Canada",
+    "document": "Registered Education Savings Plan provider user guide, Chapter 5: The Canada Education Savings Grant",
+    "edition": "version 4.0 (page modified 2025-09-18)",
+    "section": "5.3. Annual CESG limits and grant room",
+    "url": "https://www.canada.ca/en/employment-social-development/services/student-financial-aid/education-savings/resp/resp-promoters/user-guide/chapter-5.html",
+    "read": "2026-12-11",
+    "stored": "esdc-resp-guide-ch5-cesg-2025-09.txt"
+  },
+  "quote": "Example: The annual Basic CESG limit and grant room, $1,000 of grant room has accumulated due to unused Basic CESG amounts being carried forward. An RESP could receive a total of $1,000 of Basic CESG in one year from a $5,000 RESP contribution made in respect of the beneficiary. In this scenario, the entire $5,000 of contributions would be eligible for a 20% payment of the Basic CESG. This allows the subscriber to catch up on the beneficiary’s grant room that was carried forward from previous years. The full $5,000 would be an assisted contribution. Example: The annual Additional CESG limit and grant room, the beneficiary is eligible to receive the 10% Additional CESG on the first $500 of contributions. $50 ($500 × 10%) of the Additional CESG is payable over and above the $1,000 of the Basic CESG shown in the previous example. This means the total CESG limit for that year is $1,050 for that beneficiary. The beneficiary is eligible to receive the 20% Additional CESG on the first $500 of contributions. $100 ($500 × 20%) of the Additional CESG is payable over and above the $1,000 of the Basic CESG shown in the previous example. This means the total CESG limit for that year would be $1,100 for that beneficiary.",
+  "notes": "Three cases from section 5.3 on 2025 thresholds ($57,375 and $114,750): $500 prior unused room plus $500 current-year room gives $1,000 room, and a $5,000 contribution earns $1,000 Basic CESG alone, $1,050 with 10% Additional CESG ($80,000 income), and $1,100 with 20% Additional CESG ($40,000 income). Birth date (under 17 at prior year-end) and contribution date are not named in the source.",
+  "cases": [
+    {
+      "name": "Basic CESG",
+      "request": {
+        "year": 2025,
+        "birthDate": "2019-01-01",
+        "priorUnusedCesgRoom": 500,
+        "contributions": [
+          {
+            "date": "2025-03-01",
+            "amount": 5000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$1,000 of grant room",
+          "path": "grants.basicCesgRoomAvailable",
+          "value": 1000
+        },
+        {
+          "as": "$1,000 of Basic CESG",
+          "path": "grants.basicCesg",
+          "value": 1000
+        },
+        {
+          "as": "full $5,000",
+          "path": "grants.assistedContributions",
+          "value": 5000
+        },
+        {
+          "as": "carried forward",
+          "path": "grants.unusedBasicCesgRoomEnd",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "10% Additional CESG",
+      "request": {
+        "year": 2025,
+        "birthDate": "2019-01-01",
+        "priorUnusedCesgRoom": 500,
+        "adjustedFamilyIncome": 80000,
+        "contributions": [
+          {
+            "date": "2025-03-01",
+            "amount": 5000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$1,000 of the Basic CESG",
+          "path": "grants.basicCesg",
+          "value": 1000
+        },
+        {
+          "as": "$50",
+          "path": "grants.additionalCesg"
+        },
+        {
+          "as": "$1,050",
+          "path": "grants.totalCesg"
+        }
+      ]
+    },
+    {
+      "name": "20% Additional CESG",
+      "request": {
+        "year": 2025,
+        "birthDate": "2019-01-01",
+        "priorUnusedCesgRoom": 500,
+        "adjustedFamilyIncome": 40000,
+        "contributions": [
+          {
+            "date": "2025-03-01",
+            "amount": 5000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$1,000 of the Basic CESG",
+          "path": "grants.basicCesg",
+          "value": 1000
+        },
+        {
+          "as": "$100",
+          "path": "grants.additionalCesg"
+        },
+        {
+          "as": "$1,100",
+          "path": "grants.totalCesg"
+        }
+      ]
+    }
+  ]
+}

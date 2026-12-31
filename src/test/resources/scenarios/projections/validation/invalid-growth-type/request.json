@@ -1,0 +1,76 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1970-03-01",
+      "retirementDate": "2030-01-01",
+      "lifeExpectancy": 90
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0.02,
+    "wageGrowthRate": 0.02,
+    "shelterRate": 0.02
+  },
+  "incomes": [
+    {
+      "id": "pay",
+      "name": "Pay",
+      "personId": "p1",
+      "_type": "SALARY",
+      "amount": {
+        "_type": "FIXED",
+        "value": 5000,
+        "growth": {
+          "_type": "SOMETIMES"
+        }
+      },
+      "frequency": "MONTHLY"
+    }
+  ],
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "food",
+        "name": "Food",
+        "amount": {
+          "_type": "FIXED",
+          "value": 500
+        },
+        "frequency": "MONTHLY"
+      }
+    ],
+    "transfers": [
+      {
+        "id": "save",
+        "name": "Save",
+        "amount": {
+          "_type": "FIXED",
+          "value": 100
+        },
+        "frequency": "MONTHLY",
+        "toAccountId": "savings"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0
+    },
+    {
+      "id": "savings",
+      "name": "Savings",
+      "_type": "SAVINGS",
+      "ownerId": "p1",
+      "balance": 0
+    }
+  ]
+}

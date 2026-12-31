@@ -1,0 +1,7 @@
+{
+  "years[year=2026].nominal.personalTax": 0,
+  "summary.estates[nominal.personId=p1].nominal.primaryWill": 50000,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 0,
+  "summary.estates[nominal.personId=p1].nominal.sharesFinalReturnTax": 0,
+  "summary.totals.nominal.income": 10000
+}

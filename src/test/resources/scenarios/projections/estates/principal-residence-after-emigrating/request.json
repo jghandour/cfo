@@ -1,0 +1,55 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1960-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 70,
+      "oas": {
+        "residencyYears": 40,
+        "periodsAbroad": [
+          {
+            "type": "CEASED_TO_RESIDE",
+            "from": "2028-07-01"
+          }
+        ]
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0
+    }
+  ],
+  "properties": [
+    {
+      "id": "home",
+      "name": "Home",
+      "type": "HOME",
+      "principalResidence": true,
+      "ownerId": "p1",
+      "value": 500000,
+      "adjustedCostBase": 300000,
+      "growth": {
+        "_type": "RATE",
+        "rate": 0
+      }
+    }
+  ]
+}

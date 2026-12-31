@@ -1,0 +1,9 @@
+{
+  "years[year=2026].trusts.alter-ego-trust.nominal.investments": 100000,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.taxableCapitalGains": 30000,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.federalTax": 9900,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.minimumTax.additionalTaxes": 2400,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.provincial.tax": 6159,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.totalTax": 16059,
+  "summary.milestones[type=END_OF_PLAN].nominal.familyShares": 83941
+}

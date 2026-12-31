@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.taxes.p2.nominal.federalDividendTaxCredit": 103.85,
+  "years[year=2027].household.taxes.p2.nominal.federalDividendTaxCredit": 103.85,
+  "years[year=2027].household.taxes.p2.nominal.federalSplitIncomeTax": 379.5,
+  "years[year=2027].household.taxes.p2.nominal.federalTax": 275.65,
+  "years[year=2027].household.taxes.p2.nominal.splitIncome": 1150,
+  "years[year=2027].household.taxes.p2.nominal.provincial.tax": 213.26,
+  "years[year=2026].household.taxes.p2.nominal.netIncome": 1150,
+  "years[year=2026].household.taxes.p2.nominal.income.nonEligibleDividends": 1000,
+  "years[year=2026].household.taxes.p2.nominal.t5Slips[payerId=opco].nonEligibleDividends": 1000,
+  "years[year=2027].household.taxes.p2.nominal.t5Slips[payerId=opco].nonEligibleDividends": 1000
+}

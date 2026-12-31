@@ -1,0 +1,151 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "IT-64R4 (Consolidated), Corporations: Association and Control (archived)",
+    "edition": "IT-64R4 (Consolidated), latest revision October 13, 2004",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it64r4-consolid/archived-corporations-association-control.html",
+    "read": "2026-11-11",
+    "section": "¶ 27, paragraph 256(1)(d), Example"
+  },
+  "quote": "Under paragraph 256(1)(d), two corporations are associated with each other if the following conditions exist: One of the corporations is controlled, directly or indirectly in any manner whatever, by a person. That person: is related to each member of a group of persons which controls, directly or indirectly in any manner whatever, the other corporation; and owns at least 25 per cent of the issued shares of any class—other than a “specified class” (discussed below after the final example)—of the capital stock of that other corporation. Example [Figure: Mr. X owns 100% of Corporation X and 25% of Corporation Y; Mr. Y (X's brother) 25%, Mrs. Z (X's sister) 25% and Mrs. X (X's spouse) 25% of Corporation Y.]",
+  "notes": "The figure, transcribed in the stored bulletin, as voting common shares. Mr. Y and Mrs. Z are siblings; Mrs. X is connected to them by marriage (s. 251(6)(b)).",
+  "request": {
+    "year": 2026,
+    "individuals": [
+      {
+        "id": "mr-x"
+      },
+      {
+        "id": "mr-y"
+      },
+      {
+        "id": "mrs-z"
+      },
+      {
+        "id": "mrs-x"
+      }
+    ],
+    "corporations": [
+      {
+        "id": "x",
+        "name": "Corporation X"
+      },
+      {
+        "id": "y",
+        "name": "Corporation Y"
+      }
+    ],
+    "periods": [
+      {
+        "startDate": "2026-01-01",
+        "relatedIndividuals": [
+          {
+            "personIds": [
+              "mr-x",
+              "mr-y"
+            ]
+          },
+          {
+            "personIds": [
+              "mr-x",
+              "mrs-z"
+            ]
+          },
+          {
+            "personIds": [
+              "mr-x",
+              "mrs-x"
+            ]
+          },
+          {
+            "personIds": [
+              "mr-y",
+              "mrs-z"
+            ]
+          },
+          {
+            "personIds": [
+              "mrs-x",
+              "mr-y"
+            ]
+          },
+          {
+            "personIds": [
+              "mrs-x",
+              "mrs-z"
+            ]
+          }
+        ],
+        "corporations": [
+          {
+            "corporationId": "x",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "mr-x",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          },
+          {
+            "corporationId": "y",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "mr-x",
+                "shareClassId": "common",
+                "shares": 25
+              },
+              {
+                "holderId": "mr-y",
+                "shareClassId": "common",
+                "shares": 25
+              },
+              {
+                "holderId": "mrs-z",
+                "shareClassId": "common",
+                "shares": 25
+              },
+              {
+                "holderId": "mrs-x",
+                "shareClassId": "common",
+                "shares": 25
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "two corporations are associated with each other",
+      "path": "associatedGroups",
+      "value": [
+        {
+          "corporationIds": [
+            "x",
+            "y"
+          ]
+        }
+      ]
+    }
+  ]
+}

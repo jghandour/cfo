@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.taxOwing": 4774.06,
+  "years[year=2027].nominal.taxOwing": -4774.06,
+  "years[year=2027].nominal.taxSettled": 4774.06,
+  "years[year=2026].household.taxes.p2.nominal.splitIncome": 11500,
+  "years[year=2027].household.taxes.p2.nominal.taxableIncome": 11500,
+  "years[year=2028].household.taxes.p2.nominal.taxableIncome": 11500,
+  "years[year=2026].nominal.income": 10000,
+  "years[year=2027].nominal.income": 10000,
+  "years[year=2028].nominal.income": 10000,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 0
+}

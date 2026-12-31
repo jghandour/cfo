@@ -1,0 +1,15 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "childCareElectedHigherIncomeId",
+      "message": "must be one of two in the request who are each other's supporting person"
+    },
+    {
+      "field": "people[0].childCarePayments[0].dependantId",
+      "message": "must be the id of a dependant in the request"
+    }
+  ]
+}

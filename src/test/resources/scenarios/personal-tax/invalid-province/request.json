@@ -1,0 +1,12 @@
+{
+  "year": 2026,
+  "people": [
+    {
+      "id": "p1",
+      "name": "Alex",
+      "province": "BC",
+      "age": 50,
+      "employmentIncome": 50000
+    }
+  ]
+}

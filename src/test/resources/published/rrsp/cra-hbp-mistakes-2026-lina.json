@@ -1,0 +1,74 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "The Home Buyers' Plan (HBP): Understanding eligibility and withdrawals",
+    "edition": "page modified 2026-02-17",
+    "section": "Common mistake #4: You cancel a withdrawal but are not eligible to do so",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/avoid-common-home-buyers-plan-mistakes.html",
+    "read": "2026-11-14",
+    "stored": "cra-hbp-mistakes-2026-02.txt"
+  },
+  "quote": "Lina withdrew $35,000 under the HBP in 2022 to buy a condo that was under construction. A year later, due to construction delays, she believes she needs to cancel her RRSP withdrawal as it is taking too long for her to take possession of the condo. But, Lina still plans on taking possession as soon as the condo is ready for her to move in. She returns the money to her RRSP and submits an RC471 Home Buyers' Plan (HBP) – Cancellation to the CRA. In 2024, once her condo is ready, Lina withdraws $60,000 under the HBP. Because her condo is still under construction, and she is still planning to take possession, Lina cannot cancel her original participation in the HBP. Her first withdrawal is still considered eligible. When she returned the $35,000 to her RRSP in 2023, it was treated as a new RRSP contribution. Also, the new $60,000 withdrawal is treated as a regular RRSP withdrawal. This means: the $35,000 was treated as a new RRSP contribution, which could lead to over-contribution taxes if she doesn’t have enough contribution room the $60,000 is added to her taxable income for 2024",
+  "notes": "The $35,000 received in 2022 stays an eligible amount (the page: \"still considered eligible\"; the condo, acquired after the completion date, October 1, 2023, deemed acquired before it by s. 146.01(2)(c)(ii)(A) on her agreement in effect then), so the request gives it as received. The $35,000 returned in 2023 is no cancellation (no excluded withdrawal: the amount is an eligible amount, s. 146.01(1) \"excluded withdrawal\" (b) excludes it) and isn't designated: a premium, the 2023 case. The HBP balance is $35,000 at the start of 2024, so the $60,000 fails \"regular eligible amount\" (i): the 2024 case. The temporary relief leaves no instalment in 2023 (the completion date's year, s. 146.01(4) A(a)(ii)) nor 2024 ((4.2)(a)). The birth date and the days are not in the source; the over-contribution tax depends on her room, which the page doesn't give (none given here).",
+  "cases": [
+    {
+      "name": "2023",
+      "request": {
+        "year": 2023,
+        "birthDate": "1990-01-01",
+        "homeBuyersPlan": {
+          "eligibleAmountsReceived": 35000,
+          "completionDate": "2023-10-01"
+        },
+        "contributions": [
+          {
+            "date": "2023-06-01",
+            "amount": 35000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "the $35,000 was treated as a new RRSP contribution",
+          "path": "deduction.contributionsAvailable",
+          "value": 35000
+        },
+        {
+          "as": "it was treated as a new RRSP contribution",
+          "path": "homeBuyersPlan.designatedRepayment",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "2024",
+      "request": {
+        "year": 2024,
+        "birthDate": "1990-01-01",
+        "homeBuyersPlan": {
+          "eligibleAmountsReceived": 35000,
+          "completionDate": "2023-10-01"
+        },
+        "withdrawals": [
+          {
+            "_type": "HOME_BUYERS_PLAN",
+            "date": "2024-05-01",
+            "amount": 60000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "the $60,000 is added to her taxable income for 2024",
+          "path": "withdrawals[0].income",
+          "value": 60000
+        },
+        {
+          "as": "the new $60,000 withdrawal is treated as a regular RRSP withdrawal",
+          "path": "withdrawals[0].homeBuyersPlanAmount",
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

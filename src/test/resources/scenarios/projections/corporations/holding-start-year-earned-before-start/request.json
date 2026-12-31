@@ -1,0 +1,75 @@
+{
+  "startDate": "2026-07-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2025-12-31",
+      "lifeExpectancy": 61
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 100000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "SUMMARY",
+            "balance": 365000,
+            "adjustedCostBase": 365000,
+            "annualReturnRate": 0,
+            "yields": {
+              "interestRate": 0.04
+            }
+          }
+        }
+      ],
+      "runningCosts": [
+        {
+          "name": "Accounting",
+          "amount": {
+            "_type": "FIXED",
+            "value": 10400
+          }
+        }
+      ]
+    }
+  ]
+}

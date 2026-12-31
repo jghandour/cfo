@@ -1,0 +1,73 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 62,
+      "opening": {
+        "tfsaRoom": 100000
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0,
+    "indexationRate": 0.02
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 50000
+    },
+    {
+      "id": "rrsp",
+      "name": "RRSP",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 500000
+      }
+    },
+    {
+      "id": "tfsa",
+      "name": "TFSA",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 0
+      }
+    }
+  ],
+  "drawdown": {
+    "incomeTargets": [
+      {
+        "id": "target-1",
+        "personId": "p1",
+        "ends": {
+          "_type": "AGE",
+          "personId": "p1",
+          "age": 62
+        },
+        "floor": {
+          "_type": "PROVINCIAL_BRACKET",
+          "bracket": 1
+        },
+        "depositToId": "tfsa"
+      }
+    ]
+  }
+}

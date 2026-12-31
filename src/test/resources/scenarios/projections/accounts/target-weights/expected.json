@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.accounts.investments.nominal.investments.bonds.value": 40000,
+  "years[year=2026].household.accounts.investments.nominal.investments.international.value": 20000,
+  "years[year=2026].household.accounts.investments.nominal.investments.stocks.value": 80000,
+  "years[year=2027].household.accounts.investments.nominal.realizedGain": 13125,
+  "years[year=2027].household.accounts.investments.nominal.personal.gainAtDeath": 32875,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 46000,
+  "years[year=2027].household.taxes.p1.nominal.taxableCapitalGains": 23000,
+  "years[year=2027].household.taxes.p1.nominal.totalTax": 180
+}

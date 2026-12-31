@@ -1,0 +1,6 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-investments.growth": 100000,
+  "years[year=2026].corporations.holdco.nominal.portfolioGrowth": 100000,
+  "summary.estates[nominal.personId=p1].nominal.secondaryWill": 1090250,
+  "summary.estates[nominal.personId=p1].nominal.shares": 1090250
+}

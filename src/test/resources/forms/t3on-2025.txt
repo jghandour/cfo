@@ -1,0 +1,198 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t3on/t3on-25e.pdf
+Form: T3ON
+Version: T3ON E (25)
+Downloaded: 2026-11-10
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+Protected B when completed
+Ontario Tax
+T3ON
+2025
+Complete this form for a trust resident in Ontario or for a non-resident trust that carries on a business through a permanent establishment in Ontario.
+Include a completed copy of this form with the trust's return.
+Taxable income (line 45 of the return)
+1
+Step 1 – Ontario tax on taxable income
+Graduated Rate Estates (GRE) or Qualified Disability Trusts (QDT)
+Use the amount on line 1 to determine which one of the following columns you have to complete.
+If the amount from line 1 is:
+$52,886
+or less
+more than $52,886,
+but not more than
+$105,775
+more than $105,775,
+but not more than
+$150,000
+more than $150,000,
+but not more than
+$220,000
+more
+than $220,000
+Enter the amount from line 1.
+Base amount– 0.00 – –
+52,886.00 105,775.00 –
+150,000.00 –
+220,000.00
+Line 2 minus line 3 = = = = =
+Rate 5.05% × × 9.15% 11.16% 12.16% × × ×
+13.16%
+Line 4 multiplied by line 5= = = = =
+Tax on base amount + + 0.00 2,670.74 + + +
+7,510.09 12,445.60 20,957.60
+Line 6 plus line 7
+Ontario tax on taxable income = = = = =
+Trusts other than GRE and QDT
+Ontario tax on taxable income: (amount from line 1) 20.53%
+× =
+Step 2 – Donations and gifts tax credit
+Total donations and gifts:
+Line 14 of Schedule 11A
+13412
+On the first $200 or less (line 16 of Schedule 11A) 5.05%
+× =
+On the remainder (applies to GRE and QDT only – line 17 of Schedule 11A) 11.16%
+× = +
+On the remainder (applies to all other trusts – line 17 of Schedule 11A) 17.41%
+× = +
+Add lines 10 to 12. Donations and gifts tax credit
+13414 = •
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+Step 3 – Ontario Tax
+Enter the amount from line 8 or line 9 above. •
+13401 Ontario recovery tax (line 43 of Form T3QDT-WS) 13404 +•
+Subtotal
+Line 14 plus line 15 =
+Donations and gifts tax credit (line 13)–
+Subtotal
+Line 16 minus line 17 (if negative, enter "0")=
+14
+15
+16
+17
+18
+Enter the amount from line 37 of Chart 1 on page 2.–
+Ontario minimum tax carryover:
+Enter the amount from line 18.
+Subtotal
+Line 19 minus line 20 (if negative, enter "0") =
+13419 Enter the amount from line 20 of Schedule 11. 24.63%
+× =
+19
+20
+21
+22
+Enter the amount from line 21 or 22, whichever is less.
+13416 – •
+Subtotal
+13405 Line 18 minus line 23 (if negative, enter "0") =
+Ontario surtax:
+Applies to GRE and QDT only, otherwise enter "0" on line 27.
+(Line 24 20%
+minus $5,710) × (if negative, enter "0") =
+25
+(Line 24 36%
+minus $7,307) × (if negative, enter "0") = +
+26
+Total surtax
+13410 Line 25 plus line 26 = +•
+Subtotal
+Add line 24 plus line 27. =
+Ontario dividend tax credit:
+Enter the amount from line 37 of Chart 1.–
+Subtotal
+Line 28 minus line 29. If negative, enter "0".=
+23
+24
+27
+28
+29
+30
+Continue on the next page.
+T3ON E (25) (Ce formulaire est disponible en français.) Page 1 of 2
+
+=== page 2
+Protected B when completed
+Step 3 – Ontario Tax (continued)
+Enter the amount from line 30 on the previous page.
+30
+Ontario additional tax for minimum tax purposes:
+If you entered an amount other than "0" on line 64 of Schedule 12, enter your Ontario additional tax for minimum tax
+purposes from line 48 of Chart 2. 13402 +•
+Subtotal
+Line 30 plus line 31 =
+13430 Ontario foreign tax credit (from Form T3 PFT, T3 Provincial or Territorial Foreign Tax Credit)– •
+Ontario tax
+13460 Line 32 minus line 33 (if negative, enter "0") =
+31
+32
+33
+34
+Enter the amount from line 34 on line 48 of the return.
+Chart 1 – Ontario dividend tax credit calculation
+Line 24 of Schedule 8 36.3158%
+× = •
+13418 Line 31 of Schedule 8 22.895%
+× = 13415 +•
+Total credits
+Add line 35 and line 36. =
+35
+36
+37
+Enter the amount from line 37 on line 20 and line 29.
+Chart 2 – Ontario additional tax for minimum tax purposes
+If you entered an amount greater than "0" on line 64 of Schedule 12, complete this calculation.
+Ontario basic additional tax
+Line 64 of Schedule 12 × =
+24.63%
+38
+Ontario surtax on additional tax
+Surtax on additional tax (applies to trusts other than GRE and QDT)
+Amount from line 38 × =
+56%
+39
+Surtax on additional tax
+(lines 40 to 46 apply only to GRE or QDT. Other trusts should leave those lines blank, enter “0” on line 47, and continue at line 48.)
+Amount from line 38
+Enter amount from line 24. +
+Add lines 40 and 41. =
+40
+41
+42
+Complete lines 43 to 47 only if the amount on line 42 is more than $5,710. Otherwise, enter the amount from line 38 on line 48.
+20%
+minus $5,710) × =
+(Line 42 (Line 42 36%
+minus $7,307) × (if negative, enter "0")= +
+Add lines 43 and 44. =
+Amount from line 27–
+Line 45 minus line 46 =
+Total surtax on additional tax
+Add lines 38, 39, and 47.
+43
+44
+45
+46
+47
+48
+Enter the amount from line 48 on line 31 of this form.
+If you have any questions...
+If you have other questions, visit the Canada Revenue Agency (CRA) website at canada.ca/taxes, or call the CRA at 1-800-959-8281.
+See the privacy notice on your return.
+T3ON E (25) Page 2 of 2
+
+

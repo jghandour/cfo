@@ -1,0 +1,31 @@
+{
+  "year": 2026,
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "investmentIncome": {
+        "capitalGains": 40000
+      },
+      "dividendsPaid": {
+        "capital": 10000
+      },
+      "capitalDividendAccountDays": [
+        {
+          "date": "2026-03-31",
+          "capitalDividendsPaid": 10000,
+          "separateDividend": true
+        },
+        {
+          "date": "2026-06-30",
+          "capitalGains": 40000
+        }
+      ],
+      "opening": {
+        "notional": {
+          "nonEligibleRdtoh": 10000
+        }
+      }
+    }
+  ]
+}

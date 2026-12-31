@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "benefitYear",
+      "message": "must be 2025 or later: no earlier year's figures are stored"
+    }
+  ]
+}

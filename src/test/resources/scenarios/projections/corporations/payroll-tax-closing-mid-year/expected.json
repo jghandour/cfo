@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.netWorth.corporations": 397969.86,
+  "years[year=2027].nominal.netWorth.corporations": 397969.86,
+  "years[year=2026].corporations.opco.nominal.payrollTax": 2030.14,
+  "years[year=2026].corporations.opco.nominal.activeBusinessIncome": -602030.14,
+  "years[year=2026].household.income.nominal.salary": 600000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule53.grip": 0,
+  "summary.estates[nominal.personId=p1].nominal.shares": 397969.86,
+  "summary.milestones[type=TODAY].nominal.corporations": 1000000,
+  "summary.totals.nominal.income": 600000,
+  "years[year=2026].corporations.opco.nominal.accounts.opco-chequing.withdrawals": 1000000
+}

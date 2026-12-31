@@ -1,0 +1,95 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Sam",
+      "birthDate": "1990-01-01",
+      "retirementDate": "2027-01-01",
+      "lifeExpectancy": 37,
+      "opening": {
+        "rrspRoom": 20000
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0
+  },
+  "incomes": [
+    {
+      "_type": "SALARY",
+      "id": "salary",
+      "name": "Salary",
+      "personId": "p1",
+      "amount": {
+        "_type": "FIXED",
+        "value": 10
+      },
+      "frequency": "BIWEEKLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-01-02"
+      }
+    },
+    {
+      "_type": "SALARY",
+      "id": "into-rrsp",
+      "name": "Into the RRSP",
+      "personId": "p1",
+      "amount": {
+        "_type": "FIXED",
+        "value": 5000
+      },
+      "frequency": "SINGLE",
+      "daysInPayPeriod": 365,
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-02-26"
+      },
+      "toAccountId": "rrsp"
+    },
+    {
+      "_type": "SALARY",
+      "id": "bonus",
+      "name": "Bonus",
+      "personId": "p1",
+      "bonusToId": "salary",
+      "amount": {
+        "_type": "FIXED",
+        "value": 2600
+      },
+      "frequency": "SINGLE",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-03-06"
+      }
+    }
+  ],
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "rrsp",
+      "name": "RRSP",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 0,
+        "annualReturnRate": 0
+      }
+    }
+  ]
+}

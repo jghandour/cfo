@@ -1,0 +1,15 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "bands[1].starts.personId",
+      "message": "must name a taxpayer in the plan"
+    },
+    {
+      "field": "bands[0].personId",
+      "message": "must name a taxpayer in the plan"
+    }
+  ]
+}

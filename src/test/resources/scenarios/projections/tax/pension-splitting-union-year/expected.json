@@ -1,0 +1,8 @@
+{
+  "years[year=2026].nominal.sources.requiredWithdrawals": 47619.05,
+  "years[year=2026].household.taxes.p1.nominal.splitPensionDeduction": 11618.95,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 1516.18,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 0,
+  "years[year=2027].nominal.sources.requiredWithdrawals": 47619.05,
+  "years[year=2027].household.taxes.p1.nominal.splitPensionDeduction": 23809.3
+}

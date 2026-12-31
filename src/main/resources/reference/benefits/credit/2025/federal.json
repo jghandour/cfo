@@ -1,0 +1,85 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "GST/HST credit (ITA s. 122.5) for the benefit year July 2025 to June 2026, on 2024 adjusted family net income, paid quarterly (July, October, January, April); all of it in July when a quarter would be under $50. The formula is 2026's file's, without the Canada Groceries and Essentials Benefit's increase (s. 122.5(3.005) is for the months from July 2026): the regular amounts of s. 122.5(3).",
+      "CRA's amounts for base year 2024: $349 for the individual and for their spouse (or first child), $184 for each other child and the single supplement, the supplement phased in over $11,337 and the credit reduced over $45,521 (its payment amounts by base year). They are s. 122.5(3)'s $213, $213, $112, $112, $6,911 and $27,749, each indexed every year from 2003 by s. 117.1(1)(a) on the year before's amount before s. 117.1(3)'s rounding, with CRA's published ratios (1.6, 3.3, 1.7, 2.2, 2.2, 1.9, 2.5, 0.6, 1.4, 2.8, 2.0, 0.9, 1.7, 1.3, 1.4, 1.5, 2.2, 1.9, 1.0, 2.4, 6.3, 4.7 and 2.7%, its indexation page), unrounded $349.42, $183.73, $11,337.24 and $45,521.20 here, which round to CRA's. Worked forward from the Act's amounts, as the reference model does (SalesTaxCreditLaw.federal).",
+      "additionalPayment: the one-time additional deemed payment of January 2026 (ITA s. 122.5(3.004), the month and the 2024 taxation year by (4.4)): 0.25 × (A − B) − C, A the total of $1,047 for the individual, $1,047 for the qualified relation or, without one, for an eligible dependant, $552 for each other qualified dependant and, without a qualified relation, $552 with a dependant or the lesser of $552 and 6% of income over $11,337 without; B 15% of adjusted income over $45,521; C the amount deemed paid under (3) in the month (nil where (3.2) deems it paid in July instead). The Act's amounts, not indexed. For a shared-custody parent, (3.05): half the total of the formula with and without the children shared, each nil where negative (s. 257)."
+    ]
+  },
+  "year": 2025,
+  "individual": 349,
+  "spouse": 349,
+  "child": 184,
+  "singleSupplement": 184,
+  "singleSupplementThreshold": 11337,
+  "singleSupplementRate": 0.02,
+  "threshold": 45521,
+  "reductionRate": 0.05,
+  "increase": null,
+  "regular": {
+    "individual": 349,
+    "spouse": 349,
+    "child": 184,
+    "singleSupplement": 184,
+    "singleSupplementThreshold": 11337,
+    "threshold": 45521
+  },
+  "smallQuarterlyPayment": 50,
+  "additionalPayment": {
+    "month": "2026-01",
+    "share": 0.25,
+    "amounts": {
+      "individual": 1047,
+      "spouse": 1047,
+      "child": 552,
+      "singleSupplement": 552,
+      "singleSupplementThreshold": 11337,
+      "singleSupplementRate": 0.06,
+      "threshold": 45521,
+      "reductionRate": 0.15
+    }
+  },
+  "indexing": {
+    "ratioDecimals": 3,
+    "roundTo": 1,
+    "rounding": "HALF_UP"
+  },
+  "unrounded": {
+    "regular": {
+      "individual": 349.4185931147,
+      "spouse": 349.4185931147,
+      "child": 183.731842389,
+      "singleSupplement": 183.731842389,
+      "singleSupplementThreshold": 11337.2389531257,
+      "threshold": 45521.2044147426
+    }
+  },
+  "sources": [
+    {
+      "name": "CRA - GST/HST credit payment amounts by base year (2024: $349, $184, $11,337, $45,521; 2025: the increased amounts)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/goods-services-tax-harmonized-sales-tax-gst-hst-credit/goods-services-tax-harmonized-sales-tax-gst-hst-credit-payment-amounts-tax-year-2016.html",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "name": "Income Tax Act, s. 122.5 (the formula: 2% phase-in of the single supplement, 5% reduction)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.5.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Income Tax Act, s. 117.1(1) and (3) (each amount adjusted from the year before's unrounded, to the dollar)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-117.1.html",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "CRA - Indexation adjustment for personal income tax and benefit amounts (the s. 117.1 ratio of each year)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "Income Tax Act, s. 122.5(3.004), (3.05) and (4.4) (the January 2026 additional payment)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.5.html",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}

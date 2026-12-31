@@ -1,0 +1,11 @@
+{
+  "years[year=2026].corporations.holdco.nominal.harvestedGain": 20000,
+  "years[year=2026].corporations.holdco.nominal.harvestedLoss": 20000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.taxableCapitalGains": 0,
+  "years[year=2027].corporations.holdco.nominal.harvestedGain": 20000,
+  "years[year=2027].corporations.holdco.nominal.harvestedLoss": 9000,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule6.capitalGainsOrLosses": 11000,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule6.taxableCapitalGains": 5500,
+  "years[year=2028].corporations.holdco.nominal.accounts.holdco-investments.closing": 72900,
+  "years[year=2028].corporations.holdco.nominal.accounts.holdco-investments.adjustedCostBase": 81000
+}

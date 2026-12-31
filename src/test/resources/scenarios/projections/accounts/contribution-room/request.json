@@ -1,0 +1,188 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1980-01-01",
+      "retirementDate": "2027-12-31",
+      "lifeExpectancy": 47,
+      "opening": {
+        "rrspRoom": 15000
+      }
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1982-01-01",
+      "retirementDate": "2027-12-31",
+      "lifeExpectancy": 45,
+      "opening": {
+        "rrspRoom": 1000,
+        "tfsaRoom": 1000
+      }
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "rrsp-alex",
+        "name": "RRSP Alex",
+        "amount": {
+          "_type": "FIXED",
+          "value": 5000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "toAccountId": "rrsp-alex"
+      },
+      {
+        "id": "spousal",
+        "name": "Spousal RRSP Sam",
+        "amount": {
+          "_type": "FIXED",
+          "value": 12000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "toAccountId": "spousal-sam"
+      },
+      {
+        "id": "spousal-2027",
+        "name": "Spousal RRSP Sam 2027",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-03-01"
+        },
+        "toAccountId": "spousal-sam"
+      },
+      {
+        "id": "group-sam",
+        "name": "Group RRSP Sam",
+        "amount": {
+          "_type": "FIXED",
+          "value": 2000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "toAccountId": "group-sam"
+      },
+      {
+        "id": "tfsa-sam-1",
+        "name": "TFSA Sam 1",
+        "amount": {
+          "_type": "FIXED",
+          "value": 600
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "toAccountId": "tfsa-sam-1"
+      },
+      {
+        "id": "tfsa-sam-2",
+        "name": "TFSA Sam 2",
+        "amount": {
+          "_type": "FIXED",
+          "value": 600
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "toAccountId": "tfsa-sam-2"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 100000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "rrsp-alex",
+      "name": "RRSP Alex",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 0
+      }
+    },
+    {
+      "id": "spousal-sam",
+      "name": "Spousal RRSP Sam",
+      "_type": "SPOUSAL_RRSP",
+      "ownerId": "p2",
+      "contributorId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 0
+      }
+    },
+    {
+      "id": "group-sam",
+      "name": "Group RRSP Sam",
+      "_type": "GROUP_RRSP",
+      "ownerId": "p2",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 0
+      }
+    },
+    {
+      "id": "tfsa-sam-1",
+      "name": "TFSA Sam 1",
+      "_type": "TFSA",
+      "ownerId": "p2",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 0
+      }
+    },
+    {
+      "id": "tfsa-sam-2",
+      "name": "TFSA Sam 2",
+      "_type": "TFSA",
+      "ownerId": "p2",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 0
+      }
+    }
+  ]
+}

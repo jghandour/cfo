@@ -1,0 +1,104 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2028-01-01",
+      "lifeExpectancy": 52
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0
+        }
+      ]
+    },
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "associatedGroup": "family",
+      "closes": {
+        "_type": "DATE",
+        "date": "2026-06-30"
+      },
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON",
+          "paidUpCapital": 100
+        }
+      ],
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true,
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 100000
+        }
+      ]
+    }
+  ],
+  "interCorporateLoans": [
+    {
+      "id": "loan-1",
+      "name": "HoldCo loan repaid at OpCo closing",
+      "lenderId": "holdco",
+      "borrowerId": "opco",
+      "advances": [
+        {
+          "amount": 80000
+        }
+      ],
+      "interestRate": 0.05,
+      "interestDeductible": false
+    }
+  ]
+}

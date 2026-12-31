@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.netWorth.household": 96333.88,
+  "years[year=2027].nominal.netWorth.household": 96333.88,
+  "years[year=2026].household.taxes.p1.nominal.federalDividendTaxCredit": 5192.31,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 1833.06,
+  "years[year=2026].nominal.taxOwing": 3666.12,
+  "years[year=2027].nominal.taxSettled": 3666.12,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 57500,
+  "years[year=2026].nominal.income": 100000,
+  "years[year=2026].corporations.opco.nominal.cash": 0,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 50000
+}

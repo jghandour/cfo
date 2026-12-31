@@ -1,0 +1,468 @@
+{
+  "source": {
+    "publisher": "Ontario Ministry of Finance",
+    "document": "Ontario Guaranteed Annual Income System benefit rates",
+    "edition": "April 1, 2026 to June 30, 2026, Ages 65 to 74 benefit rates (XLSX)",
+    "section": "Table 3: 65 to 74 - Married, One Pensioner",
+    "url": "https://data.ontario.ca/dataset/ontario-guaranteed-annual-income-system-benefit-rates",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Each case is a row: Annual Income Private (min.) (the base calendar year's income, as the GIS counts it; a couple's combined) is the request's income, the row's OAS the recipient's full monthly pension where the Act's case (c) reads it (s. 2(4)(c): 12 times the maximum pension).",
+    "Rows are picked: the first three and last two, about every twelfth, either side of where GAINS ends, and the first paying less than $2.50.",
+    "A row whose GAINS is over zero and under $2.50 is the table's; the Act pays $2.50 (s. 5(4), quoted beside it as the law's figure), which the engine is held to.",
+    "The table's GIS column is ESDC's amount for the quarter, as Ontario prints it beside GAINS."
+  ],
+  "cases": [
+    {
+      "quote": "Annual Income Private (min.) 0.00, Annual Income Private (max.) 4095.99, GAINS 90.00, GIS 1109.85, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 0,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 90.00",
+          "value": 90
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 1109.85",
+          "value": 1109.85
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 4096.00, Annual Income Private (max.) 4191.99, GAINS 90.00, GIS 1108.85, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 4096,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 90.00",
+          "value": 90
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 1108.85",
+          "value": 1108.85
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 4192.00, Annual Income Private (max.) 4287.99, GAINS 90.00, GIS 1107.85, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 4192,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 90.00",
+          "value": 90
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 1107.85",
+          "value": 1107.85
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 10240.00, Annual Income Private (max.) 10271.99, GAINS 76.50, GIS 1017.85, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 10240,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 76.50",
+          "value": 76.5
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 1017.85",
+          "value": 1017.85
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 13200.00, Annual Income Private (max.) 13215.99, GAINS 45.50, GIS 925.85, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 13200,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 45.50",
+          "value": 45.5
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 925.85",
+          "value": 925.85
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 16128.00, Annual Income Private (max.) 16175.99, GAINS 15.00, GIS 833.85, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 16128,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 15.00",
+          "value": 15
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 833.85",
+          "value": 833.85
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 17376.00, Annual Income Private (max.) 17423.99, GAINS 2.00, GIS 794.85, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 17376,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 2.00",
+          "value": 2,
+          "law": {
+            "provision": "Ontario Guaranteed Annual Income Act, R.S.O. 1990, c. O.17, s. 5(4)",
+            "words": "Where the increment to which a beneficiary is entitled in any month is more than zero and less than $2.50, the beneficiary shall be paid an increment in the amount of $2.50 for that month.",
+            "value": 2.5
+          }
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 794.85",
+          "value": 794.85
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 17536.00, Annual Income Private (max.) 17567.99, GAINS 0.50, GIS 789.85, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 17536,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.50",
+          "value": 0.5,
+          "law": {
+            "provision": "Ontario Guaranteed Annual Income Act, R.S.O. 1990, c. O.17, s. 5(4)",
+            "words": "Where the increment to which a beneficiary is entitled in any month is more than zero and less than $2.50, the beneficiary shall be paid an increment in the amount of $2.50 for that month.",
+            "value": 2.5
+          }
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 789.85",
+          "value": 789.85
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 17568.00, Annual Income Private (max.) 17615.99, GAINS 0.00, GIS 788.85, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 17568,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 788.85",
+          "value": 788.85
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 19072.00, Annual Income Private (max.) 19103.99, GAINS 0.00, GIS 741.85, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 19072,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 741.85",
+          "value": 741.85
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 22752.00, Annual Income Private (max.) 22799.99, GAINS 0.00, GIS 649.94, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 22752,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 649.94",
+          "value": 649.94
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 27168.00, Annual Income Private (max.) 27215.99, GAINS 0.00, GIS 557.94, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 27168,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 557.94",
+          "value": 557.94
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 31584.00, Annual Income Private (max.) 31631.99, GAINS 0.00, GIS 465.94, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 31584,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 465.94",
+          "value": 465.94
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 36000.00, Annual Income Private (max.) 36047.99, GAINS 0.00, GIS 373.94, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 36000,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 373.94",
+          "value": 373.94
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 40416.00, Annual Income Private (max.) 40463.99, GAINS 0.00, GIS 281.94, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 40416,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 281.94",
+          "value": 281.94
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 44832.00, Annual Income Private (max.) 44879.99, GAINS 0.00, GIS 189.94, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 44832,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 189.94",
+          "value": 189.94
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 49248.00, Annual Income Private (max.) 49295.99, GAINS 0.00, GIS 97.94, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 49248,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 97.94",
+          "value": 97.94
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 53664.00, Annual Income Private (max.) 53711.99, GAINS 0.00, GIS 5.94, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 53664,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 5.94",
+          "value": 5.94
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 53856.00, Annual Income Private (max.) 53903.99, GAINS 0.00, GIS 1.94, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 53856,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 1.94",
+          "value": 1.94
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 53904.00, Annual Income Private (max.) 53951.99, GAINS 0.00, GIS 0.94, OAS 743.05",
+      "request": {
+        "month": "2026-04",
+        "province": "ON",
+        "spouse": "WITHOUT_OAS",
+        "income": 53904,
+        "fullOasPension": 743.05
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 0.94",
+          "value": 0.94
+        }
+      ]
+    }
+  ]
+}

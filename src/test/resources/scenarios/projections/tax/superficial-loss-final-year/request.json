@@ -1,0 +1,194 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 60,
+      "opening": {
+        "tfsaRoom": 100000
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "car",
+        "name": "Car",
+        "amount": {
+          "_type": "FIXED",
+          "value": 20000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-02-01"
+        },
+        "fromAccountId": "fund"
+      }
+    ],
+    "transfers": [
+      {
+        "id": "march-sale",
+        "name": "March sale",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "fromAccountId": "xeqt",
+        "toAccountId": "chequing"
+      },
+      {
+        "id": "holdco-buys",
+        "name": "HoldCo buys",
+        "amount": {
+          "_type": "FIXED",
+          "value": 4000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-10"
+        },
+        "fromAccountId": "holdco-chequing",
+        "toAccountId": "holdco-investments"
+      }
+    ]
+  },
+  "incomes": [
+    {
+      "id": "salary",
+      "name": "Salary",
+      "personId": "p1",
+      "_type": "SALARY",
+      "amount": {
+        "_type": "FIXED",
+        "value": 60000
+      },
+      "frequency": "YEARLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-01-15"
+      }
+    }
+  ],
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 20000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "xeqt",
+      "name": "XEQT account",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "xeqt-equity",
+            "name": "All-equity ETF",
+            "balance": 30000,
+            "annualReturnRate": 0,
+            "security": "XEQT",
+            "adjustedCostBase": 45000
+          }
+        ]
+      }
+    },
+    {
+      "id": "fund",
+      "name": "Fund account",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "fund-equity",
+            "name": "Fund",
+            "balance": 40000,
+            "annualReturnRate": 0,
+            "adjustedCostBase": 20000
+          }
+        ]
+      }
+    },
+    {
+      "id": "tfsa",
+      "name": "TFSA",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "tfsa-equity",
+            "name": "All-equity ETF",
+            "balance": 0,
+            "annualReturnRate": 0,
+            "security": "XEQT"
+          }
+        ]
+      }
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 50000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "holdco-equity",
+                "name": "All-equity ETF",
+                "balance": 0,
+                "annualReturnRate": 0,
+                "security": "XEQT",
+                "adjustedCostBase": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

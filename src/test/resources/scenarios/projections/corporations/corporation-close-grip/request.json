@@ -1,0 +1,125 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-06-30",
+      "lifeExpectancy": 51
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "associatedGroup": "family",
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        }
+      ],
+      "shareholders": [
+        {
+          "holderId": "holdco-a",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 75
+            }
+          ]
+        },
+        {
+          "holderId": "holdco-b",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 25
+            }
+          ]
+        }
+      ],
+      "closes": {
+        "_type": "DATE",
+        "date": "2026-06-30"
+      },
+      "opening": {
+        "notional": {
+          "cda": 10000,
+          "grip": 40000,
+          "eligibleRdtoh": 5000,
+          "nonEligibleRdtoh": 3000
+        }
+      },
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 100000,
+          "annualReturnRate": 0
+        }
+      ]
+    },
+    {
+      "id": "holdco-a",
+      "name": "HoldCo A",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-a-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    },
+    {
+      "id": "holdco-b",
+      "name": "HoldCo B",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-b-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ]
+}

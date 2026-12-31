@@ -1,0 +1,136 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "IT-64R4 (Consolidated), Corporations: Association and Control (archived)",
+    "edition": "IT-64R4 (Consolidated), latest revision October 13, 2004",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it64r4-consolid/archived-corporations-association-control.html",
+    "read": "2026-11-11",
+    "section": "¶ 34, Parent Deemed to Own Shares of Child – Subsection 256(1.3), Example"
+  },
+  "quote": "Corporation A is controlled by Mr. X and Corporation B is controlled by an inter vivos trust for the benefit of his two children who are under 18 years of age. The children are income and capital beneficiaries of the trust. The provisions of paragraph 256(1.2)(f) will apply to deem the children to own the shares of Corporation B. Since the provisions of paragraph 256(1.2)(f) are applicable for the purposes of subsections 256(1) to (5), subsection 256(1.3) would then apply to deem Mr. X to own those shares deemed to be owned by the children and thus Corporation A and Corporation B would be associated with each other under paragraph 256(1)(b) because they are controlled by the same person, Mr. X.",
+  "notes": "Mr. X and the trust each hold all of their corporation's voting common shares; the children born in 2015 and 2017, beneficiaries whose shares the bulletin doesn't fix, so discretionary (the request's default, s. 256(1.2)(f)(ii)).",
+  "request": {
+    "year": 2026,
+    "individuals": [
+      {
+        "id": "mr-x"
+      },
+      {
+        "id": "child-1",
+        "birthDate": "2015-03-01",
+        "parentIds": [
+          "mr-x"
+        ]
+      },
+      {
+        "id": "child-2",
+        "birthDate": "2017-06-01",
+        "parentIds": [
+          "mr-x"
+        ]
+      }
+    ],
+    "corporations": [
+      {
+        "id": "a",
+        "name": "Corporation A"
+      },
+      {
+        "id": "b",
+        "name": "Corporation B"
+      }
+    ],
+    "trusts": [
+      {
+        "id": "trust",
+        "beneficiaries": [
+          {
+            "id": "child-1"
+          },
+          {
+            "id": "child-2"
+          }
+        ]
+      }
+    ],
+    "periods": [
+      {
+        "startDate": "2026-01-01",
+        "relatedIndividuals": [
+          {
+            "personIds": [
+              "mr-x",
+              "child-1"
+            ]
+          },
+          {
+            "personIds": [
+              "mr-x",
+              "child-2"
+            ]
+          },
+          {
+            "personIds": [
+              "child-1",
+              "child-2"
+            ]
+          }
+        ],
+        "corporations": [
+          {
+            "corporationId": "a",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "mr-x",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          },
+          {
+            "corporationId": "b",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "trust",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "Corporation A and Corporation B would be associated with each other under paragraph 256(1)(b)",
+      "path": "associatedGroups",
+      "value": [
+        {
+          "corporationIds": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    }
+  ]
+}

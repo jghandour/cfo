@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.income.nominal.salary": 40131.98,
+  "years[year=2026].nominal.payrollDeductions": 2387.85,
+  "years[year=2026].nominal.taxWithheld": 4495.14,
+  "years[year=2026].corporations.holdco.nominal.cash": 0.02,
+  "years[year=2027].corporations.holdco.nominal.cash": 0.02,
+  "years[year=2027].household.taxes.p1.nominal.taxableIncome": 9868.02,
+  "years[year=2026].corporations.opco.nominal.salariesOwing": 9868.02,
+  "years[year=2027].corporations.opco.nominal.salariesOwing": 9868.02,
+  "years[year=2026].corporations.opco.nominal.accounts.opco-chequing.withdrawals": 59506.85,
+  "years[year=2026].household.taxes.p1.nominal.schedule8.overpayment": 208.25
+}

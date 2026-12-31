@@ -1,0 +1,47 @@
+{
+  "slug": "personal-benefit-child",
+  "entries": [
+    {
+      "id": "child-benefit-exemptions-and-status",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "122.6 \"eligible individual\"" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses tax exemption under s. 149(1)(a) or (b), a non-resident cohabiting spouse of a s. 250(1) deemed resident, a child under the Children's Special Allowances Act, a child whose spouse claims the spouse amount (s. 118(1) B(a)), or citizenship/immigration status (RC66 Steps 4-5, RC66SCH); every recipient is taken as meeting status and the benefits are worked out as if none of the exclusions applied.",
+      "reason": "Household financial plans do not model diplomatic/tax-exempt individuals, children's special allowances, married minor children, or immigration status."
+    },
+    {
+      "id": "child-benefit-within-year-moves-and-second-absence",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "ONTARIO_TAXATION_ACT", "section": "104(2)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The request carries one province (at the benefit year's start) and one departure/return pair; a move to another province or a second period abroad within the same benefit year is not expressed.",
+      "reason": "Single-province annual benefit requests keep the API bounded for household plans."
+    },
+    {
+      "id": "child-benefit-planning-standalone-fields",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.personal.benefit.child.ChildBenefitCalculator$ChildBenefitRequest$Child.disabilityTaxCreditYears"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The projection models a dependant's disability tax credit as a single flag across all years (rather than a per-year list).",
+      "reason": "Standalone-only calculator overrides that have no separate field in a household plan."
+    }
+  ]
+}

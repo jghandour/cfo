@@ -1,0 +1,654 @@
+{
+  "defaultMinBranchPercent": 95.0,
+  "calculators": [
+    {
+      "calculator": "com.jagsits.financial.accounting.gifi.GifiCalculator",
+      "tests": [
+        "com.jagsits.financial.accounting.gifi.GifiCalculatorTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/accounting/gifi/DefaultGifiCalculator",
+        "com/jagsits/financial/accounting/gifi/DefaultGifiNormalizer",
+        "com/jagsits/financial/accounting/gifi/ValidGifiBooks$Validator"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.accounting.compliance.ComplianceCalculator",
+      "tests": [
+        "com.jagsits.financial.accounting.compliance.ComplianceCalculatorTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/accounting/compliance/DefaultComplianceCalculator",
+        "com/jagsits/financial/accounting/compliance/DefaultComplianceNormalizer",
+        "com/jagsits/financial/accounting/compliance/OntarioCompliance",
+        "com/jagsits/financial/accounting/compliance/ValidComplianceDates$Validator"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.accounting.reconcile.ReconcileCalculator",
+      "tests": [
+        "com.jagsits.financial.accounting.reconcile.ReconcileCalculatorTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/accounting/reconcile/DefaultReconcileCalculator",
+        "com/jagsits/financial/accounting/reconcile/DefaultReconcileNormalizer",
+        "com/jagsits/financial/accounting/reconcile/KnownFiledCorporations$Validator"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.estate.ProbateCalculator",
+      "tests": [
+        "com.jagsits.financial.estate.ProbateCalculatorTest",
+        "com.jagsits.financial.estate.ProbatePublishedExamplesTest",
+        "com.jagsits.financial.estate.ProbateWorkedExamplesTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/estate/DefaultProbateCalculator",
+        "com/jagsits/financial/estate/DefaultProbateNormalizer",
+        "com/jagsits/financial/estate/OntarioEstateAdministrationTax",
+        "com/jagsits/financial/estate/OntarioEstateInformationReturn",
+        "com/jagsits/financial/estate/ProbateGrantedAfterApplication"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.hst.HstCalculator",
+      "tests": [
+        "com.jagsits.financial.hst.HstCalculatorTest",
+        "com.jagsits.financial.hst.HstPublishedExamplesTest",
+        "com.jagsits.financial.hst.HstFormLinesTest",
+        "com.jagsits.financial.hst.HstRulesAndTablesTest",
+        "com.jagsits.financial.hst.HstValidationTest",
+        "com.jagsits.financial.hst.HstWorkedExamplesTest",
+        "com.jagsits.financial.hst.HstReportingWorkedExamplesTest",
+        "com.jagsits.financial.hst.HstQuickMethodWorkedExamplesTest",
+        "com.jagsits.financial.hst.HstSimplifiedWorkedExamplesTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/hst/AssociatedPartsWithinSupplies",
+        "com/jagsits/financial/hst/BasicThresholdSuppliesWithinRevenue",
+        "com/jagsits/financial/hst/CostGivenWithBasicThresholdSupplies",
+        "com/jagsits/financial/hst/DefaultHstCalculator",
+        "com/jagsits/financial/hst/DefaultHstNormalizer",
+        "com/jagsits/financial/hst/DefaultHstRules",
+        "com/jagsits/financial/hst/DefaultSalesTaxNames",
+        "com/jagsits/financial/hst/ElectingHstCalculator",
+        "com/jagsits/financial/hst/FiscalCalendar",
+        "com/jagsits/financial/hst/FiscalMonths",
+        "com/jagsits/financial/hst/Gst34Returns",
+        "com/jagsits/financial/hst/HstComparison",
+        "com/jagsits/financial/hst/HstReporting",
+        "com/jagsits/financial/hst/HstRequest",
+        "com/jagsits/financial/hst/HstTables",
+        "com/jagsits/financial/hst/MonthsAddUpToYear",
+        "com/jagsits/financial/hst/OntarioHst",
+        "com/jagsits/financial/hst/OverThresholdOnlyOverLimit",
+        "com/jagsits/financial/hst/OverThresholdWithinQuarter",
+        "com/jagsits/financial/hst/PassengerVehicleLimits",
+        "com/jagsits/financial/hst/QuickElection",
+        "com/jagsits/financial/hst/QuickElectionDays",
+        "com/jagsits/financial/hst/QuickElectionWindow",
+        "com/jagsits/financial/hst/QuickMethod",
+        "com/jagsits/financial/hst/QuickThresholdAmounts",
+        "com/jagsits/financial/hst/RegularMethod",
+        "com/jagsits/financial/hst/ReportingPeriods",
+        "com/jagsits/financial/hst/SalesPartsWithinSales",
+        "com/jagsits/financial/hst/SimplifiedMethod",
+        "com/jagsits/financial/hst/SmallSupplierStatus",
+        "com/jagsits/financial/hst/ZeroEmissionVehicleYears"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.personal.benefit.oas.OasCalculator",
+      "tests": [
+        "com.jagsits.financial.personal.benefit.oas.OasCalculatorTest",
+        "com.jagsits.financial.personal.benefit.oas.OasPublishedExamplesTest",
+        "com.jagsits.financial.personal.benefit.oas.OasResidenceAndEntitlementTest",
+        "com.jagsits.financial.personal.benefit.oas.OasRulesAndHelpersTest",
+        "com.jagsits.financial.personal.benefit.oas.DefaultOasRulesTest",
+        "com.jagsits.financial.personal.benefit.oas.QuarterlyPensionTest",
+        "com.jagsits.financial.personal.benefit.oas.OasEstimateWorkedExamplesTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/personal/benefit/oas/DefaultOasCalculator",
+        "com/jagsits/financial/personal/benefit/oas/DefaultOasEstimateNormalizer",
+        "com/jagsits/financial/personal/benefit/oas/DefaultOasRules",
+        "com/jagsits/financial/personal/benefit/oas/Entitlement",
+        "com/jagsits/financial/personal/benefit/oas/KnownAgreements",
+        "com/jagsits/financial/personal/benefit/oas/OasAgreements",
+        "com/jagsits/financial/personal/benefit/oas/OasEntitlement",
+        "com/jagsits/financial/personal/benefit/oas/OasEstimate$Suspension",
+        "com/jagsits/financial/personal/benefit/oas/OasOneStartResponse",
+        "com/jagsits/financial/personal/benefit/oas/OasPayment",
+        "com/jagsits/financial/personal/benefit/oas/OasPensionSteps",
+        "com/jagsits/financial/personal/benefit/oas/OasResidence",
+        "com/jagsits/financial/personal/benefit/oas/QuarterlyPension",
+        "com/jagsits/financial/personal/benefit/oas/Residence",
+        "com/jagsits/financial/personal/benefit/oas/ScheduleFromFirstPayment",
+        "com/jagsits/financial/personal/benefit/oas/Suspensions",
+        "com/jagsits/financial/personal/benefit/oas/Totalization",
+        "com/jagsits/financial/personal/benefit/oas/ValidFirstPayment",
+        "com/jagsits/financial/personal/benefit/oas/ValidJuly1977",
+        "com/jagsits/financial/personal/benefit/oas/ValidPeriodsAbroad",
+        "com/jagsits/financial/personal/benefit/oas/ValidResidenceBefore1952"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.personal.benefit.oas.GisCalculator",
+      "tests": [
+        "com.jagsits.financial.personal.benefit.oas.GisRulesAndValidationTest",
+        "com.jagsits.financial.personal.benefit.oas.GisPublishedExamplesTest",
+        "com.jagsits.financial.personal.benefit.oas.BenefitFormLinesTest",
+        "com.jagsits.financial.personal.benefit.oas.OntarioStatementOfEstimatedIncomeTest",
+        "com.jagsits.financial.personal.benefit.oas.GisWorkedExamplesTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/personal/benefit/oas/AllowanceAmounts",
+        "com/jagsits/financial/personal/benefit/oas/AllowanceApplication",
+        "com/jagsits/financial/personal/benefit/oas/CaseFromPersonalInformation",
+        "com/jagsits/financial/personal/benefit/oas/DefaultGisCalculator",
+        "com/jagsits/financial/personal/benefit/oas/DefaultGisNormalizer",
+        "com/jagsits/financial/personal/benefit/oas/EstimatedIncomeForPeriod",
+        "com/jagsits/financial/personal/benefit/oas/GisAdjustment",
+        "com/jagsits/financial/personal/benefit/oas/GisAmounts",
+        "com/jagsits/financial/personal/benefit/oas/GisCalculator$Estimate",
+        "com/jagsits/financial/personal/benefit/oas/GisCase",
+        "com/jagsits/financial/personal/benefit/oas/GisEligibility",
+        "com/jagsits/financial/personal/benefit/oas/GisRequest",
+        "com/jagsits/financial/personal/benefit/oas/IncomeForTheGis",
+        "com/jagsits/financial/personal/benefit/oas/IncomeInPlace",
+        "com/jagsits/financial/personal/benefit/oas/IncomeOrReturn",
+        "com/jagsits/financial/personal/benefit/oas/KnownCountriesAbroad",
+        "com/jagsits/financial/personal/benefit/oas/OntarioConsumerPriceIndex",
+        "com/jagsits/financial/personal/benefit/oas/OntarioEstimatedIncome",
+        "com/jagsits/financial/personal/benefit/oas/OntarioGains",
+        "com/jagsits/financial/personal/benefit/oas/OntarioPrivatePensionLossGiven",
+        "com/jagsits/financial/personal/benefit/oas/OntarioStatementOfEstimatedIncome",
+        "com/jagsits/financial/personal/benefit/oas/ProvincialEstimateInProvince",
+        "com/jagsits/financial/personal/benefit/oas/ProvincialGisSupplement",
+        "com/jagsits/financial/personal/benefit/oas/QuarterlyGis",
+        "com/jagsits/financial/personal/benefit/oas/SpouseEstimateWithSpouse",
+        "com/jagsits/financial/personal/benefit/oas/StatementOfEstimatedIncome",
+        "com/jagsits/financial/personal/benefit/oas/SurvivorWithoutSpouse"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.personal.benefit.child.ChildBenefitCalculator",
+      "tests": [
+        "com.jagsits.financial.personal.benefit.child.ChildBenefitRulesAndValidationTest",
+        "com.jagsits.financial.personal.benefit.child.ChildBenefitPublishedExamplesTest",
+        "com.jagsits.financial.personal.benefit.child.ChildBenefitRulesTest",
+        "com.jagsits.financial.personal.benefit.child.ChildBenefitWorkedExamplesTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/personal/benefit/child/ChildBenefitCalculator$ChildBenefitRequest",
+        "com/jagsits/financial/personal/benefit/child/ChildInMonth",
+        "com/jagsits/financial/personal/benefit/child/CohabitingStatusChanges",
+        "com/jagsits/financial/personal/benefit/child/DefaultChildBenefitCalculator",
+        "com/jagsits/financial/personal/benefit/child/DefaultChildBenefitNormalizer",
+        "com/jagsits/financial/personal/benefit/child/DefaultChildBenefitRules",
+        "com/jagsits/financial/personal/benefit/child/DisabilityTaxCreditGivenOnce",
+        "com/jagsits/financial/personal/benefit/child/DisabilityTaxCreditYearsNotAfterDeath",
+        "com/jagsits/financial/personal/benefit/child/GivenWithDeath",
+        "com/jagsits/financial/personal/benefit/child/OntarioChildBenefit",
+        "com/jagsits/financial/personal/benefit/child/RefundedInBenefitYear",
+        "com/jagsits/financial/personal/benefit/child/ReturnedAfterLeaving"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.personal.benefit.credit.SalesTaxCreditCalculator",
+      "tests": [
+        "com.jagsits.financial.personal.benefit.credit.SalesTaxCreditRulesAndValidationTest",
+        "com.jagsits.financial.personal.benefit.credit.SalesTaxCreditPublishedExamplesTest",
+        "com.jagsits.financial.personal.benefit.credit.SalesTaxCreditWorkedExamplesTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/personal/benefit/credit/DefaultSalesTaxCreditCalculator",
+        "com/jagsits/financial/personal/benefit/credit/DefaultSalesTaxCreditNormalizer",
+        "com/jagsits/financial/personal/benefit/credit/Family",
+        "com/jagsits/financial/personal/benefit/credit/OntarioResidence",
+        "com/jagsits/financial/personal/benefit/credit/OntarioResidenceCredits",
+        "com/jagsits/financial/personal/benefit/credit/OntarioSalesTaxCredit",
+        "com/jagsits/financial/personal/benefit/credit/PaidWhileRelatedGiven",
+        "com/jagsits/financial/personal/benefit/credit/Recipient",
+        "com/jagsits/financial/personal/benefit/credit/ResidenceInProvince",
+        "com/jagsits/financial/personal/benefit/credit/ReturnedAfterLeaving",
+        "com/jagsits/financial/personal/benefit/credit/SalesTaxCreditCalculator$SalesTaxCreditsRequest",
+        "com/jagsits/financial/personal/benefit/credit/UnionNotAfterDeath",
+        "com/jagsits/financial/personal/benefit/credit/ValidMonths"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.personal.registered.TfsaCalculator",
+      "tests": [
+        "com.jagsits.financial.personal.registered.TfsaCalculatorTest",
+        "com.jagsits.financial.personal.registered.TfsaPublishedExamplesTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/personal/registered/DefaultTfsaCalculator",
+        "com/jagsits/financial/personal/registered/DefaultTfsaLimits",
+        "com/jagsits/financial/personal/registered/DefaultTfsaNormalizer",
+        "com/jagsits/financial/personal/registered/MonthlyExcessTax",
+        "com/jagsits/financial/personal/registered/TfsaCalculator$TfsaRequest",
+        "com/jagsits/financial/personal/registered/TransactionsNotAfterDeath$TfsaValidator"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.personal.registered.FhsaCalculator",
+      "tests": [
+        "com.jagsits.financial.personal.registered.FhsaCalculatorTest",
+        "com.jagsits.financial.personal.registered.FhsaPublishedExamplesTest",
+        "com.jagsits.financial.personal.registered.FhsaWorkedExamplesTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/personal/registered/CarryforwardWithinCap",
+        "com/jagsits/financial/personal/registered/DefaultFhsaCalculator",
+        "com/jagsits/financial/personal/registered/DefaultFhsaNormalizer",
+        "com/jagsits/financial/personal/registered/DefaultFhsaRules",
+        "com/jagsits/financial/personal/registered/EstablishedYear",
+        "com/jagsits/financial/personal/registered/FhsaCalculator$FhsaRequest",
+        "com/jagsits/financial/personal/registered/MonthlyExcessTax",
+        "com/jagsits/financial/personal/registered/PriorDesignationsWithinCaps",
+        "com/jagsits/financial/personal/registered/TransactionsNotAfterDeath$FhsaValidator"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.personal.registered.RrspCalculator",
+      "tests": [
+        "com.jagsits.financial.personal.registered.RrspCalculatorTest",
+        "com.jagsits.financial.personal.registered.RrspPublishedExamplesTest",
+        "com.jagsits.financial.personal.registered.RrspHelpersTest",
+        "com.jagsits.financial.personal.registered.RrspRoomFiguresTest",
+        "com.jagsits.financial.personal.registered.RepaymentPlansTest",
+        "com.jagsits.financial.personal.registered.WithholdingScheduleTest",
+        "com.jagsits.financial.personal.registered.MoneyPurchaseLimitTest",
+        "com.jagsits.financial.personal.registered.RrspWorkedExamplesTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/personal/registered/DefaultLumpSumWithholding",
+        "com/jagsits/financial/personal/registered/DefaultRrspCalculator",
+        "com/jagsits/financial/personal/registered/DefaultRrspNormalizer",
+        "com/jagsits/financial/personal/registered/DefaultRrspRules",
+        "com/jagsits/financial/personal/registered/DollarLimit",
+        "com/jagsits/financial/personal/registered/OntarioLumpSumWithholding",
+        "com/jagsits/financial/personal/registered/RepaymentPlans",
+        "com/jagsits/financial/personal/registered/RrspRules$HomeBuyersPlan",
+        "com/jagsits/financial/personal/registered/RrspSteps",
+        "com/jagsits/financial/personal/registered/ValidRrspDates",
+        "com/jagsits/financial/personal/registered/WithholdingSchedule",
+        "com/jagsits/financial/personal/registered/WithholdingTiers",
+        "com/jagsits/financial/personal/registered/YearEndAge"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.personal.registered.RespCalculator",
+      "tests": [
+        "com.jagsits.financial.personal.registered.RespCalculatorTest",
+        "com.jagsits.financial.personal.registered.RespPublishedExamplesTest",
+        "com.jagsits.financial.personal.registered.RespWorkedExamplesTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/personal/registered/AipsPermitted",
+        "com/jagsits/financial/personal/registered/BeforeYearOf16Given",
+        "com/jagsits/financial/personal/registered/BeforeYearOf16WithinLifetime",
+        "com/jagsits/financial/personal/registered/ContributionsInPeriod",
+        "com/jagsits/financial/personal/registered/DefaultRespCalculator",
+        "com/jagsits/financial/personal/registered/DefaultRespNormalizer",
+        "com/jagsits/financial/personal/registered/DefaultRespRules",
+        "com/jagsits/financial/personal/registered/MonthlyExcessTax",
+        "com/jagsits/financial/personal/registered/OntarioRespGrants",
+        "com/jagsits/financial/personal/registered/OtherGrantsWithinAct",
+        "com/jagsits/financial/personal/registered/RespCalculator$RespRequest",
+        "com/jagsits/financial/personal/registered/RespCalculator$RespRequest$OtherRefundOfPayments",
+        "com/jagsits/financial/personal/registered/RespCalculator$RespRequest$Withdrawal",
+        "com/jagsits/financial/personal/registered/RespYearWalk",
+        "com/jagsits/financial/personal/registered/WithdrawalsBeforeTermination"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.personal.registered.WithdrawalLimitsCalculator",
+      "tests": [
+        "com.jagsits.financial.personal.registered.WithdrawalLimitsCalculatorTest",
+        "com.jagsits.financial.personal.registered.WithdrawalLimitsPublishedExamplesTest",
+        "com.jagsits.financial.personal.registered.WithdrawalLimitsWorkedExamplesTest",
+        "com.jagsits.financial.personal.registered.LockedInAgeTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/personal/registered/DefaultLockedInRules",
+        "com/jagsits/financial/personal/registered/DefaultRrifMinimumRules",
+        "com/jagsits/financial/personal/registered/DefaultWithdrawalLimitsCalculator",
+        "com/jagsits/financial/personal/registered/DefaultWithdrawalLimitsNormalizer",
+        "com/jagsits/financial/personal/registered/FromFirstFactorsYear",
+        "com/jagsits/financial/personal/registered/FundOfJurisdiction",
+        "com/jagsits/financial/personal/registered/LifMaximumRules",
+        "com/jagsits/financial/personal/registered/OneTimeUnlockedOfTransfer",
+        "com/jagsits/financial/personal/registered/WithdrawalLimitsCalculator$LifLimits",
+        "com/jagsits/financial/personal/registered/WithdrawalLimitsRequest$Lif"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.personal.shareholder.ShareholderDebtCalculator",
+      "tests": [
+        "com.jagsits.financial.personal.shareholder.ShareholderDebtCalculatorTest",
+        "com.jagsits.financial.personal.shareholder.ShareholderDebtPublishedExamplesTest",
+        "com.jagsits.financial.personal.shareholder.ShareholderDebtRulesAndValidationTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/personal/shareholder/AdvancesNamed",
+        "com/jagsits/financial/personal/shareholder/DatedWithinRun",
+        "com/jagsits/financial/personal/shareholder/DefaultShareholderDebtCalculator",
+        "com/jagsits/financial/personal/shareholder/DefaultShareholderDebtNormalizer",
+        "com/jagsits/financial/common/PrescribedRates",
+        "com/jagsits/financial/personal/shareholder/RepaidNoMoreThanOwed",
+        "com/jagsits/financial/personal/shareholder/RepaymentWindows",
+        "com/jagsits/financial/personal/shareholder/ShareholderDebtRequest"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.personal.attribution.SpousalAttributionCalculator",
+      "tests": [
+        "com.jagsits.financial.personal.attribution.SpousalAttributionCalculatorTest",
+        "com.jagsits.financial.personal.attribution.SpousalAttributionPublishedExamplesTest",
+        "com.jagsits.financial.personal.attribution.SpousalAttributionRulesAndValidationTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/personal/attribution/BeneficiariesPayouts",
+        "com/jagsits/financial/personal/attribution/DatesInTheYear",
+        "com/jagsits/financial/personal/attribution/DefaultSpousalAttributionCalculator",
+        "com/jagsits/financial/personal/attribution/DefaultSpousalAttributionNormalizer",
+        "com/jagsits/financial/personal/attribution/Holdings",
+        "com/jagsits/financial/personal/attribution/KeyedSources",
+        "com/jagsits/financial/personal/attribution/NamedOnce",
+        "com/jagsits/financial/personal/attribution/PropertyIncome",
+        "com/jagsits/financial/personal/attribution/SpousalAttributionRequest"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.personal.attribution.CorporateAttributionCalculator",
+      "tests": [
+        "com.jagsits.financial.personal.attribution.CorporateAttributionCalculatorTest",
+        "com.jagsits.financial.personal.attribution.CorporateAttributionRulesAndValidationTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/personal/attribution/CorporateAttributionRequest",
+        "com/jagsits/financial/personal/attribution/DefaultCorporateAttributionCalculator",
+        "com/jagsits/financial/personal/attribution/DefaultCorporateAttributionNormalizer",
+        "com/jagsits/financial/personal/attribution/Designation",
+        "com/jagsits/financial/personal/attribution/PeriodsInTheYear",
+        "com/jagsits/financial/personal/attribution/TaxableDividend",
+        "com/jagsits/financial/personal/attribution/TransferOrLoan"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.personal.tosi.TosiCalculator",
+      "tests": [
+        "com.jagsits.financial.personal.tosi.TosiCalculatorTest",
+        "com.jagsits.financial.personal.tosi.TosiPublishedExamplesTest",
+        "com.jagsits.financial.personal.tosi.TosiRulesAndValidationTest",
+        "com.jagsits.financial.personal.tosi.TosiWorkedExamplesTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/personal/tosi/ContributionDays",
+        "com/jagsits/financial/personal/tosi/DeathDates",
+        "com/jagsits/financial/personal/tosi/DefaultTosiCalculator",
+        "com/jagsits/financial/personal/tosi/DefaultTosiNormalizer",
+        "com/jagsits/financial/personal/tosi/DividendDays",
+        "com/jagsits/financial/personal/tosi/FromFirstPrescribedRateYear",
+        "com/jagsits/financial/personal/tosi/KnownCorporations",
+        "com/jagsits/financial/personal/tosi/OneHolder",
+        "com/jagsits/financial/personal/tosi/ReturnsAllocation",
+        "com/jagsits/financial/personal/tosi/SpouseUnions",
+        "com/jagsits/financial/personal/tosi/TosiRequest"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.corporate.association.AssociationCalculator",
+      "tests": [
+        "com.jagsits.financial.corporate.association.AffiliatedPersonsTest",
+        "com.jagsits.financial.corporate.association.AssociationPublishedExamplesTest",
+        "com.jagsits.financial.corporate.association.AssociationRulesAndValidationTest",
+        "com.jagsits.financial.corporate.association.AssociationWorkedExamplesTest",
+        "com.jagsits.financial.corporate.association.Schedule28ElectionTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/corporate/association/AssociatedAtATime",
+        "com/jagsits/financial/corporate/association/AssociationRequest",
+        "com/jagsits/financial/corporate/association/DefaultAssociationCalculator",
+        "com/jagsits/financial/corporate/association/DefaultAssociationNormalizer",
+        "com/jagsits/financial/corporate/association/Groups",
+        "com/jagsits/financial/corporate/association/KnownParties",
+        "com/jagsits/financial/corporate/association/KnownTrustees",
+        "com/jagsits/financial/corporate/association/NoCircularHoldings",
+        "com/jagsits/financial/corporate/association/PeriodsInTheYear",
+        "com/jagsits/financial/corporate/association/RelatedPersons",
+        "com/jagsits/financial/corporate/association/Shares",
+        "com/jagsits/financial/corporate/association/TaxYearDays"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.capital.CapitalPropertyCalculator",
+      "tests": [
+        "com.jagsits.financial.capital.CapitalPropertyCalculatorTest",
+        "com.jagsits.financial.capital.CapitalPropertySuspendedLossTest",
+        "com.jagsits.financial.capital.CapitalPropertyAffiliationTest",
+        "com.jagsits.financial.capital.CapitalPropertyValidationTest",
+        "com.jagsits.financial.capital.CapitalPropertyPartsTest",
+        "com.jagsits.financial.capital.CapitalPropertyWorkedExamplesTest",
+        "com.jagsits.financial.capital.ShareLossTest",
+        "com.jagsits.financial.capital.TrustShareLossTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/capital/CapitalPropertyRequest",
+        "com/jagsits/financial/capital/CapitalPropertyRules",
+        "com/jagsits/financial/capital/DefaultCapitalPropertyCalculator",
+        "com/jagsits/financial/capital/DefaultCapitalPropertyNormalizer",
+        "com/jagsits/financial/capital/HeldProperty",
+        "com/jagsits/financial/capital/Holder",
+        "com/jagsits/financial/capital/KnownCapitalPropertyReferences",
+        "com/jagsits/financial/capital/SameDayDeaths",
+        "com/jagsits/financial/capital/Schedules",
+        "com/jagsits/financial/capital/ShareLoss",
+        "com/jagsits/financial/capital/SubstitutedProperty",
+        "com/jagsits/financial/capital/SuspendedLosses",
+        "com/jagsits/financial/capital/TrustShareLoss",
+        "com/jagsits/financial/capital/YearlyAffiliations"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.estate.EstateIncomeTaxCalculator",
+      "tests": [
+        "com.jagsits.financial.estate.EstateIncomeTaxCalculatorTest",
+        "com.jagsits.financial.estate.EstateIncomeTaxValidationTest",
+        "com.jagsits.financial.estate.EstateIncomeTaxWorkedExamplesTest",
+        "com.jagsits.financial.estate.EstateIncomeTaxAllocationsWorkedExamplesTest",
+        "com.jagsits.financial.estate.EstateIncomeTaxDispositionsWorkedExamplesTest",
+        "com.jagsits.financial.estate.EstateIncomeTaxPublishedExamplesTest",
+        "com.jagsits.financial.estate.EstateIncomeTaxCarryoverTest",
+        "com.jagsits.financial.estate.EstateIncomeTaxTwoYearsInACalendarYearTest",
+        "com.jagsits.financial.estate.EstateIncomeTaxNonCapitalLossYearsTest",
+        "com.jagsits.financial.common.TrustTaxationYearsTest",
+        "com.jagsits.financial.estate.EstateTaxationYearsTest",
+        "com.jagsits.financial.personal.tax.T3ReturnTest",
+        "com.jagsits.financial.personal.tax.ElectingT3ReturnTest",
+        "com.jagsits.financial.personal.tax.T3ElectionsGivenTest",
+        "com.jagsits.financial.personal.tax.GiftedSecuritiesTest",
+        "com.jagsits.financial.personal.tax.T3GiftClaimSearchTest",
+        "com.jagsits.financial.personal.tax.PayoutWithinIncomeTest",
+        "com.jagsits.financial.personal.tax.PayoutWithinIncomeRemainderTest",
+        "com.jagsits.financial.personal.tax.T3ForeignTaxDeductionSearchTest",
+        "com.jagsits.financial.personal.tax.T3Line28FallbacksTest",
+        "com.jagsits.financial.personal.tax.T3Schedule12Test",
+        "com.jagsits.financial.personal.tax.ElectingT3ReturnWarningsTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/estate/DefaultEstateIncomeTaxCalculator",
+        "com/jagsits/financial/estate/DefaultEstateIncomeTaxNormalizer",
+        "com/jagsits/financial/estate/EstateIncomeTaxRequest",
+        "com/jagsits/financial/estate/TrustDispositions",
+        "com/jagsits/financial/estate/EstateTaxationYears",
+        "com/jagsits/financial/estate/AllocationsWithinIncome",
+        "com/jagsits/financial/estate/ContributorsLossOnASlipOfItsOwn",
+        "com/jagsits/financial/estate/DiesBeforeTheYearEnds",
+        "com/jagsits/financial/estate/DividendsDesignatedUnlessTheSlipSays",
+        "com/jagsits/financial/estate/DonationsClaimedByTheDeceasedWithinDonations",
+        "com/jagsits/financial/estate/DonationsClaimedWithinLimit",
+        "com/jagsits/financial/estate/EstateNetCapitalLossYears",
+        "com/jagsits/financial/estate/EstateNonCapitalLossYears",
+        "com/jagsits/financial/estate/ForeignTaxOnTheContributorsAlone",
+        "com/jagsits/financial/estate/GainAtDeathOfAGraduatedRateEstate",
+        "com/jagsits/financial/estate/HoldingsDistributed",
+        "com/jagsits/financial/estate/HoldingsWoundUp",
+        "com/jagsits/financial/estate/LifetimeBenefitTrust",
+        "com/jagsits/financial/estate/MinimumTaxCarryoverClaimedWithinLimit",
+        "com/jagsits/financial/estate/MinimumTaxCarryoverYears",
+        "com/jagsits/financial/estate/NetCapitalLossDeductionWithinLimit",
+        "com/jagsits/financial/estate/NonCapitalLossDeductionWithinLimit",
+        "com/jagsits/financial/estate/ReceivedInTheYear",
+        "com/jagsits/financial/estate/ShareOfTheTrustsIncomeOnItsOwn",
+        "com/jagsits/financial/estate/SlipWithinPayout",
+        "com/jagsits/financial/estate/TrustCreatedInTime",
+        "com/jagsits/financial/personal/tax/T3Return",
+        "com/jagsits/financial/personal/tax/ElectingT3Return",
+        "com/jagsits/financial/personal/tax/T3Line28",
+        "com/jagsits/financial/personal/tax/PayoutWithinIncome",
+        "com/jagsits/financial/personal/tax/EstateIncome",
+        "com/jagsits/financial/personal/tax/T3Schedule12",
+        "com/jagsits/financial/common/TrustTaxationYears"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.estate.PropertyAtDeathCalculator",
+      "tests": [
+        "com.jagsits.financial.estate.PropertyAtDeathRulesAndValidationTest",
+        "com.jagsits.financial.estate.PropertyAtDeathFormLinesTest",
+        "com.jagsits.financial.estate.PropertyAtDeathPublishedExamplesTest",
+        "com.jagsits.financial.estate.PropertyAtDeathWorkedExamplesTest",
+        "com.jagsits.financial.estate.OntarioSuccessionLawReformActTest",
+        "com.jagsits.financial.realty.RealPropertyDispositionsTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/estate/DefaultPropertyAtDeathCalculator",
+        "com/jagsits/financial/estate/DefaultPropertyAtDeathNormalizer",
+        "com/jagsits/financial/estate/DefaultPropertyAtDeathRules",
+        "com/jagsits/financial/estate/OntarioSuccessionLawReformAct",
+        "com/jagsits/financial/estate/OntarioTrusteeAct",
+        "com/jagsits/financial/estate/PassesAsTheLawAllows",
+        "com/jagsits/financial/estate/PropertyAtDeathCalculator$PropertyAtDeathRequest",
+        "com/jagsits/financial/estate/PropertyAtDeathCalculator$Spouse",
+        "com/jagsits/financial/estate/PropertyAtDeathCalculator$ChildOrGrandchild",
+        "com/jagsits/financial/realty/DefaultRealPropertyDispositions"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.estate.SharesAtDeathCalculator",
+      "tests": [
+        "com.jagsits.financial.estate.ChosenWaysTest",
+        "com.jagsits.financial.estate.DefaultSharesAtDeathRulesTest",
+        "com.jagsits.financial.estate.ElectingSharesAtDeathCalculatorTest",
+        "com.jagsits.financial.estate.EstateGiftedSecuritiesTest",
+        "com.jagsits.financial.estate.EstatesYearGainsTest",
+        "com.jagsits.financial.estate.FilingNoiseTest",
+        "com.jagsits.financial.estate.PipelineSharesAtDeathTest",
+        "com.jagsits.financial.estate.RefundKeptTest",
+        "com.jagsits.financial.estate.ShareCountsTest",
+        "com.jagsits.financial.estate.SharesAtDeathCoreOrchestrationTest",
+        "com.jagsits.financial.estate.SharesAtDeathDerivedWindUpsTest",
+        "com.jagsits.financial.estate.SharesAtDeathDistributionsWorkedExamplesTest",
+        "com.jagsits.financial.estate.SharesAtDeathFiftyPercentAndClassesWorkedExamplesTest",
+        "com.jagsits.financial.estate.SharesAtDeathFormLinesTest",
+        "com.jagsits.financial.estate.SharesAtDeathPipelineSearchUnitTest",
+        "com.jagsits.financial.estate.SharesAtDeathPipelineWorkedExamplesTest",
+        "com.jagsits.financial.estate.SharesAtDeathPolicyWorkedExamplesTest",
+        "com.jagsits.financial.estate.SharesAtDeathPublishedExamplesTest",
+        "com.jagsits.financial.estate.SharesAtDeathRedemptionWorkedExamplesTest",
+        "com.jagsits.financial.estate.SharesAtDeathSpouseRolloverWorkedExamplesTest",
+        "com.jagsits.financial.estate.SharesAtDeathSubsidiaryWorkedExamplesTest",
+        "com.jagsits.financial.estate.SharesAtDeathValidatorsPart1Test",
+        "com.jagsits.financial.estate.SharesAtDeathValidatorsPart2Test",
+        "com.jagsits.financial.estate.SharesAtDeathWorkedExamplesTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/estate/CapitalDividendElectedOnce",
+        "com/jagsits/financial/estate/CapitalDividendsChosen",
+        "com/jagsits/financial/estate/ClassedFixedClaims",
+        "com/jagsits/financial/estate/ClassesOfAHolding",
+        "com/jagsits/financial/estate/CorporationRefundSettler",
+        "com/jagsits/financial/estate/CorporationsToWindUp",
+        "com/jagsits/financial/estate/DeceasedDraft",
+        "com/jagsits/financial/estate/DefaultSharesAtDeathCalculator",
+        "com/jagsits/financial/estate/DefaultSharesAtDeathNormalizer",
+        "com/jagsits/financial/estate/DefaultSharesAtDeathRules",
+        "com/jagsits/financial/estate/DividendsOfAHolding",
+        "com/jagsits/financial/estate/ElectingSharesAtDeathCalculator",
+        "com/jagsits/financial/estate/EstateFiscalPeriodsOnOneDay",
+        "com/jagsits/financial/estate/EstateGiftsWithinDonations",
+        "com/jagsits/financial/estate/EstateReturns",
+        "com/jagsits/financial/estate/EstateRules",
+        "com/jagsits/financial/estate/EstateYearHoldsTheWindUp",
+        "com/jagsits/financial/estate/FinalReturnElectionsOfTheRequest",
+        "com/jagsits/financial/estate/FinalReturnsFiler",
+        "com/jagsits/financial/estate/HoldersDieInTheYear",
+        "com/jagsits/financial/estate/KnownFixedClaims",
+        "com/jagsits/financial/estate/KnownOtherHoldings",
+        "com/jagsits/financial/estate/LossCarriedBackChosen",
+        "com/jagsits/financial/estate/PaidUpCapitalOfItsClasses",
+        "com/jagsits/financial/estate/PayoutParts",
+        "com/jagsits/financial/estate/PayoutSplit",
+        "com/jagsits/financial/estate/Pipeline",
+        "com/jagsits/financial/estate/PipelineNoteEvaluations",
+        "com/jagsits/financial/estate/PipelineNoteSearch",
+        "com/jagsits/financial/estate/PipelineRules",
+        "com/jagsits/financial/estate/PoliciesAtDeath",
+        "com/jagsits/financial/estate/Redemptions",
+        "com/jagsits/financial/estate/RefundKept",
+        "com/jagsits/financial/estate/RefundKeptLedger",
+        "com/jagsits/financial/estate/RefundKeptSettling",
+        "com/jagsits/financial/estate/RoutesOfTheWindUps",
+        "com/jagsits/financial/estate/SharesAtDeath",
+        "com/jagsits/financial/estate/SharesAtDeathCalculator",
+        "com/jagsits/financial/estate/SharesAtDeathPolicy",
+        "com/jagsits/financial/estate/SharesAtDeathRules",
+        "com/jagsits/financial/estate/SharesToTheSpouse",
+        "com/jagsits/financial/estate/SpouseRollovers",
+        "com/jagsits/financial/estate/ValidCorporations",
+        "com/jagsits/financial/estate/ValidPipeline",
+        "com/jagsits/financial/estate/ValidRedemptions",
+        "com/jagsits/financial/estate/ValidShareRatio",
+        "com/jagsits/financial/estate/ValueAtDeath",
+        "com/jagsits/financial/estate/WindUpElectionsOfTheRequest",
+        "com/jagsits/financial/estate/WindUpFiler",
+        "com/jagsits/financial/estate/WindUpsListEveryHolding",
+        "com/jagsits/financial/estate/WindsUp",
+        "com/jagsits/financial/estate/WindsUpInTheFirstThreeYears"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.realty.LandTransferTaxCalculator",
+      "tests": [
+        "com.jagsits.financial.realty.LandTransferTaxCalculatorTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/realty/DefaultLandTransferTaxCalculator",
+        "com/jagsits/financial/realty/DefaultLandTransferTaxNormalizer",
+        "com/jagsits/financial/realty/OntarioLandTransferTax",
+        "com/jagsits/financial/realty/OntarioPurchase",
+        "com/jagsits/financial/realty/ValidLandTransferTax"
+      ]
+    },
+    {
+      "calculator": "com.jagsits.financial.realty.RealPropertyCalculator",
+      "tests": [
+        "com.jagsits.financial.realty.RealPropertyCalculatorTest",
+        "com.jagsits.financial.realty.RealPropertyPublishedExamplesTest"
+      ],
+      "classes": [
+        "com/jagsits/financial/realty/DefaultRealPropertyCalculator",
+        "com/jagsits/financial/realty/DefaultRealPropertyNormalizer",
+        "com/jagsits/financial/realty/ElectingRealPropertyCalculator",
+        "com/jagsits/financial/realty/RealPropertyCalculator$Owner",
+        "com/jagsits/financial/realty/RealPropertyCalculator$Property",
+        "com/jagsits/financial/realty/RealPropertyRules",
+        "com/jagsits/financial/realty/ValidRealProperty$Validator"
+      ]
+    }
+  ]
+}

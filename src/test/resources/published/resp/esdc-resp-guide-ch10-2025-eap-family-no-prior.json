@@ -1,0 +1,54 @@
+{
+  "source": {
+    "publisher": "Employment and Social Development Canada",
+    "document": "Registered Education Savings Plan provider user guide, Chapter 10: Post-secondary education and education assistance payment",
+    "edition": "version 4.0 (page modified 2025-09-18)",
+    "section": "10.6.2. Example: Family plan with no prior EAP",
+    "url": "https://www.canada.ca/en/employment-social-development/services/student-financial-aid/education-savings/resp/resp-promoters/user-guide/chapter-10.html",
+    "read": "2026-12-11",
+    "stored": "esdc-resp-guide-ch10-eap-2025-09.txt"
+  },
+  "quote": "The following example is used to demonstrate how to calculate EAP payments. A beneficiary part of a family plan is not a resident of Canada at the time of the first EAP request of $4,355. Accumulated income: $3,245. BCTESG: $2,400. Beneficiary’s CLB: $1,400. CESG: $5,300. Fair market value: $13,420. 10.6.2.1. Determine the total amount available to the beneficiary for an EAP (C) There are 2 amounts in the EAP formulas that never change in the same series of calculation. These 2 amounts are A and C. A is the amount of the EAP requested ($4,355). C is the total amount available to the beneficiary for an EAP. In this example, C is equal to the sum of the amount of the following notional accounts: - the accumulated income ($3,245) - the BCTESG ($2,400) Therefore, C is equal to $5,645. Since the beneficiary is not a resident of Canada at the time of the EAP is made, the other notional accounts are not available to the beneficiary for an EAP. When using the formulas for this example, A will always be $4,355 and C will always be $5,645. 10.6.2.2. Calculate the portion of the EAP attributable to the accumulated income A and C have been determined, the incentives and the accumulated income portions can be calculated, beginning with the accumulated income. The accumulated income calculation formula is A × E / C. Where E is the amount of accumulated income in the account immediately before the payment of the EAP. Therefore: A ($4,355) × E ($3,245) / C ($5,645). The formula result is $2,503.45, which is the portion of the EAP that will be withdrawn from the accumulated income notional account. 10.6.2.3. Calculate the portion of the EAP attributable to the BCTESG The BCTESG calculation formula is A × F / C. Where F is the balance in the BCTESG account immediately before the payment of the EAP. Therefore: A ($4,355) × F ($2,400) / C ($5,645). The formula result is 1,851.55, which is the portion of the EAP that will be withdrawn from the BCTESG notional account. 10.6.2.4. EAP total In this scenario, when adding together the portions of the accumulated income ($2,503.45) and the BCTESG ($1,851.55), the result equals $4,355. This is equivalent to the amount of EAP requested.",
+  "notes": "Because the beneficiary is not a resident of Canada (CESR s. 10(3)), neither CLB nor CESG is available for the EAP, leaving C = $3,245 + $2,400 = $5,645. Birth date and payment date are not named in the source.",
+  "request": {
+    "year": 2025,
+    "birthDate": "2006-01-01",
+    "residentInCanada": false,
+    "beneficiaryEligibleForEap": true,
+    "accumulatedIncomeBalance": 3245,
+    "provincialGrantBalance": 2400,
+    "clbAccountBalance": 1400,
+    "grantAccountBalance": 5300,
+    "withdrawals": [
+      {
+        "date": "2025-09-01",
+        "amount": 4355,
+        "type": "EAP"
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$4,355",
+      "path": "eapApportionment.totalEap"
+    },
+    {
+      "as": "$2,503.45",
+      "path": "eapApportionment.incomePortion"
+    },
+    {
+      "as": "$1,851.55",
+      "path": "eapApportionment.provincialGrantPortion"
+    },
+    {
+      "as": "the other notional accounts are not available to the beneficiary for an EAP",
+      "path": "eapApportionment.cesgPortion",
+      "value": 0
+    },
+    {
+      "as": "the other notional accounts are not available to the beneficiary for an EAP",
+      "path": "eapApportionment.clbPortion",
+      "value": 0
+    }
+  ]
+}

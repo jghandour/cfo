@@ -1,0 +1,91 @@
+Source: https://forms.mgcs.gov.on.ca/dataset/2630e112-e9e1-49bb-9f09-7dac17b803d8/resource/cb7acbb8-bd66-4d76-b394-1db38c7e3ed2/download/2262e.pdf
+Form: ON_EHT_ASSOCIATED_EMPLOYERS_ALLOCATION
+Version: 2262E (2025/02)
+Downloaded: 2026-11-06
+Note: This is not the official version. It is a plain-text copy of the text in the Ministry of Finance (Ontario)'s PDF, extracted for checking this project's form lines; for the official form, see Ontario's Central Forms Repository (forms.mgcs.gov.on.ca), which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+2262E (2025/02)     © King's Printer for Ontario, 2025 Disponible en français
+Ministry of Finance
+Employer Health Tax
+33 King Street West
+PO Box 640
+Oshawa ON  L1H 8P5
+1-866-ONT-TAXS
+(1-866-668-8297)
+1-800-263-7776 (TTY)
+ontario.ca/finance
+Associated Employers Exemption Allocation
+Legal Name of Employer
+Business Number All eligible employers in an associated group must agree to share the tax
+exemption. One employer in the group must complete this form on behalf
+of the whole group and submit it to the ministry with its annual return.
+If any associated employer is missing from this form or if the form
+is not submitted, all of the employers in the associated group will
+be denied the tax exemption. For 2014 and later years, no exemption
+can be claimed if the associated group’s combined annual Ontario
+remuneration (payroll) is over $5 million.
+Employers are required to complete an annual return for each account
+that has Taxable Ontario Remuneration.
+Please keep a copy for your records.
+Amended Form (check this box only if
+you are filing an amendment to your
+previous form)
+Taxation Period End Date (yyyy/mm/dd)
+A
+Business Number
+B
+Legal Name
+C       Allocated
+Exemption
+Amount
+If insufficient space, please attach multiple pages using the same form template. Total Available
+Exemption Amount
+See instructions on
+reverse regarding
+proration.
+Person to contact concerning the information on this form
+First Name (please print) Last Name Position/Title Date (yyyy/mm/dd) Telephone Number
+012 EHT
+=== page 2
+2262E (2025/02)
+Instructions for completing the Associated Employers Exemption Allocation Form
+One member of the associated group must complete this form and submit it to the Ministry of Finance by the
+return due date.
+Legal Name Enter the full legal name of the entity completing the form as it appears on the EHT
+Confirmation of Registration letter and your EHT annual return issued by the Ministry
+of Finance.
+Business Number Enter your 15 digit Business Number as it appears on your EHT Confirmation of
+Registration letter and your annual return.
+Taxation Period End Date Enter the end date for the taxation period covered by this form (yyyy/mm/dd). For
+example, an annual filer for 2020 would enter 2020/12/31. A special filer filing for the
+month of June in 2020 would enter 2020/06/30.
+Amended Form Check this box if you are amending your previous Associated Employers
+Exemption Allocation form.
+Column  A - Business Number Enter the 15 digit Business Number for each associated employer in the group with
+a permanent establishment in Ontario.
+Your associated group includes all employers that were associated with you at any
+time in the year, including all employers who ceased to have Ontario payroll
+(remuneration) or a permanent establishment in Ontario during the year. You should
+include the business number of the employer completing this form and any employer
+being allocated NIL exemption on this form.
+Column  B - Legal Name Enter the full legal name for each associated employer.
+Column  C -
+Allocated Exemption Amount
+The maximum Total Available Exemption Amount for allocation for the associated
+group is dependent on the year for which this form is being submitted. Please refer
+to the How to Complete Your Employer Health Tax (EHT) Return for maximum
+exemptions. This publication is available on the ministry’s website at ontario.ca/eht.
+Starting January 1, 2020 maximum exemption is $1 million.
+If all or any members of your associated group were part year employers, the
+exemption threshold must be prorated to determine if exemption is available and the
+maximum amount that may be allocated. Should you require assistance in
+calculating these prorated amounts, please contact us or visit us or view our Tax
+Exemption publication available on our website at ontario.ca/eht.
+In Column C , enter the exemption amount that the associated group has agreed to
+allocate to each employer. The amount for any specific employer in the group cannot
+exceed that employer’s available exemption or its total Ontario payroll.
+Enter the exemption allocated from Column C  on Line 2 of the annual return for
+each associated employer.

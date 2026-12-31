@@ -1,0 +1,32 @@
+{
+  "year": 2026,
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "activeBusinessIncome": 100000,
+      "donations": 80000,
+      "investmentIncome": {
+        "capitalGains": -10000,
+        "giftedSecuritiesCapitalGains": 20000
+      },
+      "dividendsPaid": {
+        "capital": 15000
+      },
+      "capitalDividendAccountDays": [
+        {
+          "date": "2026-04-01",
+          "giftedSecuritiesCapitalGains": 20000
+        },
+        {
+          "date": "2026-06-01",
+          "capitalDividendsPaid": 15000
+        },
+        {
+          "date": "2026-08-01",
+          "capitalGains": -10000
+        }
+      ]
+    }
+  ]
+}

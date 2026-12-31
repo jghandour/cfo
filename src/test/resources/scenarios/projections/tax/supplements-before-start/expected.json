@@ -1,0 +1,9 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.income.netFederalSupplements": 2000,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 60000,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 58000,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 658.68,
+  "years[year=2026].household.taxes.p1.nominal.provincial.total": 1444.44,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 2103.12,
+  "years[year=2027].household.taxes.p1.nominal.income.netFederalSupplements": 0
+}

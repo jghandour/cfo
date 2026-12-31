@@ -1,0 +1,30 @@
+{
+  "status": "partial",
+  "notes": {
+    "general": [
+      "Ontario's tax is withheld as CRA's payroll publications determine it (Taxation Act, 2007 s. 137; O. Reg. 138/17 s. 2: T4032-ON, T4127 and the others it lists). T4127 deducts 15% of a non-periodic payment when the year's income with it (A) is $5,000 or less (10% in Quebec, which withholds its own tax apart), the provincial tax in it.",
+      "VERIFY: T4127 never states Ontario's share. The 5% is derived, T4127's 15% less the federal 10% of Income Tax Regulations s. 103(1)(a), not a published figure."
+    ]
+  },
+  "lowIncome": {
+    "annualIncomeUpTo": 5000,
+    "rate": 0.05
+  },
+  "sources": [
+    {
+      "name": "O. Reg. 138/17, Withholding Tax, under the Taxation Act, 2007, s. 2",
+      "url": "https://www.ontario.ca/laws/regulation/170138",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "Taxation Act, 2007, S.O. 2007, c. 11, Sched. A, s. 137",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "CRA T4127 Payroll Deductions Formulas, 122nd edition (Jan 1, 2026), chapter 4: tax calculation formulas for bonuses, retroactive pay increases and other non-periodic payments",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+      "retrieved": "2026-10-30"
+    }
+  ]
+}

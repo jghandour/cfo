@@ -1,0 +1,10 @@
+{
+  "years[year=2026].corporations.opco.nominal.householdExpenses.deductible": 10000,
+  "years[year=2026].corporations.opco.nominal.householdExpenses.total": 10000,
+  "years[year=2026].corporations.opco.nominal.tax.schedule53.grip": 1,
+  "years[year=2026].corporations.opco.nominal.tax.schedule55.grip": 1,
+  "years[year=2026].household.income.nominal.salary": 20000,
+  "years[year=2026].household.taxes.p1.nominal.income.employmentIncome": 30000,
+  "years[year=2026].household.taxes.p1.nominal.schedule6.familyWorkingIncome": 30000,
+  "years[year=2026].nominal.sources.income": 20000
+}

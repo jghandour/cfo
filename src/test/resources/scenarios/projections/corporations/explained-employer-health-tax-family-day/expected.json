@@ -1,0 +1,6 @@
+{
+  "years[year=2027].corporations.opco.nominal.payrollTax": 5850,
+  "years[year=2027].nominal.income": 1300000,
+  "years[year=2027].trace.t4Slips[payerId=opco].slip.eiPremiums": 0,
+  "summary.totals.nominal.income": 1300000
+}

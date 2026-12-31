@@ -1,0 +1,317 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "The start-age adjustment (CPP Act s. 46(3), (3.1)) by the year of the month the pension becomes payable (startAdjustments, each from its year): from 2011 Regulations s. 78.3's B before 65 (0.0050 in 2011, 0.0052, 0.0054, 0.0056, 0.0058, then 0.0060 from 2016: 36% at 60) and s. 78.4's after (0.0057 in 2011, 0.0064 in 2012, 0.0070 from 2013: 42% at 70), each for at most 60 months; from 1987 to 2010 s. 46(3)'s factor fixed by the Minister on the Chief Actuary's advice, 0.5% a month either way, the interval deemed never to exceed five years (the Office of the Chief Actuary's study of the actuarial adjustment factors, 2003). A pension couldn't start before 65 before 1987, and a start that early isn't modelled.",
+      "Indexed each January to CPI. Payments start the month after the month the pension is requested to start."
+    ],
+    "maximumMonthlyAt65": {
+      "2026": 1507.65
+    },
+    "calculation.notes": [
+      "Base: 25% of the MPEA (average YMPE of the start year and the 4 before; the 2 before for a year before 1998 or one born before 1933, the 3 before in 1998: CPP Act s. 42(1), mpeaYears, mpeaFewestYearsBornBefore) x the average ratio of earnings to the YMPE over the contributory period (from the month after age 18 to the month before the pension starts), after the deductions of CPP Act s. 48, in order: child-rearing months (child under 7) where they raise the average, leaving at least 120 (s. 48(2)); as many of the lowest months as there are months after 65, leaving at least 120 (s. 48(3)); then the lowest 15% of what's left for a benefit payable from a month before 2012, 16% in 2012 and 2013, 17% after (generalDropoutRates, by the month the benefit is first payable; s. 48(4)(a)(i)), a fraction a whole month, leaving at least 120 (s. 48(4)), a benefit based on a pension's average keeping its percentage (s. 48(5)). The contributory period ends the month before the pension starts or before the month the contributor reaches 70 (s. 49(b)).",
+      "A survivor's pension of a contributor who dies before their pension starts is worked out from the retirement pension on a contributory period ending with the month of death (s. 49(b)), the year of death's MPEA (s. 58(3.3)(b), (3.6)(b)), and drop-outs leaving at least 36 months (s. 48(2)(a)): survivorMinimumMonthsAfterDropout.",
+      "First additional (from 2019): 8.33% of the MPEA x the 480 highest months' earnings ratios (each month its year's, phased in: 0.15, 0.30, 0.50, 0.75, then 1; s. 51(1.1)) / 480 (s. 48.1). No dropouts.",
+      "Second additional (from 2024): 33.33% x the MPEA x the 480 highest months' ratios of earnings between the YMPE and the YAMPE to the YMPE / 480 (s. 48.2). No dropouts.",
+      "Partial years (the year after age 18 starts, the year of 70 or of death, and the year the pension starts) prorate the YMPE and the basic exemption by months (s. 17, 19, 53(2)). Earnings at or under the year's basic exemption count as zero (s. 53(1)): $3,500 from 1998, before that the largest multiple of $100 within 12% of the YMPE to 1974 and 10% from 1975 (s. 20; they reproduce CRA's table of past exemptions, $600 for 1966 to 1973, $700 for 1974 and 1975).",
+      "Disability, each by the month deemed disabled (s. 42(2)(b)), the contributory period ending with it: the months after it to the last the disability pension was payable are out of the contributory period (CPP Act s. 49(c)) and their own earnings aren't contributory (s. 12(1)(b)), the year's maximum and basic exemption prorated by its other months (s. 17(a), 19(a)); for the first and second additional pensions each such month gets the greatest of 70% of the average of the six years before the year disabled (s. 51.3) and that year's to the month, each its unadjusted earnings to the YMPE or a value an earlier disability gave a month of it, by their months in the additional contributory periods (s. 51.1, 51.2; disabilityDropInRate, disabilityDropInYears), the highest such value in the 72 months before the month deemed disabled (disabilityDropInEarlierMonths), and its own, phased in as its own month is (s. 51(1), (1.1)).",
+      "Child-rearing attribution (s. 53.3 to 53.6), each child's from the month the contributor became a family allowance recipient for it: a year they were one for the child is attributed, for the first additional, [(the five years before that year's months x each year's unadjusted earnings to the YMPE) + that year's months before it x F + Q] / R x the YMPE (childRearingAttributionYears), F nil from January, else the lesser of 1 and that year's own earnings to the YMPE prorated by those months, or an earlier child's attribution for that year; Q 0.4 for each month short of 36 (childRearingAttributionMinimumRate, childRearingAttributionMonths) and R the months or 36, the greater; for the second the same of the earnings between the YMPE and the YAMPE, without Q; each where more than the year's own (and, for the first, the basic exemption), prorated by months where the period begins or ends, the greatest of the children's (s. 53.3(2), 53.4(2)).",
+      "Checked: the formula reproduces ESDC's published maximums at 65 to the cent (src/test/resources/published/cpp-estimate/esdc-cpp-maximums-2026.json, including $1,433.00 for 2025 and $1,507.65 for 2026) with each part rounded to the cent, half up, before they're added; the Act (ss. 46-48) sets no rounding, so this follows ESDC's figures.",
+      "Read against the Act's text (2026-10-26): s. 17, 19, 20, 46, 48 to 49, 51 to 53.2. The formula is also checked against the published maximums."
+    ],
+    "calculation.status": "verified",
+    "survivor.notes": [
+      "65 and older: 60% of the contributor's retirement pension; under 65: a flat-rate portion plus 37.5% of it.",
+      "The flat rate (s. 58(1.1)): $91.06 in 1986 (flatRateMonthly, flatRateYear), each later year the year before's x the Pension Index's ratio, to the cent as s. 45(2) and Regulations s. 62 adjust a benefit; it gives ESDC's every year to 2026 ($238.17). Each part's share (the contributor's base, first and second additional, each to the cent) is rounded to the cent before they're added, as ESDC's maximums by month are (the Act rounds no initial amount).",
+      "Before 2019 (CPP Act s. 44(1)(d)(i), 58(1)(a), read at Justice Laws 2026-10-31): a survivor under 65 is paid only if 35 or older at the death (everySurvivorFrom, leastAge; an age reached the month after the birthday's, s. 2(2)), a survivor with dependent children then (one who wholly or substantially maintains a dependent child of the contributor, s. 42(1)), or disabled in the month; and, with no retirement pension of their own payable, the 37.5% is reduced by 1/120 (reductionMonths) for each month their age at the death is under 45 (unreducedAge), unless they then had dependent children or were disabled, or at the latest time after it that they ceased to be either and weren't the other, none while either holds. A dependent child (s. 42(1)) is one under 18 (dependentChildAge, reached the month after the birthday's, s. 2(2)), or 18 to 24 at school, or older and disabled without interruption since 18 or the death.",
+      "A survivor whose own retirement pension began before 1998 (ownPensionOffsetFrom), or who is 65 or older and born before 1933 (ownPensionOffsetBornFrom), takes s. 58(2)(b) or (d) instead (read at Justice Laws 2026-10-31): no 40% offset, and the ceiling 25% of 1/12 of the average of the YMPE for the later of the year of death and the year their own pension began and for each of the two preceding years (earlyCeilingYmpeYears), raised from that year by the Pension Index; under 65 ((b)) the flat rate and the lesser of 37.5% of the contributor's base portion (s. 58(3)) and what brings the survivor's whole own pension to that ceiling, no additional portion; from 65 ((d)) the lesser of 60% of the base portion and what brings their own base to it, and 60% of each additional portion (s. 58(3.1), (3.4)) whole.",
+      "With the survivor's own retirement pension (CPP Act s. 58(2)(a), (c)), each part of the contributor's pension (base, first and second additional) at the rate is reduced by the lesser of 40% of it and 40% of the survivor's own same part, before the start-age adjustment (s. 46(3)); the base part is also at most 25% of 1/12 of the survivor's MPEA for the later of the year of death and the year their own pension began, raised from that year by the Pension Index (s. 58(2)(a)(i)(B)(II), (c)(i)(B)), less their own base. Under 65 the flat rate is added whole.",
+      "With the survivor's own disability pension (CPP Act s. 58(6) to (7), Regulations s. 54.4, read at Justice Laws 2026-10-31), the two are combined from the first month both are payable, in that year: where the death or the month deemed disabled is in disabilityCombinedFrom (1998) or later ((6)), the greater of the two flat rates and, for each of the base, first and second additional parts, the greater of the two and disabilityLesserShareRate (60%) of the lesser, the base's at most disabilityCeilingShareRate (75%) of 25% of 1/12 of the survivor's MPEA for that year, and at least the disability pension alone ((6.1)); before, the greater flat rate and the lesser of the earnings-related parts' sum and 25% of 1/12 of the average YMPE of that year and the two before (earlyCeilingYmpeYears, (6.2)). The disability pension is what brings the survivor's pension to it, or under (7) paid in full with the survivor's pension brought to it; each later year adjusted as a benefit is (s. 45(2))."
+    ],
+    "pensionIndexRatios.notes": [
+      "The Pension Index's ratio to the year before's (CPP Act s. 43, 45(2)(b); to three decimals, Regulations s. 62(3)), by year: what a benefit in pay is raised by each January, and the flat rates. From 2007 Regulations s. 75's index (the average of the CPI for the twelve months to the October before, to one decimal) worked from Statistics Canada's table 18-10-0004-01 (all-items CPI, 2002=100); before, when the index was worked on the CPI's earlier bases (s. 43(3)), the ratios of ESDC's flat rates (its maximum survivor's pension under 65 less 37.5% of its maximum retirement pension, both from its maximums table), which from 2007 the ratios worked from the CPI give to the cent. ESDC's survivor's maximums for a pension begun in January (2019 to 2026) are the December's raised by these ratios. Before 1987, the ratios of ESDC's flat rate for a child of a disabled or deceased contributor (its maximums table's 'Children of Disabled or Deceased Contributor Benefits', 1968's $25.50 to 1986's $91.06, a flat rate the Act raised only by the Pension Index in those years), each the one three-decimal ratio within the cents' rounding, which chain to the cent from 1983 (1978, 1979 and 1982's straddle a half, the nearest taken: 1.07471, 1.08965, 1.12351); 1969 to 1973 the 1.02 the Pension Index was limited to (Canada Pension Plan, R.S.C. 1970, c. C-5, s. 43.1(2)(a), as CPP Act s. 58(4) recalls). 1974's, the year the limit was lifted, isn't taken from them (the child's flat rate rose 19.9%, the survivor's, ESDC's maximum under 65 less 37.5% of its retirement maximum, 4.5%), nor 1967 and 1968's: those years, like a year after the last, follow the request's prices."
+    ],
+    "deathBenefit": [
+      "CPP Act s. 57 (read at Justice Laws 2026-10-31): for a death after 2018, $2,500 (amount, amountFrom; s. 57(1)(b)); for a death after 2024, $5,000 (additionalAmount, additionalFrom; s. 57(1.2)) where the contributor 'has not received a retirement pension or a disability pension' (taken as: their retirement pension is first paid for a month after the death's, and no disability pension was payable for a month to the death's, as disability has it) and 'no survivor's pension is payable under paragraph 44(1)(d)' (none is asked: no survivor; a survivor's pension is payable under s. 44(1)(d)(ii) to any survivor of a contributor who met the minimum qualifying period, even one s. 58 works out to nothing). For an earlier death, the lesser of six times the retirement pension of s. 57(2) (pensionMonths) and 10% of the year of death's YMPE (ympeRate; s. 57(1)(a)), at most $2,500 for a death after 1997 (cap, cappedFrom; s. 57(1.1)), the product of s. 57(2)(c)(ii) taken unrounded, as the Act states no rounding: s. 57(2)(c)(i), with no retirement pension payable for the month of death, 25% of s. 57(3)'s average monthly pensionable earnings (over the contributory period's months or 36, the greater, s. 51 for the year of death); (ii) with one, 25% of that average on the pension's own contributory period × the Pension Index's ratio from the year it first became payable to the death's. Deaths before 1987 (s. 57(2)(a), (b)) aren't modelled. The projection asks the calculator with each death's survivor, so it books $2,500 to them, and none to an estate without one (outside the plan).",
+      "Eligibility (the survivor's pension's too): base contributions in at least one third of the calendar years wholly or partly in the contributory period, and at least three, or in at least ten (CPP Act s. 44(1)(c), (d), (3)): calculation.survivorQualifyingPeriod. Years after the one the contributor reaches 65 (afterAge) with earnings at or under the basic exemption aren't counted (s. 44(3)(a)); nor are the months s. 49 leaves out of the contributory period (disability; a family allowance recipient's in a year at or under the exemption), a year counting while any month of it is left. From Service Canada's estimate, which has no record, the contributor is taken to qualify.",
+      "Tax: taxed to the estate (T3 line 13) or, when no T3 is filed, to the beneficiary who receives it (line 13000); never on the deceased's return (T4A(P) box 18)."
+    ],
+    "postRetirementBenefit": [
+      "CPP s. 59.1: each year's contributions while receiving the retirement pension (under 70) earn a post-retirement benefit, paid monthly from January of the next year for life. Each part is (A x F / B) x C x D x E / 12: A the year's unadjusted pensionable earnings (base and first additional: up to the YMPE, the first additional phased in as the pension's is; second additional: between the YMPE and the YAMPE), F the share of the year's earnings after the pension started, B the year's YMPE, C the rate here (s. 59.1(1.1), (3), (5)), D the next year's MPEA, E the start-age adjustment for the age on January 1 of the next year (70 and older: 70's).",
+      "It is a benefit of its own: not shared under pension sharing (s. 65.1 covers the retirement pension only) and not part of a survivor's combined benefit.",
+      "Checked: the formula gives Canada.ca's 2026 maximum new benefit at 65, $54.69 a month (maximum 2025 earnings: base $36.03, first additional $11.99, second additional $6.67)."
+    ],
+    "disability": [
+      "CPP Act s. 44(1)(b), (h), (2), (2.1), (4), (5), 56, 59.2, 66.1(1.1), 69, 70, 70.01, 70.02 and 51(1), B (read at Justice Laws 2026-10-31). A disability (deemed in a month, s. 42(2)(b), to the month the contributor ceases to be disabled) deemed before the retirement pension's first payment and before reaching 65 (s. 2(2)) gives a disability pension where the minimum qualifying period is met at that month, or at the earlier month s. 51.3 deems (s. 44(1)(b)(ii); its year's exemption the Year's Basic Exemption prorated where its base unadjusted pensionable earnings are under it, s. 44(2.1)): base contributions on earnings at least the basic exemption 'calculated without regard to subsection 20(2)' (s. 20(1)'s share of the YMPE to the $100 below), prorated by s. 19, in ofLastYears of the lastYears calendar years last in the contributory period (from 18 or 1966 to the month deemed, less the months of earlier disability pensions and a family allowance recipient's in a year under that exemption), or in longYears with ofLastYearsLong of the last (s. 44(2)(a)(i.1), added by S.C. 2007, c. 11, s. 2, in force March 3, 2008, the version of s. 44 from 2008-03-03 at Justice Laws; by its s. 36, for an application made from longYearsAppliedFrom, and for a late applicant only one deemed disabled under s. 44(1)(b)(ii) from longYearsLateDeemedFrom, 15 months before; the application taken as made in the month deemed where the request doesn't say), or in each year after the one an earlier disability pension ceased in. It is payable from the waitingMonths-th month after the one deemed, or the next where one was received in the waitingWaivedYears before it (s. 69), to the month the contributor ceases to be disabled, the month before the retirement pension, the month of the 65th birthday (s. 2(2) excepts s. 70) or the month of death, whichever is first (s. 70(1)); ceasing for 65, a retirement pension is deemed applied for from the next month (s. 70(2)), which a later start asked then is. Its basic monthly amount (s. 56): the flat rate benefit in the year it commences (before flatRateYear earlierFlatRateMonthly; flatRateYear's flatRateMonthly × the Pension Index's ratio; each later year the one before's × the ratio, s. 56(2)) plus retirementPensionRate of the retirement pension's parts on a contributory period ending with the month deemed (s. 56(3) to (5)): the base's average over the months or minimumMonthsAfterDropout (by the year deemed: 24 in 1997, s. 56(4.1); 48 after, (4); the Act has none before 1997, which takes 48), the greater, with the child-rearing and general drop-outs (s. 48(2), (4)), the first and second additional parts on their own earnings to that month (s. 51.1 and 51.2's values are 'for the calculation of a pension or benefit other than a disability pension'), the MPEA of the year it commences (s. 51(1), B); each part to the cent, the sum to the cent; then adjusted each January (s. 45(2)). Its months after the one deemed, to the last it was payable, are out of the contributory period (s. 49(c)) and their earnings not contributory (s. 12(1)(b)). For a contributor born after disabledAfterBornAfter whose retirement pension commences from disabledAfterPensionFrom, once a month after the disabledAfterAge-th birthday is excluded so, every benefit's pensionable earnings take the MPEA of the year that disability pension first became payable × the Pension Index's ratio to the benefit's year, not that year's MPEA (s. 51(1), B (a)). A disability while the retirement pension is payable before 65 (the month s. 2(2) has 65 reached), deemed from postRetirementFrom: a post-retirement disability benefit (s. 44(1)(h)), on s. 44(4)'s minimum qualifying period (the same, from 18, an earlier post-retirement disability benefit's cessation counting too), payable for the months the retirement pension is, from the waitingMonths-th month after the one deemed or the next (s. 70.01), to the month the contributor ceases to be disabled, reaches 65 (s. 2(2)'s month, the one after the birthday's) or dies (s. 70.02): postRetirementBenefitYear's postRetirementBenefitMonthly × the Pension Index's ratio, each later year the one before's × the ratio (s. 59.2). A disability deemed before minimumQualifyingPeriodFrom (when s. 44(2)(a)'s four of the last six years took effect, 1997, c. 40) is taken as one a disability pension was approved for, from the Plan's start: the Act's earlier minimum qualifying periods aren't modelled, nor its earlier amounts (today's s. 56 works its amount out)."
+    ],
+    "child": [
+      "CPP Act s. 42(1), 44(1)(e), (f), (2), (4), 59, 74, 75, 76 (read at Justice Laws 2026-10-31). A disabled contributor's child's benefit goes with each disability pension or post-retirement disability benefit (s. 44(1)(e): the contributor's minimum qualifying period met with it), from the later of the month that benefit is first payable and the month after the child's birth (s. 74(2)(a)), while the child is a dependent child (s. 42(1): under 18, s. 2(2)'s, to the 18th birthday's month, survivor.dependentChildAge; then to the studentAge-th birthday's month while at a school or university, full-time or part-time, as the request says) and alive (s. 76(1)(a), (b)), and the contributor is disabled and alive, ceasing with that benefit's last month unless it ceased for reaching 65 (s. 76(1)(c)). An orphan's benefit goes to each such child of a contributor who met s. 44(3)'s minimum qualifying period, from the later of the month after the death and the month after the birth (s. 74(2)(b)), while a dependent child and alive (s. 76(2)). Each is a basic monthly amount (s. 59(1)): earlierFlatRateMonthly before flatRateYear; flatRateYear's flatRateMonthly × the Pension Index's ratio plus flatRateAdded; each later year the one before's × the ratio ($307.81 in 2026, ESDC's figure); for a part-time student partTimeStudentRate of it, to the cent (s. 59(2): $153.91). Applications are taken as made in time (s. 74(2)'s twelve months before one), and no adoption or parenting time ends one (s. 76(1)(d), (e)). Under 18 it is paid to the one with decision-making responsibility, presumed the contributor for a disabled contributor's child and the survivor for an orphan (s. 75); it is the child's income (T4A(P) in the child's name), and the projection, whose children have no return, books it untaxed to the contributor while alive, else to the child's parent alive in the plan."
+    ],
+    "assignment": [
+      "Pension sharing, CPP Act s. 65.1 and Regulations s. 78.2 (read at Justice Laws 2026-10-31): of each part of the contributor's retirement pension (s. 46(1)(a), (b), (c), each adjusted under s. 45, the Pension Index, not by the start-age adjustment) shareRate x the months of the period of cohabitation / the months of that part's joint contributory period (s. 65.1(9)), both spouses' pensions where both are payable (s. 65.1(6)), only the contributor's where the other has never contributed and has reached nonContributorAge (s. 65.1(7)). The joint contributory periods run from January 1966, 2019 and 2024 (or the elder's 18th, reached the month after the birthday's, s. 2(2)) to the later of the spouses' contributory periods' ends, or with one contributor the later of theirs and the earlier of the other reaching nonContributorEndAge and the approval (s. 65.1(8)); the first leaves out, under a double assignment, the months s. 49(c) or (d) excludes from both spouses' periods. The period of cohabitation counts the months cohabited within the (first) joint contributory period, the month of the marriage or of starting to cohabit included (Regulations s. 78.2). It commences the month after the approval (s. 65.1(10)) and ceases with the month either dies, the monthsAfterSeparation-th month after they begin to live apart, the month the non-contributor becomes a contributor, or the month of a divorce (s. 65.1(11))."
+    ]
+  },
+  "standardAge": 65,
+  "earliestAge": 60,
+  "latestAge": 70,
+  "assignment": {
+    "nonContributorAge": 60,
+    "nonContributorEndAge": 70,
+    "shareRate": 0.5,
+    "monthsAfterSeparation": 12
+  },
+  "familyAllowanceChildAge": 7,
+  "startAdjustments": {
+    "1987": {"reductionPerMonthRate": 0.005, "increasePerMonthRate": 0.005},
+    "2011": {"reductionPerMonthRate": 0.005, "increasePerMonthRate": 0.0057},
+    "2012": {"reductionPerMonthRate": 0.0052, "increasePerMonthRate": 0.0064},
+    "2013": {"reductionPerMonthRate": 0.0054, "increasePerMonthRate": 0.007},
+    "2014": {"reductionPerMonthRate": 0.0056, "increasePerMonthRate": 0.007},
+    "2015": {"reductionPerMonthRate": 0.0058, "increasePerMonthRate": 0.007},
+    "2016": {"reductionPerMonthRate": 0.006, "increasePerMonthRate": 0.007}
+  },
+  "deathBenefit": {
+    "amount": 2500,
+    "amountFrom": 2019,
+    "cap": 2500,
+    "additionalAmount": 5000,
+    "additionalFrom": 2025,
+    "pensionMonths": 6,
+    "ympeRate": 0.1,
+    "cappedFrom": 1998
+  },
+  "disability": {
+    "earlierFlatRateMonthly": 91.06,
+    "flatRateYear": 1987,
+    "flatRateMonthly": 233.38,
+    "postRetirementBenefitYear": 2019,
+    "postRetirementBenefitMonthly": 485.20,
+    "retirementPensionRate": 0.75,
+    "minimumMonthsAfterDropout": {"1966": 48, "1997": 24, "1998": 48},
+    "waitingMonths": 4,
+    "waitingWaivedYears": 5,
+    "lastYears": 6,
+    "ofLastYears": 4,
+    "longYears": 25,
+    "ofLastYearsLong": 3,
+    "longYearsAppliedFrom": "2008-03",
+    "longYearsLateDeemedFrom": "2006-12",
+    "postRetirementFrom": 2019,
+    "minimumQualifyingPeriodFrom": 1998,
+    "disabledAfterAge": 60,
+    "disabledAfterBornAfter": "1932-12-31",
+    "disabledAfterPensionFrom": 1998
+  },
+  "child": {
+    "earlierFlatRateMonthly": 113.14,
+    "flatRateYear": 1992,
+    "flatRateMonthly": 113.14,
+    "flatRateAdded": 35,
+    "partTimeStudentRate": 0.5,
+    "studentAge": 25
+  },
+  "postRetirementBenefit": {
+    "baseRate": 0.00625,
+    "firstAdditionalRate": 0.00208,
+    "secondAdditionalRate": 0.00833
+  },
+  "sources": [
+    {
+      "name": "Canada.ca - CPP retirement pension: when to start",
+      "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "Canada.ca - CPP retirement pension: how much you could receive",
+      "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/amount.html",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "Canada.ca - CPP pensions and benefits monthly amounts (2026)",
+      "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+      "retrieved": "2026-10-11"
+    },
+    {
+      "name": "Canada.ca - CPP Survivor's pension",
+      "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-survivor-pension.html",
+      "retrieved": "2026-10-11"
+    },
+    {
+      "name": "Canada Pension Plan, s. 65.1 (assignment of retirement pension to spouse or common-law partner); Canada Pension Plan Regulations, s. 78.2 (period of cohabitation)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/FullText.html",
+      "retrieved": "2026-10-31"
+    },
+    {
+      "name": "Canada.ca - CPP death benefit",
+      "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-death-benefit.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Canada.ca - T4A(P) Statement of Canada Pension Plan Benefits",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/tax-slips/understand-your-tax-slips/t4-slips/t4a-p-statement-canada-pension-plan-benefits.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Canada Pension Plan, s. 59.1 (post-retirement benefit amount)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-59.1.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Canada.ca - CPP post-retirement benefit: benefit amount",
+      "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement/benefit-amount.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Canada Pension Plan, R.S.C. 1985, c. C-8: ss. 17, 19, 20, 46, 48 to 49, 51 to 53.2 (the retirement pension's earnings, exemption and averages)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/",
+      "retrieved": "2026-10-26"
+    },
+    {
+      "name": "Canada Pension Plan Regulations, C.R.C., c. 385, ss. 78.3 and 78.4: the adjustment for a pension starting before or after 65 by the month it becomes payable (before: 0.0050 in 2011 rising 0.0002 a year to 0.0060 from 2016; after: 0.0057 in 2011, 0.0064 in 2012, 0.0070 from 2013; at most 60 months)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._385/FullText.html",
+      "retrieved": "2026-10-31"
+    },
+    {
+      "name": "Office of the Chief Actuary (OSFI), Actuarial Adjustment Factor Study (2003): the factor of s. 46(3), 0.5% for each month between 65 and the start",
+      "url": "https://webarchiveweb.wayback.bac-lac.canada.ca/web/20170825221019/http://www.osfi-bsif.gc.ca/Eng/Docs/AAF_Study.pdf",
+      "retrieved": "2026-10-31"
+    },
+    {
+      "name": "Canada Pension Plan, s. 44(1)(c), (d) and (3) (the minimum qualifying period for the death benefit and the survivor's pension)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-44.html",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "Statistics Canada - Consumer Price Index, monthly, not seasonally adjusted (table 18-10-0004-01, all-items, 2002=100, v41690973; through October 2026 for 2027's Pension Index ratio 168.0 / 163.6 = 1.027)",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "ESDC - CPP Statistics on Monthly Maximum Amounts for New Benefits (20260101-ntauxm-nmonthrate.csv)",
+      "url": "https://open.canada.ca/data/dataset/e547539b-7fc6-4879-be54-3d1f80ac9e9e",
+      "retrieved": "2026-10-31"
+    },
+    {
+      "name": "Canada Pension Plan, s. 43, 45(2), 58(1.1); Canada Pension Plan Regulations, s. 62, 75",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/",
+      "retrieved": "2026-10-31"
+    }
+  ],
+  "calculation": {
+    "contributoryPeriodStartAge": 18,
+    "contributoryPeriodEarliestYear": 1966,
+    "basicExemption": 3500,
+    "basicExemptionYmpeRates": {"1966": 0.12, "1975": 0.1},
+    "basicExemptionRoundTo": 100,
+    "basicExemptionFixedFrom": 1998,
+    "baseReplacementRate": 0.25,
+    "firstAdditionalReplacementRate": 0.0833,
+    "secondAdditionalReplacementRate": 0.3333,
+    "mpeaYears": {"1966": 3, "1998": 4, "1999": 5},
+    "mpeaFewestYearsBornBefore": 1933,
+    "generalDropoutRates": {"1966": 0.15, "2012": 0.16, "2014": 0.17},
+    "minimumMonthsAfterDropout": 120,
+    "survivorMinimumMonthsAfterDropout": 36,
+    "survivorQualifyingPeriod": {
+      "shareOfYearsDivisor": 3,
+      "minimumYears": 3,
+      "enoughYears": 10,
+      "afterAge": 65
+    },
+    "additionalBestMonths": 480,
+    "firstAdditionalStartYear": 2019,
+    "firstAdditionalPhaseInRates": {
+      "2019": 0.15,
+      "2020": 0.3,
+      "2021": 0.5,
+      "2022": 0.75
+    },
+    "secondAdditionalStartYear": 2024,
+    "disabilityDropInRate": 0.7,
+    "disabilityDropInYears": 6,
+    "disabilityDropInEarlierMonths": 72,
+    "childRearingAttributionYears": 5,
+    "childRearingAttributionMonths": 36,
+    "childRearingAttributionMinimumRate": 0.4
+  },
+  "pensionIndexRatios": {
+    "1969": 1.02,
+    "1970": 1.02,
+    "1971": 1.02,
+    "1972": 1.02,
+    "1973": 1.02,
+    "1975": 1.104,
+    "1976": 1.112,
+    "1977": 1.082,
+    "1978": 1.075,
+    "1979": 1.09,
+    "1980": 1.09,
+    "1981": 1.099,
+    "1982": 1.124,
+    "1983": 1.112,
+    "1984": 1.067,
+    "1985": 1.044,
+    "1986": 1.04,
+    "1987": 1.041,
+    "1988": 1.044,
+    "1989": 1.041,
+    "1990": 1.048,
+    "1991": 1.048,
+    "1992": 1.058,
+    "1993": 1.018,
+    "1994": 1.019,
+    "1995": 1.005,
+    "1996": 1.018,
+    "1997": 1.015,
+    "1998": 1.019,
+    "1999": 1.009,
+    "2000": 1.016,
+    "2001": 1.025,
+    "2002": 1.030,
+    "2003": 1.016,
+    "2004": 1.032,
+    "2005": 1.017,
+    "2006": 1.023,
+    "2007": 1.021,
+    "2008": 1.020,
+    "2009": 1.025,
+    "2010": 1.004,
+    "2011": 1.017,
+    "2012": 1.028,
+    "2013": 1.018,
+    "2014": 1.009,
+    "2015": 1.018,
+    "2016": 1.012,
+    "2017": 1.014,
+    "2018": 1.015,
+    "2019": 1.023,
+    "2020": 1.019,
+    "2021": 1.010,
+    "2022": 1.027,
+    "2023": 1.065,
+    "2024": 1.044,
+    "2025": 1.026,
+    "2026": 1.020,
+    "2027": 1.027
+  },
+  "survivor": {
+    "olderAge": 65,
+    "age65AndOlderRate": 0.6,
+    "underAge65Rate": 0.375,
+    "flatRateYear": 1986,
+    "flatRateMonthly": 91.06,
+    "ownPensionOffsetRate": 0.4,
+    "ownPensionOffsetFrom": 1998,
+    "ownPensionOffsetBornFrom": 1933,
+    "earlyCeilingYmpeYears": 3,
+    "everySurvivorFrom": 2019,
+    "leastAge": 35,
+    "unreducedAge": 45,
+    "reductionMonths": 120,
+    "dependentChildAge": 18,
+    "disabilityCombinedFrom": 1998,
+    "disabilityLesserShareRate": 0.6,
+    "disabilityCeilingShareRate": 0.75,
+    "dividedWhileSeparatedFrom": "2025-01"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "years[year=2026].nominal.sources.requiredWithdrawals": 10000,
+  "years[year=2027].nominal.sources.requiredWithdrawals": 10032,
+  "years[year=2026].nominal.governmentPensions.oas.gross": 8999.49,
+  "years[year=2027].nominal.governmentPensions.oas.gross": 9186.6,
+  "years[year=2028].nominal.governmentPensions.oas.gross": 9186.6,
+  "years[year=2028].nominal.governmentPensions.oas.recovery": 9186.6,
+  "years[year=2027].nominal.governmentPensions.provincialGisSupplement": 516,
+  "years[year=2028].nominal.governmentPensions.provincialGisSupplement": 1035
+}

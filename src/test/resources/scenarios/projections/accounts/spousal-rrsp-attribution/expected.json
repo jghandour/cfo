@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.accounts.spousal.nominal.withdrawals": 28571.43,
+  "years[year=2026].household.taxes.p1.nominal.income.rrspIncome": 18000,
+  "years[year=2026].household.taxes.p2.nominal.income.rrspIncome": 10571.43,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.overContributionTax": 70,
+  "years[year=2027].household.contributionRoom.p1.nominal.rrsp.overContributionTax": 120,
+  "years[year=2028].household.contributionRoom.p1.nominal.rrsp.overContributionTax": 110,
+  "years[year=2028].household.taxes.p1.nominal.income.rrspIncome": 29428.57,
+  "years[year=2028].household.taxes.p1.nominal.totalTax": 300
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2027].corporations.opco.nominal.netAssets": 204400,
+  "years[year=2028].corporations.opco.nominal.netAssets": 293200,
+  "years[year=2027].corporations.opco.nominal.tax.netTax": 5600,
+  "years[year=2028].corporations.opco.nominal.tax.netTax": 11200,
+  "years[year=2027].corporations.opco.nominal.tax.payments.balanceDue.dueDate": "2028-02-29",
+  "years[year=2028].corporations.opco.nominal.tax.payments.lastYearBalanceDue.dueDate": "2028-02-29",
+  "years[year=2028].corporations.opco.nominal.cash": 251025,
+  "years[year=2027].corporations.opco.nominal.portfolio": 50000,
+  "years[year=2028].corporations.opco.nominal.portfolio": 50000,
+  "years[year=2028].household.taxes.p1.nominal.income.sharesGainOrLoss": 289300
+}

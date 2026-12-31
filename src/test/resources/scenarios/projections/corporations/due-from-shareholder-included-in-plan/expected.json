@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.netAssets": 30000,
+  "years[year=2026].household.accounts.rrsp.nominal.closing": 50000,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 65113.01,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 65113.01,
+  "years[year=2027].household.accounts.rrsp.nominal.closing": 50000,
+  "years[year=2027].household.taxes.p1.nominal.netIncome": 73.97,
+  "years[year=2027].household.taxes.p1.nominal.taxableIncome": 73.97,
+  "years[year=2029].household.taxes.p1.nominal.income.sharesGainOrLoss": 30000,
+  "years[year=2029].household.taxes.p1.nominal.netIncome": 35000,
+  "years[year=2029].household.taxes.p1.nominal.taxableIncome": 35000
+}

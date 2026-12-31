@@ -1,0 +1,178 @@
+{
+  "startDate": "2026-01-01",
+  "harvestLosses": false,
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 53
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "subco-sale",
+        "name": "SubCo sells its XEQT",
+        "amount": {
+          "_type": "FIXED",
+          "value": 80000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-12-20"
+        },
+        "fromAccountId": "subco-a",
+        "toAccountId": "subco-chequing"
+      },
+      {
+        "id": "holdco-buy",
+        "name": "HoldCo buys XEQT",
+        "amount": {
+          "_type": "FIXED",
+          "value": 80000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-10"
+        },
+        "fromAccountId": "holdco-chequing",
+        "toAccountId": "holdco-d"
+      },
+      {
+        "id": "subco-fund-sale",
+        "name": "SubCo sells its fund",
+        "amount": {
+          "_type": "FIXED",
+          "value": 100000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-02-01"
+        },
+        "fromAccountId": "subco-b",
+        "toAccountId": "subco-chequing"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 100000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-d",
+          "name": "Investments D",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "d-equity",
+                "name": "All-equity ETF",
+                "security": "XEQT",
+                "balance": 0,
+                "adjustedCostBase": 0,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "subco",
+      "name": "SubCo",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "holdco"
+        }
+      ],
+      "closes": {
+        "_type": "DATE",
+        "date": "2026-12-31"
+      },
+      "accounts": [
+        {
+          "id": "subco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 10000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "subco-a",
+          "name": "Investments A",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "a-equity",
+                "name": "All-equity ETF",
+                "security": "XEQT",
+                "balance": 80000,
+                "adjustedCostBase": 140000,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "subco-b",
+          "name": "Fund",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "b-fund",
+                "name": "Fund",
+                "balance": 100000,
+                "adjustedCostBase": 40000,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

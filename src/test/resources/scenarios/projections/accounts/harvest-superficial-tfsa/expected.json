@@ -1,0 +1,9 @@
+{
+  "years[year=2026].household.accounts.gain.nominal.adjustedCostBase": 70000,
+  "years[year=2026].household.accounts.broker.nominal.harvestedLoss": 20000,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 4500,
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 2250,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2027].household.accounts.tfsa.nominal.closing": 9000,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 0
+}

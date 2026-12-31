@@ -1,0 +1,27 @@
+{
+  "birthDate": "1961-03-20",
+  "source": {
+    "_type": "ESTIMATE",
+    "annualAt65": 14400
+  },
+  "inflationRate": 0,
+  "asOfYear": 2026,
+  "starts": {
+    "_type": "ONE_START",
+    "firstPayment": "2026-04",
+    "scheduleUntil": "2031-04",
+    "death": {
+      "date": "2026-05-05",
+      "survivor": {
+        "birthDate": "1966-03-10",
+        "retirementPension": {
+          "firstPayment": "2026-04",
+          "indexedFrom": 2026,
+          "base": 800,
+          "firstAdditional": 0,
+          "secondAdditional": 0
+        }
+      }
+    }
+  }
+}

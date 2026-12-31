@@ -1,0 +1,35 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Ontario's Guaranteed Annual Income System (GAINS, Ontario Guaranteed Annual Income Act, R.S.O. 1990, c. O.17) for the benefit year July 2027 to June 2028, for a GIS recipient 65 or older: from July 2024 the increment is s. 2(4)'s monthly benefit (s. 3(1.1)(b)): the maximum less reduction (s. 2(4.1)) for every full (a) singleIncomeStep of the recipient's income for the base calendar year (the GIS's, OAS Act s. 2), unmarried; (b) coupleIncomeStep of the couple's combined income, the spouse entitled to GAINS; (c) coupleIncomeStep of the combined income over 12 × the maximum OAS pension for the month, the spouse entitled to no GAINS, OAS pension or GIS, or entitled to the Allowance.",
+      "An increment over zero and under minimumMonthly is paid minimumMonthly (s. 5(4)); Ontario's rate tables list amounts down to $0.50.",
+      "Indexing (s. 1.1): each July 1 the maximum is the last adjusted one × (1 + the change in the cost of living index, Ontario's average CPI for the 12 months to September 30, rounded to the nearest thousandth), rounded up to the next whole dollar (s. 1.1(4)); no adjustment while the index hasn't passed its level at the last adjustment (s. 1.1(5)), the next one measured from that level (s. 1.1(6)).",
+      "Maximum $94 a month from July 2027: Ontario's average CPI October 2025 to September 2026 (168.2) over October 2024 to September 2025 (164.775) changes by 0.021 to the thousandth (on-consumer-price-index.json), $92 × 1.021 = $93.932, rounded up to $94 under s. 1.1(4) (Ontario's page and rate tables for July 2027 aren't published yet; confirm against them when they are, docs/roadmap.md).",
+      "Paid monthly with OAS and the GIS (Ontario pays on or about the 25th; the plan uses Service Canada's date). Not taxable."
+    ]
+  },
+  "year": 2027,
+  "maximumMonthly": 94,
+  "reduction": 0.5,
+  "singleIncomeStep": 24,
+  "coupleIncomeStep": 48,
+  "minimumMonthly": 2.5,
+  "indexing": {
+    "ratioDecimals": 3,
+    "roundTo": 1,
+    "rounding": "CEILING"
+  },
+  "sources": [
+    {
+      "name": "Ontario Guaranteed Annual Income Act, R.S.O. 1990, c. O.17, s. 1.1 (annual indexing from Ontario's average CPI over the 12 months to September 30, rounded up to the next whole dollar)",
+      "url": "https://www.ontario.ca/laws/statute/90o17",
+      "retrieved": "2026-10-26"
+    },
+    {
+      "name": "Statistics Canada, Table 18-10-0004-01 Consumer Price Index, monthly, not seasonally adjusted: Ontario, all-items (vector v41691919), October 2024 to September 2026",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
+      "retrieved": "2026-12-21"
+    }
+  ]
+}

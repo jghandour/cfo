@@ -1,0 +1,8 @@
+{
+  "summary.events[event._type=RrifConversion,event.accountId=rrsp-a].event.date": "2027-12-31",
+  "years[year=2028].household.accounts.rrsp-a.nominal.type": "RRIF",
+  "years[year=2028].household.accounts.rrsp-a.nominal.personal.minimumWithdrawal": 4166.67,
+  "years[year=2028].household.accounts.rrsp-a.nominal.personal.taxedAtDeath": 95833.33,
+  "years[year=2028].household.accounts.rrsp-b.nominal.type": "RRSP",
+  "years[year=2028].household.accounts.rrsp-b.nominal.personal.taxedAtDeath": 50000
+}

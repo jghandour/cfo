@@ -1,0 +1,61 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "RC4064, Disability-Related Information",
+    "edition": "RC4064(E) Rev. 25 (2025), page modified 2026-01-20",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4064/disability-related-information.html",
+    "read": "2026-11-14",
+    "stored": "rc4064-2026-01.txt",
+    "section": "Canada caregiver amount, Supporting documents, Example 5"
+  },
+  "notes": [
+    "The example is in words, of 2025 (the guide's year): each figure is a line the words say is claimed or not, its amount the 2025 one CRA prints (T1 5006-R E (25) line 30000 '$16,129', line 30499 '× $2,687'; CRA's indexation page, the caregiver amount for other infirm dependants '$8,601'). What the example leaves out is typed as fictional: each claimant earns $60,000 of employment income and no dependant has income, so no amount is reduced by income ('Based on ... income').",
+    "Brendan, 25, is single and alone in the request; James is his brother, with no income."
+  ],
+  "quote": "Example 5 James, age 17, has an infirmity and is eligible for the DTC. James lives with his mother and his older brother, Brendan. Brendan, who is single, supports James since their mother is unemployed. Based on James’ income, Brendan can claim an amount for an eligible dependant on line 30400 of his tax return (Step 5 – Federal tax) for James. He can also include the Canada caregiver amount when calculating the amount on line 30400. Brendan cannot claim an amount for James on line 30425 because James is under the age of 18. Since Brendan does not have custody and control of James, he also cannot claim the amount on line 30500.",
+  "request": {
+    "year": 2025,
+    "people": [
+      {
+        "id": "brendan",
+        "name": "Brendan",
+        "age": 25,
+        "employmentIncome": 60000
+      }
+    ],
+    "dependants": [
+      {
+        "age": 17,
+        "type": "BROTHER_OR_SISTER",
+        "infirm": true,
+        "disabilityTaxCredit": true,
+        "claimantIds": [
+          "brendan"
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "person": "brendan",
+      "line": "T1 30400",
+      "as": "He can also include the Canada caregiver amount when calculating the amount on line 30400",
+      "value": 18816,
+      "reads": "the eligible dependant amount with the Canada caregiver amount: $16,129 + $2,687 less James's nil income (ITA s. 118(1)(b)(iv))"
+    },
+    {
+      "person": "brendan",
+      "line": "T1 30425",
+      "as": "Brendan cannot claim an amount for James on line 30425",
+      "value": 0,
+      "reads": "nil: James is under 18"
+    },
+    {
+      "person": "brendan",
+      "line": "T1 30500",
+      "as": "he also cannot claim the amount on line 30500",
+      "value": 0,
+      "reads": "nil: James isn't Brendan's child"
+    }
+  ]
+}

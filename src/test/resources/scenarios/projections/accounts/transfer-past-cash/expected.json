@@ -1,0 +1,6 @@
+{
+  "years[year=2026].household.accounts.chequing.nominal.closing": 0,
+  "years[year=2026].household.accounts.savings.nominal.closing": 1000,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2026].nominal.netWorth.household": 1000
+}

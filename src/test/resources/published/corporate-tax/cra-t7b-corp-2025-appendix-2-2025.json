@@ -1,0 +1,111 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T7B-CORP, Corporation Instalment Guide 2025",
+    "edition": "T7B Corp.(E) Rev. 24, web edition",
+    "section": "Appendix 2 – Instalment base – Wind-ups [Regulation 5301(6)], the parent's 2025 tax year",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t7b-corp/corporation-instalment-guide.html",
+    "read": "2026-11-12",
+    "stored": "t7b-corp-2025.txt"
+  },
+  "quote": "For Regulation 5301(6), the instalment base year amounts for the parent corporation's tax year ending December 31, 2025, would be: Before the wind-up Tax year-end December 31, 2025 | First instalment base amount | Second instalment base amount $20,000 | $12,000 | $14,000 Seven instalment payments of $1,000 each ($12,000 ÷ 12) are due up to July 31, 2025. After the wind-up Tax year-end December 31, 2025 | First instalment base amount Footnote (1d) | Second instalment base amount Footnote (2d) $20,000 | 12,000 + 6,000 = $18,000 | 14,000 + 5,000 = $19,000 Five instalment payments of $1,500 each ($18,000 ÷ 12) are due up to December 31, 2025.",
+  "notes": "The appendix's year of the wind-up, run a year later with the same days: the subsidiary's year from January 1 to July 31, 2026, all its property distributed to the parent on July 31 (the request's subsidiaryDistributions), both calendar years otherwise. The parent's 2025 tax, $12,000, is its first instalment base (the opening's federalTax, taken as federal), its 2024 tax ($14,000, its second base) unread since the calculator pays by the first; the subsidiary's first base is its last year's tax, $6,000. Monthly, as the appendix pays. The parent's business income, $200,000, only makes a tax above $3,000 (the appendix's estimate of $20,000 isn't an input here).",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "parent",
+        "name": "Parent corporation",
+        "activeBusinessIncome": 200000,
+        "instalments": "MONTHLY",
+        "opening": {
+          "federalTax": 12000,
+          "provincialTax": 0
+        },
+        "subsidiaryDistributions": [
+          {
+            "corporationId": "subsidiary",
+            "distributionDate": "2026-07-31"
+          }
+        ]
+      },
+      {
+        "id": "subsidiary",
+        "name": "Subsidiary corporation",
+        "taxYearStart": "2026-01-01",
+        "taxYearEnd": "2026-07-31",
+        "opening": {
+          "federalTax": 6000,
+          "provincialTax": 0
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "12,000 + 6,000 = $18,000",
+      "value": 18000,
+      "path": "corporations.parent.payments.federalBase"
+    },
+    {
+      "as": "Seven instalment payments of $1,000 each",
+      "value": 1000,
+      "path": "corporations.parent.payments.instalments[0].amount"
+    },
+    {
+      "as": "Seven instalment payments of $1,000 each",
+      "value": 1000,
+      "path": "corporations.parent.payments.instalments[1].amount"
+    },
+    {
+      "as": "Seven instalment payments of $1,000 each",
+      "value": 1000,
+      "path": "corporations.parent.payments.instalments[2].amount"
+    },
+    {
+      "as": "Seven instalment payments of $1,000 each",
+      "value": 1000,
+      "path": "corporations.parent.payments.instalments[3].amount"
+    },
+    {
+      "as": "Seven instalment payments of $1,000 each",
+      "value": 1000,
+      "path": "corporations.parent.payments.instalments[4].amount"
+    },
+    {
+      "as": "Seven instalment payments of $1,000 each",
+      "value": 1000,
+      "path": "corporations.parent.payments.instalments[5].amount"
+    },
+    {
+      "as": "Seven instalment payments of $1,000 each",
+      "value": 1000,
+      "path": "corporations.parent.payments.instalments[6].amount"
+    },
+    {
+      "as": "Five instalment payments of $1,500 each",
+      "value": 1500,
+      "path": "corporations.parent.payments.instalments[7].amount"
+    },
+    {
+      "as": "Five instalment payments of $1,500 each",
+      "value": 1500,
+      "path": "corporations.parent.payments.instalments[8].amount"
+    },
+    {
+      "as": "Five instalment payments of $1,500 each",
+      "value": 1500,
+      "path": "corporations.parent.payments.instalments[9].amount"
+    },
+    {
+      "as": "Five instalment payments of $1,500 each",
+      "value": 1500,
+      "path": "corporations.parent.payments.instalments[10].amount"
+    },
+    {
+      "as": "Five instalment payments of $1,500 each",
+      "value": 1500,
+      "path": "corporations.parent.payments.instalments[11].amount"
+    }
+  ]
+}

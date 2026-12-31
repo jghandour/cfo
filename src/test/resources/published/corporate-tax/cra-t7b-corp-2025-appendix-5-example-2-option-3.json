@@ -1,0 +1,92 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T7B-CORP, Corporation Instalment Guide 2025",
+    "edition": "T7B Corp.(E) Rev. 24, web edition",
+    "section": "Appendix 5, Worksheet 2, Example 2 (Corporation E), option 3",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t7b-corp/corporation-instalment-guide.html",
+    "read": "2026-11-22",
+    "stored": "t7b-corp-2025.txt"
+  },
+  "quote": "Corporation E has estimated its tax for 2025 at $912,000. The actual taxes for 2024 and 2023 are $912,000 and $60,000, respectively. Using Worksheet 2, we will determine the most advantageous option. Calculating your monthly instalment payments for 2025 - Use this worksheet to calculate your monthly instalment payments for 2025. If you are eligible to make quarterly instalment payments, use Worksheet 3. - To find out if you are eligible to make quarterly instalment payments, see the T7B-Corp, Corporation Instalment Guide. - Use the estimates calculated from Worksheet 1 to complete this worksheet. If you had tax payable for 2024, complete option 2; if you had tax payable for 2023, complete option 3. - Instalment payments are due on the last day of every complete month of your corporation's tax year. See the T7B-Corp for more information on due dates and payments. - This worksheet does not have to be filed with your T2, Corporation Income Tax Return. Option 1 – 2025 example 2 Total estimated 2025 federal tax payable Footnote 1k (amount H from Worksheet 1) | 912,000 | 1A Estimated 2025 net provincial and territorial tax payable before refundable creditsFootnote 2k (amount I from Worksheet 1) | | 1B Total estimated 2025 tax payable (amount J from Worksheet 1) | 912,000 | 1C Total estimated refundable tax credits for 2025 (amount K from Worksheet 1) | | 1D Option 1 instalment base amount (amount 1C minus amount 1D) | 912,000 | 1E 12 monthly payments due under option 1 (amount 1E divided by 12) | 76,000 | 1F Option 2 – 2024 example 2 Total 2024 federal tax payable Footnote 1k (total of lines 700, 720, 724, 727 from your T2 return for 2024) | 912,000 | 2A 2024 net provincial and territorial tax payable before refundable creditsFootnote 2k (line 760 from your T2 return for 2024) | | 2B Total 2024 tax payable (amount 2A plus amount 2B) | 912,000 | 2C Total estimated refundable tax credits for 2025 (amount K from Worksheet 1) | | 2D Option 2 instalment base amount (amount 2C minus amount 2D) | 912,000 | 2E 12 monthly payments due under option 2 (amount 2E divided by 12) | 76,000 | 2F Option 3 – 2023 example 2 Total 2023 federal tax payable (total of lines 700, 720, 724, 727 from your T2 return for 2023) | 60,000 | 3A 2023 net provincial and territorial tax payable before refundable credits (line 760 from your T2 return for 2023) | | 3B Total 2023 tax payable (amount 3A plus amount 3B) | 60,000 | 3C Total estimated refundable tax credits for 2025 (amount K from Worksheet 1) | | 3D Option 3 instalment base amount (amount 3C minus amount 3D) | 60,000 | 3E First two monthly payments due under option 3 (amount 3E divided by 12) | 5,000 | 3F Option 2 instalment base amount (amount 2E) | 912,000 | 3G Total of the first two monthly payments (amount 3F multiplied by 2) | 10,000 | 3H Difference (amount 3G minus amount 3H) | 902,000 | 3I Remaining 10 monthly payments due under option 3 (amount 3I divided by 10) | 90,200 | 3J Summary Under option 1, $76,000 is due each month of the tax year. Under option 2, $76,000 is due each month of the tax year. Under option 3, $5,000 is due each month for the first two months of the tax year, then $90,200 is due each month for the remaining 10 months of the tax year. Note You can use the option that results in the least amount payable by instalments. Any remaining unpaid tax is payable on or before the balance-due day. We will charge interest if you use option 1 and the estimated tax is lower than the year's actual tax and the tax calculated using option 2 or 3. Footnote 1k If the total of Parts I, VI, VI.1 and XIII.1 tax is $3,000 or less for either 2025 (amount 1A) or 2024 (amount 2A), you do not have to make instalment payments on this amount for 2025. Return to footnote1k referrer Footnote 2k This amount is net of provincial and territorial non-refundable credits. If the provincial and territorial tax before refundable credits is $3,000 or less for either 2025 (amount 1B) or 2024 (amount 2B), you do not have to make instalment payments on this amount for 2025. Return to footnote2k referrer Option 3 is the most advantageous of the three options. Therefore, Corporation E will have to remit an instalment payment of $5,000 in each of the first two months and $90,200 for each of the last 10 months.",
+  "notes": "Option 3, s. 157(1)(a)(iii): the first two months 1/12 of the second instalment base (2023's tax, $60,000: Reg. 5301(2), last year's first base, given as the opening's secondInstalmentBase), each later month 1/10 of the first base ($912,000, 2024's) less those two. The request is its option-2 sibling's (cra-t7b-corp-2025-appendix-5-example-2.json) with the option and the second base added.",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "e",
+        "name": "Corporation E",
+        "activeBusinessIncome": 6280000,
+        "instalments": "MONTHLY",
+        "opening": {
+          "federalTax": 912000,
+          "provincialTax": 0,
+          "secondInstalmentBase": 60000
+        },
+        "instalmentOption": "SECOND_AND_FIRST_INSTALMENT_BASES"
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$5,000 is due each month for the first two months",
+      "value": 5000,
+      "path": "corporations.e.payments.instalments[0].amount"
+    },
+    {
+      "as": "$5,000 is due each month for the first two months",
+      "value": 5000,
+      "path": "corporations.e.payments.instalments[1].amount"
+    },
+    {
+      "as": "then $90,200 is due each month for the remaining 10 months",
+      "value": 90200,
+      "path": "corporations.e.payments.instalments[2].amount"
+    },
+    {
+      "as": "then $90,200 is due each month for the remaining 10 months",
+      "value": 90200,
+      "path": "corporations.e.payments.instalments[3].amount"
+    },
+    {
+      "as": "then $90,200 is due each month for the remaining 10 months",
+      "value": 90200,
+      "path": "corporations.e.payments.instalments[4].amount"
+    },
+    {
+      "as": "then $90,200 is due each month for the remaining 10 months",
+      "value": 90200,
+      "path": "corporations.e.payments.instalments[5].amount"
+    },
+    {
+      "as": "then $90,200 is due each month for the remaining 10 months",
+      "value": 90200,
+      "path": "corporations.e.payments.instalments[6].amount"
+    },
+    {
+      "as": "then $90,200 is due each month for the remaining 10 months",
+      "value": 90200,
+      "path": "corporations.e.payments.instalments[7].amount"
+    },
+    {
+      "as": "then $90,200 is due each month for the remaining 10 months",
+      "value": 90200,
+      "path": "corporations.e.payments.instalments[8].amount"
+    },
+    {
+      "as": "then $90,200 is due each month for the remaining 10 months",
+      "value": 90200,
+      "path": "corporations.e.payments.instalments[9].amount"
+    },
+    {
+      "as": "then $90,200 is due each month for the remaining 10 months",
+      "value": 90200,
+      "path": "corporations.e.payments.instalments[10].amount"
+    },
+    {
+      "as": "then $90,200 is due each month for the remaining 10 months",
+      "value": 90200,
+      "path": "corporations.e.payments.instalments[11].amount"
+    }
+  ]
+}

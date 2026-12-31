@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.accounts.investments.nominal.adjustedCostBase": 30717.13,
+  "years[year=2026].household.accounts.investments.nominal.withdrawals": 50000,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2026].trusts.alter-ego-trust.nominal.investments": 51245.03,
+  "years[year=2026].trusts.alter-ego-trust.nominal.tax.totalTax": 0,
+  "years[year=2027].trusts.alter-ego-trust.nominal.investments": 53807.28,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.federalTax": 4046.53,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.provincial.tax": 2517.43,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.totalTax": 6563.96,
+  "summary.milestones[type=END_OF_PLAN].nominal.familyShares": 47243.32
+}

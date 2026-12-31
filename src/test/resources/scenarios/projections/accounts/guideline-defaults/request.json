@@ -1,0 +1,133 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1980-01-01",
+      "retirementDate": "2028-01-01",
+      "lifeExpectancy": 48,
+      "opening": {
+        "rrspRoom": 10000,
+        "tfsaRoom": 7000
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0.02,
+    "annualReturnRate": 0
+  },
+  "incomes": [
+    {
+      "_type": "SALARY",
+      "id": "salary",
+      "name": "Salary",
+      "personId": "p1",
+      "amount": {
+        "_type": "FIXED",
+        "value": 100000,
+        "growth": {
+          "_type": "WAGES"
+        }
+      },
+      "frequency": "YEARLY"
+    }
+  ],
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "rrsp",
+        "name": "RRSP",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-02-01"
+        },
+        "toAccountId": "rrsp"
+      },
+      {
+        "id": "tfsa",
+        "name": "TFSA from savings",
+        "amount": {
+          "_type": "FIXED",
+          "value": 5000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "fromAccountId": "savings",
+        "toAccountId": "tfsa"
+      }
+    ],
+    "expenses": [
+      {
+        "id": "rent",
+        "name": "Rent",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000,
+          "growth": {
+            "_type": "SHELTER"
+          }
+        },
+        "frequency": "YEARLY"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "rrsp",
+      "name": "RRSP",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 0
+      }
+    },
+    {
+      "id": "savings",
+      "name": "Savings",
+      "_type": "SAVINGS",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "tfsa",
+      "name": "TFSA",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 0
+      }
+    }
+  ],
+  "properties": [
+    {
+      "id": "home",
+      "name": "Home",
+      "type": "HOME",
+      "principalResidence": true,
+      "ownerId": "p1",
+      "value": 500000
+    }
+  ]
+}

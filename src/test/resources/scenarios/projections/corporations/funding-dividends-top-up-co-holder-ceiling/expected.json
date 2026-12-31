@@ -1,0 +1,10 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.schedule53.grip": 0,
+  "years[year=2026].corporations.holdco.nominal.cash": 960000,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 23000,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 20000,
+  "years[year=2026].household.incomeBands.p1.nominal.floor": 50000,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 480000,
+  "years[year=2026].nominal.dividends.nonEligible": 40000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 480000
+}

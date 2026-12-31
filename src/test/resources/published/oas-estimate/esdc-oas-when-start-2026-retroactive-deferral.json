@@ -1,0 +1,29 @@
+{
+  "source": {
+    "publisher": "Employment and Social Development Canada",
+    "document": "Old Age Security: When to start your retirement pension",
+    "edition": "page modified 2026-10-02",
+    "section": "Request a retroactive start date: \"Example of delaying with an earlier start date than the date of application\"",
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+    "read": "2026-10-31"
+  },
+  "quote": "John could receive his OAS pension in August and he decided to delay receiving it. In December of the next year, John applied for OAS. He writes on his application that he would like his benefit to be effective as of October, in other words, 3 months earlier than his application date. His monthly benefit amount will then increase by 8.4% (0.6% x 14 months) to account for the 14-month deferral period. The monthly increase does not apply to the period from October to December of the year he applied.",
+  "notes": "John is taken as born July 15, 1961: his pension could first be paid in August 2026, the month after his 65th birthday; effective as of October 2027 (the first payment), the application approved in September 2027, so the deferral runs August 2026 to September 2027, 14 months.",
+  "request": {
+    "birthDate": "1961-07-15",
+    "residencyYears": 40,
+    "inflationRate": 0,
+    "otherNetIncome": 0,
+    "starts": {
+      "_type": "ONE_START",
+      "firstPayment": "2027-10",
+      "scheduleUntil": "2027-10"
+    }
+  },
+  "expected": [
+    {
+      "path": "pension.deferralIncreaseRate",
+      "as": "8.4%"
+    }
+  ]
+}

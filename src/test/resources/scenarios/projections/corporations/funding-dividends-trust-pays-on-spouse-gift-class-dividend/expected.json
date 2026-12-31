@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.income": 22500,
+  "years[year=2026].trusts.family-trust.nominal.tax.netIncome": 8625,
+  "years[year=2026].corporations.opco.nominal.cash": 10000,
+  "years[year=2026].household.taxes.p1.nominal.t5Slips[payerId=holdco].nonEligibleDividends": 20000,
+  "years[year=2026].nominal.withdrawals": 25000,
+  "years[year=2026].nominal.dividends.capital": 5000,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.withdrawals": 50000,
+  "years[year=2026].corporations.holdco.nominal.tax.capitalDividendElections[payable=2026-01-01].dividend": 10000,
+  "years[year=2026].corporations.opco.nominal.accounts.opco-chequing.withdrawals": 10000,
+  "years[year=2026].trusts.family-trust.nominal.tax.actualDividends": 30000
+}

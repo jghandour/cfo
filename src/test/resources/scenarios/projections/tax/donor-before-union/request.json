@@ -1,0 +1,121 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 61
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 61
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ],
+      "startDate": "2026-07-01"
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "before",
+        "name": "Charity",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-02"
+        },
+        "credit": "DONATION",
+        "fromAccountId": "chequing",
+        "donor": "p1"
+      },
+      {
+        "id": "after",
+        "name": "Charity",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-09-01"
+        },
+        "credit": "DONATION",
+        "fromAccountId": "chequing"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 50000,
+      "annualReturnRate": 0
+    }
+  ],
+  "incomes": [
+    {
+      "id": "d1",
+      "name": "Dividend",
+      "personId": "p1",
+      "_type": "DIVIDEND",
+      "amount": {
+        "_type": "FIXED",
+        "value": 10000
+      },
+      "frequency": "SINGLE",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-02-01"
+      },
+      "dividendType": "NON_ELIGIBLE"
+    },
+    {
+      "id": "d2",
+      "name": "Dividend",
+      "personId": "p2",
+      "_type": "DIVIDEND",
+      "amount": {
+        "_type": "FIXED",
+        "value": 60000
+      },
+      "frequency": "SINGLE",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-02-01"
+      },
+      "dividendType": "NON_ELIGIBLE"
+    }
+  ]
+}

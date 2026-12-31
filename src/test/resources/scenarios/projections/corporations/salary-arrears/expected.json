@@ -1,0 +1,11 @@
+{
+  "years[year=2028].household.taxes.p1.nominal.netIncome": 23795,
+  "years[year=2026].nominal.sharesFinalReturnTax": 0,
+  "years[year=2026].nominal.taxOwing": 0,
+  "years[year=2027].household.income.nominal.salary": 26000,
+  "years[year=2028].household.income.nominal.salary": 24000,
+  "years[year=2026].corporations.opco.nominal.activeBusinessIncome": -2000,
+  "years[year=2028].nominal.payOverpayments": 0.01,
+  "years[year=2027].corporations.opco.nominal.businessIncome": 100000,
+  "years[year=2028].corporations.opco.nominal.businessIncome": 100000
+}

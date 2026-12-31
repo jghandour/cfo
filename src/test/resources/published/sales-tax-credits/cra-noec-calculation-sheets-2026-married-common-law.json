@@ -1,0 +1,74 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "2026 Northern Ontario Energy Credit (NOEC) calculation sheets",
+    "edition": "2026 benefit year (July 2026 to June 2027), page details 2026-07-30",
+    "section": "Calculation sheet for married or common-law individuals who have or do not have children",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/2026-northern-ontario-energy-credit-noec-calculation-sheet-married-common-law-individuals-who-have-have-not-children.html",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Alex (1980) and Sam (1982), married throughout, in Northern Ontario, $12,000 of rent for 2025 there, all the income Alex's.",
+    "The request's residence (rent, propertyTax, heldAtYearEnd, and Ontario's part, provincial: studentResidence, longTermCare, reserveEnergyCosts, northern, leftNorth, seniorHomeownersGrantForBaseYear, seniorHomeownersGrant; each the base year's) and the response's provincialBenefit (its energyAndPropertyTaxCredit, northernEnergyCredit and paid) are the engine's names for what the reference model's spec named first: a change of names, not of the source's figures.",
+    "The quote is the page's lines as read, joined; a figure's words are each in it."
+  ],
+  "cases": [
+    {
+      "quote": "If your adjusted family net income is: $65,356.00 or less, your annual entitlement is $290.00; Subtract $65,356.00 from your adjusted family net income for 2025 (if negative, the result is zero). Multiply A by 1%. Subtract B from $290.00. Divide C by 12.",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 65356,
+          "residence": {
+            "rent": 12000,
+            "provincial": {
+              "_type": "ON",
+              "northern": true
+            }
+          }
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/northernEnergyCredit/annual",
+          "value": 290,
+          "quoted": "$65,356.00 or less, your annual entitlement is $290.00"
+        }
+      ]
+    },
+    {
+      "quote": "If your adjusted family net income is: $65,356.00 or less, your annual entitlement is $290.00; Subtract $65,356.00 from your adjusted family net income for 2025 (if negative, the result is zero). Multiply A by 1%. Subtract B from $290.00. Divide C by 12.",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 80000,
+          "residence": {
+            "rent": 12000,
+            "provincial": {
+              "_type": "ON",
+              "northern": true
+            }
+          }
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/northernEnergyCredit/annual",
+          "value": 143.56,
+          "quoted": "Subtract B from $290.00.",
+          "reads": "$290 less 1% of $14,644"
+        }
+      ]
+    }
+  ]
+}

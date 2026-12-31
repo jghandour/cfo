@@ -1,0 +1,12 @@
+{
+  "years[year=2026].trusts.family-trust.nominal.balanceDueDay.dueDate": "2027-03-31",
+  "years[year=2026].trusts.family-trust.nominal.investments": 118755,
+  "years[year=2026].trusts.family-trust.nominal.step5.totalTax": 3027.12,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalTax": 1866.15,
+  "years[year=2026].trusts.family-trust.nominal.tax.provincial.tax": 1160.97,
+  "years[year=2026].trusts.family-trust.nominal.tax.minimumTax.minimumAmount": 1159.28,
+  "years[year=2026].nominal.taxOwing": 0,
+  "years[year=2026].trusts.family-trust.nominal.tax.netIncome": 5655,
+  "summary.milestones[type=END_OF_PLAN].nominal.toHeirs": 115727.88,
+  "summary.totals.nominal.trustTax": 3027.12
+}

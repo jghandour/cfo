@@ -1,0 +1,208 @@
+{
+  "cases": [
+    {
+      "outcome": {
+        "amounts": {
+          "nominal": {
+            "toHeirs": 400527.12,
+            "toHeirsChange": -16715.65,
+            "shortfall": 0
+          },
+          "real": {
+            "toHeirs": 400527.12,
+            "toHeirsChange": -16715.65,
+            "shortfall": 0
+          }
+        },
+        "funded": true,
+        "lastYear": 2027,
+        "lowestReserve": 324132.57
+      },
+      "stressCase": {
+        "_type": "PRESET",
+        "preset": "CAPITAL_GAINS_TWO_THIRDS"
+      },
+      "applies": true
+    },
+    {
+      "outcome": {
+        "amounts": {
+          "nominal": {
+            "toHeirs": 358806.19,
+            "toHeirsChange": -58436.58,
+            "shortfall": 0
+          },
+          "real": {
+            "toHeirs": 358806.19,
+            "toHeirsChange": -58436.58,
+            "shortfall": 0
+          }
+        },
+        "funded": true,
+        "lastYear": 2027,
+        "lowestReserve": 285474.94
+      },
+      "stressCase": {
+        "_type": "TAX_RULES",
+        "changes": [
+          {
+            "_type": "CAPITAL_GAINS_INCLUSION",
+            "rate": 0.75,
+            "yearsAfterStart": 0
+          }
+        ],
+        "name": "Gains at 3/4"
+      },
+      "applies": true
+    }
+  ],
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "estimatedFrom": 2028,
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "estimatedFrom": 2028,
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CORPORATE_TAX",
+        "year": 2026
+      },
+      {
+        "estimatedFrom": 2028,
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CORPORATE_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "CORPORATE_TAX",
+        "year": 2026
+      },
+      {
+        "estimatedFrom": 2028,
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "CORPORATE_TAX",
+        "year": 2027
+      },
+      {
+        "estimatedFrom": 2028,
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CORPORATE_TAX_PAYMENTS"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "CORPORATE_TAX_PAYMENTS"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "BENEFIT_PAYMENT_DATES"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "BENEFIT_PAYMENT_DATES"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "TFSA"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "RRSP"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "SALES_TAX_CREDITS",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "SALES_TAX_CREDITS",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PROBATE"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CAPITAL_PROPERTY_RULES"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "STRESS_CASES"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "plan": {
+    "amounts": {
+      "nominal": {
+        "toHeirs": 417242.77,
+        "shortfall": 0,
+        "toHeirsChange": 0
+      },
+      "real": {
+        "toHeirs": 417242.77,
+        "shortfall": 0,
+        "toHeirsChange": 0
+      }
+    },
+    "funded": true,
+    "lastYear": 2027,
+    "lowestReserve": 336426.7
+  },
+  "summary": {
+    "funded": 2,
+    "worst": {
+      "nominal": 1,
+      "real": 1
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.tax.nonEligibleRdtoh.closing": 19166,
+  "years[year=2026].corporations.opco.nominal.tax.payments.dividendRefund": 34500,
+  "years[year=2027].corporations.opco.nominal.tax.nonEligibleRdtoh.closing": 23766,
+  "years[year=2027].corporations.opco.nominal.tax.payments.dividendRefund": 11500,
+  "years[year=2027].corporations.opco.nominal.tax.payments.instalments[dueDate=2027-06-30].paymentDate": "2027-06-30",
+  "years[year=2027].corporations.opco.nominal.tax.payments.instalments[dueDate=2027-12-31].paymentDate": "2027-12-31",
+  "years[year=2026].corporations.opco.nominal.tax.totalTax": 25083,
+  "years[year=2027].corporations.holdco.nominal.tax.partIVTax": 46000,
+  "years[year=2027].corporations.opco.nominal.tax.adjustedAggregateInvestmentIncome": 52500,
+  "years[year=2027].corporations.opco.nominal.tax.totalTax": 26338
+}

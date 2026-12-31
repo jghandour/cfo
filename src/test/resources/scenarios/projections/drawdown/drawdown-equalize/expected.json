@@ -1,0 +1,9 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 123000,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 27141.29,
+  "years[year=2026].household.taxes.p2.nominal.netIncome": 100000,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 21520.57,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 131338.14,
+  "summary.estates[nominal.personId=p1].nominal.outsideEstate": 96250,
+  "summary.estates[nominal.personId=p2].nominal.outsideEstate": 76250
+}

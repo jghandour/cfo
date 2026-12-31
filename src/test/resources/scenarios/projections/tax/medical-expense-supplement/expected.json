@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 39635,
+  "years[year=2026].household.taxes.p1.nominal.medicalExpenseSupplement": 668.99,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 3118.48,
+  "years[year=2026].nominal.taxWithheld": 4362.72,
+  "years[year=2026].nominal.taxOwing": -1913.23
+}

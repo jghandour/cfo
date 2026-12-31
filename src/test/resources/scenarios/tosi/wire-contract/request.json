@@ -1,0 +1,67 @@
+{
+  "year": 2026,
+  "individual": {
+    "id": "alex",
+    "birthDate": "1980-03-01",
+    "sourceIndividuals": [
+      "sam",
+      "kim"
+    ],
+    "holdings": [
+      {
+        "corporationId": "opco",
+        "averageWeeklyHours": 0,
+        "votes": 0.5,
+        "value": 0.5
+      }
+    ]
+  },
+  "spouse": {
+    "id": "sam",
+    "birthDate": "1955-03-01",
+    "deathDate": "2026-06-30",
+    "sourceIndividuals": [
+      "alex",
+      "kim"
+    ],
+    "holdings": [
+      {
+        "corporationId": "opco",
+        "averageWeeklyHours": 0,
+        "votes": 0,
+        "value": 0,
+        "reasonableReturn": 6000
+      }
+    ]
+  },
+  "corporations": [
+    {
+      "id": "opco",
+      "servicesIncome": true,
+      "ownBusinessIncome": true,
+      "carriesOnBusiness": true,
+      "shareholders": [
+        {
+          "personId": "alex",
+          "value": 0.5
+        },
+        {
+          "personId": "kim",
+          "value": 0.5
+        }
+      ]
+    }
+  ],
+  "dividends": [
+    {
+      "corporationId": "opco",
+      "taxableAmount": 5000,
+      "receivedOn": "2026-03-01"
+    },
+    {
+      "corporationId": "opco",
+      "taxableAmount": 5000,
+      "receivedOn": "2026-09-01"
+    }
+  ]
+}

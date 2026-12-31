@@ -1,0 +1,161 @@
+{
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "HST"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "HST_REPORTING"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "province": "ON",
+  "quick": {
+    "eligible": false,
+    "kept": 15580,
+    "netTax": -340580.01,
+    "reasons": [
+      "Revenue including HST (with associated businesses) this year is over $400,000."
+    ],
+    "remittanceRate": 0.088,
+    "inEffectNextYear": false,
+    "adjustmentsDeducted": 300,
+    "collected": 49720,
+    "inputTaxCredits": 390000.01,
+    "remittedOnRevenue": 49720,
+    "salesAndOtherRevenue": 565000,
+    "totalCreditsAndAdjustments": 390300.01,
+    "totalTaxAndAdjustments": 49720,
+    "fiscalYearRevenue": 565000,
+    "ineligibleSuppliesTax": 0,
+    "adjustmentsAdded": 0
+  },
+  "rate": 0.13,
+  "regular": {
+    "collected": 65000,
+    "inputTaxCredits": 468000,
+    "netTax": -403000,
+    "salesAndOtherRevenue": 500000,
+    "totalCreditsAndAdjustments": 468000,
+    "totalTaxAndAdjustments": 65000,
+    "adjustmentsAdded": 0,
+    "adjustmentsDeducted": 0
+  },
+  "reporting": {
+    "annual": {
+      "instalmentDueMonthsAfterQuarter": 1,
+      "instalmentsRequired": false,
+      "returnDueMonthsAfterPeriod": 3,
+      "balance": -403000,
+      "balanceAfterOtherDebits": -403000,
+      "netTax": -403000,
+      "refundClaimed": 403000,
+      "amountOwing": 0,
+      "instalment": 0,
+      "instalmentsPaid": 0,
+      "totalOtherCredits": 0
+    },
+    "netTax": -403000,
+    "period": "QUARTERLY",
+    "returnDueMonthsAfterPeriod": 1,
+    "periods": [
+      {
+        "fromMonth": 1,
+        "gst34": {
+          "adjustmentsAdded": 0,
+          "adjustmentsDeducted": 0,
+          "collected": 16250,
+          "inputTaxCredits": 390000,
+          "method": "REGULAR",
+          "netTax": -373750,
+          "salesAndOtherRevenue": 125000,
+          "totalCreditsAndAdjustments": 390000,
+          "totalTaxAndAdjustments": 16250
+        },
+        "period": "QUARTERLY",
+        "toMonth": 3
+      },
+      {
+        "fromMonth": 4,
+        "gst34": {
+          "adjustmentsAdded": 0,
+          "adjustmentsDeducted": 0,
+          "collected": 16250,
+          "inputTaxCredits": 26000,
+          "method": "REGULAR",
+          "netTax": -9750,
+          "salesAndOtherRevenue": 125000,
+          "totalCreditsAndAdjustments": 26000,
+          "totalTaxAndAdjustments": 16250
+        },
+        "period": "QUARTERLY",
+        "toMonth": 6
+      },
+      {
+        "fromMonth": 7,
+        "gst34": {
+          "adjustmentsAdded": 0,
+          "adjustmentsDeducted": 0,
+          "collected": 16250,
+          "inputTaxCredits": 26000,
+          "method": "REGULAR",
+          "netTax": -9750,
+          "salesAndOtherRevenue": 125000,
+          "totalCreditsAndAdjustments": 26000,
+          "totalTaxAndAdjustments": 16250
+        },
+        "period": "QUARTERLY",
+        "toMonth": 9
+      },
+      {
+        "fromMonth": 10,
+        "gst34": {
+          "adjustmentsAdded": 0,
+          "adjustmentsDeducted": 0,
+          "collected": 16250,
+          "inputTaxCredits": 26000,
+          "method": "REGULAR",
+          "netTax": -9750,
+          "salesAndOtherRevenue": 125000,
+          "totalCreditsAndAdjustments": 26000,
+          "totalTaxAndAdjustments": 16250
+        },
+        "period": "QUARTERLY",
+        "toMonth": 12
+      }
+    ],
+    "electablePeriods": [
+      "ANNUAL",
+      "MONTHLY"
+    ],
+    "thresholdAmount": 500000
+  },
+  "simplified": {
+    "eligible": true,
+    "ending": {
+      "_type": "PURCHASE_THRESHOLD",
+      "lastDay": 337
+    },
+    "inputTaxCredits": 468000,
+    "netTax": -403000,
+    "purchasesIncludingTax": 3998652.05,
+    "collected": 65000,
+    "salesAndOtherRevenue": 500000,
+    "totalCreditsAndAdjustments": 468000,
+    "totalTaxAndAdjustments": 65000,
+    "adjustmentsAdded": 0,
+    "adjustmentsDeducted": 0
+  },
+  "elections": [
+    {
+      "election": "GST74",
+      "option": "NOT_ELECTED",
+      "policy": "LEAST_TAX"
+    }
+  ]
+}

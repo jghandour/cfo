@@ -1,0 +1,76 @@
+{
+  "source": {
+    "publisher": "Department of Finance Canada",
+    "document": "Explanatory Notes Relating to the Income Tax Act, the Excise Act, 2001 and Other Related Texts (Budget 2018)",
+    "edition": "page modified 2018-03-22",
+    "section": "Subsection 129(1), Dividend refund, Example 2",
+    "url": "https://fin.canada.ca/drleg-apl/2018/bia-leb-0318-n1-eng.html",
+    "read": "2026-11-12",
+    "stored": "fin-budget-2018-explanatory-notes-2018-03.txt"
+  },
+  "quote": "Example 2 At the end of its 2024 taxation year, BCo has $200 in its ERDTOH and $300 in its NERDTOH. During that year, BCo pays a $1,000 non-eligible dividend and no eligible dividends. BCo's total dividend refund for the year will be $383.33 and it will have $116.67 of ERDTOH to carry forward to its 2025 taxation year but no amount of NERDTOH to carry forward. These amounts are determined as follows: Under clause 129(1)(a)(ii)(A), BCo will be entitled to receive a $300 dividend refund from its NERDTOH, based on the lesser of $1,000 x 38 1/3% = $383.33 and $300 (the year-end balance of its NERDTOH). The dividend being a non-eligible dividend, BCo can also receive a dividend refund from its ERDTOH, as there is an excess amount. More specifically, subclause 129(1)(a)(ii)(B)(I) will add an amount to BCo's dividend refund based on the lesser of the \"excess amount\" of $383.33 – $300 = $83.33 and $200 (the year-end balance of its ERDTOH).",
+  "notes": "The example's year is 2024; s. 129(1)(a)'s 38 1/3% is unchanged since, so the case is 2026, its balances the opening's with nothing added in the year. The $383.33 is the refund to the cent (s. 129(1)(a)(ii)(A) and (B)(I): 38 1/3% of $1,000 is $383.333...); the $116.67 of ERDTOH carried forward is the account's closing balance, and the NERDTOH's nil.",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "bco",
+        "name": "BCo",
+        "dividendsPaid": {
+          "nonEligible": 1000
+        },
+        "opening": {
+          "notional": {
+            "eligibleRdtoh": 200,
+            "nonEligibleRdtoh": 300
+          }
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "total dividend refund for the year will be $383.33",
+      "value": 383.33,
+      "path": "corporations.bco.dividendRefund.total",
+      "sourceRounds": {
+        "engine": 383,
+        "precision": "DOLLARS",
+        "rounds": "Finance works the refund to the cent: 38 1/3% of $1,000, $383.33; line 784 written $383. The T2 has the filer write each line in whole dollars (its fillable copy's amount fields; the nearest dollar, half up): line 784 and its parts CC, FF and II, and lines 530 and 545.",
+        "provision": "ITA s. 129(1)(a): the refund is the lesser of 38 1/3% of the taxable dividends paid and the RDTOH at the year's end, each written on the T2 at its line (lines 784, 530 and 545)."
+      }
+    },
+    {
+      "as": "$300 dividend refund from its NERDTOH",
+      "value": 300,
+      "path": "corporations.bco.dividendRefund.nonEligible"
+    },
+    {
+      "as": "$383.33 – $300 = $83.33",
+      "value": 83.33,
+      "path": "corporations.bco.dividendRefund.additionalNonEligible",
+      "sourceRounds": {
+        "engine": 83,
+        "precision": "DOLLARS",
+        "rounds": "Line 784's $383 less the $300 from the NERDTOH, $83. The T2 has the filer write each line in whole dollars (its fillable copy's amount fields; the nearest dollar, half up): line 784 and its parts CC, FF and II, and lines 530 and 545.",
+        "provision": "ITA s. 129(1)(a): the refund is the lesser of 38 1/3% of the taxable dividends paid and the RDTOH at the year's end, each written on the T2 at its line (lines 784, 530 and 545)."
+      }
+    },
+    {
+      "as": "$116.67 of ERDTOH to carry forward",
+      "value": 116.67,
+      "path": "corporations.bco.eligibleRdtoh.closing",
+      "sourceRounds": {
+        "engine": 117,
+        "precision": "DOLLARS",
+        "rounds": "The ERDTOH's $200 less the $83 refunded from it, $117. The T2 has the filer write each line in whole dollars (its fillable copy's amount fields; the nearest dollar, half up): line 784 and its parts CC, FF and II, and lines 530 and 545.",
+        "provision": "ITA s. 129(1)(a): the refund is the lesser of 38 1/3% of the taxable dividends paid and the RDTOH at the year's end, each written on the T2 at its line (lines 784, 530 and 545)."
+      }
+    },
+    {
+      "as": "no amount of NERDTOH to carry forward",
+      "value": 0,
+      "path": "corporations.bco.nonEligibleRdtoh.closing"
+    }
+  ]
+}

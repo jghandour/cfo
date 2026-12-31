@@ -1,0 +1,6 @@
+{
+  "warnings[nominal.code=CASH_VALUE_NOT_GIVEN].nominal.code": "CASH_VALUE_NOT_GIVEN",
+  "years[year=2027].corporations.holdco.nominal.tax.cda.closing": 490000,
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 97600,
+  "summary.estates[nominal.personId=p1].nominal.shares": 597600
+}

@@ -1,0 +1,80 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t3sch11a/t3sch11a-25e.pdf
+Form: T3_SCHEDULE_11A
+Version: T3 SCH 11A E (25)
+Downloaded: 2026-11-10
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+Protected B when completed
+Donations and Gifts Tax Credit CalculationT3 – Schedule 11A
+ Enter the tax year in the box above.
+Note: Gifts made up to February 28, 2025, and claimed on your 2024 return due to the proposed legislative extension cannot be claimed on your 2025 return. 
+For more details on the extension and donation rules, please refer to Guide P113 – Gifts and Income Tax.
+11126 1
+Donations made to a registered charity, a registered Canadian amateur athletic association, a registered Canadian 
+low-cost housing corporation for the aged, a registered journalism organization, and a government entity (Government of 
+Canada, a province or territory, a registered municipality in Canada, or a registered municipal or public body performing a 
+function of government in Canada)
+11127 2Donations made to a registered university outside Canada +
+11128 3Donations made to the United Nations, its agencies, and certain registered foreign charities +
+11129Donations made in the current tax year (included at line 1, 2, 3, and 11)
+11117 4
+For Graduated Rate Estate and former Graduated Rate Estate only: 
+Donations and gifts applied to the deceased individual's final return for the year of death, or in the immediately 
+preceding tax year (see Schedule 11A, line 4 on the T4013, T3 Trust Guide) –
+11121 5Total eligible amount of charitable donationsAdd lines 1, 2, and 3 minus line 4. =
+6Enter your net income from line 32 of your T3 return. × =
+Note
+If the amount on line 5 is less than the amount on line 6, enter the amount from line 5 on line 10 below, and continue completing the schedule from that line.
+11123 725% of taxable capital gains from gifts of capital property (see Schedule 11A, lines 7 and 8 in the T4013, T3 Trust Guide) + 
+11124 8
+25% of recapture of capital cost allowance on donated depreciable property
+(see Schedule 11A, lines 7 and 8 on the T4013, T3 Trust Guide) + 
+9Total donations limitAdd lines 6, 7, and 8 or the amount on line 32 of the T3 return, whichever is less. =
+10Allowable charitable donations (enter the amount from line 5 or line 9, whichever is less)
+11122 11Eligible amount of cultural and ecological gifts (for more information, see the T4013, T3 Trust Guide) +
+11118 12
+For Graduated Rate Estate and former Graduated Rate Estate only: 
+Amount of cultural and ecological gifts applied to the deceased individual's final return for the year of death, or in the 
+immediately preceding tax year –
+13Total donations and giftsAdd lines 10 and 11 minus line 12. =
+11125 14Donations claimed for the current tax year
+11119 15Enter the amount of donations included on line 14 that were ecological gifts made after February 10, 2014 and before 2016.
+16Enter $200 or the amount from line 14, whichever is less.
+17Line 14 minus line 16 =
+Notes
+For a Graduated Rate Estate (GRE) or a Qualified Disability Trust (QDT) (see Schedule 11A, lines 15 to 30 on the T4013, T3 Trust Guide) 
+If your taxable income is less than $253,414 enter "0" at line 24 and continue on line 26. Otherwise, complete lines 18 to 25, before continuing on line 26.
+For trusts other than GRE and QDT (see Schedule 11A, lines 16 to 30 see the T4013, T3 Trust Guide) 
+Complete lines 18 to 20, before continuing on line 24.
+18Enter the amount from line 17.
+19Enter the amount from line 15. –
+20Line 18 minus line 19 (if negative, enter "0") =
+21Enter your taxable income from line 45 of your T3 return.
+22Income threshold –
+23Line 21 minus line 22 (if negative, enter "0") =
+24
+For a GRE or QDT 
+Enter "0" if you did not complete lines 18 to 23. 
+Otherwise, enter the amount from line 20 or line 23, whichever is less.
+For trusts other than GRE and QDT 
+Enter the amount from line 20. 25×
+26
+For a GRE or QDT 
+Enter the amount from line 17 if you did not complete lines 18 to 25. 
+Otherwise, enter the result from line 17 minus line 24. 
+For trusts other than GRE and QDT 
+Enter the amount from line 17 minus line 24. 27× +
+28Enter the amount from line 16. 29× +
+11120 30*Donations and gifts tax creditAdd lines 25, 27, and 29. =
+*Enter this amount on line 17 of Schedule 11
+*Line 30 cannot exceed the result of line 13 minus line 16 of Schedule 11
+See the privacy notice on your return.
+T3 SCH 11A E (25) (Ce formulaire est disponible en français.) Page 1 of 1
+75%
+ 253,414.00
+33%
+29%
+14.5%

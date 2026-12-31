@@ -1,0 +1,42 @@
+{
+  "slug": "personal-corporate-attribution",
+  "entries": [
+    {
+      "id": "corporate-attribution-caller-settled-facts",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "74.4(4)" },
+        { "act": "INCOME_TAX_ACT", "section": "74.5(6)" },
+        { "act": "INCOME_TAX_ACT", "section": "74.5(7)" },
+        { "act": "INCOME_TAX_ACT", "section": "74.5(11)" },
+        { "act": "INCOME_TAX_ACT", "section": "90(1)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses the main-purpose test (s. 74.4(2)), spousal status (s. 248(1)) or related corporations (the caller supplies qualifying periods), fair market values or excluded-consideration characterization (s. 74.4(3)), anti-avoidance tax-reduction purpose (s. 74.5(11)), back-to-back transfers and guarantees (s. 74.5(6)-(7)), trust transfers (s. 74.4(4)), or non-CCPC foreign-affiliate dividends (s. 90(1)); the caller settles those facts before calling the calculator.",
+      "reason": "These are factual or cross-entity predicates settled by the caller (in the projection, CorporateAttributions and Associations supply qualifying periods and s. 74.4(4) trust-beneficiary exclusions)."
+    },
+    {
+      "id": "corporate-attribution-planning-household-defaults",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "74.4(3)" },
+        { "act": "INCOME_TAX_ACT", "section": "74.5(5)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.personal.attribution.CorporateAttributionRequest$Person.atArmsLength",
+        "com.jagsits.financial.personal.attribution.CorporateAttributionRequest$Person.nieceOrNephew",
+        "com.jagsits.financial.personal.attribution.CorporateAttributionRequest$Receipt.excludedConsideration"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "In the projection, household members are non-arm's-length (atArmsLength defaults to false), household dependants are children or grandchildren rather than nieces or nephews (nieceOrNephew defaults to false), and loan repayments and freeze redemptions are cash rather than excluded consideration (excludedConsideration defaults to false).",
+      "reason": "Household plans only model immediate-family members and cash repayments/redemptions; standalone callers can still set all three fields."
+    }
+  ]
+}

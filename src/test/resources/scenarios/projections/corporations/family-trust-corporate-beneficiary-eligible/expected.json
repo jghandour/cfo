@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 41400,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule53.grip": 30000,
+  "years[year=2026].corporations.opco.nominal.tax.schedule53.grip": 100000,
+  "years[year=2026].corporations.holdco.nominal.tax.partIVTax": 5000,
+  "years[year=2026].trusts.family-trust.nominal.cash": 0,
+  "years[year=2026].corporations.opco.nominal.tax.payments.dividendRefund": 10000,
+  "years[year=2026].corporations.holdco.nominal.dividendsReceived.eligible": 30000,
+  "years[year=2026].corporations.opco.nominal.dividendsPaid.toPeople.eligible": 60000,
+  "years[year=2026].corporations.opco.nominal.tax.dividendRefund.eligible": 10000,
+  "years[year=2026].corporations.opco.nominal.taxOwing": -10000
+}

@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.accounts.investments.nominal.personal.gainAtDeath": 100000,
+  "years[year=2026].household.accounts.investments.nominal.personal.rolledOverAtDeath": 280000,
+  "years[year=2026].household.accounts.investments.nominal.adjustedCostBase": 210000,
+  "years[year=2026].household.accounts.joint.nominal.personal.gainAtDeath": 10000,
+  "years[year=2026].household.accounts.joint.nominal.adjustedCostBase": 70000,
+  "years[year=2026].household.taxes.p1.nominal.basicFederalTax": 3093.44,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 5250,
+  "summary.estates[nominal.personId=p2].nominal.probate.tax": 7350
+}

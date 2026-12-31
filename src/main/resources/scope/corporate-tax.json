@@ -1,0 +1,266 @@
+{
+  "slug": "corporate-tax",
+  "entries": [
+    {
+      "id": "non-ccpc-and-specialty-corporations",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "191.1" },
+        { "act": "INCOME_TAX_ACT", "section": "187.2" }
+      ],
+      "formLines": [
+        { "form": "T2", "line": "350" },
+        { "form": "T2", "line": "412" },
+        { "form": "T2", "line": "442" },
+        { "form": "T2", "line": "444" },
+        { "form": "T2", "line": "716" },
+        { "form": "T2", "line": "724" },
+        { "form": "T2", "line": "728" }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Every corporation is calculated as a Canadian-controlled private corporation; non-CCPC, financial-institution, resource, non-resident, M&P, Part VI.1/IV.1/XIV, and Ontario CMT lines have no input field and are taken as nil.",
+      "reason": "Only the household's own Canadian-controlled private corporations (operating or holding) are in scope."
+    },
+    {
+      "id": "ccpc-status-change-amalgamation-and-pre1972",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "89(4)" },
+        { "act": "INCOME_TAX_ACT", "section": "89(5)" },
+        { "act": "INCOME_TAX_ACT", "section": "129(5)" },
+        { "act": "INCOME_TAX_ACT", "section": "88(2)(b)(ii)" },
+        { "act": "INCOME_TAX_ACT", "section": "88(2.1)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Becoming a CCPC or private corporation mid-year, amalgamations, and pre-1972 capital surplus on hand have no input field; the year is calculated as a continuing CCPC and every winding-up dividend past the CDA is taxable.",
+      "reason": "Corporate status transitions, amalgamations, and pre-1972 CSOH are out of scope for household CCPCs."
+    },
+    {
+      "id": "acquisition-of-control-and-loss-streaming",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "249(4)" },
+        { "act": "INCOME_TAX_ACT", "section": "111(4)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field triggers an acquisition-of-control short taxation year or loss expiry; a subsidiary with lastAcquiredControl set and non-capital or net capital losses passing on winding-up is refused by WindingUp because s. 88(1.1)(e) / s. 111(5) business-income streaming and s. 88(1.2)(c) pre-control net capital loss restrictions are not modelled.",
+      "reason": "Acquisitions of control and loss streaming are out of scope for household CCPCs."
+    },
+    {
+      "id": "sred-investment-tax-credits",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "127(5)" },
+        { "act": "INCOME_TAX_ACT", "section": "127(10.1)" },
+        { "act": "INCOME_TAX_ACT", "section": "127.1(2)" }
+      ],
+      "formLines": [
+        { "form": "T2", "line": "780" }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field accepts SR&ED expenditures or investment tax credits; T2 line 780 and provincial R&D credits are nil.",
+      "reason": "SR&ED investment tax credits are out of scope."
+    },
+    {
+      "id": "foreign-business-income-and-multi-country-ftc",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "126(2)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Only single-pool foreign non-business income and tax paid (s. 126(1)) are modelled; foreign business income (s. 126(2)) and per-country non-business pools have no input field.",
+      "reason": "Household CCPCs earn Canadian business income and pooled foreign portfolio income."
+    },
+    {
+      "id": "abil-lpp-and-non-half-net-capital-losses",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "39(1)(c)" }
+      ],
+      "formLines": [
+        { "form": "T2_SCHEDULE_6", "line": "896" },
+        { "form": "T2_SCHEDULE_6", "line": "897" },
+        { "form": "T2_SCHEDULE_6", "line": "898" },
+        { "form": "T2_SCHEDULE_6", "line": "900" },
+        { "form": "T2_SCHEDULE_6", "line": "902" }
+      ],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.corporate.tax.CorporateNetCapitalLossYears$Validator",
+      "roadmap": null,
+      "behavior": "ABILs, listed personal property, and Schedule 6 lines 896-902 have no input field; pre-2001 net capital loss years (1988-2000, non-half inclusion rates) are refused by CorporateNetCapitalLossYears.",
+      "reason": "ABILs, LPP, and historical non-half inclusion-rate loss vintages are out of scope."
+    },
+    {
+      "id": "non-security-property-gifts-and-cultural-ecological-gifts",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        { "form": "T2", "line": "315" }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Charitable gifts of cash and qualifying s. 38(a.1) publicly traded securities are modelled; cultural/ecological gifts and non-security capital property gift 25% room additions have no field.",
+      "reason": "Only cash and qualifying publicly traded securities donations are in scope."
+    },
+    {
+      "id": "unmodelled-cda-rdtoh-and-designation-rules",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "83(2.1)" },
+        { "act": "INCOME_TAX_ACT", "section": "89(14.1)" },
+        { "act": "INCOME_TAX_ACT", "section": "129(1.1)" },
+        { "act": "INCOME_TAX_ACT", "section": "129(1.2)" },
+        { "act": "INCOME_TAX_ACT", "section": "129(2.1)" },
+        { "act": "INCOME_TAX_ACT", "section": "129(2.2)" },
+        { "act": "INCOME_TAX_ACT", "section": "160.1(1)(b)" },
+        { "act": "INCOME_TAX_ACT", "section": "184(4)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Anti-avoidance capital dividend/dividend-refund denials, late eligible designations (s. 89(14.1)), dividend-by-dividend artificial designation flags, s. 184(4) concurrence (taken as given), other CDA components (c)-(h), and arrears interest, interest on penalties, and refund interest have no input field.",
+      "reason": "Anti-avoidance denials, late elections, and arrears/penalty/refund interest are out of scope."
+    },
+    {
+      "id": "minister-business-limit-and-compliance-history",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "125(4)" },
+        { "act": "INCOME_TAX_ACT", "section": "157(1.2)(d)" },
+        { "act": "ONTARIO_TAXATION_ACT", "section": "31(5.2)" },
+        { "act": "ONTARIO_TAXATION_ACT", "section": "31(5.3)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Ministerial business-limit allocation when no agreement is filed has no field (groups file an agreement or take nil); s. 157(1.2)(d) 12-month remittance/filing compliance is taken as met; Ontario Schedule 500 Part 4 credits have no field.",
+      "reason": "Associated household CCPCs file Schedule 23 agreements and maintain filing compliance."
+    },
+    {
+      "id": "wind-up-non-parent-property-and-outside-parent",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.corporate.tax.WoundUpIntoItsParent$Validator",
+      "roadmap": null,
+      "behavior": "Property distributed on winding-up is refused unless a 90%+ parent holds all shares (or shares are paid out); a parent outside the request or another corporation winding up with a distributing subsidiary is refused.",
+      "reason": "Non-parent in-kind wind-up distributions and outside-request parents are out of scope."
+    },
+    {
+      "id": "multi-province-corporate-allocation",
+      "status": "DEFERRED",
+      "provisions": [
+        { "act": "INCOME_TAX_REGULATIONS", "section": "402(3)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": "Other provinces",
+      "behavior": "All taxable income is allocated to the corporation's single province; multi-province permanent establishment allocation (Reg. 402(3)) has no field.",
+      "reason": "Deferred until additional provinces are modelled."
+    },
+    {
+      "id": "planning-corporate-tax-policy-and-wind-up-defaults",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.corporate.tax.CdaDay.separateDividend",
+        "com.jagsits.financial.corporate.tax.CorporateInvestmentIncome.activeAssetCapitalGains",
+        "com.jagsits.financial.corporate.tax.CorporateInvestmentIncome.lifeInsurancePolicyIncome",
+        "com.jagsits.financial.corporate.tax.CorporateTaxRequest.policy",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.actualInstalments",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.amortization",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.artificialEligibleDesignation",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.businessLimitAssignments",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.capitalCostAllowance",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.estimatedTax",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.excessiveDesignationElected",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.gainOnDisposalOfAssets",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.incomeFromPrivateCorporations",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.incomeTaxes",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.instalmentOption",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.lossOnDisposalOfAssets",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.nonCapitalLossesCarriedBackForPartIV",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.paidOnWindingUp",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.personalServicesBusiness",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.provincialInstalments",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.taxableCapital",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.windUpGains",
+        "com.jagsits.financial.corporate.tax.CorporateTaxYear.windUpShareGains",
+        "com.jagsits.financial.corporate.tax.Opening.adjustedAggregateInvestmentIncome",
+        "com.jagsits.financial.corporate.tax.Opening.associated",
+        "com.jagsits.financial.corporate.tax.Opening.businessLimit",
+        "com.jagsits.financial.corporate.tax.Opening.businessLimitShare",
+        "com.jagsits.financial.corporate.tax.Opening.donations",
+        "com.jagsits.financial.corporate.tax.Opening.earlierYearsAdjustedAggregateInvestmentIncome",
+        "com.jagsits.financial.corporate.tax.Opening.eligibleDividendsPaid",
+        "com.jagsits.financial.corporate.tax.Opening.excessiveEligibleDividendDesignations",
+        "com.jagsits.financial.corporate.tax.Opening.lastYearOfMoreThan182Days",
+        "com.jagsits.financial.corporate.tax.Opening.noTaxationYearEndedLastCalendarYear",
+        "com.jagsits.financial.corporate.tax.Opening.provincialSecondInstalmentBase",
+        "com.jagsits.financial.corporate.tax.Opening.secondInstalmentBase",
+        "com.jagsits.financial.corporate.tax.Opening.smallBusinessDeductionClaimed",
+        "com.jagsits.financial.corporate.tax.Opening.taxOwingDue",
+        "com.jagsits.financial.corporate.tax.Opening.taxYearStart",
+        "com.jagsits.financial.corporate.tax.Opening.taxableIncome",
+        "com.jagsits.financial.corporate.tax.Opening.taxationYearEnds",
+        "com.jagsits.financial.corporate.tax.Opening.yearBeforeLast",
+        "com.jagsits.financial.corporate.tax.Subsidiary.bumpDesignated",
+        "com.jagsits.financial.corporate.tax.Subsidiary.controlNotAcquiredForLosses",
+        "com.jagsits.financial.corporate.tax.Subsidiary.issuedShares",
+        "com.jagsits.financial.corporate.tax.Subsidiary.payoutShare",
+        "com.jagsits.financial.corporate.tax.Subsidiary.propertyDistributed",
+        "com.jagsits.financial.corporate.tax.Subsidiary.shares",
+        "com.jagsits.financial.corporate.tax.SubsidiaryPropertyDistributed.lossesToPrecedingYear",
+        "com.jagsits.financial.corporate.tax.SubsidiaryPropertyDistributed.windingUpCommenced",
+        "com.jagsits.financial.corporate.tax.TaxableDividendReceived.capitalDividends",
+        "com.jagsits.financial.corporate.tax.TaxableDividendReceived.eligibleDividends",
+        "com.jagsits.financial.corporate.tax.TaxableDividendReceived.onWindingUp",
+        "com.jagsits.financial.corporate.tax.TaxableDividendReceived.partIVRefundedInTheSeries",
+        "com.jagsits.financial.corporate.tax.WindUpYear$SharesDistributed.bumpDesignated",
+        "com.jagsits.financial.corporate.tax.WindUpYear$SharesDistributed.fairMarketValue",
+        "com.jagsits.financial.corporate.tax.WindUpYear$SharesDistributed.lastAcquiredControl",
+        "com.jagsits.financial.corporate.tax.WindUpYear.capitalDividendElected",
+        "com.jagsits.financial.corporate.tax.WindUpYear.eligibleDividendDesignated",
+        "com.jagsits.financial.corporate.tax.WindUpYear.fundsDistributed",
+        "com.jagsits.financial.corporate.tax.WindUpYear.paidUpCapital",
+        "com.jagsits.financial.corporate.tax.WindUpYear.separateDividend",
+        "com.jagsits.financial.corporate.tax.WindUpYear.statedCapital"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "In the projection, corporate tax uses CorporateTaxPolicy.DEFAULT, passes multi-class shareClasses (carrying each class's paidUpCapital and statedCapital rather than single-class scalars), builds route-free Subsidiary objects for SharesAtDeath/WindUpGroups to choose routes and bumps, defaults windingUpCommenced to distributionDate, leaves wind-up/instalment/excessive-designation/Part-IV-carryback elections to the calculator, omits standalone Schedule 1 GAAP book adjustments (amortization, incomeTaxes, gain/lossOnDisposalOfAssets, capitalCostAllowance) and standalone CdaDay/Opening/TaxableDividendReceived/CorporateInvestmentIncome overrides that the projection derives from flows or carries forward via nextOpening().",
+      "reason": "Standalone corporate-tax overrides and single-class shorthands are intentionally defaulted or delegated to SharesAtDeath/corporate.tax in the projection."
+    }
+  ]
+}

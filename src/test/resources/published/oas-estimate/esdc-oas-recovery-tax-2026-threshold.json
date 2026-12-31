@@ -1,0 +1,28 @@
+{
+  "source": {
+    "publisher": "Employment and Social Development Canada",
+    "document": "Old Age Security pension recovery tax",
+    "edition": "page modified 2026-09-29",
+    "section": "Recovery tax period: the income year 2026 row",
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/recovery-tax.html",
+    "read": "2026-10-31"
+  },
+  "quote": "Recovery tax period Income year Minimum income recovery threshold Maximum income recovery threshold Age 65 to 74 Age 75 and over July 2025 to June 2026 2024 $90,997 $148,451 $154,196 July 2026 to June 2027 2025 $93,454 $152,062 $157,923 July 2027 to June 2028 2026 $95,323",
+  "notes": "The minimum income recovery threshold for the income year 2026. The row's maximums ($155,320, $161,320) are ESDC's estimates until October (\"From January to September of the current tax year, the amounts in this table are estimates\"), and no response figure holds them.",
+  "referenceYear": 2026,
+  "request": {
+    "birthDate": "1961-05-15",
+    "residencyYears": 40,
+    "inflationRate": 0,
+    "otherNetIncome": 0,
+    "starts": {
+      "_type": "EACH_AGE"
+    }
+  },
+  "expected": [
+    {
+      "path": "recoveryThreshold",
+      "as": "$95,323"
+    }
+  ]
+}

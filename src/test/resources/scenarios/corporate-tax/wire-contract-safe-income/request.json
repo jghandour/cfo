@@ -1,0 +1,46 @@
+{
+  "year": 2026,
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "activeBusinessIncome": 200000,
+      "mealsAndEntertainment": 4000,
+      "donations": 1000,
+      "openingSafeIncome": 100000,
+      "dividendsPaid": {
+        "nonEligible": 150000
+      }
+    },
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "dividendsReceived": [
+        {
+          "fromCorporationId": "opco",
+          "payerShareholdings": {
+            "corporationId": "opco",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "holdco",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          },
+          "dividends": {
+            "nonEligible": 150000
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4022, General Information for GST/HST Registrants",
+    "edition": "RC4022(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+    "read": "2026-11-07",
+    "section": "Input tax credits, Time limits for claiming ITCs: \"Example 1 - Most businesses\""
+  },
+  "quote": "You are a quarterly filer and you buy office furniture in the reporting period October 1, 2024, to December 31, 2024, for which you can claim an ITC. The due date of the return for this reporting period is January 31, 2025.",
+  "notes": "A quarterly filer's 2024 fiscal year from January 1, its fourth quarter's return; no sales given, as the example gives none.",
+  "request": {
+    "sales": 0,
+    "priorPeriod": "QUARTERLY",
+    "fiscalYearStart": "2024-01-01"
+  },
+  "expected": [
+    {
+      "as": "October 1, 2024",
+      "path": "reporting.periods[3].start",
+      "value": "2024-10-01"
+    },
+    {
+      "as": "December 31, 2024",
+      "path": "reporting.periods[3].end",
+      "value": "2024-12-31"
+    },
+    {
+      "as": "January 31, 2025",
+      "path": "reporting.periods[3].returnDue.dueDate",
+      "value": "2025-01-31"
+    }
+  ]
+}

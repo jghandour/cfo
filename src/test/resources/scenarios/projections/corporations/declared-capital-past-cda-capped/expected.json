@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.schedule89.capitalDividendsPayable[date=2026-07-01].capitalDividends": 20000,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.total": 16452,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 40000,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 46000,
+  "years[year=2026].household.taxes.p1.nominal.provincial.total": 450,
+  "years[year=2026].household.taxes.p1.nominal.t5Slips[payerId=holdco].nonEligibleDividends": 40000,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 46000,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 450,
+  "years[year=2026].nominal.income": 60000,
+  "years[year=2026].nominal.sources.income": 60000
+}

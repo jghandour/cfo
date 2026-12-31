@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.taxes.p2.nominal.income.rrspIncome": 100000,
+  "years[year=2026].household.taxes.p2.nominal.netFederalTax": 10800.33,
+  "years[year=2026].household.taxes.p2.nominal.provincial.tax": 5407.29,
+  "years[year=2026].household.taxes.p2.nominal.provincial.healthPremium": 750,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 16957.62
+}

@@ -1,0 +1,64 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Cancelling a Lifelong Learning Plan withdrawal",
+    "edition": "page modified 2025-12-19",
+    "section": "Due date for cancellation payment: \"Example\" (Patrick)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/cancelling-your-withdrawal.html",
+    "read": "2026-11-14",
+    "stored": "cra-llp-cancelling-2025-12.txt"
+  },
+  "quote": "On May 6, 2025, Patrick applies to three Canadian universities as a full-time student. On July 15, 2025, Patrick receives a written offer to enrol in a program at one of the universities. On July 16, 2025, he makes an LLP withdrawal of $10,000 from his RRSP. Since Patrick withdrew the funds in 2025, he has to enrol in the program before March 2026. If he does not, Patrick will have to cancel the LLP withdrawal by paying back the $10,000 to his RRSP by December 31, 2026. Any amounts he does not repay will be included in his income for 2025.",
+  "notes": "Notified before the withdrawal of his entitlement to enrol ((f)(ii)), he doesn't enrol before March 2026: (h) fails, so the $10,000 is no eligible amount, but it would be one without (g) and (h), so it is an excluded withdrawal if an equal payment is made by the end of 2026 and designated as its repayment (s. 146.02(1) \"excluded withdrawal\" (b)). The cases: not repaid, all of it income for 2025 (s. 146(8)); repaid, none. The page's \"Any amounts he does not repay\" reads as if a part repaid kept that part out of income; (b)(ii) asks a payment equal to the amount, so a part repaid leaves all of it income (the request's repaidAsExcludedWithdrawal is the whole payment). The birth date is not in the source.",
+  "cases": [
+    {
+      "name": "not repaid",
+      "request": {
+        "year": 2025,
+        "birthDate": "1995-01-01",
+        "withdrawals": [
+          {
+            "_type": "LIFELONG_LEARNING_PLAN",
+            "date": "2025-07-16",
+            "amount": 10000,
+            "staysEnrolled": false
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$10,000",
+          "path": "withdrawals[0].income"
+        },
+        {
+          "as": "Patrick will have to cancel the LLP withdrawal",
+          "path": "withdrawals[0].lifelongLearningPlanAmount",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "repaid by December 31, 2026",
+      "request": {
+        "year": 2025,
+        "birthDate": "1995-01-01",
+        "withdrawals": [
+          {
+            "_type": "LIFELONG_LEARNING_PLAN",
+            "date": "2025-07-16",
+            "amount": 10000,
+            "staysEnrolled": false,
+            "repaidAsExcludedWithdrawal": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "by paying back the $10,000 to his RRSP by December 31, 2026",
+          "path": "withdrawals[0].income",
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

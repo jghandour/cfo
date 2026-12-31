@@ -1,0 +1,259 @@
+Source: https://www.parl.ca/Content/Bills/361/Government/C-28/C-28_4/C-28_4.pdf
+Act: INCOME_TAX_AMENDMENTS_1998_C19
+Version: S.C. 1998, c. 19 (Bill C-28), assented to 1998-06-18
+Downloaded: 2026-12-11
+Note: This is not the official version of the law. It is a plain-text copy made from the Parliament of Canada's bill PDF (the royal-assent print, English and French on facing pages, so the extracted lines of the two languages interleave; the lines are kept as extracted), for checking this project's citations; for the official text, consult the Justice Laws Website or the Canada Gazette.
+Contents: an extract of sections 21 (the annual adjustment, s. 117.1) and 32 (the enactment of s. 122.51), each with its application subsection, from the print's text
+----------------------------------------------------------------------
+
+21. (1) The portion of subsection 117.1(1)
+of the Act before paragraph (c) is replaced
+by the following:
+117.1 (1) Each of
+(a) the amount of $6,456 referred to in
+clause (a)(ii)(B) of the definition ‘‘pre-
+ferred beneficiary’’ in subsection 108(1) in
+relation to a beneficiary’s income (com-
+puted without reference to subsection
+104(14)) for a taxation year,
+(b) the amounts expressed in dollars in
+subsection 117(2), paragraphs (c) and (d) of
+the description of B in subsection 118(1),
+subsections 118(2), 118.2(1) and 118.3(1)
+and Part I.2 in relation to tax payable under
+this Part or Part I.2 for a taxation year,
+(6) Les paragraphes 118.1(13) et (14) et (16)
+à (20) s’appliquent à une société comme si les
+mentions de « particulier » dans ces paragra-
+phes valaient mention de « société» et com-
+me si une action du capital-actions d’une
+société (sauf celle cotée à une bourse de
+valeurs visée par règlement) faisait partie de
+ses titres non admissibles.
+(7) La société (sauf celle qui était une
+société remplaçante dans le cadre d’une
+fusion à laquelle s’applique le paragraphe
+87(1) ou celle qui a fait l’objet d’une liquida-
+tion à laquelle s’applique le paragraphe 88(1))
+qui, si ce n’était le présent paragraphe, serait
+réputée par le paragraphe 118.1(13) avoir fait
+un don après avoir cessé d’exister est réputée,
+pour l’application du présent article, avoir fait
+le don au cours de sa dernière année d’imposi-
+tion. Toutefois, les intérêts payables en vertu
+d’une disposition de la présente loi sont ceux
+qui seraient payables si le présent paragraphe
+ne s’appliquait pas au don.
+(3) Le paragraphe (1) s’applique aux
+années d’imposition commençant après
+1996.
+(4) Le paragraphe 110.1(5) de la même
+loi, édicté par le paragraphe (2), s’applique
+aux dons faits après le 27 février 1995.
+(5) Les paragraphes 110.1(6) et (7) de la
+même loi, édictés par le paragraphe (2),
+s’appliquent après juillet 1997.
+21. (1) Le passage du paragraphe 117.1(1)
+de la même loi précédant la formule est
+remplacé par ce qui suit :
+117.1 (1) Chacune des sommes suivantes, à
+savoir :
+a) la somme de 6 456 $ visée à la division
+a)(ii)(B) de la définition de « bénéficiaire
+privilégié», au paragraphe 108(1), relati-
+vement au revenu d’un bénéficiaire pour
+une année d’imposition, déterminé compte
+non tenu du paragraphe 104(14),
+b) les sommes exprimées en dollars visées
+au paragraphe 117(2), aux alinéas 118(1)c)
+et d), aux paragraphes 118(2), 118.2(1) et
+118.3(1) et à la partie I.2 relativement à
+l’impôt payable en vertu de la présente
+Titres non
+admissibles
+Cessation
+d’une société
+Rajustement
+annuel
+18 C. 19
+(b.1) the amounts of $5,000 and $6,000
+referred to in subsection (2) and paragraphs
+(a) and (b) of the description of B in
+subsection 118(1) in relation to tax payable
+under this Part for a taxation year, and
+(b.2) the amounts expressed in dollars in
+subsections 122.5(3) and 122.51(1) and (2)
+in relation to tax payable under this Part for
+a taxation year
+shall be adjusted so that the amount to be used
+under those provisions for the year is the total
+of
+(2) Subsection (1) applies to the 1997 and
+subsequent taxation years except that, in
+applying paragraph 117.1(1)(b.2) of the
+Act, as enacted by subsection (1), to the 1997
+taxation year, the reference in that para-
+graph to ‘‘subsections 122.5(3) and
+122.51(1) and (2)’’ shall be read as ‘‘subsec-
+tion 122.5(3)’’
+.
+(3) For the purpose of paragraph
+117.1(1)(c) of the Act, the amount to be used
+under clause (a)(ii)(B) of the definition
+‘‘preferred beneficiary’’ in subsection
+108(1) of the Act, as enacted by subsection
+19(1), in relation to income for the 1996
+taxation year is deemed to be $6,456.
+
+[...]
+
+32. (1) The Act is amended by adding the
+following after section 122.5:
+122.51 (1) The definitions in this subsection
+apply in this section.
+‘‘adjusted income’’ of an individual for a taxa-
+tion year has the meaning assigned by sec-
+tion 122.6.
+‘‘eligible individual’’ for a taxation year
+means an individual (other than a trust)
+(a) who is resident in Canada throughout
+the year (or, if the individual dies in the
+year, throughout the portion of the year
+before the individual’s death);
+(b) who, before the end of the year, has
+attained the age of 18 years; and
+Income Tax 46-47 ELIZ. II
+b) le montant pour l’année que la personne
+désigne par écrit pour l’application des
+articles 118.8 ou 118.9.
+118.9 Dans le cas où, pour une année
+d’imposition, la personne qui est le père, la
+mère, le grand-père ou la grand-mère d’un
+particulier (à l’exception d’un particulier dont
+le conjoint déduit un montant à son égard pour
+l’année en application des articles 118 ou
+118.8) est la seule que le particulier ait
+désignée par écrit pour l’année pour l’applica-
+tion du présent article, les crédits d’impôt pour
+frais de scolarité et pour études que le
+particulier lui a transférés pour l’année sont
+déductibles dans le calcul de l’impôt payable
+par la personne en vertu de la présente partie
+pour l’année.
+(2) Le paragraphe (1) s’applique aux
+années d’imposition 1997 et suivantes.
+31. (1) L’article 118.92 de la même loi est
+remplacé par ce qui suit :
+118.92 Pour le calcul de l’impôt payable par
+un particulier en vertu de la présente partie, les
+dispositions suivantes sont appliquées dans
+l’ordre suivant : paragraphes 118(1) et (2),
+article 118.7, paragraphe 118(3) et articles
+118.3, 118.61, 118.5, 118.6, 118.9, 118.8,
+118.2, 118.1 et 121.
+(2) Le paragraphe (1) s’applique aux
+années d’imposition 1997 et suivantes.
+32. (1) La même loi est modifiée par
+adjonction, après l’article 122.5, de ce qui
+suit :
+122.51 (1) Les définitions qui suivent
+s’appliquent au présent article.
+« particulier admissible » Est un particulier
+admissible pour une année d’imposition le
+particulier, à l’exception d’une fiducie, qui
+répond aux conditions suivantes :
+a) il réside au Canada tout au long de
+l’année ou, s’il est décédé dans l’année,
+tout au long de la partie de l’année ayant
+précédé son décès;
+b) il atteint l’âge de dix-huit ans avant la
+fin de l’année;
+c) son revenu pour l’année provenant des
+sources suivantes est d’au moins
+2 500 $ :
+Transfert à
+l’un des
+parents ou
+grands-
+parents
+Ordre
+d’application
+des crédits
+Définitions
+« particulier
+admissible »
+‘‘eligible
+individual’’
+1997-98 ch. 19
+Impôt sur le revenu 35
+Deemed
+payment on
+account of tax
+(c) whose incomes for the year from all
+(i) offices and employments (com-
+puted without reference to paragraph
+6(1)(f)), and
+(ii) businesses each of which is a
+business carried on by the individual
+either alone or as a partner actively
+engaged in the business
+total $2,500 or more.
+(2) Where a return of income (other than a
+return of income filed under subsection 70(2),
+paragraph 104(23)(d) or 128(2)(e) or subsec-
+tion 150(4)) is filed in respect of an eligible
+individual for a particular taxation year that
+ends at the end of a calendar year, there is
+deemed to be paid at the end of the particular
+year on account of the individual’s tax payable
+under this Part for the particular year the
+amount determined by the formula
+A - B
+(i) les charges et emplois qu’il a
+occupés (le revenu en provenant étant
+calculé compte non tenu de l’alinéa
+6(1)f)),
+(ii) les entreprises dont chacune est
+une entreprise qu’il a exploitée soit
+seul, soit à titre d’associé participant
+activement à l’exploitation de l’entre-
+prise.
+« revenu modifié» Quant à un particulier
+pour une année d’imposition, s’entend au
+sens de l’article 122.6.
+(2) Lorsqu’une déclaration de revenu (sauf
+celle produite en application du paragraphe
+70(2), des alinéas 104(23)d) ou 128(2)e) ou du
+paragraphe 150(4)) est produite relativement
+à un particulier admissible pour une année
+d’imposition donnée se terminant à la fin
+d’une année civile, le montant déterminé
+selon la formule suivante est réputé avoir été
+payé à la fin de l’année donnée au titre de
+l’impôt payable par le particulier en vertu de
+la présente partie pour cette année:
+A - B
+« revenu
+modifié»
+‘‘adjusted
+income’’
+Présomption
+de paiement
+au titre de
+l’impôt
+where
+A is the lesser of
+(a) $500, and
+(b) 25/17 of the total of all amounts each
+of which is the amount determined by the
+formula in subsection 118.2(1) for the
+purpose of computing the individual’s
+tax payable under this Part for a taxation
+year that ends in the calendar year; and
+B is 5% of the amount, if any, by which
+(a) the individual’s adjusted income for
+the particular year
+exceeds
+(b) $16,069.
+(2) Subsection (1) applies to the 1997 and
+subsequent taxation years.

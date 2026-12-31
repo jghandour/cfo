@@ -1,0 +1,110 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 61,
+      "opening": {
+        "tfsaRoom": 10000
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "tfsa-buys",
+        "name": "TFSA buys",
+        "amount": {
+          "_type": "FIXED",
+          "value": 9000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-10"
+        },
+        "fromAccountId": "chequing",
+        "toAccountId": "tfsa"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 10000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "gain",
+      "name": "Gain",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 100000,
+        "adjustedCostBase": 50000
+      },
+      "realizeGains": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 20000
+        },
+        "ends": {
+          "_type": "DATE",
+          "date": "2026-12-31"
+        }
+      }
+    },
+    {
+      "id": "broker",
+      "name": "Broker",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "equity",
+            "name": "All-equity ETF",
+            "security": "XEQT",
+            "balance": 100000,
+            "annualReturnRate": 0,
+            "adjustedCostBase": 150000
+          }
+        ]
+      }
+    },
+    {
+      "id": "tfsa",
+      "name": "TFSA",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "tfsa-equity",
+            "name": "All-equity ETF",
+            "security": "XEQT",
+            "balance": 0,
+            "annualReturnRate": 0
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2028].trusts.family-trust.nominal.lossCarryBack.refund": 5433.95,
+  "years[year=2026].corporations.opco.nominal.cash": 40100,
+  "years[year=2027].corporations.opco.nominal.cash": 40100,
+  "years[year=2028].trusts.family-trust.nominal.balanceDueDay.dueDate": "2029-03-31",
+  "years[year=2028].nominal.income": 10000,
+  "years[year=2027].trusts.family-trust.nominal.tax.netIncome": 20000,
+  "years[year=2028].trusts.family-trust.nominal.tax.netCapitalLoss": 15000,
+  "years[year=2026].trusts.family-trust.nominal.cash": 0,
+  "years[year=2027].trusts.family-trust.nominal.cash": 0,
+  "years[year=2026].corporations.opco.nominal.tax.schedule89.balance": 30000
+}

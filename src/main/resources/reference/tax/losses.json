@@ -1,0 +1,37 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Federal statutory transitional years for net capital and non-capital loss carry-forwards (Income Tax Act ss. 38, 111(1)(a), 111(8))."
+    ],
+    "netCapitalLossNotOneHalfFrom": "s. 38(a) as it read for 1988 and 1989 (two-thirds) through 2000 (three-quarters, then the taxpayer's own).",
+    "nonCapitalLossTwentyYearsFrom": "S.C. 2006, c. 4, s. 57(4): the 20-year non-capital loss carry-forward applies to losses that arise in the 2006 and subsequent taxation years; earlier losses had at most 10 taxation years (S.C. 2005, c. 19, s. 20(1), (3)) and have expired.",
+    "pre1986CapitalLossBalanceBefore": "s. 111(8) \"pre-1986 capital loss balance\": net capital losses of taxation years before 1986."
+  },
+  "netCapitalLossNotOneHalfFrom": 1988,
+  "netCapitalLossNotOneHalfTo": 2000,
+  "nonCapitalLossTwentyYearsFrom": 2006,
+  "pre1986CapitalLossBalanceBefore": 1986,
+  "sources": [
+    {
+      "name": "Income Tax Act, s. 38 (capital gains and allowable capital losses inclusion rate)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-38.html",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "name": "Income Tax Act, s. 111(1)(a) and 111(8) \"pre-1986 capital loss balance\"",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "name": "Budget Implementation Act, 2006, S.C. 2006, c. 4, s. 57(1), (4) (non-capital loss carry-forward, 20 taxation years)",
+      "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2006_4/FullText.html",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "name": "Budget Implementation Act, 2004, No. 2, S.C. 2005, c. 19, s. 20(1), (3) (non-capital loss carry-forward, 10 taxation years)",
+      "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2005_19/FullText.html",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 50
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "renovation",
+        "name": "Office renovation",
+        "amount": {
+          "_type": "FIXED",
+          "value": 8000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "paidBy": {
+          "corporationId": "holdco",
+          "category": "NON_DEDUCTIBLE"
+        }
+      },
+      {
+        "id": "equipment",
+        "name": "Equipment",
+        "amount": {
+          "_type": "FIXED",
+          "value": 5000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-06-01"
+        },
+        "paidBy": {
+          "corporationId": "holdco",
+          "category": "NON_DEDUCTIBLE"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 50000,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 1000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-savings",
+          "name": "Savings",
+          "_type": "SAVINGS",
+          "balance": 5000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-investments-a",
+          "name": "Investments A",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "fund-a",
+                "name": "Fund A",
+                "balance": 10000,
+                "adjustedCostBase": 10000,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "holdco-investments-b",
+          "name": "Investments B",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "fund-b",
+                "name": "Fund B",
+                "balance": 10000,
+                "adjustedCostBase": 5000,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "drawdown": {
+    "corporations": [
+      {
+        "corporationId": "holdco",
+        "accountIds": [
+          "holdco-investments-b",
+          "holdco-savings"
+        ]
+      }
+    ]
+  }
+}

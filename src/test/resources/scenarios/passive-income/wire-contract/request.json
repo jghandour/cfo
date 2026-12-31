@@ -1,0 +1,12 @@
+{
+  "year": 2026,
+  "activeBusinessIncome": 500000,
+  "portfolio": {
+    "balance": 2000000,
+    "yields": {
+      "interestRate": 0.01,
+      "eligibleDividendRate": 0.02,
+      "capitalGainsRate": 0.02
+    }
+  }
+}

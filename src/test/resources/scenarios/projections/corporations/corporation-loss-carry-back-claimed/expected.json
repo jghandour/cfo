@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.closing": 60000,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-investments.income": 10500,
+  "years[year=2026].corporations.holdco.nominal.foreignTaxCredit": 1500,
+  "years[year=2026].corporations.holdco.nominal.tax.aggregateInvestmentIncome": 12000,
+  "years[year=2026].corporations.holdco.nominal.tax.elections[election=T2 line 632].amount": 1500,
+  "years[year=2026].corporations.holdco.nominal.tax.netTax": 4520,
+  "years[year=2026].corporations.holdco.nominal.tax.taxableIncome": 12000,
+  "years[year=2026].corporations.holdco.nominal.tax.totalTax": 4520,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 10000,
+  "years[year=2027].corporations.holdco.nominal.runningCosts": 40000
+}

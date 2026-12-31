@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.accounts.rrsp.nominal.closing": 70000,
+  "years[year=2026].household.accounts.group-rrsp.nominal.closing": 21000,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.carriedForward": 21000,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 1896.72,
+  "years[year=2026].household.taxes.p1.nominal.provincial.tax": 859.06,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 3055.78,
+  "years[year=2026].nominal.taxOwing": -5944.22,
+  "years[year=2027].household.taxes.p1.nominal.income.rrspIncome": 91000
+}

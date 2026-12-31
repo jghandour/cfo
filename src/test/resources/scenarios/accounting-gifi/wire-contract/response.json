@@ -1,0 +1,72 @@
+{
+  "engine": {
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "schedule100": {
+    "assets": [
+      {
+        "bookAmount": 50000.4,
+        "code": "1001",
+        "gifiAmount": 50000
+      },
+      {
+        "bookAmount": 100000.4,
+        "code": "1180",
+        "gifiAmount": 100000
+      }
+    ],
+    "equity": [
+      {
+        "bookAmount": 100,
+        "code": "3500",
+        "gifiAmount": 100
+      },
+      {
+        "bookAmount": 129900.4,
+        "code": "3600",
+        "gifiAmount": 129900
+      }
+    ],
+    "form": "T2_SCHEDULE_100",
+    "liabilities": [
+      {
+        "bookAmount": 20000.4,
+        "code": "2620",
+        "gifiAmount": 20000
+      }
+    ],
+    "roundingAdjustment": 0,
+    "totalAssets": 150000,
+    "totalEquity": 130000,
+    "totalLiabilities": 20000,
+    "totalLiabilitiesAndEquity": 150000
+  },
+  "schedule125": {
+    "expenses": [
+      {
+        "bookAmount": 2000.4,
+        "code": "8860",
+        "gifiAmount": 2000
+      }
+    ],
+    "form": "T2_SCHEDULE_125",
+    "netIncome": 10001,
+    "revenue": [
+      {
+        "bookAmount": 12000.6,
+        "code": "8090",
+        "gifiAmount": 12001
+      }
+    ],
+    "totalExpenses": 2000,
+    "totalRevenue": 12001,
+    "netIncomeBeforeTaxes": 10001,
+    "totalIncomeTaxes": 0
+  },
+  "schedule1Reconciliation": {
+    "difference": 0,
+    "gifiNetIncome": 10001,
+    "matched": true,
+    "schedule1LineA": 10001
+  }
+}

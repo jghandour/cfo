@@ -1,0 +1,168 @@
+{
+  "employees": [
+    {
+      "eiPremiumsNotDeducted": 0,
+      "name": "Sam",
+      "payPeriods": 0,
+      "pays": [
+        {
+          "bonus": 0,
+          "bonusEnhancedCpp": 0,
+          "bonusRegisteredPlanContributions": 0,
+          "bonusRegisteredPlanContributionsNotDeducted": 0,
+          "bonusTax": 0,
+          "cpp": 0,
+          "cppNotDeducted": 0,
+          "deductionsNotRecoveredBenefit": [
+            {
+              "amount": 100,
+              "lastDay": "2026-03-14",
+              "payDate": "2025-03-14"
+            }
+          ],
+          "eiPremiums": 0,
+          "eiPremiumsNotDeducted": 0,
+          "employerCost": 0,
+          "employerCpp": 0,
+          "employerEi": 0,
+          "enhancedCpp": 0,
+          "grossPay": 100,
+          "incomeTax": 0,
+          "incomeTaxNotWithheld": 0,
+          "insurableEarnings": 0,
+          "netPay": 0,
+          "paysPerYear": 0,
+          "pensionableEarnings": 0,
+          "registeredPlanContributions": 0,
+          "registeredPlanContributionsNotDeducted": 0,
+          "remittance": 0,
+          "secondAdditionalCpp": 0,
+          "secondAdditionalCppNotDeducted": 0,
+          "supportPayments": 0,
+          "supportPaymentsNotDeducted": 0,
+          "tax": {
+            "additionalTax": 0,
+            "annualTaxableIncome": 0,
+            "annualTaxableIncomeWithBonus": 0,
+            "basicProvincialTax": 0,
+            "bonusTax": 0,
+            "expectedRemuneration": 0,
+            "expectedTax": 0,
+            "federalClaim": 0,
+            "federalPerPay": 0,
+            "notionalRemuneration": 0,
+            "notionalTax": 0,
+            "perPay": 0,
+            "provincialAdditionalTax": 0,
+            "provincialClaim": 0,
+            "provincialPerPay": 0,
+            "provincialSurtax": 0,
+            "provincialTax": 0,
+            "provincialTaxReduction": 0
+          },
+          "totalDeductions": 0,
+          "unionDues": 0,
+          "unionDuesNotDeducted": 0,
+          "payDate": "2026-03-14"
+        }
+      ],
+      "t4": {
+        "cpp": 0,
+        "cppExempt": true,
+        "eiExempt": true,
+        "eiPremiums": 0,
+        "employmentIncome": 100,
+        "incomeTaxDeducted": 0,
+        "insurableEarnings": 0,
+        "otherTaxableBenefits": 100,
+        "pensionableEarnings": 0,
+        "provinceOfEmployment": "ON",
+        "rppContributions": 0,
+        "secondAdditionalCpp": 0,
+        "unionDues": 0
+      },
+      "eiPremiumsRecoveredYearBefore": 0
+    }
+  ],
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CPP",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "EI",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PAYROLL_REMITTANCES"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PAYROLL_TAX"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "payrollTax": {
+    "_type": "ON",
+    "balanceDue": 0,
+    "due": {
+      "dueDate": "2027-03-15",
+      "paymentDate": "2027-03-15"
+    },
+    "exemption": 1000000,
+    "exemptionThreshold": 5000000,
+    "instalmentsPaid": 0,
+    "rate": 0.0098,
+    "remuneration": 100,
+    "tax": 0,
+    "taxableRemuneration": 0
+  },
+  "remitting": {
+    "type": "REGULAR"
+  },
+  "t4Summary": {
+    "cpp": 0,
+    "eiPremiums": 0,
+    "employerCpp": 0,
+    "employerEi": 0,
+    "employerSecondAdditionalCpp": 0,
+    "employmentIncome": 100,
+    "incomeTaxDeducted": 0,
+    "secondAdditionalCpp": 0,
+    "slips": 1,
+    "totalDeductions": 0,
+    "rppContributions": 0
+  },
+  "year": 2026
+}

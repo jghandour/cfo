@@ -1,0 +1,11 @@
+{
+  "act": "INCOME_TAX_REGULATIONS",
+  "area": "personal-registered-withdrawal-limits",
+  "provisions": [
+    "7308(1)",
+    "7308(2)",
+    "7308(3)",
+    "7308(4)"
+  ],
+  "pending": []
+}

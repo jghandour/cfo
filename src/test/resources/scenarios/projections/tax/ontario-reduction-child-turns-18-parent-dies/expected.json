@@ -1,0 +1,9 @@
+{
+  "years[year=2026].household.taxes.p2.nominal.provincial.credits.eligibleDependant": 11029,
+  "years[year=2026].household.taxes.p2.nominal.provincial.tax": 0,
+  "years[year=2026].household.taxes.p2.nominal.provincial.taxReduction": 807.09,
+  "years[year=2026].household.taxes.p2.nominal.provincial.healthPremium": 450,
+  "years[year=2026].household.taxes.p1.nominal.provincial.tax": 859.06,
+  "years[year=2026].household.taxes.p1.nominal.provincial.taxReduction": 0,
+  "years[year=2026].household.taxes.p1.nominal.provincial.healthPremium": 300
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.businessIncome": 200000,
+  "years[year=2026].corporations.serviceco.nominal.businessIncome": 200000,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.excess": 0,
+  "years[year=2026].household.contributionRoom.p1.nominal.tfsa.excess": 0,
+  "years[year=2026].household.income.nominal.opco-salary": 74600,
+  "years[year=2026].household.income.nominal.serviceco-salary": 74600,
+  "years[year=2026].household.taxes.p1.nominal.cppDeduction": 1127,
+  "years[year=2026].household.taxes.p1.nominal.netIncomeDeductions": 1127,
+  "years[year=2026].nominal.income": 149200,
+  "years[year=2026].nominal.sources.income": 149200
+}

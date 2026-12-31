@@ -1,0 +1,231 @@
+Source: https://www.budget.canada.ca/2023/pdf/tm-mf-2023-en.pdf
+Form: FIN_BUDGET_2023_TAX_MEASURES_AMT
+Version: Budget 2023, Tax Measures: Supplementary Information, Alternative Minimum Tax for High-Income Individuals (tabled 2023-03-28)
+Downloaded: 2026-11-22
+Note: This is not the official version. It is a plain-text copy of the text in the Department of Finance Canada's PDF, extracted for checking this project's sources; for the official document, see budget.canada.ca, which is authoritative.
+Contents: the section 'Alternative Minimum Tax for High-Income Individuals' of the PDF, its text only (the rest of the document left out).
+----------------------------------------------------------------------
+
+Alternative Minimum Tax for High-Income Individuals
+The Alternative Minimum Tax (AMT) is a parallel tax calculation that allows 
+fewer deductions, exemptions, and tax credits than under the ordinary income 
+tax rules, and that currently applies a flat 15-per-cent tax rate with a standard 
+$40,000 exemption amount instead of the usual progressive rate structure. 
+The taxpayer pays the AMT or regular tax, whichever is highest. Additional tax 
+paid as a result of the AMT can generally be carried forward for seven years and 
+can be credited against regular tax to the extent regular tax exceeds AMT in 
+those years. The AMT does not apply in the year of death. 
+To better target the AMT to high-income individuals, Budget 2023 proposes 
+several changes to its calculation. Key design features of the new AMT regime 
+are described in detail below. Additional details will be released later this year.
+Broadening the AMT Base
+A number of changes are proposed to broaden the AMT base by further 
+limiting tax preferences (i.e., exemptions, deductions, and credits).
+Tax Measures: Supplementary Information    13 
+Capital Gains and Stock Options
+The government proposes to increase the AMT capital gains inclusion rate from 
+80 per cent to 100 per cent. Capital loss carry forwards and allowable business 
+investment losses would apply at a 50-per-cent rate. 
+It is also proposed that 100 per cent of the benefit associated with employee 
+stock options would be included in the AMT base. 
+Lifetime Capital Gains Exemption
+Under current rules, 30 per cent of capital gains eligible for the lifetime capital 
+gains exemption are included in the AMT base. The government proposes to 
+maintain this treatment.
+Donations of Publicly Listed Securities
+The government proposes to include 30 per cent of capital gains on donations 
+of publicly listed securities in the AMT base, mirroring the AMT treatment of 
+capital gains eligible for the lifetime capital gains exemption. The 30-per-cent 
+inclusion would also apply to the full benefit associated with employee stock 
+options to the extent that a deduction is available because the underlying 
+securities are publicly listed securities that have been donated.
+Deductions and Expenses
+Under the new rules, the AMT base would be broadened by disallowing 
+50 per cent of the following deductions: 
+• employment expenses, other than those to earn commission income;
+• deductions for Canada Pension Plan, Quebec Pension Plan, and 
+Provincial Parental Insurance Plan contributions;
+• moving expenses;
+• child care expenses;
+• disability supports deduction;
+• deduction for workers’ compensation payments;
+• deduction for social assistance payments;
+• deduction for Guaranteed Income Supplement and Allowance 
+payments;
+• Canadian armed forces personnel and police deduction;
+• interest and carrying charges incurred to earn income from property;
+• deduction for limited partnership losses of other years;
+• non-capital loss carryovers; and 
+• Northern residents deductions.
+14   
+Expenses associated with film property, rental property, resource property, and 
+tax shelters that are limited under the existing AMT rules would continue to be 
+limited in the same manner. 
+Non-Refundable Credits
+Currently, most non-refundable tax credits can be credited against the AMT. 
+The government proposes that only 50 per cent of non-refundable tax credits 
+would be allowed to reduce the AMT, subject to the following exceptions. 
+The Special Foreign Tax Credit would continue to be allowed in full, and would 
+be based on the new AMT tax rate.
+The proposed AMT would continue to use the cash (i.e., not grossed-up) value 
+of dividends and fully disallow the Dividend Tax Credit. 
+Some non-refundable credits that are currently disallowed would continue to be 
+disallowed in full: the Political Contribution Tax Credit, the Labour Sponsored Venture 
+Capital Corporations Credit, and the non-refundable portion of investment tax credits.
+Raising the AMT Exemption
+The exemption amount is a deduction available to all individuals (excluding 
+trusts, other than graduated rate estates) that is intended to protect lower and 
+middle-income individuals from the AMT. 
+The government proposes to increase the exemption from $40,000 to the start 
+of the fourth federal tax bracket. Based on expected indexation for the 2024 
+taxation year, this would be approximately $173,000. The exemption amount 
+would be indexed annually to inflation.
+Increasing the AMT Rate
+The government proposes to increase the AMT rate from 15 per cent to 20.5 
+per cent, corresponding to the rates applicable to the first and second federal 
+income tax brackets, respectively.
+Carry Forward Period
+The length of the carry forward would be maintained at seven years.
+Treatment of Trusts 
+Trusts that are currently exempt from the AMT would continue to be exempt. 
+The government will continue to examine whether additional types of trusts 
+should be exempt from the AMT. 
+Coming into Force
+The proposed changes would come into force for taxation years that begin 
+after 2023.
+Tax Measures: Supplementary Information    15 
+Strengthening the Intergenerational Business 
+Transfer Framework
+The Canadian income tax system aims to achieve neutrality by ensuring that 
+income earned directly by a Canadian-resident individual is taxed at roughly 
+the same rate as income that is earned through a corporation. This objective is 
+commonly referred to as integration. 
+Because capital gains are generally subject to a lower tax rate than dividends, 
+individuals may seek to obtain significant tax benefits by entering into a series 
+of transactions aimed at converting corporate distributions of after-tax business 
+income from their corporations (ordinarily taxed as dividends) into lower-taxed 
+capital gains. This practice undermines integration, resulting in individuals who 
+earn the same amount of income having significantly different tax liabilities. 
+Section 84.1 of the Income Tax Act is designed to address this type of tax 
+planning by re-characterizing the capital gain as a dividend.
+A private member’s bill from the 43rd Parliament (Bill C-208), introduced an 
+exception to section 84.1, effective June 29, 2021, for certain share transfers 
+from parents to corporations owned by their children or grandchildren.
+Bill C-208 Follow-Up
+Although the stated purpose of Bill C-208 was to facilitate intergenerational 
+business transfers in circumstances where section 84.1 inappropriately applied, 
+the rules introduced by Bill C-208 contain insufficient safeguards and are 
+available where no transfer of a business to the next generation has taken place. 
+More specifically, the amendments introduced by Bill C-208 do not require that:
+• the parent cease to control the underlying business of the corporation 
+whose shares are transferred,
+• the child have any involvement in the business,
+• the interest in the purchaser corporation held by the child continue to 
+have value, or
+• the child retain an interest in the business after the transfer.
+Proposed Amendments
+Budget 2023 proposes to amend the rules introduced by Bill C-208 to ensure that 
+they apply only where a genuine intergenerational business transfer takes place. 
+A genuine intergenerational share transfer would be a transfer of shares of a 
+corporation (the Transferred Corporation) by a natural person (the Transferor) 
+to another corporation (the Purchaser Corporation) where a number of 
+conditions are satisfied. The following existing conditions would be maintained:
+16   
+each share of the Transferred Corporation must be a “qualified small business 
+corporation share” or a “share of the capital stock of a family farm or fishing 
+corporation” (both as defined in the Income Tax Act), at the time of the transfer; 
+and
+• the Purchaser Corporation must be controlled by one or more persons each 
+of whom is an adult child of the Transferor (the meaning of “child” for these 
+purposes would include grandchildren, step-children, children-in-law, nieces 
+and nephews, and grandnieces and grandnephews). 
+To ensure that only genuine intergenerational share transfers are excluded from 
+the application of section 84.1, additional conditions are proposed to be added. To 
+provide flexibility, it is proposed that taxpayers who wish to undertake a genuine 
+intergenerational share transfer may choose to rely on one of two transfer options:
+• an immediate intergenerational business transfer (three-year test) 
+based on arm’s length sale terms; or
+• a gradual intergenerational business transfer (five-to-ten-year test) 
+based on traditional estate freeze characteristics (an estate freeze 
+typically involves a parent crystalizing the value of their economic 
+interest in a corporation to allow future growth to accrue to their 
+children while the parent’s fixed economic interest is then gradually 
+diminished by the corporation repurchasing the parent’s interest).
+The immediate transfer rule would provide finality earlier in the process, though 
+with more stringent conditions. In recognition of the fact that not all business 
+transfers are immediate, the gradual transfer rule would provide additional 
+flexibility for those who choose that approach. 
+Both the immediate and gradual business transfer options would reflect the 
+hallmarks of a genuine intergenerational business transfer. The following table 
+outlines the proposed conditions to qualify as a genuine intergenerational 
+business transfer under both options (transfers to grandchildren, nieces, and 
+nephews would also qualify).
+Tax Measures: Supplementary Information    17 
+Proposed Immediate Business Transfer Gradual Business Transfer (five to 
+Conditions (three-year test) ten-year test) 
+1) Transfer of Parents immediately and Parents immediately and 
+Control of the permanently transfer both legal permanently transfer only legal** 
+Business and factual* control, including an control, including an immediate 
+immediate transfer of a majority transfer of a majority of voting 
+of voting shares, and a transfer shares (no transfer of factual 
+of the balance of voting shares control), and a transfer of the 
+within 36 months balance of voting shares within 
+*Factual control means economic 36 months  
+and other influence that allows for **Legal control generally means 
+effective control of a corporation the right to elect a majority of the 
+(for example, economic directors of a corporation 
+dependence on a person who also 
+acts as the controlling mind) 
+2) Transfer Parents immediately transfer a Parents immediately transfer a 
+of Economic majority of the common growth majority of the common growth 
+Interests in the shares, and transfer the balance shares, and transfer the balance 
+Business of common growth shares within of common growth shares within 
+36 months 36 months
+(It is expected that the transfers of In addition, within 10 years of the 
+legal and factual control as well as initial sale, parents reduce the 
+future growth of the business are economic value of their debt and 
+sufficient to ensure the parents equity interests in the business to: 
+have transferred a substantial (a) 50% of the value of their 
+economic interest in the business interest in a farm or fishing 
+to their child(ren).) corporation at the initial sale 
+time, or
+(b) 30% of the value of their 
+interest in a small business 
+corporation at the initial 
+sale time 
+3) Transfer of Parents transfer management of Parents transfer management of 
+Management of the business to their child within the business to their children within 
+the Business a reasonable time based on the a reasonable time based on the 
+particular circumstances (with a particular circumstances (with a 
+36-month safe harbour) 36-month safe harbour)
+4) Child Retains Child(ren) retains legal (not Child(ren) retains legal (not factual) 
+Control of the factual) control for a 36-month control for the greater of 60 months 
+Business period following the share transfer or until the business transfer is 
+completed
+5) Child Works in At least one child remains actively At least one child remains actively 
+the Business involved in the business for the involved in the business for the 
+36-month period following the greater of 60 months or until the 
+share transfer business transfer is completed
+18   
+The rules introduced by Bill C-208 that apply to subsequent share transfers by the 
+Purchaser Corporation and the lifetime capital gains exemption are proposed to 
+be replaced by relieving rules that would apply upon a subsequent arm’s length 
+share transfer or upon the death or disability of a child. There would be no limit 
+on the value of shares transferred in reliance upon this rule.
+The Transferor and child (or children) would be required to jointly elect for the 
+transfer to qualify as either an immediate or gradual intergenerational share 
+transfer. The child (or children) would be jointly and severally liable for any 
+additional taxes payable by the Transferor, because of section 84.1 applying, in 
+respect of a transfer that does not meet the above conditions. The joint election 
+and joint and several liability recognize that the actions of the child could potentially 
+cause the parent to fail the conditions and to be reassessed under section 84.1. 
+In order to provide the Canada Revenue Agency with the ability to monitor 
+compliance with these conditions and to assess taxpayers that do not so 
+comply, the limitation period for reassessing the Transferor’s liability for tax 
+that may arise on the transfer is proposed to be extended by three years for an 
+immediate business transfer and by ten years for a gradual business transfer. 
+Capital Gains Reserve
+Budget 2023 also proposes to provide a ten-year capital gains reserve for genuine 
+intergenerational share transfers that satisfy the above proposed conditions. 
+Coming into Force
+These measures would apply to transactions that occur on or after January 1, 2024.

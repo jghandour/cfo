@@ -1,0 +1,183 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "T4012 T2 Corporation – Income Tax Guide",
+    "edition": "T4012(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-2-page-2-t2-return.html",
+    "read": "2026-11-11",
+    "section": "Chapter 2, Schedule 9, Related and Associated Corporations: When is a corporation associated? Condition 5"
+  },
+  "quote": "Anne and her two daughters control Corp One. Anne and her two sons control Corp Two. Anne owns 33% of the common shares in each corporation. Corps One and Two are associated.",
+  "notes": "One class each, voting common: Anne 33 of 100, each child 33 (the children's holdings aren't given; together they control, as the guide says), the last share at arm's length. The children are siblings, all related to each other and to Anne. s. 256(1)(e).",
+  "request": {
+    "year": 2026,
+    "individuals": [
+      {
+        "id": "anne"
+      },
+      {
+        "id": "daughter-1"
+      },
+      {
+        "id": "daughter-2"
+      },
+      {
+        "id": "son-1"
+      },
+      {
+        "id": "son-2"
+      }
+    ],
+    "corporations": [
+      {
+        "id": "one",
+        "name": "Corp One"
+      },
+      {
+        "id": "two",
+        "name": "Corp Two"
+      }
+    ],
+    "periods": [
+      {
+        "startDate": "2026-01-01",
+        "relatedIndividuals": [
+          {
+            "personIds": [
+              "anne",
+              "daughter-1"
+            ]
+          },
+          {
+            "personIds": [
+              "anne",
+              "daughter-2"
+            ]
+          },
+          {
+            "personIds": [
+              "anne",
+              "son-1"
+            ]
+          },
+          {
+            "personIds": [
+              "anne",
+              "son-2"
+            ]
+          },
+          {
+            "personIds": [
+              "daughter-1",
+              "daughter-2"
+            ]
+          },
+          {
+            "personIds": [
+              "daughter-1",
+              "son-1"
+            ]
+          },
+          {
+            "personIds": [
+              "daughter-1",
+              "son-2"
+            ]
+          },
+          {
+            "personIds": [
+              "daughter-2",
+              "son-1"
+            ]
+          },
+          {
+            "personIds": [
+              "daughter-2",
+              "son-2"
+            ]
+          },
+          {
+            "personIds": [
+              "son-1",
+              "son-2"
+            ]
+          }
+        ],
+        "corporations": [
+          {
+            "corporationId": "one",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "anne",
+                "shareClassId": "common",
+                "shares": 33
+              },
+              {
+                "holderId": "daughter-1",
+                "shareClassId": "common",
+                "shares": 33
+              },
+              {
+                "holderId": "daughter-2",
+                "shareClassId": "common",
+                "shares": 33
+              }
+            ]
+          },
+          {
+            "corporationId": "two",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "anne",
+                "shareClassId": "common",
+                "shares": 33
+              },
+              {
+                "holderId": "son-1",
+                "shareClassId": "common",
+                "shares": 33
+              },
+              {
+                "holderId": "son-2",
+                "shareClassId": "common",
+                "shares": 33
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "Corps One and Two are associated",
+      "path": "associatedGroups",
+      "value": [
+        {
+          "corporationIds": [
+            "one",
+            "two"
+          ]
+        }
+      ]
+    }
+  ]
+}

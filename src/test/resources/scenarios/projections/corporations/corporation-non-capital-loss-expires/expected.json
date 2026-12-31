@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.accounts.opco-savings.closing": 104000,
+  "years[year=2026].corporations.opco.nominal.accounts.opco-savings.income": 4000,
+  "years[year=2026].corporations.opco.nominal.netAssets": 104000,
+  "years[year=2026].corporations.opco.nominal.tax.aggregateInvestmentIncome": 4000,
+  "years[year=2026].corporations.opco.nominal.tax.schedule4.nonCapital.closing": 11000,
+  "years[year=2027].corporations.opco.nominal.accounts.opco-savings.closing": 108160,
+  "years[year=2027].corporations.opco.nominal.accounts.opco-savings.income": 4160,
+  "years[year=2027].corporations.opco.nominal.netAssets": 108160,
+  "years[year=2027].corporations.opco.nominal.tax.aggregateInvestmentIncome": 4160,
+  "years[year=2028].corporations.opco.nominal.accounts.opco-savings.income": 4326.4
+}

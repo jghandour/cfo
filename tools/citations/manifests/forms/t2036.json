@@ -1,0 +1,13 @@
+{
+  "form": "T2036",
+  "area": "personal-tax",
+  "lines": [
+    "T2036 country",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "pending": []
+}

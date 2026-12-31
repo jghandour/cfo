@@ -1,0 +1,6 @@
+{
+  "years[year=2026].household.accounts.chequing.nominal.closing": 20000,
+  "years[year=2026].household.accounts.tfsa.nominal.closing": 20000,
+  "years[year=2026].household.contributionRoom.p1.nominal.tfsa.contributed": 20000,
+  "years[year=2026].household.transfers.nominal.lump": 5000
+}

@@ -1,0 +1,98 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1970-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 57
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "trusts": [
+    {
+      "id": "family-trust",
+      "name": "Family trust",
+      "created": "2005-12-31",
+      "beneficiaries": [
+        {
+          "beneficiaryId": "p1"
+        },
+        {
+          "beneficiaryId": "holdco"
+        }
+      ],
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "acme",
+            "name": "ACME common shares",
+            "security": "ACME",
+            "type": "SHARE_OF_A_CORPORATION",
+            "balance": 100000,
+            "adjustedCostBase": 120000,
+            "annualReturnRate": 0.04,
+            "yields": {
+              "eligibleDividendRate": 0.04
+            },
+            "ownedSince": "2026-01-01",
+            "moreThanFivePercentOfAClassOwned": true
+          }
+        ]
+      }
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ]
+}

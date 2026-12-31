@@ -1,0 +1,147 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t3sch11/t3sch11-25e.pdf
+Form: T3_SCHEDULE_11
+Version: T3 SCH 11 E (25)
+Downloaded: 2026-11-10
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+T3–
+Federal Income Tax
+• Enter the tax year in the box above.
+• For information on completing this schedule, see Chapter 3 on the T4013, T3 Trust Guide.
+• Include a completed copy of this schedule with the T3 trust return.
+Enter the Trust's taxable income from line 45 of the T3 return.
+Protected B when completed
+Schedule 11
+1
+Step 1 – Tax on taxable income
+Graduated Rate Estates (GRE) or Qualified Disability Trusts (QDT)
+Use the amount from line 1 to determine which one of the following columns you have to complete.
+If the amount from line 1 is:
+$57,375
+or less
+more than $57,375
+but not more than
+$114,750
+more than $114,750
+but not more than
+$177,882
+more than $177,882
+but not more than
+$253,414
+More than
+$253,414
+Enter the amount from line 1 above.
+Base amount– 0.00 – – 57,375.00 114,750.00 – –
+177,882.00 253,414.00
+Line 2 minus line 3 = = = = =
+Tax rate 14.5% × × 20.5% 26% 29% × × ×
+33%
+Multiply line 4 by the rate on line 5.= = = = =
+Tax on base amount + + 0.00 8,319.38 + + +
+20,081.25 36,495.57 58,399.85
+Line 6 plus line 7
+Federal tax on taxable income = = = = =
+Trusts other than GRE and QDT
+Federal tax on taxable income Line 1 33%
+× =
+2
+3
+4
+5
+6
+7
+8
+9
+Step 2 – Federal tax
+11080 Federal tax on taxable income (amount from line 8 or line 9)•
+Federal recovery tax (line 27 of T3QDT-WS) 11100 +•
+Labour requirements addition to tax (line 8, Part 4 of Form T1098) 11101 +•
+Recapture of investment tax credit (line 3, Part 2 of Form T1098) 11102 +•
+Add lines 10 to 12B. =
+Adjusted federal tax
+10
+11
+12A
+12B
+13
+Federal dividend tax credit
+Dividend tax credit for eligible dividends:
+line 24 of Schedule 8 54.5455%
+× = •
+11108 14
+Dividend tax credit for dividends other than eligible dividends:
+line 31 of Schedule 8 69.2308%
+× = 11109 +•
+15
+Total federal dividend tax credit
+11110 Line 14 plus line 15 =
+16
+Donations and gifts tax credit (from line 30 of Schedule 11A but not more than line 13
+minus line 16) (if negative, enter "0") +
+17
+Total credits
+Line 16 plus line 17 = –
+Subtotal
+Line 13 minus line 18 (if negative, enter "0")=
+11130 Minimum tax carryover from previous years (line 98 of Schedule 12)– •
+Basic federal tax
+11150 Line 19 minus line 20 (if negative, enter "0")=
+Surtax on income not subject to provincial or territorial tax
+(part of line 21 not subject to these taxes) 48%
+× = 11160 +•
+Subtotal
+Line 21 plus line 22 =
+18
+19
+20
+21
+22
+23
+T3 SCH 11 E (25) (Ce formulaire est disponible en français.) Page 1 of 2
+
+=== page 2
+Protected B when completed
+Schedule 11
+Step 2 – Federal tax (continued)
+Enter the amount from line 23 on the previous page.
+24
+11180 Federal foreign tax credit (available to resident trusts only; attach Form T3 FFT) •
+25
+Total federal political contributions (from official receipts)
+11191 26
+Allowable federal political contribution tax credit (from the calculation at "Schedule 11 – Federal
+Income Tax, line 27" on the T4013, T3 Trust Guide) 11190 +•
+Investment tax credit (from Form T2038(IND)) 11200 +•
+Federal logging tax credit for British Columbia 11210 +•
+Federal environmental trust tax credit 11213 +•
+Federal logging tax credit for Quebec 11214 +•
+27
+28
+29
+30
+31
+Add line 25 and lines 27 to 31. = –
+Total credits
+Subtotal
+Line 24 minus line 32 (if negative, enter "0") =
+Additional tax on registered education savings plan accumulated income payments (attach Form T1172) +
+Line 33 plus line 34 =
+Federal tax payable
+32
+33
+34
+35
+If minimum tax applies to the trust, continue the calculations on Schedule 12.
+If not, enter the amount from line 35 on line 47 of the T3 return.
+Refundable Quebec abatement (see "Schedule 11 – Federal Income Tax,
+line 36" on the T4013, T3 Trust Guide) line 21 16.5%
+× =
+36
+Enter this amount on line 53 of the T3 return.
+See the privacy notice on your return.
+T3 SCH 11 E (25) Page 2 of 2
+
+

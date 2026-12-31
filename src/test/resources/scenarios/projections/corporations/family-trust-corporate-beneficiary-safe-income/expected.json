@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.safeIncomeCapitalGain": 3888.55,
+  "years[year=2026].corporations.holdco.nominal.netAssets": 30017,
+  "years[year=2026].corporations.holdco.nominal.taxOwing": 14983,
+  "years[year=2026].corporations.opco.nominal.taxOwing": -30667,
+  "years[year=2026].corporations.holdco.nominal.tax.netIncome": 43056,
+  "years[year=2026].corporations.holdco.nominal.tax.partIVTax": 14008,
+  "years[year=2026].corporations.opco.nominal.tax.payments.dividendRefund": 30667,
+  "years[year=2026].corporations.holdco.nominal.tax.additions.cda.capitalGains": 1944.28,
+  "years[year=2026].corporations.holdco.nominal.tax.federal.abatement": 195,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule1.deductions": 3889
+}

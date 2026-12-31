@@ -1,0 +1,44 @@
+{
+  "year": 2026,
+  "individuals": [
+    {
+      "id": "alex"
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco"
+    }
+  ],
+  "periods": [
+    {
+      "startDate": "2026-02-01",
+      "corporations": [
+        {
+          "corporationId": "opco",
+          "shareClasses": [
+            {
+              "id": "common",
+              "voting": true,
+              "common": true,
+              "issuedShares": 100,
+              "fairMarketValuePerShare": 1
+            }
+          ],
+          "shareholders": [
+            {
+              "holderId": "sam",
+              "shareClassId": "common",
+              "shares": 60
+            },
+            {
+              "holderId": "alex",
+              "shareClassId": "preferred",
+              "shares": 50
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

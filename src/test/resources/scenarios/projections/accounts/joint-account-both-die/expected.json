@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.accounts.investments.nominal.closing": 104000,
+  "years[year=2026].household.accounts.investments.nominal.adjustedCostBase": 64000,
+  "years[year=2026].household.taxes.p1.nominal.income.interestAndInvestmentIncome": 2400,
+  "years[year=2026].household.taxes.p2.nominal.income.interestAndInvestmentIncome": 1600,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 24000,
+  "years[year=2027].household.taxes.p1.nominal.taxableCapitalGains": 12000,
+  "years[year=2027].household.taxes.p1.nominal.taxableIncome": 14496.01,
+  "years[year=2027].household.taxes.p2.nominal.income.sharesGainOrLoss": 16000,
+  "years[year=2027].household.taxes.p2.nominal.taxableCapitalGains": 8000,
+  "years[year=2027].household.taxes.p2.nominal.taxableIncome": 9664
+}

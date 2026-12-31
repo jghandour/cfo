@@ -1,0 +1,11 @@
+{
+  "year": 2026,
+  "activeBusinessIncome": 500000,
+  "investmentIncome": {
+    "interest": 100000
+  },
+  "shareholderRates": {
+    "eligibleDividendRate": 0.393435,
+    "nonEligibleDividendRate": 0.488902
+  }
+}

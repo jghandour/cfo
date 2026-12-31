@@ -1,0 +1,190 @@
+{
+  "startDate": "2026-01-01",
+  "harvestLosses": false,
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 63
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 63
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "trusts": [
+    {
+      "id": "family-trust",
+      "name": "Family trust",
+      "created": "2025-11-01",
+      "beneficiaries": [
+        {
+          "beneficiaryId": "p1"
+        },
+        {
+          "beneficiaryId": "p2"
+        }
+      ],
+      "rollout": {
+        "date": "2026-06-30",
+        "distributions": [
+          {
+            "personId": "p1",
+            "share": 0.5
+          },
+          {
+            "personId": "p2",
+            "share": 0.5
+          }
+        ]
+      }
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        },
+        {
+          "id": "preferred",
+          "_type": "PREFERRED",
+          "redemptionValue": 100000,
+          "paidUpCapital": 100000,
+          "nonVoting": true
+        }
+      ],
+      "shareholders": [
+        {
+          "holderId": "family-trust",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 60
+            }
+          ]
+        },
+        {
+          "holderId": "p2",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 40
+            }
+          ]
+        },
+        {
+          "holderId": "holdco",
+          "holdings": [
+            {
+              "shareClassId": "preferred",
+              "shares": 1000
+            }
+          ]
+        }
+      ],
+      "dividends": [
+        {
+          "id": "march-dividend",
+          "name": "Preferred dividend",
+          "shareClassId": "preferred",
+          "amount": {
+            "_type": "FIXED",
+            "value": 10000
+          },
+          "type": "NON_ELIGIBLE",
+          "frequency": "SINGLE",
+          "starts": {
+            "_type": "DATE",
+            "date": "2026-03-01"
+          }
+        },
+        {
+          "id": "september-dividend",
+          "name": "Preferred dividend",
+          "shareClassId": "preferred",
+          "amount": {
+            "_type": "FIXED",
+            "value": 10000
+          },
+          "type": "NON_ELIGIBLE",
+          "frequency": "SINGLE",
+          "starts": {
+            "_type": "DATE",
+            "date": "2026-09-01"
+          }
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 120000,
+          "annualReturnRate": 0
+        }
+      ]
+    },
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ],
+      "startDate": "2028-06-01"
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ]
+}

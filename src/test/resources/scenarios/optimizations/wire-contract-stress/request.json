@@ -1,0 +1,77 @@
+{
+  "plan": {
+    "startDate": "2026-01-01",
+    "people": [
+      {
+        "_type": "TAXPAYER",
+        "id": "p1",
+        "name": "Alex",
+        "birthDate": "1980-01-01",
+        "retirementDate": "2020-01-01",
+        "lifeExpectancy": 47
+      }
+    ],
+    "assumptions": {
+      "inflationRate": 0,
+      "wageGrowthRate": 0,
+      "shelterRate": 0,
+      "annualReturnRate": 0.05
+    },
+    "budget": {
+      "ageBasisPersonId": "p1",
+      "expenses": [
+        {
+          "id": "car",
+          "name": "Car",
+          "amount": {
+            "_type": "FIXED",
+            "value": 21000,
+            "growth": {
+              "_type": "NONE"
+            }
+          },
+          "frequency": "SINGLE",
+          "starts": {
+            "_type": "DATE",
+            "date": "2027-01-01"
+          }
+        }
+      ]
+    },
+    "accounts": [
+      {
+        "id": "chequing",
+        "name": "Chequing",
+        "_type": "CHEQUING",
+        "ownerId": "p1",
+        "balance": 0
+      },
+      {
+        "id": "tfsa",
+        "name": "TFSA",
+        "_type": "TFSA",
+        "ownerId": "p1",
+        "holdings": {
+          "_type": "SUMMARY",
+          "balance": 20000
+        }
+      }
+    ]
+  },
+  "reportedStressCases": [
+    {
+      "_type": "PRESET",
+      "preset": "CRASH_AT_RETIREMENT"
+    },
+    {
+      "_type": "MARKET",
+      "name": "Halved",
+      "from": "START",
+      "path": [
+        {
+          "excessReturnRate": -0.5
+        }
+      ]
+    }
+  ]
+}

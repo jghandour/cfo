@@ -1,0 +1,8 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.cda.closing": 80000,
+  "years[year=2026].corporations.holdco.nominal.tax.eligibleRdtoh.closing": 100000,
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 50000,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 7165.78,
+  "summary.estates[nominal.personId=p1].nominal.primaryWill": 100000,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 750
+}

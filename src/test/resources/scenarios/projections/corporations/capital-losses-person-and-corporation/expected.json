@@ -1,0 +1,10 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.closing": 10000,
+  "years[year=2026].corporations.holdco.nominal.tax.elections[election=T2 Schedule 4 line 225].amount": 40000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule1.taxableCapitalGains": 20000,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 10000,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 40000,
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 20000,
+  "years[year=2027].household.taxes.p1.nominal.netIncome": 5000,
+  "years[year=2027].household.taxes.p1.nominal.taxableCapitalGains": 5000
+}

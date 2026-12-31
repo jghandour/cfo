@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 29265,
+  "years[year=2026].household.taxes.p1.nominal.workersBenefit": 1384.05,
+  "years[year=2027].corporations.holdco.nominal.accounts.holdco-investments.closing": 10000,
+  "years[year=2028].nominal.reassessedTax": 350,
+  "years[year=2028].nominal.sources.taxRefunds": 230.68
+}

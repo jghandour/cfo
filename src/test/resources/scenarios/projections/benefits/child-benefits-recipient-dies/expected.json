@@ -1,0 +1,7 @@
+{
+  "years[year=2026].nominal.sources.childBenefits": 0,
+  "years[year=2027].household.childBenefits.p1.nominal.canadaChildBenefit": 3531,
+  "years[year=2027].household.childBenefits.p1.nominal.provincialChildBenefit": 898.5,
+  "years[year=2028].household.childBenefits.p2.nominal.canadaChildBenefit": 7062,
+  "years[year=2028].household.childBenefits.p2.nominal.provincialChildBenefit": 1797
+}

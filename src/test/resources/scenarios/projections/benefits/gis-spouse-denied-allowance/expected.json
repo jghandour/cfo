@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.taxes.p2.nominal.netIncome": 59435,
+  "years[year=2026].household.taxes.p2.nominal.cppDeduction": 565,
+  "years[year=2027].household.governmentPensions.p1.nominal.provincialGisSupplement": 564,
+  "years[year=2027].nominal.cashBalance": 81753.67,
+  "summary.estates[nominal.personId=p1].nominal.primaryWill": 81753.67,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 480
+}

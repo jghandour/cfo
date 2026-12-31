@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "year",
+      "message": "must be 2026 or later: no earlier year's figures are stored"
+    }
+  ]
+}

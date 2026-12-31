@@ -1,0 +1,12 @@
+{
+  "years[year=2029].trusts.joint-trust.nominal.step5.totalTax": 16032.24,
+  "years[year=2029].trusts.joint-trust.nominal.tax.federalTax": 9883.5,
+  "years[year=2029].trusts.joint-trust.nominal.tax.provincial.tax": 6148.74,
+  "years[year=2029].trusts.joint-trust.nominal.balanceDueDay.dueDate": "2030-03-31",
+  "years[year=2029].trusts.joint-trust.nominal.balanceDueDay.paymentDate": "2030-04-01",
+  "years[year=2029].trusts.joint-trust.nominal.tax.taxableIncome": 29950,
+  "years[year=2026].nominal.sharesFinalReturnTax": 0,
+  "years[year=2027].nominal.sharesFinalReturnTax": 0,
+  "years[year=2026].corporations.opco.nominal.cash": 60000,
+  "years[year=2027].corporations.opco.nominal.cash": 60000
+}

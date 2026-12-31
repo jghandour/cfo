@@ -1,0 +1,8 @@
+{
+  "years[year=2026].nominal.cashBalance": 100000,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 750,
+  "years[year=2027].household.governmentPensions.p2.nominal.cpp.survivor": 5229,
+  "years[year=2027].household.governmentPensions.p2.nominal.cpp.deathBenefit": 2500,
+  "years[year=2027].household.taxes.p2.nominal.taxableIncome": 7729,
+  "summary.estates[nominal.personId=p2].nominal.probate.tax": 870
+}

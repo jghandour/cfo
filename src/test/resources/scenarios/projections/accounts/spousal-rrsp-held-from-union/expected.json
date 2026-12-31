@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.accounts.spousal.nominal.closing": 9500,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 98600,
+  "years[year=2026].household.taxes.p2.nominal.income.rrspIncome": 1000,
+  "years[year=2026].nominal.taxWithheld": 100,
+  "years[year=2027].household.accounts.spousal.nominal.closing": 9500,
+  "years[year=2028].household.taxes.p1.nominal.income.rrspIncome": 9500
+}

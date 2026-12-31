@@ -1,0 +1,1330 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1980-05-01",
+      "retirementDate": "2030-01-01",
+      "lifeExpectancy": 94,
+      "cpp": {
+        "_type": "ESTIMATE",
+        "annualAt65": 15000,
+        "starts": {
+          "_type": "AGE",
+          "personId": "p1",
+          "age": 70
+        }
+      },
+      "oas": {
+        "starts": {
+          "_type": "AGE",
+          "personId": "p1",
+          "age": 70
+        }
+      },
+      "opening": {
+        "tfsaRoom": 0,
+        "rrspRoom": 15000
+      }
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1983-03-01",
+      "retirementDate": "2030-01-01",
+      "lifeExpectancy": 96,
+      "cpp": {
+        "_type": "ESTIMATE",
+        "annualAt65": 14000,
+        "starts": {
+          "_type": "AGE",
+          "personId": "p2",
+          "age": 70
+        }
+      },
+      "oas": {
+        "starts": {
+          "_type": "AGE",
+          "personId": "p2",
+          "age": 70
+        }
+      },
+      "opening": {
+        "tfsaRoom": 0,
+        "rrspRoom": 30000
+      }
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "d1",
+      "name": "Kid A",
+      "birthDate": "2016-01-01"
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "d2",
+      "name": "Kid B",
+      "birthDate": "2018-01-01"
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0.025,
+    "annualReturnRate": 0.06,
+    "savingsReturnRate": 0.02
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "e0",
+        "name": "Groceries",
+        "amount": {
+          "_type": "FIXED",
+          "value": 100,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e1",
+        "name": "Utilities",
+        "amount": {
+          "_type": "FIXED",
+          "value": 125,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e2",
+        "name": "Phone",
+        "amount": {
+          "_type": "FIXED",
+          "value": 150,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e3",
+        "name": "Internet",
+        "amount": {
+          "_type": "FIXED",
+          "value": 175,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e4",
+        "name": "Insurance",
+        "amount": {
+          "_type": "FIXED",
+          "value": 200,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e5",
+        "name": "Car",
+        "amount": {
+          "_type": "FIXED",
+          "value": 225,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e6",
+        "name": "Gas",
+        "amount": {
+          "_type": "FIXED",
+          "value": 250,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e7",
+        "name": "Dining",
+        "amount": {
+          "_type": "FIXED",
+          "value": 275,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e8",
+        "name": "Clothing",
+        "amount": {
+          "_type": "FIXED",
+          "value": 300,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e9",
+        "name": "Gifts",
+        "amount": {
+          "_type": "FIXED",
+          "value": 325,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e10",
+        "name": "Subscriptions",
+        "amount": {
+          "_type": "FIXED",
+          "value": 350,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e11",
+        "name": "Gym",
+        "amount": {
+          "_type": "FIXED",
+          "value": 375,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e12",
+        "name": "Pets",
+        "amount": {
+          "_type": "FIXED",
+          "value": 400,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e13",
+        "name": "Home maintenance",
+        "amount": {
+          "_type": "FIXED",
+          "value": 425,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e14",
+        "name": "Property tax",
+        "amount": {
+          "_type": "FIXED",
+          "value": 450,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e15",
+        "name": "Travel",
+        "amount": {
+          "_type": "FIXED",
+          "value": 475,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e16",
+        "name": "Hobbies",
+        "amount": {
+          "_type": "FIXED",
+          "value": 500,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e17",
+        "name": "Health",
+        "amount": {
+          "_type": "FIXED",
+          "value": 525,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e18",
+        "name": "Dental",
+        "amount": {
+          "_type": "FIXED",
+          "value": 550,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "e19",
+        "name": "Personal care",
+        "amount": {
+          "_type": "FIXED",
+          "value": 575,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY"
+      },
+      {
+        "id": "k0",
+        "name": "Kids activities A",
+        "amount": {
+          "_type": "FIXED",
+          "value": 300
+        },
+        "frequency": "MONTHLY",
+        "ends": {
+          "_type": "DATE",
+          "date": "2036-12-31"
+        }
+      },
+      {
+        "id": "k1",
+        "name": "Kids activities B",
+        "amount": {
+          "_type": "FIXED",
+          "value": 300
+        },
+        "frequency": "MONTHLY",
+        "ends": {
+          "_type": "DATE",
+          "date": "2036-12-31"
+        }
+      },
+      {
+        "id": "k2",
+        "name": "Kids savings A",
+        "amount": {
+          "_type": "FIXED",
+          "value": 300
+        },
+        "frequency": "MONTHLY",
+        "ends": {
+          "_type": "DATE",
+          "date": "2036-12-31"
+        }
+      },
+      {
+        "id": "k3",
+        "name": "Kids savings B",
+        "amount": {
+          "_type": "FIXED",
+          "value": 300
+        },
+        "frequency": "MONTHLY",
+        "ends": {
+          "_type": "DATE",
+          "date": "2036-12-31"
+        }
+      },
+      {
+        "id": "r0",
+        "name": "Retirement item 1",
+        "amount": {
+          "_type": "FIXED",
+          "value": 50,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "r1",
+        "name": "Retirement item 2",
+        "amount": {
+          "_type": "FIXED",
+          "value": 60,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "r2",
+        "name": "Retirement item 3",
+        "amount": {
+          "_type": "FIXED",
+          "value": 70,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "r3",
+        "name": "Retirement item 4",
+        "amount": {
+          "_type": "FIXED",
+          "value": 80,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "r4",
+        "name": "Retirement item 5",
+        "amount": {
+          "_type": "FIXED",
+          "value": 90,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "r5",
+        "name": "Retirement item 6",
+        "amount": {
+          "_type": "FIXED",
+          "value": 100,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "r6",
+        "name": "Retirement item 7",
+        "amount": {
+          "_type": "FIXED",
+          "value": 110,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "r7",
+        "name": "Retirement item 8",
+        "amount": {
+          "_type": "FIXED",
+          "value": 120,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "r8",
+        "name": "Retirement item 9",
+        "amount": {
+          "_type": "FIXED",
+          "value": 130,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "r9",
+        "name": "Retirement item 10",
+        "amount": {
+          "_type": "FIXED",
+          "value": 140,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "r10",
+        "name": "Retirement item 11",
+        "amount": {
+          "_type": "FIXED",
+          "value": 150,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "r11",
+        "name": "Retirement item 12",
+        "amount": {
+          "_type": "FIXED",
+          "value": 160,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "r12",
+        "name": "Retirement item 13",
+        "amount": {
+          "_type": "FIXED",
+          "value": 170,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "r13",
+        "name": "Retirement item 14",
+        "amount": {
+          "_type": "FIXED",
+          "value": 180,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "r14",
+        "name": "Retirement item 15",
+        "amount": {
+          "_type": "FIXED",
+          "value": 190,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "r15",
+        "name": "Retirement item 16",
+        "amount": {
+          "_type": "FIXED",
+          "value": 200,
+          "growth": {
+            "_type": "INFLATION"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "home-office",
+        "name": "Home office (OpCo)",
+        "amount": {
+          "_type": "FIXED",
+          "value": 300
+        },
+        "frequency": "MONTHLY",
+        "ends": {
+          "_type": "DATE",
+          "date": "2029-12-31"
+        },
+        "paidBy": {
+          "corporationId": "opco"
+        }
+      },
+      {
+        "id": "home-office-household",
+        "name": "Home office",
+        "amount": {
+          "_type": "FIXED",
+          "value": 300
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-01-01"
+        }
+      },
+      {
+        "id": "renovation",
+        "name": "Renovation",
+        "amount": {
+          "_type": "FIXED",
+          "value": 200000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-06-01"
+        },
+        "fromAccountId": "invest-home"
+      }
+    ],
+    "transfers": [
+      {
+        "id": "save-tfsa",
+        "name": "Save TFSA",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1200
+        },
+        "frequency": "MONTHLY",
+        "toAccountId": "tfsa-savings",
+        "ends": {
+          "_type": "DATE",
+          "date": "2070-12-31"
+        }
+      },
+      {
+        "id": "tfsa-p1",
+        "name": "TFSA Alex",
+        "amount": {
+          "_type": "TFSA_DOLLAR_LIMIT"
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-01"
+        },
+        "fromAccountId": "tfsa-savings",
+        "toAccountId": "tfsa-p1",
+        "ends": {
+          "_type": "DATE",
+          "date": "2070-12-31"
+        }
+      },
+      {
+        "id": "tfsa-p2",
+        "name": "TFSA Sam",
+        "amount": {
+          "_type": "TFSA_DOLLAR_LIMIT"
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-01"
+        },
+        "fromAccountId": "tfsa-savings",
+        "toAccountId": "tfsa-p2",
+        "ends": {
+          "_type": "DATE",
+          "date": "2075-12-31"
+        }
+      },
+      {
+        "id": "spousal",
+        "name": "Spousal RRSP",
+        "amount": {
+          "_type": "FIXED",
+          "value": 15000
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-01"
+        },
+        "ends": {
+          "_type": "DATE",
+          "date": "2029-12-31"
+        },
+        "toAccountId": "spousal-p2"
+      },
+      {
+        "id": "rrsp-p2",
+        "name": "RRSP Sam",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-01"
+        },
+        "ends": {
+          "_type": "DATE",
+          "date": "2029-12-31"
+        },
+        "toAccountId": "rrsp-p2"
+      },
+      {
+        "id": "home",
+        "name": "Invest home",
+        "amount": {
+          "_type": "FIXED",
+          "value": 2000
+        },
+        "frequency": "MONTHLY",
+        "ends": {
+          "_type": "DATE",
+          "date": "2030-05-31"
+        },
+        "toAccountId": "invest-home"
+      },
+      {
+        "id": "lira-p2-minimum",
+        "name": "LIRA Sam minimum",
+        "amount": {
+          "_type": "LIF_MINIMUM"
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-12-31"
+        },
+        "fromAccountId": "lira-p2",
+        "toAccountId": "chequing"
+      },
+      {
+        "id": "lira-p2-maximum",
+        "name": "LIRA Sam maximum",
+        "amount": {
+          "_type": "LIF_MAXIMUM"
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-12-31"
+        },
+        "fromAccountId": "lira-p2",
+        "toAccountId": "chequing"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 30000
+    },
+    {
+      "id": "tfsa-savings",
+      "name": "TFSA savings",
+      "_type": "SAVINGS",
+      "ownerId": "p1",
+      "coOwnerId": "p2",
+      "balance": 10000
+    },
+    {
+      "id": "home-savings",
+      "name": "Home savings",
+      "_type": "SAVINGS",
+      "ownerId": "p1",
+      "coOwnerId": "p2",
+      "balance": 10000
+    },
+    {
+      "id": "lira-p2",
+      "name": "LIRA Sam",
+      "_type": "LIRA",
+      "ownerId": "p2",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 80000
+      }
+    },
+    {
+      "id": "group-p2",
+      "name": "Group RRSP Sam",
+      "_type": "GROUP_RRSP",
+      "ownerId": "p2",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 200000
+      }
+    },
+    {
+      "id": "spousal-p2",
+      "name": "Spousal RRSP Sam",
+      "_type": "SPOUSAL_RRSP",
+      "ownerId": "p2",
+      "contributorId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 100000
+      }
+    },
+    {
+      "id": "rrsp-p2",
+      "name": "RRSP Sam",
+      "_type": "RRSP",
+      "ownerId": "p2",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 400000
+      }
+    },
+    {
+      "id": "rrsp-p1",
+      "name": "RRSP Alex",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 900000
+      }
+    },
+    {
+      "id": "tfsa-p1",
+      "name": "TFSA Alex",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 250000
+      }
+    },
+    {
+      "id": "tfsa-p2",
+      "name": "TFSA Sam",
+      "_type": "TFSA",
+      "ownerId": "p2",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 220000
+      }
+    },
+    {
+      "id": "invest-home",
+      "name": "Invest home",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "coOwnerId": "p2",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "fund",
+            "name": "Equity fund",
+            "balance": 10000,
+            "adjustedCostBase": 9000,
+            "yields": {
+              "foreignIncomeRate": 0.006,
+              "foreignTaxRate": 0.001,
+              "eligibleDividendRate": 0.004,
+              "capitalGainsRate": 0.003
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "incomes": [
+    {
+      "_type": "SALARY",
+      "id": "salary-p1",
+      "name": "Salary Alex",
+      "personId": "p1",
+      "payerId": "opco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 7500
+      },
+      "frequency": "MONTHLY",
+      "eiExempt": true
+    },
+    {
+      "_type": "SALARY",
+      "id": "salary-p2",
+      "name": "Salary Sam",
+      "personId": "p2",
+      "amount": {
+        "_type": "FIXED",
+        "value": 7700
+      },
+      "frequency": "BIWEEKLY"
+    },
+    {
+      "_type": "SALARY",
+      "id": "group-p2",
+      "name": "Group RRSP Sam (employer)",
+      "personId": "p2",
+      "amount": {
+        "_type": "FIXED",
+        "value": 300
+      },
+      "frequency": "BIWEEKLY",
+      "toAccountId": "group-p2"
+    },
+    {
+      "_type": "SALARY",
+      "id": "bonus-p2",
+      "name": "Bonus Sam",
+      "personId": "p2",
+      "bonusToId": "salary-p2",
+      "amount": {
+        "_type": "FIXED",
+        "value": 2500
+      },
+      "frequency": "QUARTERLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-03-15"
+      }
+    },
+    {
+      "id": "dividends-p1",
+      "name": "HoldCo dividends",
+      "personId": "p1",
+      "_type": "DIVIDEND",
+      "dividendType": "NON_ELIGIBLE",
+      "payerId": "holdco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 50000
+      },
+      "frequency": "YEARLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-03-15"
+      }
+    },
+    {
+      "id": "cda-p1",
+      "name": "HoldCo capital dividend",
+      "personId": "p1",
+      "_type": "DIVIDEND",
+      "dividendType": "CAPITAL",
+      "payerId": "holdco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 100000
+      },
+      "frequency": "SINGLE",
+      "starts": {
+        "_type": "DATE",
+        "date": "2027-06-30"
+      },
+      "toAccountId": "invest-home"
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "taxYearEnd": "--06-30",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "holdco"
+        }
+      ],
+      "closes": {
+        "_type": "DATE",
+        "date": "2030-12-31"
+      },
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 300000
+        },
+        "ends": {
+          "_type": "DATE",
+          "date": "2029-12-31"
+        },
+        "hst": {
+          "method": "QUICK",
+          "revenue": 340000,
+          "businessType": "SERVICES"
+        }
+      },
+      "runningCosts": [
+        {
+          "name": "Accounting",
+          "amount": {
+            "_type": "FIXED",
+            "value": 3000
+          },
+          "deductibleFrom": "BUSINESS_INCOME",
+          "ends": {
+            "_type": "DATE",
+            "date": "2029-12-31"
+          }
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 30000
+        }
+      ]
+    },
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "associatedGroup": "family",
+      "shareClasses": [
+        {
+          "id": "common",
+          "name": "Common",
+          "_type": "COMMON"
+        },
+        {
+          "id": "pref",
+          "name": "Non-voting",
+          "_type": "DISCRETIONARY"
+        }
+      ],
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true,
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        },
+        {
+          "holderId": "p2",
+          "holdings": [
+            {
+              "shareClassId": "pref",
+              "shares": 1
+            }
+          ]
+        },
+        {
+          "holderId": "d1",
+          "holdings": [
+            {
+              "shareClassId": "pref",
+              "shares": 1
+            }
+          ]
+        },
+        {
+          "holderId": "d2",
+          "holdings": [
+            {
+              "shareClassId": "pref",
+              "shares": 1
+            }
+          ]
+        }
+      ],
+      "opening": {
+        "taxableIncome": 30000,
+        "notional": {
+          "grip": 100000,
+          "nonEligibleRdtoh": 50000,
+          "cda": 110000
+        },
+        "adjustedAggregateInvestmentIncome": 30000
+      },
+      "runningCosts": [
+        {
+          "name": "Accounting",
+          "amount": {
+            "_type": "FIXED",
+            "value": 3000
+          }
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "fund",
+                "name": "Equity fund",
+                "balance": 2000000,
+                "adjustedCostBase": 1500000,
+                "yields": {
+                  "foreignIncomeRate": 0.006,
+                  "foreignTaxRate": 0.001,
+                  "eligibleDividendRate": 0.004,
+                  "capitalGainsRate": 0.003
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ],
+  "lifeInsurance": [
+    {
+      "id": "term",
+      "name": "Term Alex",
+      "_type": "TERM",
+      "insuredId": "p1",
+      "ownerId": "holdco",
+      "deathBenefit": 1000000,
+      "premium": 1500,
+      "startDate": "2026-03-01",
+      "termYears": 20
+    }
+  ],
+  "properties": [
+    {
+      "id": "home",
+      "name": "Home",
+      "type": "HOME",
+      "ownerId": "p1",
+      "coOwnerId": "p2",
+      "value": 1500000,
+      "principalResidence": true
+    }
+  ],
+  "drawdown": {
+    "sources": [
+      {
+        "_type": "ACCOUNT",
+        "accountId": "lira-p2"
+      },
+      {
+        "_type": "ACCOUNT",
+        "accountId": "group-p2"
+      },
+      {
+        "_type": "ACCOUNT",
+        "accountId": "spousal-p2"
+      },
+      {
+        "_type": "ACCOUNT",
+        "accountId": "rrsp-p2"
+      },
+      {
+        "_type": "ACCOUNT",
+        "accountId": "rrsp-p1"
+      },
+      {
+        "_type": "DIVIDENDS",
+        "corporationId": "holdco",
+        "pool": "ERDTOH"
+      },
+      {
+        "_type": "DIVIDENDS",
+        "corporationId": "holdco",
+        "pool": "NERDTOH"
+      },
+      {
+        "_type": "DIVIDENDS",
+        "corporationId": "holdco",
+        "pool": "CAPITAL_DIVIDEND_ACCOUNT"
+      },
+      {
+        "_type": "DIVIDENDS",
+        "corporationId": "holdco",
+        "pool": "GENERAL_RATE_INCOME_POOL"
+      },
+      {
+        "_type": "DIVIDENDS",
+        "corporationId": "holdco",
+        "pool": "NON_ELIGIBLE"
+      }
+    ],
+    "split": "EQUALIZE",
+    "incomeTargets": [
+      {
+        "id": "target-1",
+        "personId": "p1",
+        "starts": {
+          "_type": "AGE",
+          "personId": "p1",
+          "age": 51
+        },
+        "floor": {
+          "_type": "FIXED",
+          "value": 58000
+        }
+      },
+      {
+        "id": "target-2",
+        "personId": "p2",
+        "starts": {
+          "_type": "AGE",
+          "personId": "p2",
+          "age": 50
+        },
+        "floor": {
+          "_type": "FIXED",
+          "value": 58000
+        }
+      }
+    ],
+    "conversions": [
+      {
+        "_type": "RRIF",
+        "accountId": "group-p2",
+        "converts": {
+          "_type": "AGE",
+          "personId": "p2",
+          "age": 50
+        }
+      },
+      {
+        "_type": "RRIF",
+        "accountId": "spousal-p2",
+        "converts": {
+          "_type": "AGE",
+          "personId": "p2",
+          "age": 50
+        }
+      },
+      {
+        "_type": "RRIF",
+        "accountId": "rrsp-p2",
+        "converts": {
+          "_type": "AGE",
+          "personId": "p2",
+          "age": 50
+        }
+      },
+      {
+        "_type": "RRIF",
+        "accountId": "rrsp-p1",
+        "converts": {
+          "_type": "AGE",
+          "personId": "p1",
+          "age": 51
+        }
+      },
+      {
+        "_type": "LIF",
+        "accountId": "lira-p2",
+        "converts": {
+          "_type": "AGE",
+          "personId": "p2",
+          "age": 55
+        },
+        "oneTimeUnlock": {
+          "_type": "FIXED",
+          "share": 0.5
+        },
+        "unlockToId": "rrsp-p2"
+      }
+    ]
+  }
+}

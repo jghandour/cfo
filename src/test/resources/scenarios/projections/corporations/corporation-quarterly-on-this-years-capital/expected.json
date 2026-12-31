@@ -1,0 +1,11 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.federal.total": 9000,
+  "years[year=2026].corporations.holdco.nominal.tax.payments.provincialBase": 3000,
+  "years[year=2026].corporations.holdco.nominal.tax.provincial.businessLimitSubtotal": 498750,
+  "years[year=2026].corporations.holdco.nominal.tax.smallBusinessDeduction.businessLimit.businessLimitAfterAssignment": 498750,
+  "years[year=2026].corporations.holdco.nominal.tax.taxableIncome": 100000,
+  "years[year=2026].nominal.income": 500000,
+  "years[year=2026].nominal.sources.income": 500000,
+  "years[year=2027].corporations.holdco.nominal.tax.federal.total": 9000,
+  "years[year=2027].corporations.holdco.nominal.tax.taxableIncome": 100000
+}

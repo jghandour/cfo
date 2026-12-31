@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.sideco.nominal.cash": 465999.98,
+  "years[year=2026].trusts.family-trust.nominal.cash": 0.01,
+  "years[year=2027].trusts.family-trust.nominal.cash": -567.55,
+  "years[year=2027].trusts.family-trust.nominal.taxPaid": 567.56,
+  "years[year=2026].household.taxes.p2.nominal.netIncome": 16120.91,
+  "years[year=2026].trusts.family-trust.nominal.step5.totalTax": 567.56,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalDividendTaxCredit": 509.41,
+  "years[year=2026].trusts.family-trust.nominal.tax.netIncome": 809.11,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 17000.01,
+  "years[year=2026].household.taxes.p2.nominal.income.eligibleDividends": 90.9
+}

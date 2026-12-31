@@ -1,0 +1,70 @@
+{
+  "plan": {
+    "startDate": "2026-01-01",
+    "people": [
+      {
+        "_type": "TAXPAYER",
+        "id": "alex",
+        "name": "Alex",
+        "birthDate": "1962-06-15",
+        "retirementDate": "2028-07-01",
+        "lifeExpectancy": 90
+      },
+      {
+        "_type": "TAXPAYER",
+        "id": "sam",
+        "name": "Sam",
+        "birthDate": "1964-02-01",
+        "retirementDate": "2029-01-01",
+        "lifeExpectancy": 90
+      }
+    ],
+    "supporterIds": [
+      "alex",
+      "sam"
+    ],
+    "assumptions": {
+      "inflationRate": 0.02,
+      "wageGrowthRate": 0.02,
+      "shelterRate": 0.02
+    },
+    "budget": {
+      "ageBasisPersonId": "alex"
+    }
+  },
+  "bands": [
+    {
+      "personId": "alex"
+    },
+    {
+      "personId": "alex",
+      "starts": {
+        "_type": "AGE",
+        "personId": "alex",
+        "age": 65
+      }
+    },
+    {
+      "personId": "alex",
+      "starts": {
+        "_type": "RETIREMENT",
+        "personId": "alex"
+      }
+    },
+    {
+      "personId": "alex",
+      "starts": {
+        "_type": "DATE",
+        "date": "2020-01-01"
+      }
+    },
+    {},
+    {
+      "starts": {
+        "_type": "AGE",
+        "personId": "alex",
+        "age": 65
+      }
+    }
+  ]
+}

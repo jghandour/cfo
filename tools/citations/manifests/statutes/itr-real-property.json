@@ -1,0 +1,11 @@
+{
+  "act": "INCOME_TAX_REGULATIONS",
+  "area": "real-property",
+  "provisions": [
+    "1100(2)",
+    "1100(3)",
+    "1100(12)",
+    "1104(4.01)"
+  ],
+  "pending": []
+}

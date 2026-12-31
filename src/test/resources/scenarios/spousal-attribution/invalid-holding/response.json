@@ -1,0 +1,23 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "trust.holdingOfGainsAndLosses.parts",
+      "message": "a holding's parts are all nil"
+    },
+    {
+      "field": "earnings[1].deemedAnothersIncome",
+      "message": "a line of deemedAnothersIncome is negative or more than the property's part of the earning's"
+    },
+    {
+      "field": "trust.lentOrTransferredProperty[0].holding.propertysParts",
+      "message": "propertysParts name none of parts, one not among them, or one twice"
+    },
+    {
+      "field": "earnings[0].holding",
+      "message": "through a trust an earning is the recipient's own income from it"
+    }
+  ]
+}

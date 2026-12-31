@@ -1,0 +1,84 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 62
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 10000
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 60000
+        },
+        {
+          "id": "holdco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "SUMMARY",
+            "balance": 200000,
+            "adjustedCostBase": 200000,
+            "annualReturnRate": 0.06,
+            "yields": {
+              "interestRate": 0.01,
+              "foreignIncomeRate": 0.05,
+              "foreignTaxRate": 0.0075
+            }
+          }
+        }
+      ],
+      "runningCosts": [
+        {
+          "name": "Investment counsel",
+          "amount": {
+            "_type": "FIXED",
+            "value": 40000
+          },
+          "starts": {
+            "_type": "DATE",
+            "date": "2027-01-01"
+          },
+          "deductibleFrom": "INVESTMENT_INCOME",
+          "ends": {
+            "_type": "DATE",
+            "date": "2027-12-31"
+          }
+        }
+      ]
+    }
+  ]
+}

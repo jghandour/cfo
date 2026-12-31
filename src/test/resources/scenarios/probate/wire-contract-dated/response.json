@@ -1,0 +1,44 @@
+{
+  "dualWillSaving": 0,
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PROBATE"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "outsideEstateValue": 0,
+  "realEstateOutsideProvince": 0,
+  "deposited": "2026-03-02",
+  "province": "ON",
+  "provincial": {
+    "_type": "ON",
+    "bankAccounts": 150000,
+    "deposit": 1500,
+    "investments": 0,
+    "netTaxOwing": 0,
+    "otherAssets": 0,
+    "realEstate": 0,
+    "returnDue": {
+      "dueDate": "2026-10-12",
+      "paymentDate": "2026-10-13"
+    },
+    "roundedEstateAssets": 150000,
+    "taxOverExemption": 1500,
+    "taxPayable": 1500,
+    "totalEstateAssets": 150000,
+    "vehiclesAndVessels": 0
+  },
+  "secondaryWillValue": 0,
+  "singleWillTax": 1500,
+  "tax": 1500,
+  "valueOfEstate": 150000
+}

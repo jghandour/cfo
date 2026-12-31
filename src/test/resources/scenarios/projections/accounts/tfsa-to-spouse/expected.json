@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.accounts.tfsa-alex.nominal.closing": 50000,
+  "years[year=2027].household.accounts.tfsa-alex.nominal.personal.rolledOverAtDeath": 50000,
+  "years[year=2028].household.accounts.tfsa-alex.nominal.withdrawals": 10000,
+  "years[year=2028].household.accounts.tfsa-alex.nominal.closing": 40000,
+  "years[year=2028].household.taxes.p2.nominal.totalTax": 0
+}

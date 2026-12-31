@@ -1,0 +1,22 @@
+Source: https://www.ontario.ca/laws/api/v2/legislation/en/doc-search/regulation/170138
+Act: ONTARIO_WITHHOLDING_TAX_REGULATION
+Version: Consolidation Period: From May 15, 2017 to the e-Laws currency date
+Downloaded: 2026-12-12
+Note: This is not the official version of the law. It is a plain-text copy of the English text served by Ontario's e-Laws (King's Printer for Ontario), for checking this project's citations; for the official text, consult e-Laws (www.ontario.ca/laws), which is the authoritative source and may carry later amendments.
+Contents: the whole text (the amendment history left out; related provisions and amendments not in force kept).
+----------------------------------------------------------------------
+
+Marginal note: Application
+1. This Regulation applies in respect of taxation years ending after December 31, 2008.
+
+Marginal note: Amounts to be deducted or withheld
+2. (1) For the purposes of section 137 of the Act, every person who makes a payment described in subsection 153 (1) of the Federal Act in a taxation year shall deduct or withhold therefrom, and remit to the Ontario Minister, such amount, if any, as is determined in accordance with the document or publication listed in subsection (2) of this Regulation that applies for the taxation year.
+(2) The following documents and publications, published or issued by the Canada Revenue Agency, are the documents and publications referred to in subsection (1):
+1. T4032-ON Payroll Deductions Tables for Ontario.
+2. T4130 Employers’ Guide – Taxable Benefits and Allowances.
+3. T4008-ON Payroll Deductions Supplementary Tables – Ontario.
+4. RC4157 Deducting Income Tax on Pension and Other Income and Filing the T4A Slip and Summary.
+5. T4127 Payroll Deductions Formulas for Computer Programs.
+(3) Subsections 100 (4) and 102 (5), and sections 106, 107, 108 and 109 of the Federal regulations apply with necessary modifications to this Regulation.
+
+3. Omitted (provides for coming into force of provisions of this Regulation).

@@ -1,0 +1,37 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Repayments to your Registered Retirement Savings Plan under the Lifelong Learning Plan",
+    "edition": "page modified 2025-12-19",
+    "section": "When and how much to repay: \"Example 1\" (Sarah)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/repayments-your-rrsp-under.html",
+    "read": "2026-11-14",
+    "stored": "cra-llp-repayments-2025-12.txt"
+  },
+  "quote": "Sarah makes LLP withdrawals from 2022 to 2025. She continues her education from 2022 to 2027, and is a qualifying student up to tax year 2027. Sarah’s repayment period begins in 2027, since 2027 is the fifth year after the year of her first LLP withdrawal.",
+  "notes": "A qualifying student every year from 2022 to 2027, so the repayment period begins in the participation period's sixth calendar year (s. 146.02(1) \"repayment period\" (a)(iv)). The page doesn't give the amounts: $20,000 received (at most the period's, \"eligible amount\" (d)). The birth date is not in the source.",
+  "request": {
+    "year": 2027,
+    "birthDate": "1990-01-01",
+    "lifelongLearningPlan": {
+      "eligibleAmountsReceived": 20000,
+      "repaymentsDesignated": 0,
+      "amountsIncluded": 0,
+      "participationPeriodStart": 2022,
+      "qualifyingStudentYears": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026,
+        2027
+      ]
+    }
+  },
+  "expected": [
+    {
+      "as": "2027",
+      "path": "lifelongLearningPlan.repaymentPeriodStart"
+    }
+  ]
+}

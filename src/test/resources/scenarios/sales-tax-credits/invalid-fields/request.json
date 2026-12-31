@@ -1,0 +1,20 @@
+{
+  "benefitYear": 2026,
+  "individual": {
+    "netIncome": 20000,
+    "children": [
+      {},
+      {
+        "birthDate": "2020-05-10",
+        "died": "2020-05-09"
+      }
+    ]
+  },
+  "spouse": {
+    "birthDate": "1980-01-01",
+    "died": "1979-12-31"
+  },
+  "firstMonth": "2026-05",
+  "lastMonth": "2027-08",
+  "inflationRate": 0.5
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].trusts.family-trust.nominal.balanceDueDay.dueDate": "2027-03-31",
+  "years[year=2026].trusts.family-trust.nominal.tax.netIncome": 28750,
+  "years[year=2026].household.dependantTaxes.kid.nominal.federalSplitIncomeTax": 9487.5,
+  "years[year=2026].nominal.income": 25000,
+  "years[year=2026].corporations.opco.nominal.cash": 10000,
+  "years[year=2027].corporations.opco.nominal.cash": 10000,
+  "years[year=2026].corporations.opco.nominal.tax.netTax": 0,
+  "years[year=2026].trusts.family-trust.nominal.tax.dividendGrossUp": 3750,
+  "years[year=2026].trusts.family-trust.nominal.tax.minimumTax.minimumAmount": 5125,
+  "years[year=2026].corporations.opco.nominal.dividendsPaid.toPeople.nonEligible": 50000
+}

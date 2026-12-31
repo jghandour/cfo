@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.accounts.rrif.nominal.personal.minimumWithdrawal": 2700,
+  "years[year=2026].household.governmentPensions.p1.nominal.oas.gross": 8999.49,
+  "years[year=2026].household.governmentPensions.p1.nominal.gis.total": 0,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2027].household.accounts.rrif.nominal.personal.minimumWithdrawal": 2615.69,
+  "years[year=2027].household.accounts.rrif.nominal.personal.taxedAtDeath": 44684.31,
+  "years[year=2027].household.governmentPensions.p1.nominal.oas.gross": 9186.6,
+  "years[year=2027].household.governmentPensions.p1.nominal.provincialGisSupplement": 228
+}

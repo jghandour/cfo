@@ -1,0 +1,227 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4127 Payroll Deductions Formulas",
+    "edition": "122nd edition, effective January 1, 2026 (page details 2025-11-19)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+    "read": "2026-11-01",
+    "section": "Chapter 4, \"Tax calculation formulas for bonuses, retroactive pay increases, and other non-periodic payments\", \"Example for year-to-date bonus calculation method\""
+  },
+  "notes": [
+    "T4127's July 2026 edition (123rd) changes only British Columbia, Newfoundland and Labrador and Prince Edward Island, so the example holds for all of 2026.",
+    "The example works A by the optional year-to-date method, which the calculator doesn't take (it takes the regular method, T4127's \"(1)\"); its C, F5, F5A and F5B are the pay's by either method, so only those are compared. The CPP year to date isn't given: its additional part is $289.91, so $289.91 x 0.0595/0.0100 = $1,724.96 of base and first additional; EI 1.63% x $31,000 = $505.30. No age: 40 contributes.",
+    "As a year of payroll: this pay and the 21 after it, the 22 the example says remain, after its year to date of the thirty passed."
+  ],
+  "quote": "In this example, an employee got a retroactive pay increase from $1,000 to $1,100 per week that applies to 25 weeks. Therefore, a retroactive pay increase payment of $2,500 is payable now. An amount of $1,000 will be directed to the employee’s RRSP. Thirty pay periods have passed and 22 pay periods remain in the year. Year‑to‑date income is $31,000 which includes a one-time $1,000 bonus that was previously paid, year‑to‑date RPP is $1,350, year-to-date CPP deductions for additional contributions are $289.91 (F5AYTD = $280.24; F5BYTD = $9.67) and year‑to‑date union dues are $150. The current income is $1,100 with RPP withheld of $45 and union dues of $5. The employee received $9.67 of CPP deductions for additional contributions (F5BYTD) on the $1,000 bonus payment that was previously received. C = 0.0595 × ($3,600 – ($3,500/52)) = $210.20 F5 = C × (0.0100/0.0595) + C2 = $210.20 × (0.0100/0.0595) + 0 = $35.33 F5A = $35.33 × (($3,600 – $2,500)/$3,600) = $10.80 F5B = $35.33 × ($2,500/$3,600) = $24.53",
+  "request": {
+    "employees": [
+      {
+        "yearToDate": {
+          "pensionableEarnings": 31000,
+          "cpp": 1724.96,
+          "eiPremiums": 505.3,
+          "bonuses": 1000,
+          "bonusesEnhancedCpp": 9.67
+        },
+        "pays": [
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "bonus": 2500,
+            "bonusRegisteredPlanContributions": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1100,
+            "registeredPlanContributions": 45,
+            "unionDues": 5,
+            "age": 40
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/employees/0/pays/0/cpp",
+      "value": 210.2,
+      "quoted": "× ($3,600 – ($3,500/52)) = $210.20"
+    },
+    {
+      "path": "/employees/0/pays/0/bonusEnhancedCpp",
+      "value": 24.53,
+      "quoted": "F5B = $35.33 × ($2,500/$3,600) = $24.53"
+    },
+    {
+      "path": "/employees/0/pays/0/tax/annualTaxableIncome",
+      "value": 54038.4,
+      "quoted": "F5A = $35.33 × (($3,600 – $2,500)/$3,600) = $10.80",
+      "reads": "the regular method's A without the bonus: 52 × ($1,100 – $45 – $0 – $10.80 – $5), the example's (I – F – F2 – F5A – U1) over the year"
+    }
+  ]
+}

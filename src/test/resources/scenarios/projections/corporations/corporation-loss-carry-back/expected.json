@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.income": 50000,
+  "years[year=2026].corporations.holdco.nominal.openingCash": 1000000,
+  "years[year=2026].corporations.holdco.nominal.tax.aggregateInvestmentIncome": 50000,
+  "years[year=2026].corporations.holdco.nominal.tax.federal.abatement": 5000,
+  "years[year=2026].corporations.holdco.nominal.tax.federal.basicTax": 19000,
+  "years[year=2026].corporations.holdco.nominal.tax.provincial.basicTax": 5750,
+  "years[year=2026].corporations.holdco.nominal.tax.provincial.total": 5750,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2027].corporations.holdco.nominal.runningCosts": 150000,
+  "years[year=2027].corporations.holdco.nominal.tax.totalTax": 0
+}

@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 10000,
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 5000,
+  "years[year=2026].nominal.taxOwing": 1482.97,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": -4000,
+  "years[year=2027].household.taxes.p1.nominal.netCapitalLosses.2027": 2000,
+  "years[year=2027].household.lossCarryBacks.p1.nominal.netCapitalLosses.2026-12-31": 2000,
+  "years[year=2027].household.lossCarryBackRefundRepaid.nominal.p1": 889.5,
+  "years[year=2028].nominal.reassessedTax": 889.5
+}

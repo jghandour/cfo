@@ -1,0 +1,87 @@
+{
+  "source": {
+    "publisher": "ESDC",
+    "document": "Post-retirement disability benefit",
+    "edition": "page details as read",
+    "section": "How much could you receive",
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/cpp-post-retirement-disability-benefit.html",
+    "read": "2026-10-31"
+  },
+  "quote": "The amount of the Post-Retirement Disability Benefit is the flat rate component of the disability pension. For the current year the amount is $610.46 (2026).",
+  "notes": [
+    "A contributor born June 15, 1962, who always earned more than the YMPE (from 18 to 2025), their retirement pension first paid in July 2022 at 60, deemed disabled in June 2025: the post-retirement disability benefit from October 2025 (s. 70.01), 2026's amount."
+  ],
+  "request": {
+    "birthDate": "1962-06-15",
+    "source": {
+      "_type": "EARNINGS",
+      "earnings": {
+        "1980": 200000,
+        "1981": 200000,
+        "1982": 200000,
+        "1983": 200000,
+        "1984": 200000,
+        "1985": 200000,
+        "1986": 200000,
+        "1987": 200000,
+        "1988": 200000,
+        "1989": 200000,
+        "1990": 200000,
+        "1991": 200000,
+        "1992": 200000,
+        "1993": 200000,
+        "1994": 200000,
+        "1995": 200000,
+        "1996": 200000,
+        "1997": 200000,
+        "1998": 200000,
+        "1999": 200000,
+        "2000": 200000,
+        "2001": 200000,
+        "2002": 200000,
+        "2003": 200000,
+        "2004": 200000,
+        "2005": 200000,
+        "2006": 200000,
+        "2007": 200000,
+        "2008": 200000,
+        "2009": 200000,
+        "2010": 200000,
+        "2011": 200000,
+        "2012": 200000,
+        "2013": 200000,
+        "2014": 200000,
+        "2015": 200000,
+        "2016": 200000,
+        "2017": 200000,
+        "2018": 200000,
+        "2019": 200000,
+        "2020": 200000,
+        "2021": 200000,
+        "2022": 200000,
+        "2023": 200000,
+        "2024": 200000,
+        "2025": 200000
+      },
+      "disabilities": [
+        {
+          "from": "2025-06"
+        }
+      ]
+    },
+    "inflationRate": 0,
+    "asOfYear": 2026,
+    "starts": {
+      "_type": "ONE_START",
+      "firstPayment": "2022-07",
+      "scheduleUntil": "2026-12"
+    }
+  },
+  "expected": [
+    {
+      "path": "/disabilities/0/inPay/2026-01",
+      "value": 610.46,
+      "quoted": "$610.46"
+    }
+  ]
+}

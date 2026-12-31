@@ -1,0 +1,36 @@
+{
+  "status": "verified",
+  "notes": {
+    "rule": "Reg. 909 Schedule 1.1 s. 6(1): the maximum is the greatest of the fund's investment earnings in the previous fiscal year and C/F, C the value of the fund at the beginning of the fiscal year, F 'the present value, at the beginning of the fiscal year, of an annuity of $1 payable annually in advance over the period commencing at the beginning of the fiscal year and ending on December 31 of the year in which the owner reaches 90 years of age' (lastPaymentAge). Prorated in the first year if it is not 12 months long (s. 6(4)).",
+    "rates": "s. 6(2): 'The interest rate for each of the first 15 fiscal years [firstYears] ... is the greater of 6 per cent [firstYearsFloorRate] and the nominal rate of interest on long-term bonds issued by the Government of Canada for November of the year before the beginning of the fiscal year, as determined from ... (CANSIM) series V122487' [novemberYieldRate]; 'For the sixteenth and each subsequent fiscal year ... 6 per cent' [laterYearsRate].",
+    "novemberYieldRate": "CANSIM V122487, November 2025: 3.49% (the Bank of Canada's Valet, bankofcanada.ca/valet/observations/V122487; OSFI's 2026 table states the same), under 6%, so 6% for every year of F: FSRA's table, which changes only when the yield is over 6%.",
+    "ageBasis": "F counts the calendar years from this one to the year the owner reaches 90 (lastPaymentAge): 91 − the age on December 31 payments, the age FSRA's table is by ('Age attained during year'): 65, 26 payments, 7.25513%.",
+    "wholeFundFromLastPaymentAge": "Schedule 1.1 has no rule like the federal (d.1): in the year the owner reaches 90 F is one payment, so C/F is the January 1 value (with last year's earnings if more).",
+    "earnings": "s. 6(1)1: the fund's investment earnings in the previous fiscal year (lastYearEarningsAllowed), so none in its first; s. 6(1)2: if the fund's money was transferred directly from another LIF or a LRIF, in the fiscal year after the one it was established in, those of the transferring fund in the previous fiscal year with its own (transferringFundEarningsAllowed)."
+  },
+  "novemberYieldRate": 0.0349,
+  "firstYearsFloorRate": 0.06,
+  "firstYears": 15,
+  "laterYearsRate": 0.06,
+  "lastPaymentAge": 90,
+  "lastYearEarningsAllowed": true,
+  "transferringFundEarningsAllowed": true,
+  "wholeFundFromLastPaymentAge": false,
+  "sources": [
+    {
+      "name": "Ontario Regulation 909 (Pension Benefits Act), Schedule 1.1, ss. 4, 6",
+      "url": "https://www.ontario.ca/laws/regulation/900909",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "Bank of Canada - Government of Canada marketable bonds, average yield, over 10 years (V122487)",
+      "url": "https://www.bankofcanada.ca/valet/observations/V122487/json",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "FSRA - LIF and LRIF Maximum Annual Income Payment Amount Table (a cross-check: its Appendix A, effective January 1, 2021)",
+      "url": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+      "retrieved": "2026-10-30"
+    }
+  ]
+}

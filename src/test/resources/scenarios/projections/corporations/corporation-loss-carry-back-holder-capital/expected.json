@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2026].corporations.holdco.nominal.tax.taxableIncome": 10000,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2027].corporations.holdco.nominal.dividendsReceived.total": 100000,
+  "years[year=2027].corporations.holdco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2027].corporations.holdco.nominal.tax.taxableIncome": 10000,
+  "years[year=2027].corporations.opco.nominal.dividendsPaid.toCorporations.total": 100000,
+  "years[year=2027].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2028].corporations.holdco.nominal.tax.netTax": 1120,
+  "years[year=2028].corporations.holdco.nominal.tax.totalTax": 1120
+}

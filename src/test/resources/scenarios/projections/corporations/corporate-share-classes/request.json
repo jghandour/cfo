@@ -1,0 +1,218 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1960-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 66
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1964-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 62
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kid",
+      "name": "Kid",
+      "birthDate": "2010-01-01"
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "associatedGroup": "family",
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        }
+      ],
+      "shareholders": [
+        {
+          "holderId": "holdco",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 100000
+        }
+      },
+      "dividends": [
+        {
+          "id": "up",
+          "shareClassId": "common",
+          "amount": {
+            "_type": "FIXED",
+            "value": 50000
+          },
+          "starts": {
+            "_type": "DATE",
+            "date": "2026-12-01"
+          }
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    },
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "associatedGroup": "family",
+      "shareClasses": [
+        {
+          "id": "a",
+          "name": "Class A",
+          "_type": "COMMON"
+        },
+        {
+          "id": "b",
+          "name": "Class B",
+          "_type": "DISCRETIONARY"
+        }
+      ],
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true,
+          "holdings": [
+            {
+              "shareClassId": "a",
+              "shares": 100
+            }
+          ]
+        },
+        {
+          "holderId": "p2",
+          "holdings": [
+            {
+              "shareClassId": "b",
+              "shares": 100
+            }
+          ]
+        },
+        {
+          "holderId": "kid",
+          "holdings": [
+            {
+              "shareClassId": "b",
+              "shares": 100
+            }
+          ]
+        }
+      ],
+      "opening": {
+        "notional": {
+          "cda": 10000
+        }
+      },
+      "dividends": [
+        {
+          "id": "a-dividend",
+          "shareClassId": "a",
+          "amount": {
+            "_type": "FIXED",
+            "value": 40000
+          },
+          "starts": {
+            "_type": "DATE",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "id": "a-capital",
+          "shareClassId": "a",
+          "amount": {
+            "_type": "FIXED",
+            "value": 10000
+          },
+          "type": "CAPITAL",
+          "starts": {
+            "_type": "DATE",
+            "date": "2026-12-15"
+          }
+        },
+        {
+          "id": "b-dividend",
+          "shareClassId": "b",
+          "amount": {
+            "_type": "FIXED",
+            "value": 30000
+          },
+          "starts": {
+            "_type": "DATE",
+            "date": "2026-12-15"
+          }
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "portfolio",
+                "name": "Portfolio",
+                "balance": 1000000
+              }
+            ]
+          }
+        },
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ]
+}

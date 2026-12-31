@@ -1,0 +1,252 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4001 Employers' Guide - Payroll Deductions and Remittances",
+    "edition": "2025 (the web edition read 2026-11-01)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4001/employers-guide-payroll-deductions-remittances.html",
+    "read": "2026-11-01",
+    "section": "Chapter 2, \"Checking the amount of CPP you deducted\", Example 3"
+  },
+  "notes": [
+    "Catherine elects to stop at 65 by a CPT30 given July 23, effective August: PM 7, her pays every two weeks to July 29 (15 in the year to then, from January 14). Her contributions don't reach 2025's prorated maximum (not compared)."
+  ],
+  "quote": "Catherine is 64 years old and receives a CPP retirement pension. On July 23, 2025, she turned 65 and elected to stop paying CPP contributions. ... Catherine receives $1,000 every two weeks ($26,000 a year). ... Catherine’s last pay in July has a pay date of July 29, covering the period July 4 to July 17 ... CPP contribution per pay period = $51.49 ... Her actual contributions for the year will be $51.49 × 15 (biweekly pay periods) = $772.35. ... When you fill out Catherine’s T4 slip at the end of the year, report $26,000 in box 14, $772.35 in box 16, and $15,000 in box 26.",
+  "request": {
+    "employees": [
+      {
+        "pays": [
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-01-14"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-01-28"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-02-11"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-02-25"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-03-11"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-03-25"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-04-08"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-04-22"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-05-06"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-05-20"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-06-03"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-06-17"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-07-01"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-07-15"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-07-29"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-08-12"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-08-26"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-09-09"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-09-23"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-10-07"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-10-21"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-11-04"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-11-18"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-12-02"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-12-16"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "age": 65,
+            "pensionableMonths": 7,
+            "payDate": "2025-12-30"
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/employees/0/pays/14/cpp",
+      "value": 51.49,
+      "quoted": "CPP contribution per pay period = $51.49"
+    },
+    {
+      "path": "/employees/0/t4/employmentIncome",
+      "value": 26000,
+      "quoted": "$26,000 in box 14"
+    },
+    {
+      "path": "/employees/0/t4/cpp",
+      "value": 772.35,
+      "quoted": "$772.35 in box 16"
+    },
+    {
+      "path": "/employees/0/t4/pensionableEarnings",
+      "value": 15000,
+      "quoted": "$15,000 in box 26"
+    }
+  ]
+}

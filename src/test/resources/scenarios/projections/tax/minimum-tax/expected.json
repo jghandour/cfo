@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.minimumTax": 29866.78,
+  "years[year=2026].household.taxes.p1.nominal.provincial.minimumTax": 11477.59,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 264326.36,
+  "years[year=2026].nominal.netWorth.household": 1735673.64,
+  "years[year=2027].household.taxes.p1.nominal.minimumTaxCarryoverApplied": 29866.78,
+  "years[year=2027].nominal.taxInstalments": 264326.36,
+  "years[year=2028].nominal.taxInstalments": 132163.18,
+  "years[year=2028].household.taxes.p1.nominal.minimumTax": 0
+}

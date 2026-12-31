@@ -1,0 +1,101 @@
+Source: https://www.parl.ca/Content/Bills/362/Government/C-25/C-25_4/C-25_4.pdf
+Act: INCOME_TAX_AMENDMENTS_2000_C19
+Version: S.C. 2000, c. 19 (Bill C-25), assented to 2000-06-29
+Downloaded: 2026-12-11
+Note: This is not the official version of the law. It is a plain-text copy made from the Parliament of Canada's bill PDF (the royal-assent print, English and French on facing pages, so the extracted lines of the two languages interleave; the lines are kept as extracted), for checking this project's citations; for the official text, consult the Justice Laws Website or the Canada Gazette.
+Contents: an extract of sections 23 (s. 117.1(1)) and 32 (s. 122.51(2), the description of B: $17,419), each with its application subsection
+----------------------------------------------------------------------
+
+23. (1) The portion of subsection 117.1(1)
+of the Act before subparagraph (d)(ii) is
+replaced by the following:
+117.1 (1) Each of the amounts expressed in
+dollars in subsection 117(2), the description of
+B in subsection 118(1), subsections 118(2),
+118.2(1), 118.3(1), 122.5(3) and 122.51(1)
+and (2) and Part I.2 in relation to tax payable
+under this Part or Part I.2 for a taxation year
+shall be adjusted so that the amount to be used
+(2) Le paragraphe (1) s’applique aux
+années d’imposition se terminant après
+1998.
+22. (1) Le paragraphe 117(1) de la même
+loi est remplacé par ce qui suit :
+117. (1) Pour l’application de la présente
+section, à l’exception de l’article 120 (sauf le
+sous-alinéa a)(ii) de la définition de « impôt
+qu’il est par ailleurs tenu de payer en vertu de
+la présente partie » au paragraphe 120(4)),
+l’impôt payable en vertu de la présente partie,
+l’impôt payable par ailleurs en vertu de la
+présente partie, l’impôt qu’il est par ailleurs
+tenu de payer en vertu de la présente partie,
+l’impôt en vertu de la présente partie, l’impôt
+prévu par la présente partie, l’impôt prévu à la
+présente partie, l’impôt prévu sous le régime
+de la présente partie et l’impôt à payer en vertu
+de la présente partie sont calculés compte non
+tenu de la section E.1 de la présente partie.
+(2) Le paragraphe 117(6) de la même loi
+est abrogé.
+(3) Les paragraphes (1) et (2) s’appli-
+quent aux années d’imposition 1998 et
+suivantes. Toutefois, pour l’application du
+paragraphe (1) aux années d’imposition
+1998 et 1999, la mention de « le sous-alinéa
+a)(ii) » au paragraphe 117(1) de la même
+loi, édicté par le paragraphe (1), vaut
+mention de « l’alinéa b) ».
+23. (1) Le passage du paragraphe 117.1(1)
+de la même loi précédant la formule est
+remplacé par ce qui suit :
+117.1 (1) Chacune des sommes exprimées
+en dollars visées au paragraphe 117(2), aux
+alinéas 118(1)a) à d), aux paragraphes 118(2),
+118.2(1), 118.3(1), 122.5(3) et 122.51(1) et (2)
+et à la partie I.2 relativement à l’impôt payable
+en vertu de la présente partie ou de la partie I.2
+pour une année d’imposition doit être rajustée
+Impôt
+payable en
+vertu de la
+présente
+partie
+Rajustement
+annuel
+1999-2000 ch. 19
+Impôt sur le revenu (1999) under those provisions for the year is the total
+of
+(a) the amount that would, but for subsec-
+tion (3), be the amount to be used under
+those provisions for the preceding taxation
+year, and
+(b) the product obtained by multiplying
+(i) the amount referred to in paragraph (a)
+by
+(2) Subsection 117.1(2) of the Act is
+repealed.
+(3) Subsection (1) applies to the 2001 and
+subsequent taxation years.
+(4) Subsection (2) applies to the 1999 and
+subsequent taxation years.
+
+[...]
+
+32. (1) The description of B in subsection
+122.51(2) of the Act is replaced by the
+following:
+B is 5% of the amount, if any, by which
+(a) the total of all amounts each of which
+is the individual’s adjusted income for a
+taxation year that ends in the calendar
+year
+exceeds
+(b) $17,419.
+(2) Subsection (1) applies to the 1999 and
+subsequent taxation years except that, in its
+application to the 1999 taxation year, para-
+graph (b) of the description of B in subsec-
+tion 122.51(2) of the Act, as enacted by
+subsection (1), shall be read as follows:
+(b) $16,745.

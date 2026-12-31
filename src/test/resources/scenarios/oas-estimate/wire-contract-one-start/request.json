@@ -1,0 +1,26 @@
+{
+  "birthDate": "1961-05-15",
+  "residencyYears": 15,
+  "periodsAbroad": [
+    {
+      "type": "CEASED_TO_RESIDE",
+      "from": "2026-08-20",
+      "to": "2027-04-10"
+    },
+    {
+      "type": "ABSENT",
+      "from": "2027-09-05",
+      "to": "2028-06-01"
+    },
+    {
+      "type": "CEASED_TO_RESIDE",
+      "from": "2029-01-15"
+    }
+  ],
+  "inflationRate": 0,
+  "starts": {
+    "_type": "ONE_START",
+    "firstPayment": "2026-06",
+    "scheduleUntil": "2029-12"
+  }
+}

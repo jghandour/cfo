@@ -1,0 +1,185 @@
+{
+  "deemedDisposition": {
+    "attributedGains": [
+      {
+        "amount": 14975,
+        "name": "pat"
+      }
+    ],
+    "date": "2026-06-15",
+    "properties": [
+      {
+        "gain": 59900,
+        "name": "opco",
+        "proceeds": 60000,
+        "stopLoss": 0,
+        "adjustedCostBase": 100
+      }
+    ]
+  },
+  "distributions": [
+    {
+      "atFairMarketValue": true,
+      "name": "sam",
+      "properties": [
+        {
+          "cost": 30000,
+          "gain": 0,
+          "name": "opco",
+          "proceeds": 30000,
+          "suspendedLoss": 0,
+          "stopLoss": 0
+        }
+      ]
+    }
+  ],
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "holdings": [
+    {
+      "costAmount": 30000,
+      "name": "opco"
+    }
+  ],
+  "tax": {
+    "actualDividends": 0,
+    "carryingCharges": 0,
+    "dividendGrossUp": 0,
+    "donationsCarriedForward": 0,
+    "donationsClaimed": 0,
+    "federalDividendTaxCredit": 0,
+    "federalDonationCredit": 0,
+    "federalForeignTaxCredit": 0,
+    "federalTax": 40412.63,
+    "federalTaxOnTaxableIncome": 40412.63,
+    "foreignInvestmentIncome": 0,
+    "foreignTaxDeduction": 0,
+    "incomeAllocations": 0,
+    "incomeDesignated": 0,
+    "minimumTax": {
+      "additionalTaxes": 0,
+      "carryoverApplied": 0,
+      "carryoverForNextYear": 0,
+      "minimumAmount": 29709.63,
+      "netAdjustedTaxableIncome": 144925,
+      "specialForeignTaxCredit": 0,
+      "carryoverExpired": 0
+    },
+    "netCapitalLoss": 0,
+    "netCapitalLossDeduction": 0,
+    "netIncome": 122462.5,
+    "nonCapitalLossDeduction": 0,
+    "provincial": {
+      "_type": "ON",
+      "additionalTax": 0,
+      "dividendTaxCredit": 0,
+      "donationCredit": 0,
+      "foreignTaxCredit": 0,
+      "minimumTaxCarryover": 0,
+      "surtax": 0,
+      "tax": 25141.55,
+      "taxOnTaxableIncome": 25141.55
+    },
+    "taxableCapitalGains": 22462.5,
+    "taxableIncome": 122462.5,
+    "totalIncome": 122462.5,
+    "totalTax": 65554.18,
+    "foreignNonBusinessIncomeTaxDeducted": 0,
+    "amountsPaidOrPayable": 0,
+    "deductionsFromNetIncome": 0,
+    "deductionsFromTotalIncome": 0,
+    "incomeAfterAllocations": 122462.5,
+    "incomeBeforeAllocations": 122462.5,
+    "otherDeductionsFromTotalIncome": 0,
+    "otherIncome": 0,
+    "otherInvestmentIncome": 100000
+  },
+  "year": 2026,
+  "instalments": {
+    "instalments": [
+      {
+        "currentYear": 16388.55,
+        "dueDate": "2026-03-15",
+        "noCalculation": 0,
+        "paymentDate": "2026-03-16",
+        "priorYear": 0,
+        "reminders": 0,
+        "contributions": {
+          "currentYear": 0,
+          "noCalculation": 0,
+          "priorYear": 0,
+          "reminders": 0
+        }
+      },
+      {
+        "currentYear": 16388.55,
+        "dueDate": "2026-06-15",
+        "noCalculation": 0,
+        "paymentDate": "2026-06-15",
+        "priorYear": 0,
+        "reminders": 0,
+        "contributions": {
+          "currentYear": 0,
+          "noCalculation": 0,
+          "priorYear": 0,
+          "reminders": 0
+        }
+      },
+      {
+        "currentYear": 16388.55,
+        "dueDate": "2026-09-15",
+        "noCalculation": 0,
+        "paymentDate": "2026-09-15",
+        "priorYear": 0,
+        "reminders": 0,
+        "contributions": {
+          "currentYear": 0,
+          "noCalculation": 0,
+          "priorYear": 0,
+          "reminders": 0
+        }
+      },
+      {
+        "currentYear": 16388.55,
+        "dueDate": "2026-12-15",
+        "noCalculation": 0,
+        "paymentDate": "2026-12-15",
+        "priorYear": 0,
+        "reminders": 0,
+        "contributions": {
+          "currentYear": 0,
+          "noCalculation": 0,
+          "priorYear": 0,
+          "reminders": 0
+        }
+      }
+    ],
+    "precedingYearsOverThreshold": false,
+    "required": false,
+    "selfEmployedContributionsByInstalments": false
+  },
+  "schedule1": {
+    "capitalGainsOrLosses": 0,
+    "informationSlipsCapitalGains": 0
+  },
+  "step5": {
+    "balanceOwingOrRefund": 65554.18,
+    "instalmentsPaid": 0,
+    "totalTax": 65554.18
+  }
+}

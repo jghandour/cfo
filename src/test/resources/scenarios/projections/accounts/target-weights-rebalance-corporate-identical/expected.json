@@ -1,0 +1,7 @@
+{
+  "years[year=2026].corporations.holdco.nominal.rebalancedGain": 2500,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-investments.investments.stocks.adjustedCostBase": 37500,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-other.adjustedCostBase": 45000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.taxableCapitalGains": 1250,
+  "years[year=2026].corporations.holdco.nominal.tax.cda.closing": 1250
+}

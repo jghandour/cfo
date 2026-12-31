@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.householdExpenses.deductible": 10000,
+  "years[year=2026].corporations.opco.nominal.householdExpenses.total": 10000,
+  "years[year=2026].household.taxes.p1.nominal.federalCreditsAtRate": 2904.97,
+  "years[year=2026].household.taxes.p1.nominal.federalTax": 5475.21,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 5475.21,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 59435,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 59435,
+  "years[year=2026].nominal.income": 50000,
+  "years[year=2026].nominal.sources.income": 50000,
+  "years[year=2027].corporations.opco.nominal.tax.federal.total": 9000
+}

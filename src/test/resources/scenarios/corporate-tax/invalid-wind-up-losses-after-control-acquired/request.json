@@ -1,0 +1,56 @@
+{
+  "year": 2026,
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "windUp": {
+        "subsidiaries": [
+          {
+            "corporationId": "opco",
+            "payoutShare": 1,
+            "propertyDistributed": true,
+            "lastAcquiredControl": {
+              "investmentsFairMarketValue": 80000,
+              "investmentsCostAmount": 60000
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "opening": {
+        "notional": {
+          "nonEligibleRdtoh": 5000,
+          "cda": 8000
+        },
+        "nonCapitalLosses": 10000
+      },
+      "windUp": {
+        "investments": 100000,
+        "investmentsCostBase": 60000,
+        "shareClasses": [
+          {
+            "id": "common",
+            "paidUpCapital": 30000
+          }
+        ],
+        "shareholders": [
+          {
+            "corporationId": "holdco",
+            "holdings": [
+              {
+                "shareClassId": "common",
+                "shares": 100,
+                "adjustedCostBase": 90000,
+                "dividendsReceived": 5000
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

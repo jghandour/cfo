@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.taxOwing": 868.67,
+  "years[year=2027].corporations.holdco.nominal.taxOwing": -5000.04,
+  "years[year=2027].household.taxes.p1.nominal.income.eligibleDividends": 61618.67,
+  "years[year=2027].nominal.dividends.eligible": 61618.67,
+  "years[year=2027].household.corporateFunding.holdco.nominal.eligible": 61618.67,
+  "years[year=2027].household.dividends.p1.nominal.eligible": 61618.67,
+  "years[year=2026].corporations.holdco.nominal.tax.payments.balanceDue.dueDate": "2026-08-30",
+  "years[year=2027].corporations.holdco.nominal.tax.payments.balanceDue.dueDate": "2027-08-30",
+  "years[year=2027].corporations.holdco.nominal.tax.payments.lastYearBalanceDue.dueDate": "2026-08-30",
+  "years[year=2027].corporations.holdco.nominal.dividendsPaid.toPeople.eligible": 60868.67
+}

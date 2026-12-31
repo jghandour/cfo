@@ -1,0 +1,6 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.charitableGiftsByWill": 100000,
+  "years[year=2027].household.taxes.p1.nominal.totalTax": 750,
+  "years[year=2028].nominal.charitableGiftsByWill": 100000,
+  "summary.totals.nominal.charitableGiftsByWill": 100000
+}

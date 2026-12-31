@@ -1,0 +1,8 @@
+{
+  "years[year=2026].corporations.holdco.nominal.netAssets": 100000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 100000,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 100000,
+  "years[year=2026].household.taxes.p1.nominal.income.capitalLossesTransferred": 100000,
+  "years[year=2027].inflationFactor": 1.02,
+  "years[year=2028].inflationFactor": 1.0404
+}

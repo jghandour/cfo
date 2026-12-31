@@ -1,0 +1,80 @@
+{
+  "year": 2026,
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "associatedGroup": "family",
+      "opening": {
+        "notional": {
+          "grip": 20000,
+          "eligibleRdtoh": 10000,
+          "nonEligibleRdtoh": 10000
+        }
+      },
+      "dividendsPaid": {
+        "eligible": 60000
+      },
+      "excessiveDesignationClaims": [
+        {
+          "date": "2026-03-31",
+          "eligibleDividend": 30000,
+          "claimed": 20000
+        },
+        {
+          "date": "2026-06-30",
+          "eligibleDividend": 30000,
+          "claimed": 5000
+        }
+      ]
+    },
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "associatedGroup": "family",
+      "dividendsReceived": [
+        {
+          "fromCorporationId": "opco",
+          "payerShareholdings": {
+            "corporationId": "opco",
+            "shareClasses": [
+              {
+                "id": "a",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100
+              },
+              {
+                "id": "b",
+                "voting": true,
+                "common": true,
+                "issuedShares": 101
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "alex",
+                "shareClassId": "a",
+                "shares": 100
+              },
+              {
+                "holderId": "holdco",
+                "shareClassId": "b",
+                "shares": 101
+              }
+            ]
+          },
+          "dividends": {
+            "eligible": 30000
+          },
+          "eligibleDividends": [
+            {
+              "date": "2026-06-30",
+              "amount": 30000
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

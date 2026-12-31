@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.governmentPensions.p1.nominal.oas.gross": 4543.41,
+  "years[year=2027].household.governmentPensions.p1.nominal.oas.gross": 9186.6,
+  "years[year=2027].household.governmentPensions.p1.nominal.gis.base": 4485.12,
+  "years[year=2027].household.governmentPensions.p1.nominal.gis.topUp": 200.76,
+  "years[year=2027].household.governmentPensions.p1.nominal.gis.total": 4685.88,
+  "years[year=2027].household.governmentPensions.p1.nominal.provincialGisSupplement": 564,
+  "years[year=2027].household.governmentPensions.p2.nominal.allowance": 5815.4,
+  "years[year=2027].household.taxes.p1.nominal.taxableIncome": 9186.6
+}

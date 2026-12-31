@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 24721.99,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 5110.78,
+  "years[year=2026].nominal.personalTax": 29832.77,
+  "years[year=2026].nominal.cashBalance": 170167.23,
+  "summary.estates[nominal.personId=p1].nominal.primaryWill": 80000,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 450,
+  "summary.estates[nominal.personId=p2].nominal.primaryWill": 30000,
+  "summary.estates[nominal.personId=p2].nominal.probate.tax": 0
+}

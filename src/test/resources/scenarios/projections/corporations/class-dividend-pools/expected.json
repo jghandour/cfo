@@ -1,0 +1,8 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.cdaBeforeDividends[date=2026-07-01].date": "2026-07-01",
+  "years[year=2026].corporations.holdco.nominal.tax.schedule1.capitalDividends": 30000,
+  "years[year=2026].corporations.opco.nominal.tax.schedule89.capitalDividendsPayable[date=2026-07-01].capitalDividends": 30000,
+  "years[year=2026].corporations.opco.nominal.tax.schedule89.capitalDividendsPayable[date=2026-07-01].date": "2026-07-01",
+  "years[year=2026].nominal.netWorth.corporations": 100000,
+  "years[year=2027].nominal.netWorth.corporations": 100000
+}

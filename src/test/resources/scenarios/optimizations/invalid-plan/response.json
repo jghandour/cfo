@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "plan.people[1].lifeExpectancy",
+      "message": "must be less than or equal to 150"
+    }
+  ]
+}

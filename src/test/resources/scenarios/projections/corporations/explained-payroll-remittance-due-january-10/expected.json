@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.payrollDeductions": 9292.9,
+  "years[year=2027].nominal.taxSettled": -4646.45,
+  "years[year=2026].corporations.opco.nominal.netAssets": 115353.55,
+  "years[year=2027].corporations.opco.nominal.cash": 115353.55,
+  "years[year=2027].nominal.taxOwing": 0,
+  "years[year=2026].corporations.opco.nominal.activeBusinessIncome": -484646.45,
+  "years[year=2026].corporations.opco.nominal.taxOwing": 0,
+  "years[year=2026].corporations.opco.nominal.payroll": 484646.45,
+  "summary.totals.nominal.payrollDeductions": 9292.9,
+  "years[year=2026].nominal.payOverpayments": 4646.45
+}

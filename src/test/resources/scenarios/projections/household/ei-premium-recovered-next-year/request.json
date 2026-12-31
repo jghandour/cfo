@@ -1,0 +1,135 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1980-01-01",
+      "retirementDate": "2028-12-31",
+      "lifeExpectancy": 48
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1986-01-01",
+      "retirementDate": "2028-12-31",
+      "lifeExpectancy": 42
+    }
+  ],
+  "supporterIds": [],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0
+  },
+  "incomes": [
+    {
+      "_type": "SALARY",
+      "id": "december",
+      "name": "OpCo salary, December",
+      "personId": "p2",
+      "payerId": "opco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 1500
+      },
+      "frequency": "MONTHLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-12-15"
+      },
+      "ends": {
+        "_type": "DATE",
+        "date": "2026-12-31"
+      },
+      "deemedAtArmsLength": true
+    },
+    {
+      "_type": "SALARY",
+      "id": "salary",
+      "name": "OpCo salary",
+      "personId": "p2",
+      "payerId": "opco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 2000
+      },
+      "frequency": "MONTHLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2027-01-15"
+      },
+      "ends": {
+        "_type": "DATE",
+        "date": "2027-12-31"
+      },
+      "deemedAtArmsLength": true
+    }
+  ],
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "car",
+        "name": "Car paid by OpCo",
+        "amount": {
+          "_type": "FIXED",
+          "value": 8500
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-01-01"
+        },
+        "ends": {
+          "_type": "DATE",
+          "date": "2026-12-31"
+        },
+        "paidBy": {
+          "corporationId": "opco",
+          "taxableBenefitToId": "p2",
+          "taxableBenefitAs": "EMPLOYEE"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 100000
+        }
+      },
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 51
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 51
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "incomes": [],
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        }
+      ],
+      "smallBusinessCorporation": true,
+      "freeze": {
+        "freezes": {
+          "_type": "DATE",
+          "date": "2026-01-01"
+        },
+        "value": 200000,
+        "shareholders": [
+          {
+            "holderId": "p2",
+            "shares": 100,
+            "adjustedCostBase": 100
+          }
+        ]
+      },
+      "freezePayouts": {
+        "_type": "CLASSIC"
+      }
+    },
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "holdco",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        },
+        {
+          "holderId": "p1",
+          "holdings": [
+            {
+              "shareClassId": "preferred",
+              "shares": 10
+            }
+          ]
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        },
+        {
+          "id": "preferred",
+          "_type": "PREFERRED",
+          "paidUpCapital": 10,
+          "redemptionValue": 10
+        }
+      ],
+      "transfers": [
+        {
+          "transferorId": "p1",
+          "date": "2025-12-31",
+          "value": 100000,
+          "shareClassId": "preferred",
+          "shares": 10
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ]
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ]
+}

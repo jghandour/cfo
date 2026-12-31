@@ -1,0 +1,8 @@
+{
+  "years[year=2026].nominal.netWorth.household": -300,
+  "years[year=2026].nominal.taxOwing": 300,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 34500,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 30000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule89.capitalDividendsPayable[date=2026-01-01].capitalDividends": 10000,
+  "years[year=2026].corporations.holdco.nominal.tax.capitalDividendElections[payable=2026-01-01].dividend": 10000
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4058, Quick Method of Accounting for GST/HST",
+    "edition": "RC4058(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4058/quick-method-accounting-gst-hst.html",
+    "read": "2026-11-01",
+    "section": "Who can use the quick method: \"Example\" (ABC Shoe Store)"
+  },
+  "quote": "The total sales (including the GST/HST) for the first four fiscal quarters (ending December 31, 2024) was $394,000. The total sales (including the GST/HST) for the last four fiscal quarters (ending March 31, 2025) was $402,000. Since at least one of the periods of four consecutive fiscal quarters out of the five most recent fiscal quarters has GST/HST‑included sales that are not more than $400,000, ABC Shoe Store can elect to start using the quick method on April 1, 2025.",
+  "pending": "A business in Calgary, Alberta, making all its supplies there. Its election takes effect April 1, 2025, so its threshold periods take its first quarter of 2025 ($86,000 with the GST), which the request holds as this year's sales before tax at the province's rate: Alberta's 5% isn't the calculator's. The four 2024 quarters alone are the request's (priorQuarterRevenue), but not the period ending March 31, 2025.",
+  "request": null,
+  "expected": [
+    {
+      "as": "$394,000"
+    },
+    {
+      "as": "$402,000"
+    }
+  ]
+}

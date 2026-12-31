@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.governmentPensions.p1.nominal.cpp.retirement": 9000,
+  "years[year=2026].household.taxes.p1.nominal.cppDeduction": 148.34,
+  "years[year=2026].household.taxes.p1.nominal.provincial.credits.cppContributions": 734.26,
+  "years[year=2026].nominal.payOverpayments": 0,
+  "years[year=2027].household.governmentPensions.p1.nominal.cpp.postRetirement": 0
+}

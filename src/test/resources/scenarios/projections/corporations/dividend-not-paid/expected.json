@@ -1,0 +1,7 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.closing": 60000,
+  "years[year=2026].corporations.opco.nominal.accounts.opco-chequing.withdrawals": 60000,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 60000,
+  "years[year=2026].nominal.netWorth.corporations": 60000,
+  "warnings[nominal.code=DIVIDENDS_NOT_PAID].nominal.amount": 40000
+}

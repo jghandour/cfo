@@ -1,0 +1,8 @@
+{
+  "years[year=2027].household.governmentPensions.p2.nominal.allowance": 0,
+  "years[year=2028].household.governmentPensions.p2.nominal.allowance": 19063.99,
+  "years[year=2028].household.taxes.p2.nominal.taxableIncome": 0,
+  "years[year=2029].household.governmentPensions.p2.nominal.allowance": 20797.08,
+  "summary.estates[nominal.personId=p2].nominal.probate.tax": 195,
+  "summary.estates[nominal.personId=p2].nominal.probate.provincial.returnDue.paymentDate": "2030-07-02"
+}

@@ -1,0 +1,24 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4022, General Information for GST/HST Registrants",
+    "edition": "RC4022(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+    "read": "2026-11-01",
+    "section": "Instalment payments, New registrants and instalments: \"Example\""
+  },
+  "quote": "Your net tax for those 20 days was $200. To determine if you need to make instalment payments in 2024, prorate your net tax for 2023 as follows: $200 (net tax) ÷ 20 (days) × 365 = $3,650 ... $3,650 ÷ 4 = $912.50",
+  "notes": "A sole proprietor's first year, 20 days, its net tax $200: the instalment base takes it annualized (ETA s. 237(2)(b), C × 365 / D), $3,650, the lesser with the year's net tax, which the guide leaves at \"$3,000 or more\": the request takes $30,000 of sales at 13%, $3,900, the business excluded from the quick method so the net tax is the regular method's. A quarter of $3,650 is $912.50; the $3,650 itself is no figure the response gives.",
+  "request": {
+    "sales": 30000,
+    "priorNetTax": 200,
+    "priorYearDays": 20,
+    "excludedBusiness": true
+  },
+  "expected": [
+    {
+      "as": "$912.50",
+      "path": "reporting.annual.instalment"
+    }
+  ]
+}

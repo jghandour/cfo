@@ -1,0 +1,17 @@
+{
+  "month": "2026-01",
+  "income": 0,
+  "recovering": {
+    "provincial": [
+      {
+        "amount": 2000,
+        "deductionBy": "2025-06",
+        "begun": true
+      },
+      {
+        "amount": 100,
+        "deductionBy": "2026-06"
+      }
+    ]
+  }
+}

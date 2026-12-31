@@ -1,0 +1,54 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Income Tax Folio S3-F2-C1, Capital Dividends",
+    "edition": "page modified 2025-01-14",
+    "section": "¶1.77, Example 4",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-2-dividends/income-tax-folio-s3-f2-c1-capital-dividends.html",
+    "read": "2026-11-12",
+    "stored": "cra-folio-s3-f2-c1-2025-01.txt"
+  },
+  "quote": "Example 4 In year 1 Corporation Z realizes a capital gain of $200,000 , of which $100,000 represents the non-taxable portion. Later in that year a dividend of $100,000 becomes payable by the corporation from the CDA. In year 2 Corporation Z realizes a capital loss of $100,000 of which $50,000 represents the non-deductible portion. In year 3 Corporation Z receives net proceeds of a life insurance policy in the amount of $100,000 . The amount that Corporation Z could pay from the CDA immediately after receipt of the life insurance proceeds would be calculated as follows: Component 1 adds $50,000 to the balance, being the non-taxable portion of the capital gain realized in year 1 minus the non-deductible portion of a capital loss in year 2 ($100,000 - $50,000); Component 4 adds $100,000 to the balance, being the net life insurance proceeds realized in year 3; and Component 6 reduces the balance by $100,000, being the capital dividends that were payable in year 1. As a result, Corporation Z’s CDA balance is $50,000.",
+  "notes": "Year 1's gain and capital dividend are the opening: the gains part $100,000 (the gain's non-taxable portion), the CDA nil (the $100,000 component less the $100,000 dividend). Year 2's loss and year 3's life insurance are the year, 2026 (the CDA is cumulative, so the two years' events in one give the balance after both). The policy's net proceeds are the $100,000 received (its adjusted cost basis nil).",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "z",
+        "name": "Corporation Z",
+        "investmentIncome": {
+          "capitalGains": -100000
+        },
+        "lifeInsurance": [
+          {
+            "date": "2026-06-30",
+            "proceeds": 100000
+          }
+        ],
+        "opening": {
+          "notional": {
+            "cda": 0,
+            "cdaNetGains": 100000
+          }
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "Component 1 adds $50,000 to the balance",
+      "value": 50000,
+      "path": "corporations.z.nextOpening.notional.cdaNetGains"
+    },
+    {
+      "as": "Component 4 adds $100,000 to the balance",
+      "value": 100000,
+      "path": "corporations.z.additions.cda.lifeInsurance"
+    },
+    {
+      "as": "Corporation Z’s CDA balance is $50,000",
+      "value": 50000,
+      "path": "corporations.z.cda.closing"
+    }
+  ]
+}

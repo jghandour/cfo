@@ -1,0 +1,79 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": {
+      "lockedInAccounts": [
+        "LIRA",
+        "LIF"
+      ],
+      "governedBy": "Pension legislation of the jurisdiction where the pension was earned, not where the owner lives.",
+      "liraConversion": "Like an RRSP, a LIRA must be converted (to a LIF or life annuity) by December 31 of the year the owner turns 71.",
+      "minimum": "Same as RRIFs (see rrif-minimum-rates.json).",
+      "maximum": "See lif/<year>/<jurisdiction>.json."
+    },
+    "regulator": "FSRA (Pension Benefits Act, Regulation 909)",
+    "funds": "One kind of fund: a life income fund governed by Schedule 1.1.",
+    "unlocking.oneTime50Percent": "No age is asked (minAge and minAgeTest are none). Assets transferred in from another LIF or a LRIF (the request's transferredInFromAnotherLif, a fact of that transfer) aren't unlocked unless the transfer was under a family law order, award or domestic contract, the request's fromAnotherLifUnderFamilyLaw (s. 8(3): deniedForMoneyFromAnotherLif, allowedForMoneyFromAnotherLifUnderFamilyLaw); none of a transfer from a variable benefit account (s. 8(3.1): deniedForVariableBenefitAccount); none of assets transferred in under s. 21(2) of the Regulation, the commuted value that a person exercising the entitlement of the Act's s. 73(2) paragraph 2 must transfer into a life income fund (s. 8(3.2): deniedForTransferRequiredIntoLifeIncomeFund, the request's fromTransferRequiredIntoLifeIncomeFund). Within 60 days (windowDays) of transferring money into an Ontario LIF from a pension fund or a LIRA, up to 50% of the amount transferred can be withdrawn or moved to an RRSP/RRIF (Regulation 909, Schedule 1.1, s. 8(2.1), (4)): \"the total market value of the assets transferred into the fund\", \"determined as of the date the assets were transferred\" (s. 8(8); base TRANSFERRED_IN), all the applications for that transfer together.",
+    "unlocking.other": [
+      "Financial hardship (Schedule 1.1, s. 11.1 to 11.4; Schedule 3, s. 8.1 to 8.4): case by case, not planned"
+    ],
+    "unlocking.shortenedLifeExpectancy": "All or part of the money in a LIF or LIRA may be withdrawn if, when the owner signs the application, he or she has an illness or physical disability that is likely to shorten his or her life expectancy to less than two years, as a physician licensed in Canada states (Schedule 1.1, s. 11(1), (4); Schedule 3, s. 8(1), (4)). A withdrawal only, no transfer to an RRSP or RRIF.",
+    "unlocking.nonResidencyMonths": "All the money in a LIF or LIRA may be withdrawn if, when the owner signs the application, he or she is a non-resident of Canada as CRA determines for the Income Tax Act, and the application is made at least 24 months after the date of departure from Canada (Schedule 1.1, s. 10(1); Schedule 3, s. 7(1)). A withdrawal only, no transfer to an RRSP or RRIF.",
+    "unlocking.smallBalance": "At least 55 when the owner signs the application (minAgeTest), and all of the owner's LIFs, LRIFs and LIRAs total less than 40% of the YMPE for the year (Schedule 1.1, s. 9(1); a LIRA's the same, Schedule 3, s. 6(1); \"withdraw all the money ... or transfer the assets to an RRSP or RRIF\": transferAllowed; ympeShare; the YMPE from cpp/<year>.json, $29,840 in 2026). The age on the day: the Legislation Act, 2006 s. 90, a February 29 birthday on February 28 in a common year (s. 89(7)).",
+    "lifMaximum": "In the fiscal year money comes into the fund from another LIF or a LRIF, directly or indirectly, the maximum is zero (Schedule 1.1, s. 6(3): fromAnotherLif NOTHING_FROM_FUND), whoever held the other fund: \"if any money in the fund is derived from money transferred directly or indirectly from another life income fund or a locked-in retirement income fund\". The request's fromAnotherLifAtSetUp is the part a fund was set up with that came so, which came in in its first year and counts there as fromAnotherLif does; Ontario has one kind of fund, so the kind changes nothing. A fund's fiscal year ends December 31 (s. 4), so its first is from the day it's set up: the maximum is prorated by the months in it over 12, a part month counting as one (s. 6(4)). Where the minimum is more than the maximum so worked out, the minimum is paid (s. 6(6)), as for any RRIF: the calculator's, not a field here.",
+    "lifEarliestAge": "Payments from an Ontario LIF begin no earlier than the earliest date the former member could receive a pension under a plan the money came from, or 55 if none of it came from the owner's own employment (Schedule 1.1, s. 5(1), (1.1)). The date is the request's earliestPensionDate where given; left out, 55 stands in for it. A plan states none, so its LIF conversion before 55 is refused."
+  },
+  "funds": ["LIFE_INCOME_FUND"],
+  "lifEarliestAge": 55,
+  "lifEarliestFromPensionDate": true,
+  "lifMaximum": {
+    "firstYearProrated": true,
+    "fromAnotherLif": "NOTHING_FROM_FUND"
+  },
+  "unlocking": {
+    "smallBalance": {
+      "minAge": 55,
+      "minAgeTest": "ON_APPLICATION",
+      "ympeShare": 0.4,
+      "includesThreshold": false,
+      "transferAllowed": true
+    },
+    "nonResidencyMonths": 24,
+    "shortenedLifeExpectancyAllowsPart": true,
+    "nonResidencyAllowsPart": false,
+    "oneTimeUnlock": {
+      "share": 0.5,
+      "base": "TRANSFERRED_IN",
+      "windowDays": 60,
+      "fund": "LIFE_INCOME_FUND",
+      "deniedForMoneyFromAnotherLif": true,
+      "allowedForMoneyFromAnotherLifUnderFamilyLaw": true,
+      "deniedForVariableBenefitAccount": true,
+      "deniedForTransferRequiredIntoLifeIncomeFund": true,
+      "minAge": null,
+      "minAgeTest": null
+    }
+  },
+  "sources": [
+    {
+      "name": "Ontario Regulation 909 (Pension Benefits Act), s. 21(2); Schedule 1.1: life income funds (ss. 4, 5, 6, 8, 9, 10, 11); Schedule 3: locked-in retirement accounts (ss. 6, 7, 8)",
+      "url": "https://www.ontario.ca/laws/regulation/900909",
+      "retrieved": "2026-10-31"
+    },
+    {
+      "name": "FSRA - Unlocking money from locked-in accounts",
+      "url": "https://www.fsrao.ca/consumers/pensions/locked-accounts",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "TaxTips.ca - LIF and LRIF minimum and maximum withdrawals",
+      "url": "https://www.taxtips.ca/pensions/rpp/lif-and-lrif-minimum-and-maximum-withdrawals.htm",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "Legislation Act, 2006, S.O. 2006, c. 21, Sched. F, s. 89(7), 90: an age attained on the anniversary of the birth, a February 29 one on February 28 but in a leap year",
+      "url": "https://www.ontario.ca/laws/statute/06l21",
+      "retrieved": "2026-10-30"
+    }
+  ]
+}

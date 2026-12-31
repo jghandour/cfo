@@ -1,0 +1,114 @@
+{
+  "year": 2026,
+  "individuals": [
+    {
+      "id": "alex"
+    },
+    {
+      "id": "sam"
+    }
+  ],
+  "trusts": [
+    {
+      "id": "fixed-trust",
+      "beneficiaries": [
+        {
+          "id": "alex",
+          "discretionary": false,
+          "interestValue": 0.8
+        },
+        {
+          "id": "sam",
+          "discretionary": false,
+          "interestValue": 0.2
+        }
+      ]
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo"
+    },
+    {
+      "id": "opco",
+      "name": "OpCo"
+    },
+    {
+      "id": "sideco",
+      "name": "SideCo"
+    }
+  ],
+  "periods": [
+    {
+      "startDate": "2026-01-01",
+      "relatedIndividuals": [
+        {
+          "personIds": [
+            "alex",
+            "sam"
+          ]
+        }
+      ],
+      "corporations": [
+        {
+          "corporationId": "holdco",
+          "shareClasses": [
+            {
+              "id": "common",
+              "voting": true,
+              "common": true,
+              "issuedShares": 100,
+              "fairMarketValuePerShare": 1000
+            }
+          ],
+          "shareholders": [
+            {
+              "holderId": "alex",
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        },
+        {
+          "corporationId": "opco",
+          "shareClasses": [
+            {
+              "id": "common",
+              "voting": true,
+              "common": true,
+              "issuedShares": 100,
+              "fairMarketValuePerShare": 500
+            }
+          ],
+          "shareholders": [
+            {
+              "holderId": "fixed-trust",
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        },
+        {
+          "corporationId": "sideco",
+          "shareClasses": [
+            {
+              "id": "common",
+              "voting": true,
+              "common": true,
+              "issuedShares": 100,
+              "fairMarketValuePerShare": 200
+            }
+          ],
+          "shareholders": [
+            {
+              "holderId": "sam",
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

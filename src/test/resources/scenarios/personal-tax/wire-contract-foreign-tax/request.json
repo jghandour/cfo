@@ -1,0 +1,18 @@
+{
+  "year": 2026,
+  "people": [
+    {
+      "id": "p1",
+      "name": "Sam",
+      "age": 60,
+      "otherIncome": 50000,
+      "interestAndInvestmentIncome": 10000,
+      "foreignNonBusinessIncome": 10000,
+      "foreignNonBusinessTaxPaid": 1200,
+      "sharesGainOrLoss": 20000,
+      "netCapitalLosses": {
+        "2025": 10000
+      }
+    }
+  ]
+}

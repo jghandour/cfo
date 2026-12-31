@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.cash": 55041.1,
+  "years[year=2026].corporations.holdco.nominal.netAssets": 254450.1,
+  "years[year=2027].corporations.holdco.nominal.cash": 113189.83,
+  "years[year=2027].corporations.holdco.nominal.netAssets": 262211.83,
+  "years[year=2026].interCorporateLoans.loan-1.nominal.interestDeductible": 5041.1,
+  "years[year=2027].interCorporateLoans.loan-1.nominal.interestDeductible": 8739.73,
+  "years[year=2028].interCorporateLoans.loan-1.nominal.interestDeductible": 6243.17,
+  "years[year=2027].corporations.holdco.nominal.taxPaid": 591,
+  "years[year=2028].corporations.holdco.nominal.cash": 168455,
+  "years[year=2028].corporations.holdco.nominal.netAssets": 267756
+}

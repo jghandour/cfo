@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.accounts.investments.nominal.rebalancedGain": 5000,
+  "years[year=2026].household.accounts.investments.nominal.investments.stocks.value": 40000,
+  "years[year=2026].household.accounts.investments.nominal.investments.bonds.value": 40000,
+  "years[year=2026].household.accounts.investments.nominal.investments.international.adjustedCostBase": 21000,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 0,
+  "years[year=2026].household.accounts.tfsa.nominal.investments.tfsa-stocks.value": 20000,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 19000,
+  "years[year=2027].household.taxes.p1.nominal.taxableCapitalGains": 9500
+}

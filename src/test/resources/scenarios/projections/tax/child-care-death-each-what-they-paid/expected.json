@@ -1,0 +1,6 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.childCareDeduction": 5000,
+  "years[year=2026].household.taxes.p2.nominal.childCareDeduction": 3000,
+  "years[year=2026].household.taxes.p1.nominal.provincial.careCredit": 1950,
+  "years[year=2026].household.taxes.p2.nominal.provincial.careCredit": 1770
+}

@@ -1,0 +1,43 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4012, T2 Corporation – Income Tax Guide",
+    "edition": "2025",
+    "section": "Chapter 2, Schedule 23, Agreement Among Associated Canadian-Controlled Private Corporations to Allocate the Business Limit: Example",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012.html",
+    "read": "2026-12-10",
+    "stored": "t4012-2025.txt"
+  },
+  "quote": "Corp A and Corp B are associated in 2025. Corp A's tax year runs from January 1, 2025, to June 30, 2025. The business limit allocated to Corp A for its June 30, 2025, tax year is $100,000. On November 1, 2025, Corp C becomes associated with Corp A and Corp B. The tax year-end for Corp C is December 31, 2025. Corp A and Corp B change their year-ends to match Corp C's year-end. The corporations decide to allocate a $300,000 business limit to Corp C for the December 31, 2025, year-end. Because the total of their business limits cannot be more than $500,000, the corporations allocate $90,000 to Corp A and $110,000 to Corp B. Question What is Corp A's business limit for each of the two tax years ending in the 2025 calendar year? Answer Tax year ending June 30, 2025: Because the tax year is shorter than 51 weeks, Corp A prorates the business limit for the number of days in the tax year as follows: $100,000 × (181 days ÷ 365 days) = $49,589 365 is not adjusted for a leap year. Tax year ending December 31, 2025: Because the tax year is shorter than 51 weeks, Corp A prorates the business limit for the number of days in the tax year. Corp A uses the $90,000 business limit allocated in this tax year, because it is less than the $100,000 business limit allocated in its first tax year ending in 2025. Corp A prorates the business limit as follows: $90,000 × (184 days ÷ 365 days) = $45,370",
+  "notes": "Corp A's second taxation year ending in 2025, July 1 to December 31 (s. 125(5)(a)), run as July 1 to December 31, 2026 (the calculator's tables begin with 2026, a year of the same days as 2025; s. 125(2)'s $500,000 is the Act's own, unchanged): its last year ended in the same calendar year, so the opening gives precedingCalendarYear (the example gives no figure of the calendar year before: every one nil), and firstYearBusinessLimit is the first agreement's $100,000. The second agreement's $90,000 is 18% of the $500,000, Corp B's $110,000 and Corp C's $300,000 the outside associates' 82%. No business income is given: line 410 doesn't read it.",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "corp-a",
+        "name": "Corp A",
+        "associatedGroup": "group",
+        "taxYearStart": "2026-07-01",
+        "businessLimitShare": 0.18,
+        "firstYearBusinessLimit": 100000,
+        "outsideAssociates": {
+          "businessLimitShare": 0.82
+        },
+        "opening": {
+          "precedingCalendarYear": {}
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "Corp A uses the $90,000 business limit allocated in this tax year",
+      "value": 90000,
+      "path": "corporations.corp-a.smallBusinessDeduction.businessLimit.schedule23.allocated"
+    },
+    {
+      "as": "$45,370",
+      "path": "corporations.corp-a.smallBusinessDeduction.businessLimit.businessLimit"
+    }
+  ]
+}

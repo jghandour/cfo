@@ -1,0 +1,67 @@
+{
+  "year": 2026,
+  "finalReturns": {
+    "people": [
+      {
+        "id": "alex",
+        "name": "Alex",
+        "age": 80,
+        "dateOfDeath": "2026-06-15",
+        "pensionPlanIncome": 30000
+      },
+      {
+        "id": "sam",
+        "name": "Sam",
+        "age": 78,
+        "pensionPlanIncome": 20000
+      }
+    ]
+  },
+  "holdings": [
+    {
+      "holderId": "alex",
+      "corporationId": "holdco",
+      "passesTo": "SPOUSE",
+      "shares": 1000,
+      "sharesAdjustedCostBase": 50000,
+      "sharesFairMarketValue": 400000,
+      "subsection70_5ElectedShares": 200,
+      "issuedShares": 1000
+    },
+    {
+      "holderId": "alex",
+      "corporationId": "opco",
+      "sharesAdjustedCostBase": 100,
+      "way": "DOUBLE_TAX"
+    },
+    {
+      "holderId": "alex",
+      "corporationId": "thirdco",
+      "passesTo": "SPOUSE_TRUST",
+      "shares": 500,
+      "sharesAdjustedCostBase": 20000,
+      "subsection70_5ElectedShares": 0,
+      "issuedShares": 1000
+    }
+  ],
+  "otherHoldings": [
+    {
+      "corporationId": "thirdco",
+      "holderId": "sam",
+      "shares": 500,
+      "issuedShares": 1000
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "windUp": {
+        "cash": 100000,
+        "investments": 600000,
+        "investmentsCostBase": 400000,
+        "paidUpCapital": 100
+      }
+    }
+  ]
+}

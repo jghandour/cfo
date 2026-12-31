@@ -1,0 +1,172 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 51
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 51
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "incomes": [
+    {
+      "id": "dividend",
+      "personId": "p1",
+      "_type": "DIVIDEND",
+      "payerId": "holdco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 10000
+      },
+      "frequency": "YEARLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-07-01"
+      },
+      "dividendType": "ELIGIBLE"
+    },
+    {
+      "id": "dividend-sam",
+      "personId": "p2",
+      "_type": "DIVIDEND",
+      "payerId": "holdco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 5000
+      },
+      "frequency": "SINGLE",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-07-01"
+      },
+      "dividendType": "ELIGIBLE"
+    }
+  ],
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true,
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 10
+            }
+          ]
+        },
+        {
+          "holderId": "p2",
+          "holdings": [
+            {
+              "shareClassId": "spouse-preferred",
+              "shares": 10
+            }
+          ]
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "fund",
+                "name": "Fund",
+                "balance": 100000,
+                "adjustedCostBase": 50000,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        },
+        {
+          "id": "spouse-preferred",
+          "_type": "PREFERRED",
+          "paidUpCapital": 10,
+          "redemptionValue": 10
+        }
+      ],
+      "transfers": [
+        {
+          "transferorId": "p1",
+          "date": "2025-11-13",
+          "value": 1000000,
+          "shareClassId": "common",
+          "shares": 10
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 50000
+        }
+      },
+      "opening": {
+        "notional": {
+          "grip": 20000
+        }
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ]
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ]
+}

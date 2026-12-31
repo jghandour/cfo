@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.taxableDividends": 115000,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 4779.83,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 9626.08,
+  "years[year=2027].nominal.taxSettled": 9626.08,
+  "years[year=2027].nominal.taxInstalments": 0
+}

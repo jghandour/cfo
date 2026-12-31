@@ -1,0 +1,7 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.withdrawals": 70000,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-investments.deposits": 70000,
+  "years[year=2026].corporations.holdco.nominal.openingPortfolio": 10000,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 80000,
+  "years[year=2026].nominal.netWorth.corporations": 80000
+}

@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.accounts.broker.nominal.realizedGain": -10000,
+  "years[year=2026].household.accounts.broker.nominal.adjustedCostBase": 120000,
+  "years[year=2026].household.accounts.sam-broker.nominal.adjustedCostBase": 14500,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": -6000,
+  "years[year=2026].household.taxes.p1.nominal.netCapitalLosses.2026": 3000,
+  "years[year=2027].household.taxes.p1.nominal.netCapitalLosses.2027": 20000,
+  "years[year=2027].household.taxes.p2.nominal.income.sharesGainOrLoss": -1500,
+  "years[year=2027].household.taxes.p2.nominal.netCapitalLosses.2027": 750
+}

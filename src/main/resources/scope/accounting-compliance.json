@@ -1,0 +1,39 @@
+{
+  "slug": "accounting-compliance",
+  "entries": [
+    {
+      "id": "non-resident-nr4-and-late-elections",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_REGULATIONS", "section": "202" },
+        { "act": "INCOME_TAX_ACT", "section": "83(3)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Taxable dividends and s. 84(3) deemed dividends assume Canadian-resident recipients (T5 Summary/slips, not NR4 under ITR s. 202), and s. 83(2) capital dividend elections on s. 84(3) deemed dividends or late s. 83(3) elections (ITR s. 2101(e)) have no input field.",
+      "reason": "Non-resident withholding slips (NR4) and late election penalties are out of scope for the compliance calendar."
+    },
+    {
+      "id": "filing-obligations-not-line-preparation",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        { "form": "T1135", "line": "Part A" },
+        { "form": "T1135", "line": "Part B" },
+        { "form": "T2057", "line": "Part 2" },
+        { "form": "T5_SUMMARY", "line": "10" },
+        { "form": "T5_SUMMARY", "line": "24" },
+        { "form": "T5_SUMMARY", "line": "25" }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Forms T1135, T2057, and T5 Summary are reported as filing obligations with holiday-adjusted due dates rather than line-by-line form preparation.",
+      "reason": "Detailed line-by-line T1135, T2057, and T5 Summary form preparation is out of scope for the compliance calendar."
+    }
+  ]
+}

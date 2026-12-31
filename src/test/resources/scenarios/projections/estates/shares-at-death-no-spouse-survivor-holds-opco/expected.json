@@ -1,0 +1,9 @@
+{
+  "years[year=2026].nominal.netWorth.corporations": 110000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 100000,
+  "years[year=2027].corporations.opco.nominal.netAssets": 10000,
+  "summary.estates[nominal.personId=p2].nominal.shares": 10000,
+  "summary.estates[nominal.personId=p2].nominal.sharesEstateTax": 923.87,
+  "summary.estates[nominal.personId=p2].nominal.taxOnShares": 923.87,
+  "summary.estates[nominal.personId=p2].nominal.probate.tax": 15
+}

@@ -1,0 +1,68 @@
+{
+  "source": {
+    "publisher": "Employment and Social Development Canada",
+    "document": "Old Age Security: When to start your retirement pension",
+    "edition": "page modified 2026-10-02",
+    "section": "How age affects your pension: \"Calculation example: How delaying Old Age Security could affect monthly payment amounts\"",
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/when-start.html",
+    "read": "2026-10-31"
+  },
+  "quote": "Calculation example: How delaying Old Age Security could affect monthly payment amounts Age Percentage increase Maximum monthly payment amount (October to December 2026) 65 n/a $762.50 66 12 months X 0.6% = 7.2% $ 817.40 67 24 months X 0.6% = 14.4% $ 872.30 68 36 months X 0.6% = 21.6% $ 927.20 69 48 months X 0.6% = 28.8% $ 982.10 70 60 months X 0.6% = 36% $ 1,037.00",
+  "notes": "The maximum (full residence) by start age for October to December 2026. Born May 15, 1961, each start is approved on a birthday, 65 to 70.",
+  "referenceYear": 2026,
+  "request": {
+    "birthDate": "1961-05-15",
+    "residencyYears": 40,
+    "inflationRate": 0,
+    "otherNetIncome": 0,
+    "starts": {
+      "_type": "EACH_AGE"
+    }
+  },
+  "expected": [
+    {
+      "path": "estimates[0].real.monthly",
+      "as": "$762.50"
+    },
+    {
+      "path": "estimates[1].deferralIncreaseRate",
+      "as": "7.2%"
+    },
+    {
+      "path": "estimates[1].real.monthly",
+      "as": "$ 817.40"
+    },
+    {
+      "path": "estimates[2].deferralIncreaseRate",
+      "as": "14.4%"
+    },
+    {
+      "path": "estimates[2].real.monthly",
+      "as": "$ 872.30"
+    },
+    {
+      "path": "estimates[3].deferralIncreaseRate",
+      "as": "21.6%"
+    },
+    {
+      "path": "estimates[3].real.monthly",
+      "as": "$ 927.20"
+    },
+    {
+      "path": "estimates[4].deferralIncreaseRate",
+      "as": "28.8%"
+    },
+    {
+      "path": "estimates[4].real.monthly",
+      "as": "$ 982.10"
+    },
+    {
+      "path": "estimates[5].deferralIncreaseRate",
+      "as": "36%"
+    },
+    {
+      "path": "estimates[5].real.monthly",
+      "as": "$ 1,037.00"
+    }
+  ]
+}

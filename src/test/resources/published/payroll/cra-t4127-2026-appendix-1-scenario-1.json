@@ -1,0 +1,4460 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4127 Payroll Deductions Formulas",
+    "edition": "122nd edition, effective January 1, 2026 (page details 2025-11-19)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+    "read": "2026-11-01",
+    "section": "Appendix 1, \"Example Scenarios for CPP2 treatment\", Scenario 1 and Table 1"
+  },
+  "notes": [
+    "T4127's July 2026 edition (123rd) changes only British Columbia, Newfoundland and Labrador and Prince Edward Island, so the example holds for all of 2026.",
+    "Table 1 as one employer's year of the 24 pays, each case its pay's figures (the last, the year's T4): each pay's year to date is what the pays before it deducted, the rows' D and D2; undated, pay k (from 0) is in month 12k/24 + 1, so those before the pensionable months deduct no CPP; an age that contributes where none is given; EI not given or compared. F5 isn't a field of the response: with no bonus F5A is F5, so A = 24 × ($4,200 – F5) stands for it. \"Rate ratios imbedded in the formulas are part of the calculation and should not be rounded. The results from formulas are rounded as each parenthesis is resolved.\""
+  ],
+  "cases": [
+    {
+      "notes": [
+        "Pay 1 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 | Jan. | 1 |  | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/0/cpp",
+          "value": 241.22,
+          "quoted": "Jan. | 1 |  | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/0/secondAdditionalCpp",
+          "value": 0,
+          "quoted": "Jan. | 1 |  | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/0/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": "Jan. | 1 |  | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 2 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 |  | 2 | $ 241.22 | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/1/cpp",
+          "value": 241.22,
+          "quoted": " | 2 | $ 241.22 | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/1/secondAdditionalCpp",
+          "value": 0,
+          "quoted": " | 2 | $ 241.22 | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/1/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": " | 2 | $ 241.22 | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 3 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 | Feb. | 3 | $ 482.44 | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/2/cpp",
+          "value": 241.22,
+          "quoted": "Feb. | 3 | $ 482.44 | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/2/secondAdditionalCpp",
+          "value": 0,
+          "quoted": "Feb. | 3 | $ 482.44 | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/2/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": "Feb. | 3 | $ 482.44 | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 4 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 |  | 4 | $ 723.66 | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/3/cpp",
+          "value": 241.22,
+          "quoted": " | 4 | $ 723.66 | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/3/secondAdditionalCpp",
+          "value": 0,
+          "quoted": " | 4 | $ 723.66 | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/3/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": " | 4 | $ 723.66 | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 5 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 | Mar. | 5 | $ 964.88 | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/4/cpp",
+          "value": 241.22,
+          "quoted": "Mar. | 5 | $ 964.88 | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/4/secondAdditionalCpp",
+          "value": 0,
+          "quoted": "Mar. | 5 | $ 964.88 | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/4/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": "Mar. | 5 | $ 964.88 | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 6 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 |  | 6 | $1,206.10 | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/5/cpp",
+          "value": 241.22,
+          "quoted": " | 6 | $1,206.10 | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/5/secondAdditionalCpp",
+          "value": 0,
+          "quoted": " | 6 | $1,206.10 | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/5/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": " | 6 | $1,206.10 | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 7 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 | Apr. | 7 | $1,447.32 | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/6/cpp",
+          "value": 241.22,
+          "quoted": "Apr. | 7 | $1,447.32 | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/6/secondAdditionalCpp",
+          "value": 0,
+          "quoted": "Apr. | 7 | $1,447.32 | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/6/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": "Apr. | 7 | $1,447.32 | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 8 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 |  | 8 | $1,688.54 | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/7/cpp",
+          "value": 241.22,
+          "quoted": " | 8 | $1,688.54 | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/7/secondAdditionalCpp",
+          "value": 0,
+          "quoted": " | 8 | $1,688.54 | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/7/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": " | 8 | $1,688.54 | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 9 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 | May | 9 | $1,929.76 | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/8/cpp",
+          "value": 241.22,
+          "quoted": "May | 9 | $1,929.76 | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/8/secondAdditionalCpp",
+          "value": 0,
+          "quoted": "May | 9 | $1,929.76 | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/8/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": "May | 9 | $1,929.76 | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 10 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 |  | 10 | $2,170.98 | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/9/cpp",
+          "value": 241.22,
+          "quoted": " | 10 | $2,170.98 | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/9/secondAdditionalCpp",
+          "value": 0,
+          "quoted": " | 10 | $2,170.98 | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/9/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": " | 10 | $2,170.98 | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 11 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 | Jun. | 11 | $2,412.20 | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/10/cpp",
+          "value": 241.22,
+          "quoted": "Jun. | 11 | $2,412.20 | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/10/secondAdditionalCpp",
+          "value": 0,
+          "quoted": "Jun. | 11 | $2,412.20 | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/10/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": "Jun. | 11 | $2,412.20 | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 12 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 |  | 12 | $2,653.42 | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/11/cpp",
+          "value": 241.22,
+          "quoted": " | 12 | $2,653.42 | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/11/secondAdditionalCpp",
+          "value": 0,
+          "quoted": " | 12 | $2,653.42 | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/11/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": " | 12 | $2,653.42 | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 13 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 | Jul. | 13 | $2,894.64 | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/12/cpp",
+          "value": 241.22,
+          "quoted": "Jul. | 13 | $2,894.64 | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/12/secondAdditionalCpp",
+          "value": 0,
+          "quoted": "Jul. | 13 | $2,894.64 | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/12/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": "Jul. | 13 | $2,894.64 | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 14 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 |  | 14 | $3,135.86 | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/13/cpp",
+          "value": 241.22,
+          "quoted": " | 14 | $3,135.86 | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/13/secondAdditionalCpp",
+          "value": 0,
+          "quoted": " | 14 | $3,135.86 | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/13/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": " | 14 | $3,135.86 | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 15 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 | Aug. | 15 | $3,377.08 | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/14/cpp",
+          "value": 241.22,
+          "quoted": "Aug. | 15 | $3,377.08 | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/14/secondAdditionalCpp",
+          "value": 0,
+          "quoted": "Aug. | 15 | $3,377.08 | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/14/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": "Aug. | 15 | $3,377.08 | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 16 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 |  | 16 | $3,618.30 | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/15/cpp",
+          "value": 241.22,
+          "quoted": " | 16 | $3,618.30 | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/15/secondAdditionalCpp",
+          "value": 0,
+          "quoted": " | 16 | $3,618.30 | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/15/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": " | 16 | $3,618.30 | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 17 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 | Sept. | 17 | $3,859.52 | $241.22 |  |  | $ 40.54",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/16/cpp",
+          "value": 241.22,
+          "quoted": "Sept. | 17 | $3,859.52 | $241.22 |  |  | $ 40.54",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/16/secondAdditionalCpp",
+          "value": 0,
+          "quoted": "Sept. | 17 | $3,859.52 | $241.22 |  |  | $ 40.54",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/16/tax/annualTaxableIncome",
+          "value": 99827.04,
+          "quoted": "Sept. | 17 | $3,859.52 | $241.22 |  |  | $ 40.54",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.54)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 18 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 |  | 18 | $4,100.74 | $129.71 |  | $ 40.00 | $ 61.80",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/17/cpp",
+          "value": 129.71,
+          "quoted": " | 18 | $4,100.74 | $129.71 |  | $ 40.00 | $ 61.80",
+          "reads": "C, the row's fourth column"
+        },
+        {
+          "path": "/employees/0/pays/17/secondAdditionalCpp",
+          "value": 40.0,
+          "quoted": " | 18 | $4,100.74 | $129.71 |  | $ 40.00 | $ 61.80",
+          "reads": "C2, the row's sixth column"
+        },
+        {
+          "path": "/employees/0/pays/17/tax/annualTaxableIncome",
+          "value": 99316.8,
+          "quoted": " | 18 | $4,100.74 | $129.71 |  | $ 40.00 | $ 61.80",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $61.80)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 19 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 | Oct. | 19 | $4,230.45 |  | $ 40.00 | $168.00 | $168.00",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/18/cpp",
+          "value": 0,
+          "quoted": "Oct. | 19 | $4,230.45 |  | $ 40.00 | $168.00 | $168.00",
+          "reads": "C, the row's fourth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/18/secondAdditionalCpp",
+          "value": 168.0,
+          "quoted": "Oct. | 19 | $4,230.45 |  | $ 40.00 | $168.00 | $168.00",
+          "reads": "C2, the row's sixth column"
+        },
+        {
+          "path": "/employees/0/pays/18/tax/annualTaxableIncome",
+          "value": 96768.0,
+          "quoted": "Oct. | 19 | $4,230.45 |  | $ 40.00 | $168.00 | $168.00",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $168.00)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 20 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 |  | 20 | $4,230.45 |  | $208.00 | $168.00 | $168.00",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/19/cpp",
+          "value": 0,
+          "quoted": " | 20 | $4,230.45 |  | $208.00 | $168.00 | $168.00",
+          "reads": "C, the row's fourth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/19/secondAdditionalCpp",
+          "value": 168.0,
+          "quoted": " | 20 | $4,230.45 |  | $208.00 | $168.00 | $168.00",
+          "reads": "C2, the row's sixth column"
+        },
+        {
+          "path": "/employees/0/pays/19/tax/annualTaxableIncome",
+          "value": 96768.0,
+          "quoted": " | 20 | $4,230.45 |  | $208.00 | $168.00 | $168.00",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $168.00)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 21 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 | Nov. | 21 | $4,230.45 |  | $376.00 | $ 40.00 | $ 40.00",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/20/cpp",
+          "value": 0,
+          "quoted": "Nov. | 21 | $4,230.45 |  | $376.00 | $ 40.00 | $ 40.00",
+          "reads": "C, the row's fourth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/20/secondAdditionalCpp",
+          "value": 40.0,
+          "quoted": "Nov. | 21 | $4,230.45 |  | $376.00 | $ 40.00 | $ 40.00",
+          "reads": "C2, the row's sixth column"
+        },
+        {
+          "path": "/employees/0/pays/20/tax/annualTaxableIncome",
+          "value": 99840.0,
+          "quoted": "Nov. | 21 | $4,230.45 |  | $376.00 | $ 40.00 | $ 40.00",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $40.00)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 22 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 |  | 22 | $4,230.45 |  | $416.00 |  |",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/21/cpp",
+          "value": 0,
+          "quoted": " | 22 | $4,230.45 |  | $416.00 |  |",
+          "reads": "C, the row's fourth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/21/secondAdditionalCpp",
+          "value": 0,
+          "quoted": " | 22 | $4,230.45 |  | $416.00 |  |",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/21/tax/annualTaxableIncome",
+          "value": 100800,
+          "quoted": " | 22 | $4,230.45 |  | $416.00 |  |",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $0)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 23 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 | Dec. | 23 | $4,230.45 |  | $416.00 |  |",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/22/cpp",
+          "value": 0,
+          "quoted": "Dec. | 23 | $4,230.45 |  | $416.00 |  |",
+          "reads": "C, the row's fourth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/22/secondAdditionalCpp",
+          "value": 0,
+          "quoted": "Dec. | 23 | $4,230.45 |  | $416.00 |  |",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/22/tax/annualTaxableIncome",
+          "value": 100800,
+          "quoted": "Dec. | 23 | $4,230.45 |  | $416.00 |  |",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $0)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "Pay 24 of the year."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Month | Pay Period | D | C | D2 | C2 | F5 |  | 24 | $4,230.45 |  | $416.00 |  | ",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/pays/23/cpp",
+          "value": 0,
+          "quoted": " | 24 | $4,230.45 |  | $416.00 |  | ",
+          "reads": "C, the row's fourth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/23/secondAdditionalCpp",
+          "value": 0,
+          "quoted": " | 24 | $4,230.45 |  | $416.00 |  | ",
+          "reads": "C2, the row's sixth column (blank: nil)"
+        },
+        {
+          "path": "/employees/0/pays/23/tax/annualTaxableIncome",
+          "value": 100800,
+          "quoted": " | 24 | $4,230.45 |  | $416.00 |  | ",
+          "reads": "A = P × (I – F5A), F5A being the row's F5 (its last column; blank: nil) with no bonus: 24 × ($4,200 – $0)"
+        }
+      ]
+    },
+    {
+      "notes": [
+        "The year's totals, on the T4."
+      ],
+      "quote": "Scenario 1 An employee is earning $4,200 per pay period. There are 24 pay periods in the year since this employee is getting paid semi-monthly. ... Table 1: CPP Contributions (C, C2) and Deductions (F5) Total Contributions | | $4,230.45 | | $416.00 |",
+      "request": {
+        "employees": [
+          {
+            "pays": [
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              },
+              {
+                "year": 2026,
+                "frequency": "SEMI_MONTHLY",
+                "grossPay": 4200,
+                "age": 40
+              }
+            ]
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/employees/0/t4/cpp",
+          "value": 4230.45,
+          "quoted": "$4,230.45",
+          "reads": "Table 1's total of C"
+        },
+        {
+          "path": "/employees/0/t4/secondAdditionalCpp",
+          "value": 416.0,
+          "quoted": "$416.00",
+          "reads": "Table 1's total of C2"
+        }
+      ]
+    }
+  ]
+}

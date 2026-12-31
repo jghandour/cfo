@@ -1,0 +1,8 @@
+{
+  "years[year=2028].trace.household[_type=TaxBalance,personId=p1].date": "2028-05-01",
+  "years[year=2028].trace.household[_type=TaxBalance,personId=p1].amount": 2000,
+  "years[year=2028].nominal.cashBalance": 98000,
+  "years[year=2028].household.taxes.p1.nominal.totalTax": 0,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 720,
+  "summary.milestones[type=END_OF_PLAN].nominal.toHeirs": 97280
+}

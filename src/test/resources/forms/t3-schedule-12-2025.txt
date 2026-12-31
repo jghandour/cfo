@@ -1,0 +1,546 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t3sch12/t3sch12-25e.pdf
+Form: T3_SCHEDULE_12
+Version: T3 SCH 12 E (25)
+Downloaded: 2026-11-10
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+Protected B when completed
+T3– Minimum Tax Schedule 12
+• If the trust is subject to minimum tax, use this schedule to calculate the trust's minimum tax and minimum tax carryover. Include a completed copy of
+this schedule with the trust's return.
+• For a list of trusts not subject to minimum tax, see page 4.
+• For information on how to complete this schedule, see the instructions on pages 4 and 5.
+• To calculate provincial or territorial minimum tax, see pages 5 and 6.
+Part 1 – Calculating net adjusted taxable income for minimum tax
+Complete sections B, C, and D only if the trust is claiming losses from those sources below.
+A.Calculating the non-taxable part of capital gains reported in the year and kept in the trust
+Do not include taxable capital gains from mortgage foreclosures or conditional sales repossessions.
+Taxable capital gains (line 25 of Schedule 1)
+Amount from line 11 of Form T1055 (include this amount only if the deemed disposition
+arises on a day described in D to H of that form) +
+Taxable capital gains allocated and designated to beneficiaries
+(total of all 3 columns of line 921 of Schedule 9)–
+Taxable capital gains kept in the trust (line 1 plus 2 minus line 3)=
+Amount from line 5 of the Schedule 1A–
+1
+2
+3
+4
+Capital gains of gifts of publicly listed securities
+(from fields 1512 and 1522 of Schedule 1A)
+5
+6
+=
+30%
+× +
+=
+Line 5 minus line 6 7
+Line 4 plus line 7 =
+Non-taxable part of capital gains kept in the trust
+12030 8
+B.Rental and leasing property
+Capital cost allowance (CCA) and carrying charges claimed on rental and leasing property
+12050 9
+Net income from rental and leasing property before CCA and related carrying charges
+12060 (if a loss, enter "0") (see the Note on page 4)–
+Loss, if any, created or increased by CCA and related carrying charges (line 9 minus line 10)= +
+C.Film property
+CCA and carrying charges claimed on certified film property acquired after 1987 and before
+March 1996
+12080 Net income reported from certified film property before CCA and related carrying charges
+12090 (if a loss, enter "0")) (see the Note on page 4)–
+Loss, if any, created or increased by CCA and related carrying charges (line 12 minus line 13)= +
+D.Resource property, royalties, and flow-through shares
+Total of all resource deductions, allowances, depletion allowances, and carrying charges
+related to resource property and flow-through shares
+12110 10
+12
+13
+15
+11
+14
+Income (including royalties) from production of petroleum,
+natural gas, and minerals, before resource deductions and
+allowances and depletion allowances and related carrying
+charges (if a loss, enter "0")
+12120 16
+Income from property, or from a business of selling the
+product of property, described in Class 43.1 or 43.2 in
+Schedule II to the Income Tax Regulations (before deductions
+included on line 15), and income from dispositions of foreign
+resource properties and recovery of exploration and
+12130 development expenses (if a loss, enter "0") +
+17
+Total resource income (line 16 plus line 17)= –
+Loss, if any, created or increased by resource deductions
+and allowances, depletion allowances, and related carrying charges (line 15 minus line 18)= +
+E. Limited partnership and tax shelter losses – Include the trust's total share of the partnership loss.
+12160 (see Schedule 12 on the T4013, T3 Trust Guide) +
+18
+F. Limited and specified member partnership interest – Amount, if any, by which carrying charges related to acquiring a
+12170 partnership interest are more than the trust's income from the partnership interest. +
+Total additions to taxable income for minimum tax purposes (add lines 8, 11, 14, 20, and 21)=
+Total gross-up amount of dividends kept by the trust (line 32 of the Schedule 8)–
+Subtotal
+Line 22 minus line 23 =
+Taxable income (line 45 of the T3 return; if a loss, enter the amount in brackets)
+19
+20
+21
+22
+23
+24
+25
+T3 SCH 12 E (25) (Ce formulaire est disponible en français.) Page 1 of 6
+
+=== page 2
+Protected B when completed
+Schedule 12
+Part 1 (continued)
+Adjustment for non-capital losses incurred in 2011 and earlier years (see "Lines 26A and 26B" on page 4)
+12220 Adjustment for non-capital losses incurred in 2012 and later years (see "Lines 26A and 26B" on page 4)
+12221 Non-capital and limited partnership losses of other years (including farm and restricted farm losses) from lines 51, 543, 544
+and 545 of the T3 return minus the amounts at line 26A and 26B (if negative, enter "0")
+Applicable rate ×
+50%
+Multiply line 27 by line 28=
+Adjustment to net capital losses of other years deducted in the current year (see "Line 30" on page 5 )
+12240 Subtotal
+Add lines 24 to 26B, 29 and 30. =
+26A
+26B
+27
+28
+29
+30
+31
+Non-deductible property expenses (Note)
+Interest expenses on money borrowed to earn income or to purchase an annuity contract
+(included at field 21 of the T3 return) +
+Premiums on life insurance policies used as collateral for money borrowed to earn income
+from property (included at field 21 of the T3 return) +
+Financing expenses on money borrowed to earn income from property (included at field 21 of
+the T3 return) +
+Investment counsel fees under paragraph 20(1)(bb) (included at field 21 of the T3 return) +
+Add lines 32 to 35 =
+Subtotal
+Applicable rate ×
+50%
+32
+33
+34
+35
+36
+37
+12241 Multiply line 36 by line 37.= +
+Adjusted taxable income for minimum tax (line 31 plus line 38)=
+12260 Basic exemption (see "Line 40" on page 5)–
+12270 Net adjusted taxable income for minimum tax (line 39 minus line 40) (if negative, enter "0")=
+38
+39
+40
+41
+If the amount on line 41 is more than zero, continue completing this schedule.
+If the amount on line 41 is zero, the trust is not subject to minimum tax. However, you should complete Part 7 to determine the amount of minimum tax carryover
+available for this year and for future years. Enter "0" on line 95. Include Schedule 12 with the T3 return.
+If the trust has taxable income on line 45 of the T3 return, complete Schedule 11.
+Note: Enter amounts on lines 32 to 35 only to the extent that these expenses have not already been restricted earlier in the form on lines 9 to 21 under
+paragraphs 127.52(1)(b), (c), (c.2) and (c.3) and (e.1).
+Part 2 – Calculating the special foreign tax credit
+Complete Part 2 only if the trust kept foreign income.
+Foreign non-business income for which the trust paid foreign non-business income tax
+Foreign business income +
+Non-taxable part of foreign capital gains included in adjusted taxable income
+12280 Total foreign income (add lines 42 to 44)=
+Applicable rate ×
+20.5%
+Foreign income limit for special foreign tax credit (line 45 multiplied by line 46)=
+Foreign non-business income tax paid (line 1 of Form T3 FFT) 66.67%
+× =
+Foreign business income tax paid (line 4 of Form T3 FFT) +
+Total foreign taxes paid for special foreign tax credit (line 48 plus line 49)=
+Line 47 or line 50, whichever is less
+Deductible amount of federal foreign tax credit (line 12 of Form T3 FFT)
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+12290 Special foreign tax credit (line 51 or line 52, whichever is more)= •
+53
+Part 3 – Obligation to pay minimum tax
+Net adjusted taxable income for minimum tax (line 41 20.5%
+× )=
+Donations and gifts tax credit (line 17 of Schedule 11)
+Applicable rate ×
+80%
+Multiply line 55 by line 56.= –
+54
+57
+58
+55
+56
+Federal logging tax credits for BC and QC from field 11210 and 11214 of Schedule 11 –
+Minimum amount (line 54 minus line 57 minus line 58)=
+Special foreign tax credit (from line 53)–
+12340 Net minimum tax payable (line 59 minus line 60)=
+Federal tax payable (line 35 of Schedule 11)
+48% surtax on income not subject to provincial or territorial tax (line 22 of Schedule 11)–
+Federal tax before surtax (line 62 minus line 63)= –
+Amount by which minimum amount is more than regular federal tax payable (line 61 minus line 64) (if negative, enter "0")=
+62
+63
+If the amount on line 65 is more than zero, complete the rest of this schedule.
+If the amount on line 65 is zero, the trust is not liable to pay minimum tax. However, you should complete Part 7 to determine the amount of minimum tax
+carryover available for this year and for future years. Include Schedule 12 with the T3 return.
+If the trust has taxable income on line 45 of the T3 return, complete Schedule 11.
+59
+60
+61
+64
+65
+T3 SCH 12 E (25) Page 2 of 6
+
+=== page 3
+Protected B when completed
+Schedule 12
+Part 4 – Basic federal tax for the year
+Basic federal tax (line 21 of Schedule 11)
+Minimum amount (from line 59)
+66
+67
+Basic federal tax for the year (line 66 or line 67, whichever is more)
+12420 68
+Part 5 – Calculating federal tax payable (minimum tax)
+Net minimum tax payable (from line 61)
+Surtax on income not subject to provincial or territorial tax
+(part of line 68 not subject to provincial or territorial tax) 48%
+× = +
+12550 Federal tax payable (line 69 plus line 70)= •
+69
+70
+71
+Enter this amount on line 47 of the T3 return.
+To calculate provincial or territorial minimum tax, use Chart 3 on page 6.
+Refundable Quebec abatement (see "Line 72" on page 5) (amount from line 68 16.5%
+× )=
+72
+Enter the amount from line 72 on line 53 of the T3 return.
+Part 6 – Calculating this year's additional taxes paid for minimum tax carryover
+Minimum amount (from line 59)
+73
+Basic federal tax (line 21 of Schedule 11)
+Total Basic federal tax (line 74 minus line 75, minus line 76, minus line 77 and minus line 78)=
+74
+75
+76
+77
+78
+79
+Special foreign tax credit (from line 53)
+Deductible amount of federal foreign tax credit (from line 52)–
+Subtotal (line 80 minus line 81)=
+Investment tax credit (Form T2038(IND), Investment tax credit (Individuals))
+(for a recapture if an investment tax credit, show the negative in brackets)–
+Political contribution tax credit (from field 11190 of Schedule 11)–
+Federal environmental trust tax credit from line 30 of Schedule 11 –
+Federal logging tax credits for BC and QC from field 11210 and 11214 of Schedule 11–
+80
+81
+82
+83
+84
+85
+86A
+Amount from line 50 divided by amount from line 85 ×
+86B
+Total (line 79 plus line 86)= –
+12670 Additional taxes available to carry over to later years (line 73 minus line 87) (if negative, enter "0")= •
+Foreign non-business income tax paid (line 1 of Form T3 FFT)
+Foreign business income tax paid (line 4 of Form T3 FFT) +
+Subtotal (line 83 plus line 84)=
+Amount from line 82
+Line 86A multiplied by line 86B= +
+86
+87
+88
+Part 7 – Calculating the total minimum tax carryover
+12680 Minimum tax carryover from the seven previous tax years•
+89
+Tax payable before carryover (line 19 of Schedule 11)
+90
+Investment tax credit (Form T2038(IND), Investment tax credit (Individuals))
+(for a recapture if an investment tax credit, show the negative in brackets)–
+91
+Political contribution tax credit (from field 11190 of the Schedule 11)–
+92
+Federal environmental trust tax credit from line 30 of Schedule 11–
+93
+Federal logging tax credits for BC and QC from field 11210 and 11214 of Schedule 11–
+94
+Total tax payable before carryover (line 90 minus line 91, minus line 92, minus line 93
+and minus line 94)=
+95
+Minimum amount (from line 59)–
+96
+Maximum carryover that can be applied this year (line 95 minus line 96) (if negative, enter "0")
+If the trust is subject to minimum tax, enter "0".=
+97
+Minimum tax carryover applied this year
+Claim an amount that is not more than line 89 or line 97, whichever is less. (Enter this amount on line 20 of Schedule 11.)–
+98
+Balance of minimum tax carryover (line 89 minus line 98)=
+99
+Additional taxes available from this year (from line 88) +
+100
+Line 99 plus line 100 =
+101
+12760 Additional 2018 taxes not applied– •
+102
+12690 Minimum tax carryover available for next year (line 101 minus line 102)= •
+103
+T3 SCH 12 E (25) Page 3 of 6
+
+=== page 4
+Schedule 12
+Is the trust subject to minimum tax?
+For tax years that begin before 2024, the following types of trusts are not subject to minimum tax and do not need to complete Schedule 12:
+• A spousal or common-law partner trust, a joint spousal or common-law partner trust, or an alter ego trust if it reports in the year its first deemed
+disposition on Form T1055, Summary of Deemed Dispositions (2002 and later tax years)
+• A trust, which was throughout the tax year:
+– a mutual fund trust
+– a related segregated fund trust, as defined in paragraph 138.1(1)(a) of the Act.
+– a master trust
+– an employee life and health trust
+For tax years that begin after December 31, 2023, in addition to the trusts noted above, the following trusts are not subject to minimum tax for a tax year if,
+throughout that tax year, it is a trust that is one of the following:
+– a graduated rate estate
+– a registered disability savings plan
+– an "investment fund" (as defined in subsection 251.2(1)) unless the trust qualifies as an investment fund because of or in connection with a transaction
+or event or series of transactions or events one of the main purposes of which is to avoid tax under Division E.1 of the Act.
+On the T3 return, use trust code 348.
+– a trust that meets all of the following conditions:
+• all of the beneficiaries of the trust are exempt from minimum tax or are trusts, of which all of the beneficiaries are exempt from minimum tax and the
+following three conditions are met
+• no beneficiary, other than one described above, can be added
+• all the interests are fixed interests (as defined in subsection 94(1))
+• it is irrevocable
+On the T3 return, use trust code 349.
+– a trust that is exempt from tax under Part I
+– a trust described in subsection 143(1) (a communal organization)
+– a unit trust if the total fair market value of the units of the trust that are listed on a designated stock exchange represents all or substantially all of the
+total fair market value of all units of the trust
+– an employee ownership trust
+–
+under proposed changes, a trust for the benefit of Indigenous groups as described in subparagraph 127.55(f)(viii) or a trust described in
+subparagraph 127.55(f)(ix)
+A trust, other than a type listed above, may have to pay minimum tax for the year if any of the following applies:
+• reports taxable capital gains (line 1 of the T3 return)
+• reports taxable dividends (line 3 of the T3 return)
+• claims a loss resulting from, or increased by, resource expenditures, or claims resource and depletion allowances on resource properties (line 6 or
+line 11 of the T3 return)
+• claims a loss resulting from, or increased by, capital cost allowance (CCA) or carrying charges claimed on a rental or leasing property (line 8 of the T3
+return) or certified films or videotapes (line 6 of the T3 return)
+• has certain losses that limited partners, specified members of a partnership, or partners of a registered tax shelter deduct for their partnership interest
+(for this purpose, losses allocated from a partnership are applied against gains from the same partnership sources)
+• has losses from an investment in a registered tax shelter
+• has carrying charges for interests in limited partnerships, tax shelters, rental or leasing properties, or film or resource properties, that increase or create
+a loss from these sources
+Note
+Net income from rental, leasing, and film property includes income from these investments (before CCA and related carrying charges) plus any net taxable
+capital gains from the disposition of these investments minus any losses from these investments (before CCA and related carrying charges). To determine
+which carrying charges should be adjusted when calculating minimum tax, see paragraphs 20(1)(c) to (f) of the Income Tax Act.
+You also have to subtract allocated partnership losses from gains from the same partnership source.
+T3 SCH 12 E (25) Page 4 of 6
+
+=== page 5
+Schedule 12
+Part 1 – Calculating net adjusted taxable income for minimum tax
+Lines 26A and 26B – Adjusted non-capital losses of other years used in the current year
+If the trust claimed non-capital losses, restricted farm losses, farm losses, or limited partnership losses of other years, you will have to reduce the losses for
+minimum tax purposes. For minimum tax purposes, these losses are calculated according to the minimum tax rules in effect for the year in which they were
+incurred.
+Minimum tax adjustments required to be made to these types of losses are typically attributable to:
+• capital cost allowance or carrying charges claimed on:
+– rental or leasing property
+– films certified by the Canadian Audio-Visual Certification Office (CAVCO)
+• resource expenditures
+• resource and depletion allowances
+Enter the reduction on line 26A or 26B.
+For more information, see "Schedule 12 – Minimum Tax" on the T4013, T3 Trust Guide.
+Line 30 – Adjustment for net capital losses of other years deducted in the current year
+You may have claimed a net capital loss from another year on line 35 of the T3 return. If this is the case, you may have to adjust the trust's income for
+minimum tax purposes.
+Enter on line 30 any adjustment required to ensure that the net capital loss deducted for the year is the lesser of:
+• the net capital losses that you claimed on line 35 of the T3 return
+• the total of net capital losses that would be deductible if they were calculated according to the minimum tax rules in effect for the year in which they were
+incurred.
+Do not include capital losses on mortgage foreclosures and conditional sales repossessions.
+Line 40 – Basic exemption
+The basic exemption can only be claimed by the following types of trusts:
+For the definition of graduated rate estate, see the T4013, T3 Trust Guide.
+For taxation years beginning in 2025 the $177,882 basic exemption applies to a qualified disability trust. For the definition of qualified disability trust, see
+the T4013, T3 Trust Guide.
+Note
+For trusts other than a qualified disability trust, enter "0" on line 40 of this schedule.
+Part 5 – Calculating federal tax payable (minimum tax)
+Line 72 – Refundable Quebec abatement
+For information, see the instructions for line 36 of Schedule 11 on the T4013, T3 Trust Guide.
+Part 6 – Calculating this year's additional taxes paid for minimum tax carryover
+Lines 73 to 88
+Use Part 6 to calculate the amount of any additional minimum tax payable by the trust for this year that you can carry over to a future year. You may be
+able to deduct this amount from the trust's regular tax liability on line 20 of Schedule 11 in future years. You can carry forward an amount for a period of
+seven years.
+Part 7 – Calculating the total minimum tax carryover
+Lines 89 to 103
+Use Part 7 to calculate the minimum tax carryover from previous years that you can claim on Schedule 11 in this year. You can carry over minimum tax
+from the seven previous tax years. It is in the trust's best interests to apply the oldest available carryover first. For example, apply any carryover from 2018
+before any carryover from 2019. Also use Part 7 to calculate the total minimum tax carryover, if any, that can be carried forward to later years.
+Provincial and territorial minimum tax payable
+Use Chart 3, Calculating Provincial and Territorial Minimum Tax, on the next page, to calculate the trust's provincial and territorial minimum tax payable.
+T3 SCH 12 E (25) Page 5 of 6
+
+=== page 6
+60%
+Chart 3 – Calculating Provincial and Territorial Minimum Tax
+Newfoundland and Labrador
+Line 88
+Newfoundland and Labrador rate ×
+Newfoundland and Labrador additional minimum tax
+(line 1 multiplied by line 2)
+Enter amount A on line 22 of Form T3NL
+or on line 22 of Form T3MJ-NL. =
+Nova Scotia
+Line 88
+Nova Scotia rate ×
+Nova Scotia additional minimum tax
+(line 1 multiplied by line 2)
+Enter amount B on line 22 of Form T3NS
+or on line 22 of Form T3MJ-NS. =
+New Brunswick
+Line 73 minus Line 74 =
+1
+2
+A
+1
+57.5%
+2
+B
+1
+New Brunswick rate ×
+New Brunswick additional minimum tax
+(line 1 multiplied by line 2)
+Enter amount C on line 22 of Form T3NB
+or on line 22 of Form T3MJ-NB. =
+Prince Edward Island
+Line 88
+Prince Edward Island rate ×
+Prince Edward Island additional minimum tax
+(line 1 multiplied by line 2)
+Enter amount D on line 22 of Form T3PE
+or on line 22 of Form T3MJ-PE. =
+Ontario
+Ontario additional tax for minimum tax
+purposes
+Enter amount from line 31 of Form T3ON
+or line 35 of Form T3MJ-ON. =
+Manitoba
+Line 73 minus Line 74 =
+57%
+2
+C
+1
+57.5%
+2
+D
+E
+1
+Manitoba rate ×
+Manitoba additional minimum tax
+(line 1 multiplied by line 2)
+Enter amount F on line 24 of Form T3MB
+or on line 24 of Form T3MJ-MB. =
+50%
+2
+F
+T3 SCH 12 E (25) Protected B when completed
+Schedule 12
+Saskatchewan
+Line 73 minus Line 74 =
+1
+Saskatchewan rate ×
+Saskatchewan additional minimum tax
+(line 1 multiplied by line 2)
+Enter amount G on line 22 of Form T3SK
+or on line 22 of Form T3MJ-SK. =
+Alberta
+Line 73 minus Line 74 =
+50%
+2
+G
+1
+Alberta rate ×
+Alberta additional minimum tax
+(line 1 multiplied by line 2)
+Enter amount H on line 22 of Form T3AB
+or on line 22 of Form T3MJ-AB. =
+British Columbia
+Line 88
+British Columbia rate ×
+British Columbia additional minimum tax
+(line 1 multiplied by line 2)
+Enter amount I on line 27 of Form T3BC
+or on line 27 of Form T3MJ-BC. =
+Nunavut
+Line 88
+Nunavut rate ×
+Nunavut additional minimum tax
+(line 1 multiplied by line 2)
+Enter amount J on line 22 of Form T3NU
+or on line 22 of Form T3MJ-NU. =
+Northwest Territories
+Line 88
+Northwest Territories rate ×
+Northwest Territories additional minimum tax
+(line 1 multiplied by line 2)
+Enter amount K on line 22 of Form T3NT
+or on line 22 of Form T3MJ-NT. =
+Yukon
+Line 88
+Yukon rate ×
+Yukon additional minimum tax
+(line 1 multiplied by line 2)
+Enter amount L on line 22 of Form T3YT
+or on line 22 of Form T3MJ-YT. =
+35%
+2
+H
+1
+34.9%
+2
+I
+1
+45%
+2
+J
+1
+45%
+2
+K
+1
+43.90%
+2
+L
+See the privacy notice on your return.
+Page 6 of 6
+
+

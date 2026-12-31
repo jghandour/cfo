@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "from2023",
+      "message": "year must be 2023 or later: FHSAs began in 2023"
+    }
+  ]
+}

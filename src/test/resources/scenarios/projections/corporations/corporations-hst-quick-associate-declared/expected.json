@@ -1,0 +1,10 @@
+{
+  "years[year=2026].corporations.opco.nominal.hstKept": 7940,
+  "years[year=2026].corporations.opco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].corporations.serviceco.nominal.activeBusinessIncome": 48000,
+  "years[year=2026].corporations.serviceco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].corporations.serviceco.nominal.tax.taxableIncome": 48000,
+  "years[year=2026].corporations.supplyco.nominal.activeBusinessIncome": 32000,
+  "years[year=2026].corporations.supplyco.nominal.tax.taxableIncome": 32000,
+  "years[year=2027].corporations.opco.nominal.hstKept": 8322
+}

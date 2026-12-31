@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 2500,
+  "years[year=2026].nominal.taxOwing": 0,
+  "years[year=2027].nominal.taxOwing": 0,
+  "years[year=2026].household.transfers.nominal.gift": 50000,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 5000,
+  "years[year=2026].trusts.family-trust.nominal.investments": 110000,
+  "years[year=2027].trusts.family-trust.nominal.investments": 121000,
+  "years[year=2026].household.accounts.investments.nominal.withdrawals": 100000
+}

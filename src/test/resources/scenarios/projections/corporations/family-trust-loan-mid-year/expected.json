@@ -1,0 +1,12 @@
+{
+  "years[year=2027].trusts.family-trust.nominal.taxPaid": 70.95,
+  "years[year=2026].trusts.family-trust.nominal.step5.totalTax": 70.95,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalTax": 51.25,
+  "years[year=2026].trusts.family-trust.nominal.tax.provincial.tax": 19.7,
+  "years[year=2026].nominal.trustTax": 70.95,
+  "years[year=2027].nominal.income": 1250,
+  "years[year=2026].household.taxes.p2.nominal.netIncome": 17250,
+  "years[year=2026].trusts.family-trust.nominal.tax.netIncome": 75,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 4500,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.excess": 0
+}

@@ -1,0 +1,111 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "No federal instalments are needed if the total of Part I, VI, VI.1 and XIII.1 taxes for the current tax year (before specified future tax consequences) or the first instalment base is $3,000 or less (ITA s. 157(2.1)); each province's own threshold is in its file beside this one. Part IV tax isn't paid by instalments (it's due on the balance-due day). Refundable credits, including the dividend refund, reduce the instalments.",
+      "Monthly instalments: 1/12 of the estimated tax for the current year (option 1), 1/12 of last year's tax (option 2), or 1/12 of the tax two years back for two months and then 1/10 of the rest (option 3). Quarterly: the same with 1/4 (option 3: one quarter, then 1/3 of the rest).",
+      "Quarterly instalments for a small-CCPC: perfect compliance history, claimed the small business deduction for the current or previous year, taxable income of $500,000 or less and taxable capital employed in Canada of $10 million or less (each with associated corporations), for the current or previous year.",
+      "The balance is due two months after year end; three months for Part I, VI, VI.1 and XIII.1 if the corporation is a CCPC throughout the year, deducted the small business deduction for this or the previous year, and its taxable income for the previous year doesn't exceed its business limit for that year (associated corporations: the total of their taxable incomes for their last years ending in the previous calendar year, against the total of their business limits) (ITA s. 248(1) \"balance-due day\" (d)(i))."
+    ],
+    "instalments.monthlyDue": "the last day of every complete month of the tax year",
+    "instalments.quarterlyDue": "the last day of every complete quarter of the tax year",
+    "instalments.quarterly.requiresPerfectCompliance": true,
+    "instalments.quarterly.requiresSmallBusinessDeduction": true,
+    "instalments.arrearsRateAddition": "Prescribed rate on amounts payable to the Receiver General: base prescribed rate plus 4 percentage points (ITR s. 4301(a)).",
+    "instalments.penalty": "Instalment penalty: 50% of the excess of instalment interest over the greater of $1,000 and 25% of no-instalment interest (ITA s. 163.1).",
+    "filing.note": "The T2 return is due within six months after the end of the taxation year (ITA s. 150(1)(a)), computed under Interpretation Act s. 28(c) (the corresponding day of the sixth following month, or its last day if shorter; CRA's T4012 states the last day of the sixth month for month-end tax years).",
+    "filing.t1135Threshold": "T1135 Foreign Income Verification Statement required when specified foreign property cost exceeds $100,000 (ITA s. 233.3(1), (3)).",
+    "filing.t5DiscontinuanceDays": "T5 information return due within 30 days of discontinuing business for periods prior to discontinuance (ITR s. 205(2)).",
+    "filing.individualFilingDue": "Individual filing-due date April 30 (ITA s. 150(1)(d)(i)), used for the earliest-party T2057 s. 85(1) election deadline (ITA s. 85(6))."
+  },
+  "instalments": {
+    "threshold": 3000,
+    "arrearsRateAddition": 0.04,
+    "quarterly": {
+      "taxableIncomeLimit": 500000,
+      "taxableCapitalLimit": 10000000
+    },
+    "penalty": {
+      "rate": 0.50,
+      "threshold": 1000,
+      "noInstalmentInterestShare": 0.25
+    }
+  },
+  "balanceDue": {
+    "monthsAfterYearEnd": 2,
+    "smallCcpcMonthsAfterYearEnd": 3
+  },
+  "filing": {
+    "monthsAfterYearEnd": 6,
+    "t1135Threshold": 100000,
+    "t5DiscontinuanceDays": 30,
+    "individualFilingDue": "--04-30"
+  },
+  "sources": [
+    {
+      "name": "Income Tax Act s. 150(1)(a): corporation T2 return due within six months after the end of the taxation year",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-150.html",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "name": "Income Tax Act s. 233.3(1), (3): T1135 Foreign Income Verification Statement required when specified foreign property cost exceeds $100,000, due by the filing-due date",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-233.3.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "name": "Income Tax Regulations s. 205(1), (2): information returns (T5) due on or before the last day of February for the preceding calendar year, or within 30 days of discontinuing business for periods prior to discontinuance",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-205.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "name": "Income Tax Act s. 150(1)(d)(i) and s. 85(6): individual filing-due date April 30 and s. 85(1) T2057 election due by the earliest filing-due date of any party",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-85.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "name": "CRA T7B-CORP Corporation Instalment Guide 2025",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t7b-corp/corporation-instalment-guide.html",
+      "retrieved": "2026-10-11"
+    },
+    {
+      "name": "CRA - When to file your corporation income tax return (T2)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-income-tax-return/when-file-your-corporation-income-tax-return.html",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "name": "Income Tax Act s. 157(2.1): no instalments where the year's tax or the first instalment base is $3,000 or less",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-157.html",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "Income Tax Act s. 157(1.1), (1.2): a small-CCPC's quarterly instalments (taxable income of $500,000 or less and taxable capital of $10 million or less, this year or the last)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-157.html",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Income Tax Act s. 161(2), (2.2), (4.1), (7) and s. 248(11): instalment interest, contra interest (offset method), least-instalment method deeming, loss carry-back rule, and daily compounding",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-161.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "name": "Income Tax Act s. 163.1: penalty for late or deficient instalments (50% of excess over greater of $1,000 and 25% of no-instalment interest)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-163.1.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "name": "Income Tax Regulations s. 4301(a): prescribed rate for amounts payable to the Receiver General (base prescribed rate plus 4 percentage points)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-4301.html",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "name": "Income Tax Act s. 248(1), \"balance-due day\"",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-248.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Income Tax Act s. 187(3): Part IV tax is paid with the balance (s. 157 isn't applied to it)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-187.html",
+      "retrieved": "2026-11-07"
+    }
+  ]
+}

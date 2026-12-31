@@ -1,0 +1,10 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.totalTax": 0,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 15000,
+  "years[year=2026].household.accounts.chequing.nominal.withdrawals": 5000,
+  "years[year=2026].household.spending.nominal.bill": 5000,
+  "years[year=2026].nominal.income": 20000,
+  "years[year=2026].nominal.netWorth.household": 15000,
+  "years[year=2026].nominal.sources.income": 20000
+}

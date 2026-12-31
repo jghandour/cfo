@@ -1,0 +1,13 @@
+{
+  "years[year=2026].household.accounts.lira.nominal.closing": 43500,
+  "years[year=2026].household.accounts.rrsp.nominal.closing": 43500,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2027].household.accounts.lira.nominal.personal.minimumWithdrawal": 1279.42,
+  "years[year=2027].household.accounts.lira.nominal.personal.maximumWithdrawal": 2830.53,
+  "years[year=2027].household.accounts.lira.nominal.closing": 40669.47,
+  "years[year=2027].household.transfers.nominal.lira-minimum": 1279.42,
+  "years[year=2027].household.transfers.nominal.lira-maximum": 1396,
+  "years[year=2028].household.accounts.lira.nominal.personal.minimumWithdrawal": 1232.41,
+  "years[year=2028].household.accounts.lira.nominal.personal.maximumWithdrawal": 2670.31,
+  "years[year=2028].household.accounts.lira.nominal.personal.taxedAtDeath": 37999.16
+}

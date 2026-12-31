@@ -1,0 +1,3539 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Payments chart: Period from July 2026 to June 2027 (2025 base year), Canada Groceries and Essentials Benefit",
+    "edition": "page details 2026-06-08",
+    "section": "Single individual or single parent family; Married or Common-law",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/how-much/payments-chart.html",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Each case is one cell: its table, the table's header and the row it is in, the figure the yearly entitlement in the column for its number of children (\"4 children or more\" typed as four).",
+    "The page's notes: \"The amounts listed above represent a recipient's yearly entitlement for the CGEB based on their marital status, number of children and the adjusted family net income. The yearly entitlement for the 2025 base year is paid in 4 quarterly issuances every three months in July 2026, October 2026, January 2027 and April 2027.\"",
+    "\"Under $11,564\" and \"Under $46,432\" are typed at $11,564 and $46,432, the incomes the phase-in and the reduction start above (ITA s. 122.5(3.005) A(f), B).",
+    "A single person's adjusted family net income is their net income (no split income); a couple's is the individual's, the spouse's being nil. Children are born in 2015 to 2018, under 19 throughout the period; the individual is the recipient."
+  ],
+  "cases": [
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / Under $11,564 | $445.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 11564.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 445.0,
+          "quoted": "$445.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / Under $11,564 | $445.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 11564.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1124.0,
+          "quoted": "$1,124.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / Under $11,564 | $445.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 11564.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1358.0,
+          "quoted": "$1,358.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / Under $11,564 | $445.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 11564.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1592.0,
+          "quoted": "$1,592.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / Under $11,564 | $445.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 11564.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1826.0,
+          "quoted": "$1,826.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $14,000 | $493.72 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 14000.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 493.72,
+          "quoted": "$493.72"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $14,000 | $493.72 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 14000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1124.0,
+          "quoted": "$1,124.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $14,000 | $493.72 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 14000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1358.0,
+          "quoted": "$1,358.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $14,000 | $493.72 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 14000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1592.0,
+          "quoted": "$1,592.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $14,000 | $493.72 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 14000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1826.0,
+          "quoted": "$1,826.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $15,000 | $513.72 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 15000.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 513.72,
+          "quoted": "$513.72"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $15,000 | $513.72 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 15000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1124.0,
+          "quoted": "$1,124.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $15,000 | $513.72 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 15000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1358.0,
+          "quoted": "$1,358.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $15,000 | $513.72 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 15000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1592.0,
+          "quoted": "$1,592.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $15,000 | $513.72 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 15000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1826.0,
+          "quoted": "$1,826.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $20,000 | $613.72 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 20000.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 613.72,
+          "quoted": "$613.72"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $20,000 | $613.72 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 20000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1124.0,
+          "quoted": "$1,124.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $20,000 | $613.72 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 20000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1358.0,
+          "quoted": "$1,358.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $20,000 | $613.72 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 20000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1592.0,
+          "quoted": "$1,592.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $20,000 | $613.72 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 20000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1826.0,
+          "quoted": "$1,826.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $25,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 25000.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 679.0,
+          "quoted": "$679.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $25,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 25000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1124.0,
+          "quoted": "$1,124.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $25,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 25000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1358.0,
+          "quoted": "$1,358.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $25,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 25000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1592.0,
+          "quoted": "$1,592.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $25,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 25000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1826.0,
+          "quoted": "$1,826.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $30,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 30000.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 679.0,
+          "quoted": "$679.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $30,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 30000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1124.0,
+          "quoted": "$1,124.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $30,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 30000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1358.0,
+          "quoted": "$1,358.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $30,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 30000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1592.0,
+          "quoted": "$1,592.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $30,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 30000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1826.0,
+          "quoted": "$1,826.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $35,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 35000.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 679.0,
+          "quoted": "$679.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $35,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 35000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1124.0,
+          "quoted": "$1,124.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $35,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 35000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1358.0,
+          "quoted": "$1,358.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $35,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 35000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1592.0,
+          "quoted": "$1,592.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $35,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 35000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1826.0,
+          "quoted": "$1,826.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $40,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 40000.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 679.0,
+          "quoted": "$679.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $40,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 40000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1124.0,
+          "quoted": "$1,124.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $40,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 40000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1358.0,
+          "quoted": "$1,358.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $40,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 40000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1592.0,
+          "quoted": "$1,592.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $40,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 40000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1826.0,
+          "quoted": "$1,826.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $45,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 45000.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 679.0,
+          "quoted": "$679.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $45,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 45000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1124.0,
+          "quoted": "$1,124.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $45,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 45000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1358.0,
+          "quoted": "$1,358.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $45,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 45000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1592.0,
+          "quoted": "$1,592.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $45,000 | $679.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 45000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1826.0,
+          "quoted": "$1,826.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $50,000 | $500.60 | $945.60 | $1,179.60 | $1,413.60 | $1,647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 50000.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 500.6,
+          "quoted": "$500.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $50,000 | $500.60 | $945.60 | $1,179.60 | $1,413.60 | $1,647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 50000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 945.6,
+          "quoted": "$945.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $50,000 | $500.60 | $945.60 | $1,179.60 | $1,413.60 | $1,647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 50000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1179.6,
+          "quoted": "$1,179.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $50,000 | $500.60 | $945.60 | $1,179.60 | $1,413.60 | $1,647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 50000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1413.6,
+          "quoted": "$1,413.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $50,000 | $500.60 | $945.60 | $1,179.60 | $1,413.60 | $1,647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 50000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1647.6,
+          "quoted": "$1,647.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $55,000 | $250.60 | $695.60 | $929.60 | $1,163.60 | $1,397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 55000.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 250.6,
+          "quoted": "$250.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $55,000 | $250.60 | $695.60 | $929.60 | $1,163.60 | $1,397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 55000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 695.6,
+          "quoted": "$695.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $55,000 | $250.60 | $695.60 | $929.60 | $1,163.60 | $1,397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 55000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 929.6,
+          "quoted": "$929.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $55,000 | $250.60 | $695.60 | $929.60 | $1,163.60 | $1,397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 55000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1163.6,
+          "quoted": "$1,163.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $55,000 | $250.60 | $695.60 | $929.60 | $1,163.60 | $1,397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 55000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1397.6,
+          "quoted": "$1,397.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $60,000 | $0.60 | $445.60 | $679.60 | $913.60 | $1,147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 60000.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.6,
+          "quoted": "$0.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $60,000 | $0.60 | $445.60 | $679.60 | $913.60 | $1,147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 60000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 445.6,
+          "quoted": "$445.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $60,000 | $0.60 | $445.60 | $679.60 | $913.60 | $1,147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 60000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 679.6,
+          "quoted": "$679.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $60,000 | $0.60 | $445.60 | $679.60 | $913.60 | $1,147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 60000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 913.6,
+          "quoted": "$913.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $60,000 | $0.60 | $445.60 | $679.60 | $913.60 | $1,147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 60000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1147.6,
+          "quoted": "$1,147.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $65,000 | $0.00 | $195.60 | $429.60 | $663.60 | $897.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 65000.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $65,000 | $0.00 | $195.60 | $429.60 | $663.60 | $897.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 65000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 195.6,
+          "quoted": "$195.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $65,000 | $0.00 | $195.60 | $429.60 | $663.60 | $897.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 65000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 429.6,
+          "quoted": "$429.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $65,000 | $0.00 | $195.60 | $429.60 | $663.60 | $897.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 65000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 663.6,
+          "quoted": "$663.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $65,000 | $0.00 | $195.60 | $429.60 | $663.60 | $897.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 65000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 897.6,
+          "quoted": "$897.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $70,000 | $0.00 | $0.00 | $179.60 | $413.60 | $647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 70000.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $70,000 | $0.00 | $0.00 | $179.60 | $413.60 | $647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 70000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $70,000 | $0.00 | $0.00 | $179.60 | $413.60 | $647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 70000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 179.6,
+          "quoted": "$179.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $70,000 | $0.00 | $0.00 | $179.60 | $413.60 | $647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 70000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 413.6,
+          "quoted": "$413.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $70,000 | $0.00 | $0.00 | $179.60 | $413.60 | $647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 70000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 647.6,
+          "quoted": "$647.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $75,000 | $0.00 | $0.00 | $0.00 | $163.60 | $397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 75000.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $75,000 | $0.00 | $0.00 | $0.00 | $163.60 | $397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 75000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $75,000 | $0.00 | $0.00 | $0.00 | $163.60 | $397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 75000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $75,000 | $0.00 | $0.00 | $0.00 | $163.60 | $397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 75000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 163.6,
+          "quoted": "$163.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $75,000 | $0.00 | $0.00 | $0.00 | $163.60 | $397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 75000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 397.6,
+          "quoted": "$397.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $80,000 | $0.00 | $0.00 | $0.00 | $0.00 | $147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 80000.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $80,000 | $0.00 | $0.00 | $0.00 | $0.00 | $147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 80000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $80,000 | $0.00 | $0.00 | $0.00 | $0.00 | $147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 80000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $80,000 | $0.00 | $0.00 | $0.00 | $0.00 | $147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 80000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $80,000 | $0.00 | $0.00 | $0.00 | $0.00 | $147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 80000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 147.6,
+          "quoted": "$147.60"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $85,000 | $0.00 | $0.00 | $0.00 | $0.00 | $0.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 85000.0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $85,000 | $0.00 | $0.00 | $0.00 | $0.00 | $0.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 85000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $85,000 | $0.00 | $0.00 | $0.00 | $0.00 | $0.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 85000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $85,000 | $0.00 | $0.00 | $0.00 | $0.00 | $0.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 85000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Single individual or single parent family: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $85,000 | $0.00 | $0.00 | $0.00 | $0.00 | $0.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 85000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / Under $46,432 | $890.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 46432.0
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 890.0,
+          "quoted": "$890.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / Under $46,432 | $890.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 46432.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1124.0,
+          "quoted": "$1,124.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / Under $46,432 | $890.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 46432.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1358.0,
+          "quoted": "$1,358.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / Under $46,432 | $890.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 46432.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1592.0,
+          "quoted": "$1,592.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / Under $46,432 | $890.00 | $1,124.00 | $1,358.00 | $1,592.00 | $1,826.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 46432.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1826.0,
+          "quoted": "$1,826.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $48,000 | $811.60 | $1,045.60 | $1,279.60 | $1,513.60 | $1,747.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 48000.0
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 811.6,
+          "quoted": "$811.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $48,000 | $811.60 | $1,045.60 | $1,279.60 | $1,513.60 | $1,747.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 48000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1045.6,
+          "quoted": "$1,045.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $48,000 | $811.60 | $1,045.60 | $1,279.60 | $1,513.60 | $1,747.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 48000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1279.6,
+          "quoted": "$1,279.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $48,000 | $811.60 | $1,045.60 | $1,279.60 | $1,513.60 | $1,747.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 48000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1513.6,
+          "quoted": "$1,513.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $48,000 | $811.60 | $1,045.60 | $1,279.60 | $1,513.60 | $1,747.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 48000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1747.6,
+          "quoted": "$1,747.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $50,000 | $711.60 | $945.60 | $1,179.60 | $1,413.60 | $1,647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 50000.0
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 711.6,
+          "quoted": "$711.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $50,000 | $711.60 | $945.60 | $1,179.60 | $1,413.60 | $1,647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 50000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 945.6,
+          "quoted": "$945.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $50,000 | $711.60 | $945.60 | $1,179.60 | $1,413.60 | $1,647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 50000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1179.6,
+          "quoted": "$1,179.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $50,000 | $711.60 | $945.60 | $1,179.60 | $1,413.60 | $1,647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 50000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1413.6,
+          "quoted": "$1,413.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $50,000 | $711.60 | $945.60 | $1,179.60 | $1,413.60 | $1,647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 50000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1647.6,
+          "quoted": "$1,647.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $55,000 | $461.60 | $695.60 | $929.60 | $1,163.60 | $1,397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 55000.0
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 461.6,
+          "quoted": "$461.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $55,000 | $461.60 | $695.60 | $929.60 | $1,163.60 | $1,397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 55000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 695.6,
+          "quoted": "$695.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $55,000 | $461.60 | $695.60 | $929.60 | $1,163.60 | $1,397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 55000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 929.6,
+          "quoted": "$929.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $55,000 | $461.60 | $695.60 | $929.60 | $1,163.60 | $1,397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 55000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1163.6,
+          "quoted": "$1,163.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $55,000 | $461.60 | $695.60 | $929.60 | $1,163.60 | $1,397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 55000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1397.6,
+          "quoted": "$1,397.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $60,000 | $211.60 | $445.60 | $679.60 | $913.60 | $1,147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 60000.0
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 211.6,
+          "quoted": "$211.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $60,000 | $211.60 | $445.60 | $679.60 | $913.60 | $1,147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 60000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 445.6,
+          "quoted": "$445.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $60,000 | $211.60 | $445.60 | $679.60 | $913.60 | $1,147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 60000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 679.6,
+          "quoted": "$679.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $60,000 | $211.60 | $445.60 | $679.60 | $913.60 | $1,147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 60000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 913.6,
+          "quoted": "$913.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $60,000 | $211.60 | $445.60 | $679.60 | $913.60 | $1,147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 60000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1147.6,
+          "quoted": "$1,147.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $65,000 | $0.00 | $195.60 | $429.60 | $663.60 | $897.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 65000.0
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $65,000 | $0.00 | $195.60 | $429.60 | $663.60 | $897.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 65000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 195.6,
+          "quoted": "$195.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $65,000 | $0.00 | $195.60 | $429.60 | $663.60 | $897.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 65000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 429.6,
+          "quoted": "$429.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $65,000 | $0.00 | $195.60 | $429.60 | $663.60 | $897.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 65000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 663.6,
+          "quoted": "$663.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $65,000 | $0.00 | $195.60 | $429.60 | $663.60 | $897.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 65000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 897.6,
+          "quoted": "$897.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $70,000 | $0.00 | $0.00 | $179.60 | $413.60 | $647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 70000.0
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $70,000 | $0.00 | $0.00 | $179.60 | $413.60 | $647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 70000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $70,000 | $0.00 | $0.00 | $179.60 | $413.60 | $647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 70000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 179.6,
+          "quoted": "$179.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $70,000 | $0.00 | $0.00 | $179.60 | $413.60 | $647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 70000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 413.6,
+          "quoted": "$413.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $70,000 | $0.00 | $0.00 | $179.60 | $413.60 | $647.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 70000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 647.6,
+          "quoted": "$647.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $75,000 | $0.00 | $0.00 | $0.00 | $163.60 | $397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 75000.0
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $75,000 | $0.00 | $0.00 | $0.00 | $163.60 | $397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 75000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $75,000 | $0.00 | $0.00 | $0.00 | $163.60 | $397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 75000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $75,000 | $0.00 | $0.00 | $0.00 | $163.60 | $397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 75000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 163.6,
+          "quoted": "$163.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $75,000 | $0.00 | $0.00 | $0.00 | $163.60 | $397.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 75000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 397.6,
+          "quoted": "$397.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $80,000 | $0.00 | $0.00 | $0.00 | $0.00 | $147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 80000.0
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $80,000 | $0.00 | $0.00 | $0.00 | $0.00 | $147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 80000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $80,000 | $0.00 | $0.00 | $0.00 | $0.00 | $147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 80000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $80,000 | $0.00 | $0.00 | $0.00 | $0.00 | $147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 80000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $80,000 | $0.00 | $0.00 | $0.00 | $0.00 | $147.60",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 80000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 147.6,
+          "quoted": "$147.60"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $85,000 | $0.00 | $0.00 | $0.00 | $0.00 | $0.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 85000.0
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $85,000 | $0.00 | $0.00 | $0.00 | $0.00 | $0.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 85000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $85,000 | $0.00 | $0.00 | $0.00 | $0.00 | $0.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 85000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $85,000 | $0.00 | $0.00 | $0.00 | $0.00 | $0.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 85000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    },
+    {
+      "quote": "Married or Common-law: Adjusted family net income ($) | No children ($/Year) | 1 child ($/Year) | 2 children ($/Year) | 3 children ($/Year) | 4 children or more ($/Year) / $85,000 | $0.00 | $0.00 | $0.00 | $0.00 | $0.00",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 85000.0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            },
+            {
+              "birthDate": "2017-01-15"
+            },
+            {
+              "birthDate": "2018-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 0.0,
+          "quoted": "$0.00"
+        }
+      ]
+    }
+  ]
+}

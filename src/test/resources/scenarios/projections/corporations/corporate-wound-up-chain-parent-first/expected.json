@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.dividendsReceived.total": 20000,
+  "years[year=2026].corporations.holdco.nominal.netAssets": 120000,
+  "years[year=2026].corporations.holdco.nominal.tax.netIncome": 20000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.totalTax": 0,
+  "years[year=2026].corporations.midco.nominal.dividendsPaid.toCorporations.total": 10000,
+  "years[year=2026].corporations.subco.nominal.dividendsPaid.toCorporations.total": 10000,
+  "years[year=2026].corporations.subco.nominal.tax.schedule4.nonCapital.closing": 15000,
+  "years[year=2026].nominal.netWorth.total": 120000,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule4.nonCapital.closing": 15000
+}

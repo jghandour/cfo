@@ -1,0 +1,100 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2025-12-31",
+      "lifeExpectancy": 61
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": []
+  },
+  "incomes": [
+    {
+      "id": "dividend",
+      "personId": "p1",
+      "_type": "DIVIDEND",
+      "payerId": "holdco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 25000
+      },
+      "frequency": "SINGLE",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-12-31"
+      },
+      "toAccountId": "savings",
+      "dividendType": "NON_ELIGIBLE"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 1000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "savings",
+      "name": "Savings",
+      "_type": "SAVINGS",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 10000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-debt",
+          "name": "Due from Alex",
+          "_type": "DUE_FROM_SHAREHOLDER",
+          "shareholderId": "p1",
+          "advances": [
+            {
+              "year": 2025,
+              "amount": 20000
+            }
+          ],
+          "repayments": [
+            {
+              "date": "2026-12-31",
+              "amount": 20000,
+              "setOffAgainst": "dividend"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

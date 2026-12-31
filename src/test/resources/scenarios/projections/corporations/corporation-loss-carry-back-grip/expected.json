@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.tax.federal.smallBusinessDeduction": 95000,
+  "years[year=2026].corporations.opco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2026].corporations.opco.nominal.tax.taxableIncome": 600000,
+  "years[year=2026].nominal.income": 72000,
+  "years[year=2026].nominal.sources.income": 72000,
+  "years[year=2027].corporations.opco.nominal.tax.netIncome": -200000,
+  "years[year=2027].corporations.opco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2027].corporations.opco.nominal.tax.schedule53.grip": -72000,
+  "years[year=2028].corporations.opco.nominal.tax.federal.smallBusinessDeduction": 95000,
+  "years[year=2028].corporations.opco.nominal.tax.taxableIncome": 600000
+}

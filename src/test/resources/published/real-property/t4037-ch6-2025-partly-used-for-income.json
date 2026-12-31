@@ -1,0 +1,68 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4037 Capital Gains",
+    "edition": "2025",
+    "section": "Examples — Example 1: Disposing of a principal residence partly used for earning income",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html",
+    "read": "2026-12-22",
+    "stored": "t4037-2025.txt"
+  },
+  "quote": "You can now determine if you have a recapture of CCA or a terminal loss on the rented part of the building. The undepreciated capital cost (UCC) of the portion of the building used for rental purposes at the beginning of 2025 was $34,728. From the UCC, you subtract whichever is less: ● the selling price of the rented part of the building, minus the related outlays and expenses: $52,640 ($56,000 – $3,360) ● the purchase price of the rented part of the building: $37,500 UCC at the beginning of 2025 $ 34,728 Minus: Purchase price – 37,500 Recapture of CCA = $ (2,772) To help you complete the above calculations, you use the CCA schedule on the back of Form T776, Statement of Real Estate Rentals. You can now calculate your capital gain. To do this, you complete “Real estate, depreciable property and other properties” in Part 3 of Schedule 3, Capital Gains or Losses. You report the sale of the rental property in Part 3 as follows: Real estate, depreciable property, and other properties (see page 19) Property type (1) Year acquired (2) Proceeds of disposition (3) Adjusted cost base (4) Outlays and expenses (5) Gain or loss (col 2 minus col 3 and 4) Address or legal description Prov./Terr. Street, City (building) 1988 56,000 00 37,500 00 3,360 00 15,140 00 Street, City (land) 1988 14,000 00 12,500 00 840 00 660 00 Total proceeds of disposition 13599 70,000 00 Total gain or loss 13800 15,800 00",
+  "notes": "Duplex purchased in November 1988 for $125,000 (75% building = $93,750, 25% land = $31,250), 40% rented and 60% principal residence for all years owned, sold July 28, 2025 for $175,000 (80% building = $140,000, 20% land = $35,000) with $10,500 outlays and opening Class 1 UCC of $34,728.",
+  "request": {
+    "year": 2025,
+    "owner": {
+      "type": "INDIVIDUAL"
+    },
+    "properties": [
+      {
+        "id": "duplex",
+        "type": "HOUSING_UNIT",
+        "personalUse": true,
+        "acquisitionDate": "1988-11-01",
+        "adjustedCostBase": 125000,
+        "incomeUseShare": 0.4,
+        "building": {
+          "capitalCost": 93750,
+          "classId": "c1"
+        },
+        "disposition": {
+          "date": "2025-07-28",
+          "proceedsOfDisposition": 175000,
+          "outlaysAndExpenses": 10500,
+          "buildingProceeds": 140000
+        }
+      }
+    ],
+    "depreciableClasses": [
+      {
+        "id": "c1",
+        "classNumber": 1,
+        "undepreciatedCapitalCost": 34728
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "Recapture of CCA = $ (2,772)",
+      "path": "classes[0].recapturedCapitalCostAllowance",
+      "value": 2772
+    },
+    {
+      "as": "13599 70,000 00",
+      "path": "realEstateProceeds",
+      "value": 70000
+    },
+    {
+      "as": "13800 15,800 00",
+      "path": "realEstateGain",
+      "value": 15800
+    },
+    {
+      "as": "the purchase price of the rented part of the building: $37,500",
+      "path": "classes[0].proceedsOfDispositions",
+      "value": 37500
+    }
+  ]
+}

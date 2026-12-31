@@ -1,0 +1,46 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Income Tax Folio S3-F1-C1, Shareholder Loans and Debts",
+    "edition": "effective April 10, 2025 (page modified 2025-04-10)",
+    "section": "References to a tax year, ¶1.16, Example 1",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/folio-1-shares-shareholders-security-transactions/income-tax-folio-s3-f1-c1-shareholder-loans-debts.html",
+    "read": "2026-11-12"
+  },
+  "quote": "Example 1 Facts Taylor is the sole shareholder of Company A. Company A has a tax year that ends on June 30 each year. On November 30, Year 1, Taylor borrows $5,000 from Company A. Tax consequences Taylor, who is the borrower in this example, is an individual. The tax year of an individual is defined in paragraph 249(1)(c) to be a calendar year. The loan is made in Company A’s tax year that ends on June 30, Year 2. However, if subsection 15(2) applies, the loan is included in Taylor’s income for the tax year ended December 31, Year 1.",
+  "notes": "Year 1 is typed as 2025, the folio's edition year. The run is Year 1 from before the loan, so it's lent during the run, on November 30. The folio gives no repayment, so subsection 15(2) applies: with no repayment after the end, what's owed at the end of an advance whose window closes after it is income. The folio says the loan is made in Company A's tax year ending June 30, Year 2; its window closes one year after that year's end (s. 15(2.6), \"within one year after the end of the taxation year of the lender ... in which the loan was made\"), the law's figure beside the folio's. The folio gives no interest figure: included in income, it bears none (s. 80.4(3)(b)).",
+  "request": {
+    "startDate": "2025-01-01",
+    "endDate": "2025-12-31",
+    "lenderTaxYearEnd": "--06-30",
+    "advances": [
+      {
+        "year": 2025,
+        "date": "2025-11-30",
+        "amount": 5000
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "On November 30, Year 1, Taylor borrows $5,000",
+      "path": "advances[0].amount",
+      "value": 5000
+    },
+    {
+      "as": "the loan is included in Taylor’s income for the tax year ended December 31, Year 1",
+      "path": "advances[0].year",
+      "value": 2025
+    },
+    {
+      "as": "the loan is included in Taylor’s income",
+      "path": "advances[0].included",
+      "value": 5000
+    },
+    {
+      "as": "The loan is made in Company A’s tax year that ends on June 30, Year 2",
+      "path": "advances[0].windowCloses",
+      "value": "2027-06-30"
+    }
+  ]
+}

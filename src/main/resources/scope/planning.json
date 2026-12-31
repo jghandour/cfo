@@ -1,0 +1,175 @@
+{
+  "slug": "planning",
+  "entries": [
+    {
+      "id": "planning-inter-corporate-loan-settlement-and-interest",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "80" },
+        { "act": "INCOME_TAX_ACT", "section": "80.01" },
+        { "act": "INCOME_TAX_ACT", "section": "78(1)" },
+        { "act": "INCOME_TAX_ACT", "section": "20(1)(c)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Unpaid inter-corporate balances at closing emit INTER_CORPORATE_LOAN_NOT_REPAID without debt-forgiveness (s. 80/80.01) or bad-debt loss; interest is paid December 31 at the entered rate (taken as reasonable) with no s. 78(1) unpaid-interest inclusion and no s. 129(6)(a)(ii) lender expense tracing.",
+      "reason": "Debt forgiveness, unpaid-expense inclusions, and lender expense tracing between household CCPCs are out of scope."
+    },
+    {
+      "id": "planning-corporate-shareholder-loan-account-refusal",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.planning.corporation.model.KnownLoanShareholders$Validator",
+      "roadmap": null,
+      "behavior": "A shareholder loan account or due-from-shareholder debt naming a corporation is refused and pointed to interCorporateLoans.",
+      "reason": "Inter-corporate loans are modelled separately from individual shareholder loans."
+    },
+    {
+      "id": "planning-corporations-conventions-and-exclusions",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "74.4(3)(a)(ii)" },
+        { "act": "INCOME_TAX_ACT", "section": "249.1(7)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No actively trading holding-company TOSI, artificial GRIP designation purpose tax, s. 85 freeze/LCGE, mid-plan year-end changes (s. 249.1(7)), 52/53-week fiscal periods, declared year-end accrued bonuses, or redemptions of entered corporate-attribution transfer shares.",
+      "reason": "Out of scope for the projection's corporate model."
+    },
+    {
+      "id": "planning-off-calendar-acquisition-of-control",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "249(4)" },
+        { "act": "INCOME_TAX_ACT", "section": "256(7)(h)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.planning.projection.validation.YearEndHeirsRelated$Validator",
+      "roadmap": null,
+      "behavior": "Corporations with a taxYearEnd other than December 31 are refused when an unrelated heir, freeze, trust rollout, or trust beneficiary change could trigger a mid-year acquisition of control under ITA s. 249(4) / s. 256(7)(h) (YearEndHeirsRelated, YearEndNoFreeze, YearEndNoRollout, YearEndTrustBeneficiariesKept).",
+      "reason": "Acquisition-of-control short taxation years are out of scope."
+    },
+    {
+      "id": "planning-family-trust-exclusions",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "104(4)(b)(i)" },
+        { "act": "INCOME_TAX_ACT", "section": "122(2)" },
+        { "act": "INCOME_TAX_ACT", "section": "107(2)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.planning.projection.validation.TrustsCreatedInTime$Validator",
+      "roadmap": null,
+      "behavior": "Pre-1972 trusts (TrustsCreatedInTime), trust or non-plan corporate beneficiaries (KnownTrustReferences), corporate beneficiaries of alter ego or joint spousal trusts (LifetimeBenefitTrusts), and s. 107(2) rollouts to corporate capital beneficiaries (ValidTrustRollouts) are refused; fixed-share family trusts, non-resident trusts/beneficiaries, purchased beneficial interests, s. 104(18) minor accumulations, s. 104(14) preferred beneficiary elections, and s. 104(5.8) trust-to-trust transfers have no input field.",
+      "reason": "Out of scope for family trusts in the projection."
+    },
+    {
+      "id": "planning-closing-corporation-distributing-plan-shares",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "88(1)" },
+        { "act": "INCOME_TAX_ACT", "section": "69(5)(a)" },
+        { "act": "INCOME_TAX_ACT", "section": "84(2)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.planning.projection.validation.KnownCorporationReferences$Validator",
+      "roadmap": null,
+      "behavior": "A closing corporation holding shares of another plan corporation still open after its closing day without a sole 90%+ corporate holder (one corporation holding all its shares) is refused on closes.",
+      "reason": "Distributing another plan corporation's shares at mid-year fair market value outside a wholly owned s. 88(1) wind-up is not modelled."
+    },
+    {
+      "id": "planning-earlier-estate-holding-part",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.planning.projection.EarlierEstates",
+      "roadmap": null,
+      "behavior": "An earlier death's estate holding part of a plan corporation through a holding corporation being wound up, a redeeming corporation holding another plan corporation's shares, or one corporation redeeming two earlier estates' shares is refused; sales to other holders, in-kind distributions to heirs, and non-FMV redemption prices have no input field.",
+      "reason": "Earlier-estate partial share redemptions are limited to direct redemptions by a single non-parent corporation at FMV on the day after the death year."
+    },
+    {
+      "id": "planning-infirm-adult-dependant-apart",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.planning.projection.validation.DependantsShareableApart$Validator",
+      "roadmap": null,
+      "behavior": "Two taxpayers who are not a couple in a year cannot share an infirm adult dependant (18 or older) in the plan.",
+      "reason": "Out of scope unless a plan requires splitting an infirm adult dependant between non-spouses."
+    },
+    {
+      "id": "planning-mid-year-deaths",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "104(23)(d)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Every plan death occurs on December 31 of the taxpayer's lifeExpectancy year; no plan field accepts a mid-year death date, so mid-year death transitions and GRE stub-period elections are not reached in projections.",
+      "reason": "The projection models deaths at year-end (standalone calculators continue to accept any death date)."
+    },
+    {
+      "id": "planning-separation-beyond-separated-year",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "118(5)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Separation stops spousal splitting, CPP sharing, spouse amount, spousal RRSP attribution, and death rollovers, but the plan has no fields for property division (s. 73(1), 146(16)), new CPP credit splits, or support payments.",
+      "reason": "Post-separation property division and support payments are out of scope."
+    },
+    {
+      "id": "planning-estates-and-wills-leave-outs",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "122(3)" },
+        { "act": "ONTARIO_SUCCESSION_LAW_REFORM_ACT", "section": "45" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Every taxpayer is assumed to have a will leaving sole property to their spouse; CRA s. 160/160.2 transferee recovery, intestacy shares, testamentary trusts (including qualified disability trusts), out-of-province real-estate lex situs, and dependant support claims have no input field.",
+      "reason": "Out of scope for household estate projections."
+    },
+    {
+      "id": "planning-projection-leave-outs",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Unrelated co-habitants (outside CPP's cohabitation test), spousal attribution on gifts to minors (s. 74.1(2)) or fair-value sales (s. 74.5(1)), and permanent life insurance cash-value growth, surrenders, or policy loans have no input field.",
+      "reason": "Out of scope for the projection model."
+    }
+  ]
+}

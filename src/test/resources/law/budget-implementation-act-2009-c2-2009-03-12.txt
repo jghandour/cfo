@@ -1,0 +1,26 @@
+Source: https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2009_2/FullText.html
+Act: BUDGET_IMPLEMENTATION_ACT_2009_C2
+Version: S.C. 2009, c. 2, assented to 2009-03-12
+Downloaded: 2026-12-11
+Note: This is not the official version of the law. It is a plain-text copy made from the Justice Laws Website (Department of Justice Canada) under the Reproduction of Federal Law Order, for checking this project's citations; for the official text, consult the Justice Laws Website or the Canada Gazette.
+Contents: an extract of section 37 (s. 122.51(1), paragraph (c) of the definition eligible individual: $2,500), with its application subsection; the amendment history left out
+----------------------------------------------------------------------
+
+37. (1) Paragraph (c) of the definition “eligible individual” in subsection 122.51(1) of the Act is replaced by the following:
+
+-
+(c) the total of whose incomes for the year from the following sources is at least $2,500:
+
+-
+(i) offices and employments (computed without reference to paragraph 6(1)(f)),
+
+-
+(ii) businesses each of which is a business carried on by the individual either alone or as a partner actively engaged in the business, and
+
+-
+(iii) the program established under the Wage Earner Protection Program Act.
+
+-
+(2) Subsection (1) applies to the 2008 and subsequent taxation years.
+
+-

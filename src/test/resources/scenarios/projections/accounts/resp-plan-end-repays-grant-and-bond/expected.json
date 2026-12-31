@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.accounts.resp.nominal.closing": 0,
+  "years[year=2026].household.accounts.resp.nominal.withdrawals": 30000,
+  "years[year=2026].nominal.sources.requiredWithdrawals": 5000,
+  "years[year=2026].household.taxes.alex.nominal.income.otherIncome": 15000,
+  "years[year=2026].household.taxes.alex.nominal.respAipAdditionalTax": 3000
+}

@@ -1,0 +1,49 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Participating in your FHSAs",
+    "edition": "2026",
+    "section": "Example – Your excess FHSA amount impacts your FHSA participation room for future years (Karla)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account/contributing-your-fhsa.html",
+    "read": "2026-12-01"
+  },
+  "quote": "Karla opened an FHSA on November 14, 2026. Karla contributed $8,000 to her FHSA on November 15, 2026 and transferred $5,000 from her RRSP to her FHSA on December 2, 2026. Karla's total contributions and transfers to her FHSA was $13,000, which was more than her $8,000 FHSA participation room for 2026. This created an excess FHSA amount of $5,000 for December 2026. Karla's FHSA participation room for 2027 is $3,000.",
+  "cases": [
+    {
+      "name": "2026",
+      "request": {
+        "year": 2026,
+        "birthDate": "1995-01-01",
+        "firstOpenedYear": 2026,
+        "contributions": [
+          { "date": "2026-11-15", "amount": 8000 }
+        ],
+        "transfersFromRrsp": [
+          { "date": "2026-12-02", "amount": 5000 }
+        ]
+      },
+      "expected": {
+        "excessTax.participationRoom": { "value": 8000, "as": "$8,000" },
+        "excessTax.months[11].highestExcess": { "value": 5000, "as": "$5,000" },
+        "excessTax.yearEndExcess": { "value": 5000, "as": "$5,000" }
+      }
+    },
+    {
+      "name": "2027",
+      "request": {
+        "year": 2027,
+        "birthDate": "1995-01-01",
+        "firstOpenedYear": 2026,
+        "priorYearEndExcess": 5000,
+        "priorTotalAnnualLimits": 3000,
+        "priorTotalDeductions": 3000,
+        "priorRrspTransfersIn": 5000,
+        "priorAnnualLimitCarryoverB": 5000,
+        "unusedContributions": 5000
+      },
+      "expected": {
+        "excessTax.participationRoom": { "value": 3000, "as": "$3,000" }
+      }
+    }
+  ]
+}

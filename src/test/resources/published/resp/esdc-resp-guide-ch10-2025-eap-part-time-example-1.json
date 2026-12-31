@@ -1,0 +1,147 @@
+{
+  "source": {
+    "publisher": "Employment and Social Development Canada",
+    "document": "Registered Education Savings Plan provider user guide, Chapter 10: Post-secondary education and education assistance payment",
+    "edition": "version 4.0 (page modified 2025-09-18)",
+    "section": "10.4.2.1. Example 1",
+    "url": "https://www.canada.ca/en/employment-social-development/services/student-financial-aid/education-savings/resp/resp-promoters/user-guide/chapter-10.html",
+    "read": "2026-12-11",
+    "stored": "esdc-resp-guide-ch10-eap-2025-09.txt"
+  },
+  "quote": "Promoters must assess each EAP request individually to determine whether it exceeds the $4,000 limit for part‑time studies: - September 10: The request for $1,000 on September 10 is approved, because it does not exceed the $4,000 limit (there were no previous EAP requests) - October 22: The request for $200 on October 22 is approved, because only 2 EAP requests are within a 13-week period and their sum ($1,000 + $200 = $1,200) does not exceed $4,000 - December 17: The request for $1,300 on December 17 is approved, because only 2 EAP requests are within a 13-week period and their sum ($1,300 + $200 = $1,500) does not exceed $4,000 - February 4: The request for $1,200 on February 4 is approved, because only 2 EAP requests are within a 13-week period and their sum ($1,300 + $1,200 = $2,500) does not exceed $4,000 - March 10: The request for $3,000 on March 10 is refused, because there would be 3 EAP requests within that 13-week period and their sum ($1,300 + $1,200 + $3,000 = $5,500) would exceed the $4,000 limit",
+  "notes": "Each approved request of Example 1 (a 17-year-old in a part-time specified educational program, prior EAPs carried via otherEaps; 2025–2026, after the $4,000 limit came into force on March 28, 2023). The 2025 cases give 0 for prior contributions before age 16 as required at age 17 (CESR s. 4(1)(c)). The plan's 13-week limit is $4,000; March 10's refused $3,000 request is covered by RespCalculatorTest.",
+  "cases": [
+    {
+      "name": "September 10",
+      "request": {
+        "year": 2025,
+        "birthDate": "2008-01-01",
+        "contributionsBeforeYearOf16NotWithdrawn": 0,
+        "yearsWithMin100BeforeAge16": 0,
+        "beneficiaryEligibleForEap": true,
+        "accumulatedIncomeBalance": 10000,
+        "withdrawals": [
+          {
+            "date": "2025-09-10",
+            "amount": 1000,
+            "type": "EAP",
+            "program": "SPECIFIED"
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$1,000",
+          "path": "eapApportionment.totalEap"
+        },
+        {
+          "as": "$4,000",
+          "path": "planLimits.eapThirteenWeekLimit"
+        }
+      ]
+    },
+    {
+      "name": "October 22",
+      "request": {
+        "year": 2025,
+        "birthDate": "2008-01-01",
+        "contributionsBeforeYearOf16NotWithdrawn": 0,
+        "yearsWithMin100BeforeAge16": 0,
+        "beneficiaryEligibleForEap": true,
+        "accumulatedIncomeBalance": 10000,
+        "otherEaps": [
+          {
+            "date": "2025-09-10",
+            "amount": 1000
+          }
+        ],
+        "withdrawals": [
+          {
+            "date": "2025-10-22",
+            "amount": 200,
+            "type": "EAP",
+            "program": "SPECIFIED"
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$200",
+          "path": "eapApportionment.totalEap"
+        }
+      ]
+    },
+    {
+      "name": "December 17",
+      "request": {
+        "year": 2025,
+        "birthDate": "2008-01-01",
+        "contributionsBeforeYearOf16NotWithdrawn": 0,
+        "yearsWithMin100BeforeAge16": 0,
+        "beneficiaryEligibleForEap": true,
+        "accumulatedIncomeBalance": 10000,
+        "otherEaps": [
+          {
+            "date": "2025-09-10",
+            "amount": 1000
+          },
+          {
+            "date": "2025-10-22",
+            "amount": 200
+          }
+        ],
+        "withdrawals": [
+          {
+            "date": "2025-12-17",
+            "amount": 1300,
+            "type": "EAP",
+            "program": "SPECIFIED"
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$1,300",
+          "path": "eapApportionment.totalEap"
+        }
+      ]
+    },
+    {
+      "name": "February 4",
+      "request": {
+        "year": 2026,
+        "birthDate": "2008-01-01",
+        "beneficiaryEligibleForEap": true,
+        "accumulatedIncomeBalance": 10000,
+        "otherEaps": [
+          {
+            "date": "2025-09-10",
+            "amount": 1000
+          },
+          {
+            "date": "2025-10-22",
+            "amount": 200
+          },
+          {
+            "date": "2025-12-17",
+            "amount": 1300
+          }
+        ],
+        "withdrawals": [
+          {
+            "date": "2026-02-04",
+            "amount": 1200,
+            "type": "EAP",
+            "program": "SPECIFIED"
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$1,200",
+          "path": "eapApportionment.totalEap"
+        }
+      ]
+    }
+  ]
+}

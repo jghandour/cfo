@@ -1,0 +1,1017 @@
+{
+  "source": {
+    "publisher": "Financial Services Regulatory Authority of Ontario",
+    "document": "PE0196INF, Life Income Fund (LIF) and Locked-In Retirement Income Fund (LRIF) Maximum Annual Income Payment Amount Table",
+    "edition": "effective January 1, 2021",
+    "section": "Appendix A: maximum annual income payment amount table for an Ontario LIF or LRIF",
+    "url": "https://www.fsrao.ca/industry/pensions/regulatory-framework/guidance-pensions/life-income-fund-lif-and-locked-retirement-income-fund-lrif-maximum-annual-income-payment-amount-table",
+    "read": "2026-10-31, through the Internet Archive's copy of 2026-02-20 (FSRA's site refuses downloads)"
+  },
+  "notes": [
+    "The table holds for any year while the November V122487 yield stays under 6% (Reg. 909 Schedule 1.1 s. 6(2): 6% a year for the first 15 years at least), as for 2026 (3.49%).",
+    "By \"Age attained during year\", the request's ageAtYearEnd, its age on January 1 one less (a birthday after January 1); the second column is the years to the end of the year of 90.",
+    "Each percentage is published to five decimals: the engine's maximum on $10,000,000 is rounded half up to the dollar (decimals 0) before it is compared."
+  ],
+  "cases": [
+    {
+      "quote": "41 50 5.98531%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 40,
+        "ageAtYearEnd": 41,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 598531,
+          "quoted": "5.98531%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "42 49 6.00600%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 41,
+        "ageAtYearEnd": 42,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 600600,
+          "quoted": "6.00600%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "43 48 6.02808%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 42,
+        "ageAtYearEnd": 43,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 602808,
+          "quoted": "6.02808%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "44 47 6.05167%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 43,
+        "ageAtYearEnd": 44,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 605167,
+          "quoted": "6.05167%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "45 46 6.07687%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 44,
+        "ageAtYearEnd": 45,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 607687,
+          "quoted": "6.07687%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "46 45 6.10382%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 45,
+        "ageAtYearEnd": 46,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 610382,
+          "quoted": "6.10382%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "47 44 6.13265%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 46,
+        "ageAtYearEnd": 47,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 613265,
+          "quoted": "6.13265%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "48 43 6.16350%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 47,
+        "ageAtYearEnd": 48,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 616350,
+          "quoted": "6.16350%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "49 42 6.19655%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 48,
+        "ageAtYearEnd": 49,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 619655,
+          "quoted": "6.19655%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "50 41 6.23197%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 49,
+        "ageAtYearEnd": 50,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 623197,
+          "quoted": "6.23197%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "51 40 6.26996%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 50,
+        "ageAtYearEnd": 51,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 626996,
+          "quoted": "6.26996%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "52 39 6.31073%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 51,
+        "ageAtYearEnd": 52,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 631073,
+          "quoted": "6.31073%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "53 38 6.35454%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 52,
+        "ageAtYearEnd": 53,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 635454,
+          "quoted": "6.35454%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "54 37 6.40164%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 53,
+        "ageAtYearEnd": 54,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 640164,
+          "quoted": "6.40164%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "55 36 6.45234%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 54,
+        "ageAtYearEnd": 55,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 645234,
+          "quoted": "6.45234%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "56 35 6.50697%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 55,
+        "ageAtYearEnd": 56,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 650697,
+          "quoted": "6.50697%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "57 34 6.56589%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 56,
+        "ageAtYearEnd": 57,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 656589,
+          "quoted": "6.56589%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "58 33 6.62952%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 57,
+        "ageAtYearEnd": 58,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 662952,
+          "quoted": "6.62952%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "59 32 6.69833%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 58,
+        "ageAtYearEnd": 59,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 669833,
+          "quoted": "6.69833%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "60 31 6.77285%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 59,
+        "ageAtYearEnd": 60,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 677285,
+          "quoted": "6.77285%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "61 30 6.85367%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 60,
+        "ageAtYearEnd": 61,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 685367,
+          "quoted": "6.85367%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "62 29 6.94147%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 61,
+        "ageAtYearEnd": 62,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 694147,
+          "quoted": "6.94147%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "63 28 7.03703%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 62,
+        "ageAtYearEnd": 63,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 703703,
+          "quoted": "7.03703%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "64 27 7.14124%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 63,
+        "ageAtYearEnd": 64,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 714124,
+          "quoted": "7.14124%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "65 26 7.25513%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 64,
+        "ageAtYearEnd": 65,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 725513,
+          "quoted": "7.25513%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "66 25 7.37988%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 65,
+        "ageAtYearEnd": 66,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 737988,
+          "quoted": "7.37988%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "67 24 7.51689%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 66,
+        "ageAtYearEnd": 67,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 751689,
+          "quoted": "7.51689%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "68 23 7.66778%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 67,
+        "ageAtYearEnd": 68,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 766778,
+          "quoted": "7.66778%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "69 22 7.83449%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 68,
+        "ageAtYearEnd": 69,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 783449,
+          "quoted": "7.83449%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "70 21 8.01930%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 69,
+        "ageAtYearEnd": 70,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 801930,
+          "quoted": "8.01930%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "71 20 8.22496%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 70,
+        "ageAtYearEnd": 71,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 822496,
+          "quoted": "8.22496%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "72 19 8.45480%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 71,
+        "ageAtYearEnd": 72,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 845480,
+          "quoted": "8.45480%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "73 18 8.71288%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 72,
+        "ageAtYearEnd": 73,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 871288,
+          "quoted": "8.71288%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "74 17 9.00423%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 73,
+        "ageAtYearEnd": 74,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 900423,
+          "quoted": "9.00423%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "75 16 9.33511%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 74,
+        "ageAtYearEnd": 75,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 933511,
+          "quoted": "9.33511%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "76 15 9.71347%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 75,
+        "ageAtYearEnd": 76,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 971347,
+          "quoted": "9.71347%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "77 14 10.14952%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 76,
+        "ageAtYearEnd": 77,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 1014952,
+          "quoted": "10.14952%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "78 13 10.65661%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 77,
+        "ageAtYearEnd": 78,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 1065661,
+          "quoted": "10.65661%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "79 12 11.25255%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 78,
+        "ageAtYearEnd": 79,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 1125255,
+          "quoted": "11.25255%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "80 11 11.96160%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 79,
+        "ageAtYearEnd": 80,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 1196160,
+          "quoted": "11.96160%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "81 10 12.81773%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 80,
+        "ageAtYearEnd": 81,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 1281773,
+          "quoted": "12.81773%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "82 9 13.87002%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 81,
+        "ageAtYearEnd": 82,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 1387002,
+          "quoted": "13.87002%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "83 8 15.19207%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 82,
+        "ageAtYearEnd": 83,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 1519207,
+          "quoted": "15.19207%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "84 7 16.89953%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 83,
+        "ageAtYearEnd": 84,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 1689953,
+          "quoted": "16.89953%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "85 6 19.18515%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 84,
+        "ageAtYearEnd": 85,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 1918515,
+          "quoted": "19.18515%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "86 5 22.39589%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 85,
+        "ageAtYearEnd": 86,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 2239589,
+          "quoted": "22.39589%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "87 4 27.22561%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 86,
+        "ageAtYearEnd": 87,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 2722561,
+          "quoted": "27.22561%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "88 3 35.29338%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 87,
+        "ageAtYearEnd": 88,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 3529338,
+          "quoted": "35.29338%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "89 2 51.45631%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 88,
+        "ageAtYearEnd": 89,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 5145631,
+          "quoted": "51.45631%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    },
+    {
+      "quote": "90 1 100.00000%",
+      "request": {
+        "year": 2026,
+        "_type": "LIF",
+        "jurisdiction": "ON",
+        "age": 89,
+        "ageAtYearEnd": 90,
+        "balance": 10000000
+      },
+      "expected": [
+        {
+          "path": "/maximum/amount",
+          "value": 10000000,
+          "quoted": "100.00000%",
+          "decimals": 0,
+          "reads": "the percentage of $10,000,000, to its five decimals: to the dollar"
+        }
+      ]
+    }
+  ]
+}

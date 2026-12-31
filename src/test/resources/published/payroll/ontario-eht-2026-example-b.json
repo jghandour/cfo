@@ -1,0 +1,66 @@
+{
+  "source": {
+    "publisher": "Ontario Ministry of Finance",
+    "document": "Employer Health Tax (EHT)",
+    "edition": "ontario.ca guide, read 2026-11-01",
+    "url": "https://www.ontario.ca/document/employer-health-tax-eht",
+    "read": "2026-11-01",
+    "section": "\"Tax rates and how to calculate EHT\", Example (b)"
+  },
+  "notes": [
+    "$43,750 a quarter, the employer not eligible for the exemption (payrollTaxExemption nil)."
+  ],
+  "quote": "Example (b): An employer with $175,000 of Ontario payroll who is not eligible to claim any exemption would use a tax rate of 0.98%. The EHT calculation would be: $175,000 (total Ontario remuneration) multiplied by 0.98% (tax rate) is $1,715 EHT owing.",
+  "request": {
+    "payrollTax": {
+      "eligible": false
+    },
+    "employees": [
+      {
+        "pays": [
+          {
+            "year": 2026,
+            "frequency": "QUARTERLY",
+            "grossPay": 43750,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "QUARTERLY",
+            "grossPay": 43750,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "QUARTERLY",
+            "grossPay": 43750,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "QUARTERLY",
+            "grossPay": 43750,
+            "age": 40
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/payrollTax/remuneration",
+      "value": 175000,
+      "quoted": "$175,000 (total Ontario remuneration)"
+    },
+    {
+      "path": "/payrollTax/rate",
+      "value": 0.0098,
+      "quoted": "0.98% (tax rate)"
+    },
+    {
+      "path": "/payrollTax/tax",
+      "value": 1715,
+      "quoted": "$1,715 EHT owing"
+    }
+  ]
+}

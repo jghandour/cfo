@@ -1,0 +1,13 @@
+com.jagsits.financial.common.Money$PositiveOrZeroValidator
+com.jagsits.financial.common.Money$PositiveValidator
+com.jagsits.financial.common.Rate$PositiveOrZeroValidator
+com.jagsits.financial.common.Rate$DecimalMinValidator
+com.jagsits.financial.common.Rate$DecimalMaxValidator
+com.jagsits.financial.common.Rate$DigitsValidator
+com.jagsits.financial.common.Years$MinValidator
+com.jagsits.financial.common.Years$MaxValidator
+com.jagsits.financial.common.id.Id$NotBlankValidator
+com.jagsits.financial.common.Factor$DecimalMinValidator
+com.jagsits.financial.common.Factor$DecimalMaxValidator
+com.jagsits.financial.common.UnitPrice$PositiveOrZeroValidator
+com.jagsits.financial.planning.projection.validation.PlanReferenceValidator

@@ -1,0 +1,10 @@
+{
+  "act": "INCOME_TAX_ACT",
+  "area": "hst",
+  "provisions": [
+    "13(7)(g)",
+    "13(7)(h)",
+    "13(7)(i)"
+  ],
+  "pending": []
+}

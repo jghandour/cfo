@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.withdrawals": 21739.1,
+  "years[year=2026].corporations.holdco.nominal.dividendsPaid.toPeople.total": 21739.1,
+  "years[year=2026].corporations.holdco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 13043.46,
+  "years[year=2026].household.taxes.p1.nominal.t5Slips[payerId=holdco].nonEligibleDividends": 13043.46,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 20000,
+  "years[year=2026].nominal.income": 4347.82,
+  "years[year=2026].nominal.sources.income": 4347.82,
+  "years[year=2027].corporations.holdco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2027].household.taxes.p1.nominal.taxableIncome": 20000
+}

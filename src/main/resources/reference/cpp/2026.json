@@ -1,0 +1,71 @@
+{
+  "year": 2026,
+  "status": "verified",
+  "notes": {
+    "indexing": "A projected year's YMPE is last year's before rounding \u00d7 the plan's wage growth, rounded down to $100 (CPP s. 18(2)-(3)); its YAMPE is 1.14 \u00d7 that YMPE, rounded down to $100 (s. 18.1). The chain starts from 2026's YMPE before rounding, $74,696.54 (T4127 Table 8.3), as s. 18(1)(c) takes the preceding year's 'calculated without reference to subsections (2) and (3)'.",
+    "general": [
+      "Self-employed pay both employee and employer shares (double the rates).",
+      "The employer contributes the same amount as the employee (employerFactor 1.0; CRA: 'you also have to pay the employer's share of CPP contributions')",
+      "Benefit amounts (maximum pension at 65, OAS) belong with the CPP/OAS step and are not captured here."
+    ],
+    "maxEmployeeContributions": {
+      "base": 3519.45,
+      "firstAdditional": 711.0,
+      "total": 4230.45,
+      "secondAdditional": 416.0
+    },
+    "employeeRates.total": 0.0595
+  },
+  "ympe": 74600,
+  "ympeBeforeRounding": 74696.54,
+  "yampe": 85000,
+  "contributionStartAge": 18,
+  "contributionEndAge": 70,
+  "stopElectionAge": 65,
+  "yampeFactor": 1.14,
+  "indexing": {
+    "ratioDecimals": null,
+    "roundTo": 100,
+    "rounding": "DOWN"
+  },
+  "basicExemption": 3500,
+  "employeeRates": {
+    "baseRate": 0.0495,
+    "firstAdditionalRate": 0.01,
+    "secondAdditionalRate": 0.04
+  },
+  "employerFactor": 1.0,
+  "actualBaseContributionShare": 0.831933,
+  "sources": [
+    {
+      "name": "CRA Schedule 8, 5000-S8 E (25) Part 3, line 9 (2026's form not yet published; the rates it divides by are unchanged): the actual base contributions are box 16 \u00d7 83.1933%, the form's figure (the CPP Act sets what ss. 8(1) and (1.1) require, not how one deduction of both divides)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-s8/5000-s8-25e.pdf",
+      "retrieved": "2026-11-18"
+    },
+    {
+      "name": "Interpretation Act s.30 and s.28 (an age, contributionStartAge's and contributionEndAge's, is attained at the commencement of the birthday's anniversary; one born February 29 reaches it on February 28 in a common year, as a period of months ends on a shorter month's last day)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-21/section-30.html",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "CRA T4127 Payroll Deductions Formulas (Jan 1, 2026), Tables 8.3-8.6 (Table 8.3's YMPE Before Rounding, 74,696.54, read 2026-11-01)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+      "retrieved": "2026-10-10"
+    }
+,
+    {
+      "name": "Canada Pension Plan s.18 (YMPE: preceding year's before rounding \u00d7 the wage ratio, the next multiple of $100 below) and s.18.1 (YAMPE: 1.14 \u00d7 the YMPE after 2025, the next multiple of $100 below)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-18.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Canada Pension Plan ss. 11.1(2) and 11.2, Schedules 1 and 2: the contribution rates (4.95%; the first additional 1% and the second 4% from 2024; employers the same)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/FullText.html",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Canada Pension Plan s. 12(1)(c): the election to stop contributing excludes pay received after the employee reaches 65 (stopElectionAge) while a retirement pension is payable",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-12.html",
+      "retrieved": "2026-11-01"
+    }  ]
+}

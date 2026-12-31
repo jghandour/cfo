@@ -1,0 +1,9 @@
+{
+  "years[year=2026].household.accounts.investments.nominal.income": 50000,
+  "years[year=2026].household.accounts.investments.nominal.adjustedCostBase": 1050000,
+  "years[year=2026].household.taxes.p1.nominal.carryingCharges": 1000,
+  "years[year=2026].household.taxes.p2.nominal.carryingCharges": 1000,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 24000,
+  "years[year=2026].household.taxes.p2.nominal.netIncome": 24000,
+  "years[year=2026].nominal.spending": 2000
+}

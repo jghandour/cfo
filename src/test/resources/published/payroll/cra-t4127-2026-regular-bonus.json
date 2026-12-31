@@ -1,0 +1,193 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4127 Payroll Deductions Formulas",
+    "edition": "122nd edition, effective January 1, 2026 (page details 2025-11-19)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4127-payroll-deductions-formulas/t4127-jan/t4127-jan-payroll-deductions-formulas-computer-programs.html",
+    "read": "2026-11-01",
+    "section": "Chapter 4, \"Tax calculation formulas for bonuses, retroactive pay increases, and other non-periodic payments\", \"Example for regular bonus calculation method\""
+  },
+  "notes": [
+    "T4127's July 2026 edition (123rd) changes only British Columbia, Newfoundland and Labrador and Prince Edward Island, so the example holds for all of 2026.",
+    "The example gives the CPP and EI year to date only through K2 ($89.25 of base CPP on the earlier bonus, $55.50 a pay; EI $24.45 and $16.30): 29 pays of $55.50 and the $89.25 is $1,698.75, EI 29 x $16.30 + $24.45 = $497.15. It gives no age: 40 contributes. It works the federal tax only, so TB, which the response gives with Ontario's part, isn't compared.",
+    "As a year of payroll: this pay and the 22 after it, the twenty-three the example says remain, after its year to date of the twenty-nine passed."
+  ],
+  "quote": "In this example, an employee receives a weekly salary of $1,000. There is a $2,500 bonus that is payable in the current pay period. Twenty-nine pay periods have passed and twenty-three pay periods remain in the year. Year-to-date income is $30,500, which includes a one-time bonus of $1,500 that was previously paid. The employee received $14.60 of CPP deductions for additional contributions (F5BYTD) on the $1,500 bonus payment that was previously received. C = 0.0595 × ($3,500 – ($3,500/52)) = $204.25 F5 = C × (0.0100/0.0595) + C2 = $204.25 × (0.0100/0.0595) + $0 = $34.33 F5A = $34.33 × (($3,500 - $2,500)/$3,500) = $9.81 F5B = $34.33 × ($2,500/$3,500) = $24.52 Step 1 A = Annual taxable income with the non-periodic payment payable now = ([P × (I – F – F2 – F5A – U1)] – HD – F1) + (B – F3 – F5B) + (B1 – F4 – F5BYTD) = (52 × ($1,000 – $9.81)) + ($2,500 – $24.52) + ($1,500 – $14.60) = $55,450.76",
+  "request": {
+    "employees": [
+      {
+        "yearToDate": {
+          "pensionableEarnings": 30500,
+          "cpp": 1698.75,
+          "eiPremiums": 497.15,
+          "bonuses": 1500,
+          "bonusesEnhancedCpp": 14.6
+        },
+        "pays": [
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "bonus": 2500,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1000,
+            "age": 40
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/employees/0/pays/0/cpp",
+      "value": 204.25,
+      "quoted": "C = 0.0595 × ($3,500 – ($3,500/52)) = $204.25"
+    },
+    {
+      "path": "/employees/0/pays/0/bonusEnhancedCpp",
+      "value": 24.52,
+      "quoted": "F5B = $34.33 × ($2,500/$3,500) = $24.52"
+    },
+    {
+      "path": "/employees/0/pays/0/tax/annualTaxableIncome",
+      "value": 51489.88,
+      "quoted": "F5A = $34.33 × (($3,500 - $2,500)/$3,500) = $9.81",
+      "reads": "A without the bonus: 52 × ($1,000 – $9.81), the first term of step 1's A"
+    },
+    {
+      "path": "/employees/0/pays/0/tax/annualTaxableIncomeWithBonus",
+      "value": 55450.76,
+      "quoted": "(52 × ($1,000 – $9.81)) + ($2,500 – $24.52) + ($1,500 – $14.60) = $55,450.76"
+    }
+  ]
+}

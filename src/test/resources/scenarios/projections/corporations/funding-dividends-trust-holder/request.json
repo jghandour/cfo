@@ -1,0 +1,124 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 60
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kid",
+      "name": "Sam",
+      "birthDate": "2010-01-01"
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "living",
+        "name": "Living",
+        "amount": {
+          "_type": "FIXED",
+          "value": 100000
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-01-01"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "drawdown": {
+    "sources": [
+      {
+        "_type": "DIVIDENDS",
+        "corporationId": "holdco",
+        "pool": "CAPITAL_DIVIDEND_ACCOUNT"
+      }
+    ]
+  },
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true,
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 50
+            }
+          ]
+        },
+        {
+          "holderId": "family-trust",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 50
+            }
+          ]
+        }
+      ],
+      "opening": {
+        "notional": {
+          "cda": 500000
+        }
+      },
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 500000,
+          "annualReturnRate": 0
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        }
+      ]
+    }
+  ],
+  "trusts": [
+    {
+      "id": "family-trust",
+      "name": "Family trust",
+      "created": "2026-01-01",
+      "beneficiaries": [
+        {
+          "beneficiaryId": "kid"
+        }
+      ],
+      "allocation": {
+        "_type": "KEEP"
+      }
+    }
+  ]
+}

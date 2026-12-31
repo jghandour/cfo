@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 98873,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 13113.74,
+  "years[year=2026].household.taxes.p1.nominal.provincial.surtax": 25.79,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 19836.49,
+  "summary.estates[nominal.personId=p1].nominal.charitableGiftsByWill": 60000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 120000
+}

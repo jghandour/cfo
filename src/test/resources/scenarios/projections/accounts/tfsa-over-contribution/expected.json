@@ -1,0 +1,6 @@
+{
+  "years[year=2026].household.accounts.tfsa.nominal.withdrawals": 6000,
+  "years[year=2026].household.contributionRoom.p1.nominal.tfsa.excess": 14000,
+  "years[year=2026].household.contributionRoom.p1.nominal.tfsa.overContributionTax": 1920,
+  "years[year=2026].household.contributionRoom.p1.nominal.tfsa.roomRemaining": -20000
+}

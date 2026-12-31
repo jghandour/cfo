@@ -1,0 +1,455 @@
+{
+  "_type": "ONE_START",
+  "asOfYear": 2026,
+  "death": {
+    "deathBenefit": 2500,
+    "qualification": {
+      "_type": "ASSUMED",
+      "qualifies": true
+    },
+    "survivorPension": [
+      {
+        "disabilityPension": 0,
+        "month": "2026-06",
+        "paid": 508.17,
+        "reduction": 180,
+        "retirementPension": 576.8
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2026-07",
+        "paid": 508.17,
+        "reduction": 180,
+        "retirementPension": 576.8
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2026-08",
+        "paid": 508.17,
+        "reduction": 180,
+        "retirementPension": 576.8
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2026-09",
+        "paid": 508.17,
+        "reduction": 180,
+        "retirementPension": 576.8
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2026-10",
+        "paid": 508.17,
+        "reduction": 180,
+        "retirementPension": 576.8
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2026-11",
+        "paid": 508.17,
+        "reduction": 180,
+        "retirementPension": 576.8
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2026-12",
+        "paid": 508.17,
+        "reduction": 180,
+        "retirementPension": 576.8
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2027-01",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2027-02",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2027-03",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2027-04",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2027-05",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2027-06",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2027-07",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2027-08",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2027-09",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2027-10",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2027-11",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2027-12",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2028-01",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2028-02",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2028-03",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2028-04",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2028-05",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2028-06",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2028-07",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2028-08",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2028-09",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2028-10",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2028-11",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2028-12",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2029-01",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2029-02",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2029-03",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2029-04",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2029-05",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2029-06",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2029-07",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2029-08",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2029-09",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2029-10",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2029-11",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2029-12",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2030-01",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2030-02",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2030-03",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2030-04",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2030-05",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2030-06",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2030-07",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2030-08",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2030-09",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2030-10",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2030-11",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2030-12",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2031-01",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2031-02",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2031-03",
+        "paid": 521.89,
+        "reduction": 184.86,
+        "retirementPension": 592.37
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2031-04",
+        "paid": 443.66,
+        "reduction": 295.78,
+        "retirementPension": 632.3
+      }
+    ]
+  },
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CPP_PENSION"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "YMPE_HISTORY"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "inPay": {
+    "2026-04": 1200
+  },
+  "pension": {
+    "_type": "ESTIMATE",
+    "adjustmentFactor": 1,
+    "base": 1200,
+    "firstPayment": "2026-04",
+    "nominal": {
+      "monthly": 1200,
+      "yearly": 14400
+    },
+    "startAge": 65
+  }
+}

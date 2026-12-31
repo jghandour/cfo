@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.deemedInterest.nominal.p1": 9300,
+  "years[year=2026].household.taxes.p1.nominal.provincial.total": 186,
+  "years[year=2026].household.taxes.p1.nominal.taxableDividends": 13800,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 186,
+  "years[year=2026].household.taxes.p2.nominal.netIncomeDeductions": 6900,
+  "years[year=2026].household.taxes.p2.nominal.t3Slips[payerId=family-trust].eligibleDividends": 5000,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 1967.21,
+  "years[year=2026].trusts.family-trust.nominal.tax.elections[election=T3 line 29].amount": 5000,
+  "years[year=2027].nominal.income": 10000,
+  "years[year=2027].nominal.sources.income": 10000
+}

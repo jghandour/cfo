@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.cdaBeforeDividends[date=2026-12-01].date": "2026-12-01",
+  "years[year=2026].corporations.opco.nominal.tax.capitalDividendElections[payable=2026-12-01].excess": 0,
+  "years[year=2026].corporations.opco.nominal.tax.schedule89.capitalDividendsPayable[date=2026-12-01].date": "2026-12-01",
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.excess": 0,
+  "years[year=2026].household.taxes.p1.nominal.federalDividendTaxCredit": 1038.46,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 11500,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 11500,
+  "years[year=2026].household.taxes.p1.nominal.unusedDividendTaxCredit": 1038.46,
+  "years[year=2026].nominal.income": 10000,
+  "years[year=2026].nominal.sources.income": 10000
+}

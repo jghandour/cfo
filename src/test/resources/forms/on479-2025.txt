@@ -1,0 +1,99 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-tc/5006-tc-25e.pdf
+Form: ON479
+Version: 5006-TC E (25)
+Downloaded: 2026-11-13
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page (the 2026 ON479 is not yet published: 5006-tc-26e.pdf answers 404 on 2026-11-13).
+----------------------------------------------------------------------
+
+=== page 1
+Ontario Credits
+Form ON479
+2025
+Protected B when completed
+You can claim these refundable tax credits even if you do not have to pay any tax. If the total of these credits is more than
+the amount of taxes you have to pay, you may get a refund for the difference.
+Complete the calculations that apply to you and attach a copy of this form to your paper return.
+For more information about these credits, go to canada.ca/on-tax-info.
+Ontario fertility treatment tax credit
+Eligible medical expenses for fertility treatment 61268
+× 25% = (maximum $5,000)
+1
+Ontario childcare access and relief from expenses (CARE) tax credit
+Complete Schedule ON479–A to calculate this amount. +•
+63050 2
+Ontario seniors care at home tax credit
+Medical expenses from line 58769 of your Form ON428
+Allowable percentage ×
+25%
+Line 3 multiplied by the percentage from line 4 (maximum $1,500)=
+3
+4
+5
+Your net income from line 23600 of your return
+6
+Your spouse's or common-law partner's net income
+from line 23600 of their return (if applicable) +
+Line 6 plus line 7=
+Family net income
+7
+8
+35,000.00
+9
+10
+11
+If your family's net income on line 8 is:
+• $35,000 or less, enter the result from line 5 on line 13
+• more than $65,000, enter "0" on line 13
+• Otherwise, complete the calculation below.
+Base amount–
+Line 8 minus line 9 (if negative, enter "0")=
+Applicable rate ×
+5%
+63095 Ontario seniors' public transit tax credit
+Amount paid in the year for eligible seniors'
+63100
+Ontario political contribution tax credit
+Ontario political contributions made in 2025
+63110 Enter $1,666.82 if your total contributions are $3,793 or more.
+If not, use Worksheet ON479. Ontario focused flow-through share tax credit
+Enter your total expenses from your Form T1221. 63220
+5006-TC E (25) (Ce formulaire est disponible en français.) Line 5 minus line 12 (if negative, enter "0")= • +
+Line 10 multiplied by the percentage from line 11= –
+12
+use of Ontario public transit services (maximum $3,000) × 15% = +
+15
+(maximum $1,666.82) +
+× 5% = +
+Add lines 1, 2, 13, 14, 16, and 17. =
+13
+14
+16
+17
+18
+Page 1 of 2
+=== page 2
+Protected B when completed
+Amount from line 18 of the previous page
+19
+Ontario co-operative education tax credit
+Number of eligible work placements your business or partnership is
+claiming under the Ontario co-operative education tax credit program
+63260
+Are you claiming this credit as a member of a partnership? 63265
+1 Yes 2 No
+If yes, enter your nine-digit business number.
+63270
+If the total salaries and wages paid in the 2024 taxation year was:
+• $600,000 or more, enter 25% of the total eligible expenditures for all students on line 20
+• $400,000 or less, enter 30% of the total eligible expenditures for all students on line 20
+• more than $400,000 but less than $600,000, use Worksheet ON479 to calculate the amount
+to enter on line 20
+Enter the total amount claimed for all qualifying work placements. (maximum $3,000 per student) 63300 +•
+20
+Line 19 plus line 20
+Ontario credits
+Enter this amount on line 47900 of your return.=
+21
+See the privacy notice on your return.
+5006-TC E (25) Page 2 of 2

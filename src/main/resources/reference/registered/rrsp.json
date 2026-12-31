@@ -1,0 +1,210 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Limits and the deduction-limit formula, carry-forward, deadline, $2,000 buffer and 1% tax are from CRA. Withholding is the federal part, Income Tax Regulations s. 103(4) (the province's is in its own file, registered/withholding/<province>.json); spousal attribution ITA s. 146(8.3) and 146.3(5.1); the HBP and LLP ITA s. 146.01 and 146.02."
+    ],
+    "moneyPurchaseLimit": {
+      "2015": 25370,
+      "2016": 26010,
+      "2017": 26230,
+      "2018": 26500,
+      "2019": 27230,
+      "2020": 27830,
+      "2021": 29210,
+      "2022": 30780,
+      "2023": 31560,
+      "2024": 32490,
+      "2025": 33810,
+      "2026": 35390,
+      "2027": 36390
+    },
+    "rules.deductionLimit.formula": "unused room at the end of last year + min(earnedIncomeRate × last year's earned income, dollarLimit[year]) − PA − net PSPA + PAR",
+    "rules.deductionLimit.premiumDaysAfterYearEnd": "a premium paid 'on or before the day that is 60 days after the end of the year' is deductible for the year (ITA s. 146(5)(a), (5.1)(a)); the year's own first days of that length are those given on the return before",
+    "rules.contributionDeadline": "Contributions made in the first 60 days of a year can be deducted for the previous year.",
+    "rules.dollarLimitIndexing": "The RRSP dollar limit for a year equals the previous year's money purchase limit (ITA s. 146(1)), which for each year after 2009 is the product, rounded to the nearest $10 (half up), of 2009's (rules.moneyPurchaseLimitBase, s. 147.1(1) (n)) and the quotient of the year's average wage by 2009's, or the preceding year's limit if more (s. 147.1(1) (o)). Not a chain: the last published year's product before rounding is worked from the wage measure (wageMeasure; 2027's: 22,000 x 1,322.9325 / 799.708333 = 36,393.91, $36,390, checked at start: the greater of it rounded and the year before's is the published limit), and a projected year's is that product x the plan's wage index since, its growth in a year growing that year's limit (the YMPE's convention), rounded once; the floor is the preceding year's limit as rounded and doesn't carry into the next product.",
+    "wageMeasure": "s. 147.1(1) \"wage measure\" (Statistics Canada's average weekly wages and salaries of the industrial aggregate in Canada), as Statistics Canada table 14-10-0223-01 (formerly CANSIM 281-0063) gives it: Employment and average weekly earnings (including overtime) for all employees by province and territory, monthly, seasonally adjusted; GEO Canada; Average weekly earnings including overtime for all employees; Industrial aggregate excluding unclassified businesses [11-91N]; vector v79311153; dollars (table released through 2026-08). Only the months the engine needs: the average wage for a year is the mean of the 12 months to June 30 of the year before (s. 147.1(1) \"average wage\"), so 2009's is July 2007 to June 2008 and 2027's, the last published money purchase limit's, July 2025 to June 2026. Statistics Canada revises the series, so earlier years' limits don't all reproduce from it today; the published limits stand for the published years.",
+    "rules.roomCarriesForward": true,
+    "rules.deductionLimit.note": "PA = pension adjustment (from employer pension plans), PSPA = past service pension adjustment, PAR = pension adjustment reversal. Earned income is mainly employment and self-employment income, net rental income, and some support payments.",
+    "rules.overContribution.note": "1% per month on unused contributions exceeding the deduction limit by more than $2,000 (T1-OVP due 90 days after year end). The $2,000 is C in ITA s. 204.2(1.1), only \"where the individual attained 18 years of age in a preceding taxation year\" (bufferMinAge), nil otherwise. E, the transitional amount (s. 204.2(1.1), (1.5)), \"where the individual attained 18 years of age before 1995\" (transitionalAmountBufferAgeBefore): the lesser of $6,000 (transitionalAmountMaximum) and what the undeducted premiums paid before February 27, 1995 exceed A + B + R + C.",
+    "rules.maturity.note": "Contributions to your own RRSP are allowed until December 31 of the year you turn 71; the RRSP must then be converted (usually to a RRIF). You can keep contributing to a spousal RRSP until the spouse turns 71. The first RRIF year is therefore at most the year the annuitant turns 72. Conversion can be earlier, at any age, and selective: some RRSPs, or part of one.",
+    "rules.spousalAttribution.note": "A withdrawal from a spousal RRSP/RRIF is taxed to the contributor, up to the contributor's spousal contributions made in the year of the withdrawal and the two preceding calendar years (calendarYearsCounted = 3), less amounts already attributed (ITA s.146(8.3)). So a contribution in year Y affects withdrawals in Y, Y+1 and Y+2; withdrawals from January 1 of Y+3 are taxed to the owner. A RRIF's payments are attributed only past the fund's minimum for the year (s. 146.3(5.1)(c)), the calculator's rule. Also exempt: marriage breakdown, death of the contributor, non-residency.",
+    "rules.withdrawalWithholding.note": "The federal withholding on lump-sum RRSP withdrawals (and RRIF withdrawals above the minimum) to an annuitant living in a province (Regulations s. 103(4)(a)(ii), (b)(ii), (c)(ii): 7%, 13% and 20%; s. 100(4)(b): where the annuitant lives when it's paid); the (i) rates for Quebec (5%, 10%, 15%) and the (iii) rates outside every province (10%, 20%, 30%) aren't modelled. It is a prepayment of tax, not the final tax. The rate depends on the size of each withdrawal and applies to the whole of it, not by bracket (\"of such payment\"). The province's part is added to it (CRA's 10%, 20% and 30% are the two together).",
+    "rules.homeBuyersPlan": "ITA s. 146.01: a calendar year's eligible amounts at most the limit for each amount's day (maxWithdrawals, \"regular eligible amount\" (h), each from its first day: $25,000 for withdrawals after January 27, 2009, S.C. 2009, c. 2, s. 52; $35,000 for amounts received after March 19, 2019, S.C. 2019, c. 29, s. 27; $60,000 after April 16, 2024, S.C. 2024, c. 17, s. 49; the first before any year the calculator takes), repaid over 15 years (repaymentYears: 1/15 of the balance a year, s. 146.01(4), D at most 14). The completion date is October 1 of the year after the withdrawal (completionDay, \"completion date\" (c)); the home acquired not more than 30 days before the withdrawal (acquiredBeforeDays, \"regular eligible amount\" (d)); at a departure, the designations of payments not later than 60 days after it (departureRepaymentDays, s. 146.01(5)(b), 146.02(5)(b)), and repayment starts the year after it; for completion dates from 2023 to 2029 (deferred: s. 146.01(4.1), (4.2), as amended in 2026) three years later, in the fourth calendar year after it.",
+    "rules.lifelongLearningPlan": "ITA s. 146.02: up to $10,000 a calendar year and $20,000 in a participation period (maxPerYear, maxTotal: \"eligible amount\" (c), (d)), repaid over 10 years (repaymentYears: 1/10 of the balance a year, s. 146.02(4), D at most 9). The repayment period begins in the participation period's third, fourth or fifth calendar year (earliestRepaymentYearOfPeriod to latestStudentTestedYearOfPeriod) where the designated person isn't a qualifying student in it or the year before, the sixth otherwise (latestRepaymentYearOfPeriod: \"repayment period\" (a)); no eligible amount after January of the fifth (lastWithdrawalYearOfPeriod: \"eligible amount\" (i))."
+  },
+  "dollarLimit": {
+    "2015": 24930,
+    "2016": 25370,
+    "2017": 26010,
+    "2018": 26230,
+    "2019": 26500,
+    "2020": 27230,
+    "2021": 27830,
+    "2022": 29210,
+    "2023": 30780,
+    "2024": 31560,
+    "2025": 32490,
+    "2026": 33810,
+    "2027": 35390,
+    "2028": 36390
+  },
+  "wageMeasure": {
+    "2007-07": 791.72,
+    "2007-08": 789.25,
+    "2007-09": 791.33,
+    "2007-10": 793.89,
+    "2007-11": 799.03,
+    "2007-12": 798.33,
+    "2008-01": 798.03,
+    "2008-02": 803.10,
+    "2008-03": 804.96,
+    "2008-04": 809.01,
+    "2008-05": 808.46,
+    "2008-06": 809.39,
+    "2025-07": 1305.63,
+    "2025-08": 1306.43,
+    "2025-09": 1314.65,
+    "2025-10": 1309.49,
+    "2025-11": 1315.19,
+    "2025-12": 1316.48,
+    "2026-01": 1319.29,
+    "2026-02": 1331.61,
+    "2026-03": 1332.83,
+    "2026-04": 1343.52,
+    "2026-05": 1336.30,
+    "2026-06": 1343.77
+  },
+  "rules": {
+    "moneyPurchaseLimitBase": {
+      "year": 2009,
+      "amount": 22000
+    },
+    "dollarLimitIndexing": {
+      "ratioDecimals": null,
+      "roundTo": 10,
+      "rounding": "HALF_UP"
+    },
+    "deductionLimit": {
+      "earnedIncomeRate": 0.18,
+      "premiumDaysAfterYearEnd": 60
+    },
+    "overContribution": {
+      "buffer": 2000,
+      "bufferMinAge": 18,
+      "taxPerMonthRate": 0.01,
+      "transitionalAmountMaximum": 6000,
+      "transitionalAmountBufferAgeBefore": 1995
+    },
+    "maturity": {
+      "age": 71
+    },
+    "homeBuyersPlan": {
+      "maxWithdrawals": [
+        {"from": "2009-01-28", "amount": 25000},
+        {"from": "2019-03-20", "amount": 35000},
+        {"from": "2024-04-17", "amount": 60000}
+      ],
+      "repaymentYears": 15,
+      "completionDay": "--10-01",
+      "acquiredBeforeDays": 30,
+      "departureRepaymentDays": 60,
+      "deferred": {
+        "completionFrom": 2023,
+        "completionTo": 2029,
+        "years": 3
+      }
+    },
+    "lifelongLearningPlan": {
+      "maxPerYear": 10000,
+      "maxTotal": 20000,
+      "repaymentYears": 10,
+      "departureRepaymentDays": 60,
+      "earliestRepaymentYearOfPeriod": 3,
+      "latestStudentTestedYearOfPeriod": 5,
+      "latestRepaymentYearOfPeriod": 6,
+      "lastWithdrawalYearOfPeriod": 5
+    },
+    "spousalAttribution": {
+      "calendarYearsCounted": 3
+    },
+    "withdrawalWithholding": {
+      "tiers": [
+        {
+          "upTo": 5000,
+          "rate": 0.07
+        },
+        {
+          "upTo": 15000,
+          "rate": 0.13
+        },
+        {
+          "upTo": null,
+          "rate": 0.2
+        }
+      ]
+    }
+  },
+  "sources": [
+    {
+      "name": "Income Tax Act s. 204.2(1.1): cumulative excess amount, C ($2,000 where the individual attained 18 years of age in a preceding taxation year)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-204.2.html",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Income Tax Regulations s. 103(4): withholding on a lump sum by its size, on the whole payment (7%, 13%, 20% in a province other than Quebec)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-103.html",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Income Tax Regulations s. 100(4)(b): remuneration other than salary deemed paid where the recipient resides",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-100.html",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Income Tax Act s. 146(8.3): spousal plan attribution, premiums paid in the year or the two preceding",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.html",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "name": "Income Tax Act s. 146.01: Home Buyers' Plan ($60,000, 15 years, temporary repayment relief)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.01.html",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "name": "Income Tax Act s. 146.02: Lifelong Learning Plan ($10,000 a year, $20,000, 10 years)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.02.html",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "name": "CRA - MP, DB, RRSP, DPSP, ALDA, TFSA limits, YMPE and YAMPE",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+      "retrieved": "2026-10-31"
+    },
+    {
+      "name": "CRA - How contributions affect your RRSP deduction limit",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "CRA - Excess contributions",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/what-happens-you-over-your-rrsp-prpp-deduction-limit.html",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "Income Tax Act s. 146.01(1) \"regular eligible amount\" (h) as amended: $25,000 for withdrawals after January 27, 2009 (S.C. 2009, c. 2, s. 52(1), (3)), $35,000 for amounts received after March 19, 2019 (S.C. 2019, c. 29, s. 27(2), (7)), $60,000 after April 16, 2024 (S.C. 2024, c. 17, s. 49(1), (5))",
+      "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2024_17/FullText.html",
+      "retrieved": "2026-11-13"
+    },
+    {
+      "name": "Statistics Canada table 14-10-0223-01, Employment and average weekly earnings (including overtime) for all employees by province and territory, monthly, seasonally adjusted: Canada, industrial aggregate excluding unclassified businesses, average weekly earnings including overtime (v79311153), the wage measure",
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/14100223-eng.zip",
+      "retrieved": "2026-11-13"
+    },
+    {
+      "name": "Income Tax Act s. 147.1(1) \"money purchase limit\", \"average wage\" and \"wage measure\": the money purchase limit, 2009's x the average wage ratio, to the nearest multiple of $10, half up, not below the preceding year's; the average wage from the wage measure",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-147.1.html",
+      "retrieved": "2026-10-18"
+    }
+  ]
+}

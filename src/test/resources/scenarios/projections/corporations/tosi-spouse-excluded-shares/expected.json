@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.taxes.p2.nominal.federalDividendTaxCredit": 1038.46,
+  "years[year=2027].household.taxes.p2.nominal.federalDividendTaxCredit": 1038.46,
+  "years[year=2026].household.taxes.p2.nominal.taxableIncome": 11500,
+  "years[year=2027].household.taxes.p2.nominal.taxableIncome": 11500,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.age": 9208,
+  "years[year=2026].household.taxes.p2.nominal.federalCredits.spouse": 16452,
+  "years[year=2026].household.taxes.p2.nominal.provincial.taxOnTaxableIncome": 580.75,
+  "years[year=2027].household.taxes.p2.nominal.provincial.taxOnTaxableIncome": 580.75,
+  "years[year=2026].nominal.income": 10000,
+  "years[year=2027].nominal.income": 10000
+}

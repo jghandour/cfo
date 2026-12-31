@@ -1,0 +1,42 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4022, General Information for GST/HST Registrants",
+    "edition": "RC4022(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+    "read": "2026-11-01",
+    "section": "Small supplier, Determining the effective date of registration for small supplier: \"Example 3\""
+  },
+  "quote": "First quarter (April 1, 2024 to June 30, 2024) $25,000 Second quarter (July 1, 2024 to September 30, 2024) $25,000 Total revenues for two consecutive quarters $50,000 In this case, you exceeded the $30,000 limit by the end of the second quarter of business, but not in one calendar quarter. You will be a small supplier for the following month (October 2024) providing you do not go over $30,000 in that one month. You have to start collecting the GST/HST in November 2024.",
+  "request": {
+    "sales": 0,
+    "smallSupplier": {
+      "fromYear": 2024,
+      "fromQuarter": 2,
+      "quarters": [
+        {
+          "taxableSupplies": 25000
+        },
+        {
+          "taxableSupplies": 25000
+        }
+      ]
+    }
+  },
+  "expected": [
+    {
+      "as": "$50,000",
+      "path": "smallSupplier.quarters[1].lastFourQuarters"
+    },
+    {
+      "as": "You will be a small supplier for the following month",
+      "path": "smallSupplier.smallSupplier",
+      "value": true
+    },
+    {
+      "as": "November 2024",
+      "path": "smallSupplier.notSmallSupplierFrom",
+      "value": "2024-11-01"
+    }
+  ]
+}

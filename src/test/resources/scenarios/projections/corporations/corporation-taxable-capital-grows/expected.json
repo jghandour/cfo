@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.federal.abatement": 50000,
+  "years[year=2026].corporations.holdco.nominal.tax.federal.basicTax": 190000,
+  "years[year=2026].corporations.holdco.nominal.tax.federal.smallBusinessDeduction": 95000,
+  "years[year=2026].corporations.holdco.nominal.tax.federal.total": 45000,
+  "years[year=2026].corporations.holdco.nominal.tax.provincial.basicTax": 57500,
+  "years[year=2026].corporations.holdco.nominal.tax.taxableIncome": 500000,
+  "years[year=2027].corporations.holdco.nominal.tax.federal.abatement": 50000,
+  "years[year=2027].corporations.holdco.nominal.tax.federal.basicTax": 190000,
+  "years[year=2027].corporations.holdco.nominal.tax.provincial.basicTax": 57500,
+  "years[year=2027].corporations.holdco.nominal.tax.taxableIncome": 500000
+}

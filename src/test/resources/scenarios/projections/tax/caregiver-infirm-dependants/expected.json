@@ -1,0 +1,11 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.eligibleDependant": 14829,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.caregiverAdults": 8773,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.caregiverChildren": 2740,
+  "years[year=2026].household.taxes.p1.nominal.provincial.credits.eligibleDependant": 11029,
+  "years[year=2026].household.taxes.p1.nominal.provincial.credits.caregiverAdults": 6122,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 297932.11,
+  "years[year=2026].household.taxes.p1.nominal.provincial.total": 187237.34,
+  "summary.milestones[type=END_OF_PLAN].nominal.combined": 614830.55,
+  "summary.milestones[type=END_OF_PLAN].nominal.afterTaxEstate": 613330.55
+}

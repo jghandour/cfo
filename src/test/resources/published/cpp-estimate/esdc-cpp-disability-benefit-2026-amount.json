@@ -1,0 +1,84 @@
+{
+  "source": {
+    "publisher": "ESDC",
+    "document": "How much could you receive - CPP disability benefits",
+    "edition": "page details as read",
+    "section": "How much could you receive",
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp-disability-benefit/benefit-amount.html",
+    "read": "2026-10-31"
+  },
+  "quote": "The amount of your total monthly CPP disability payment is made up of 2 parts: Basic monthly amount (2026): $610.46 Additional amount: based on how much you've contributed to the CPP during your working years Maximum monthly payment amount (2026) $1,741.20",
+  "notes": [
+    "A contributor born June 15, 1970, who always earned more than the YMPE (from 18 to 2025), deemed disabled in December 2025: the disability pension commences in 2026 (from April, s. 69), on the contributory period to December 2025 and 2026's MPEA, as the retirement pension at 65 first paid in January 2026 is; the retirement pension asked at 65."
+  ],
+  "request": {
+    "birthDate": "1970-06-15",
+    "source": {
+      "_type": "EARNINGS",
+      "earnings": {
+        "1988": 200000,
+        "1989": 200000,
+        "1990": 200000,
+        "1991": 200000,
+        "1992": 200000,
+        "1993": 200000,
+        "1994": 200000,
+        "1995": 200000,
+        "1996": 200000,
+        "1997": 200000,
+        "1998": 200000,
+        "1999": 200000,
+        "2000": 200000,
+        "2001": 200000,
+        "2002": 200000,
+        "2003": 200000,
+        "2004": 200000,
+        "2005": 200000,
+        "2006": 200000,
+        "2007": 200000,
+        "2008": 200000,
+        "2009": 200000,
+        "2010": 200000,
+        "2011": 200000,
+        "2012": 200000,
+        "2013": 200000,
+        "2014": 200000,
+        "2015": 200000,
+        "2016": 200000,
+        "2017": 200000,
+        "2018": 200000,
+        "2019": 200000,
+        "2020": 200000,
+        "2021": 200000,
+        "2022": 200000,
+        "2023": 200000,
+        "2024": 200000,
+        "2025": 200000
+      },
+      "disabilities": [
+        {
+          "from": "2025-12"
+        }
+      ]
+    },
+    "inflationRate": 0,
+    "asOfYear": 2026,
+    "starts": {
+      "_type": "ONE_START",
+      "firstPayment": "2035-07",
+      "scheduleUntil": "2035-07"
+    }
+  },
+  "expected": [
+    {
+      "path": "/disabilities/0/flatRate",
+      "value": 610.46,
+      "quoted": "$610.46"
+    },
+    {
+      "path": "/disabilities/0/monthly",
+      "value": 1741.2,
+      "quoted": "$1,741.20"
+    }
+  ]
+}

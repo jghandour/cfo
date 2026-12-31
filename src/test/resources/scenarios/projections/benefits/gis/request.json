@@ -1,0 +1,46 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1956-01-01",
+      "retirementDate": "2015-01-01",
+      "lifeExpectancy": 72,
+      "cpp": {
+        "_type": "ESTIMATE",
+        "annualAt65": 6000,
+        "starts": {
+          "_type": "AGE",
+          "personId": "p1",
+          "age": 65
+        }
+      },
+      "oas": {
+        "starts": {
+          "_type": "AGE",
+          "personId": "p1",
+          "age": 65
+        }
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 1000
+    }
+  ]
+}

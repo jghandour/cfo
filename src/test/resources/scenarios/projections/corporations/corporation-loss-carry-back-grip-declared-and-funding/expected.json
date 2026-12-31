@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.federal.smallBusinessDeduction": 95000,
+  "years[year=2026].corporations.holdco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2026].corporations.holdco.nominal.tax.taxableIncome": 600000,
+  "years[year=2027].corporations.holdco.nominal.activeBusinessIncome": -50000,
+  "years[year=2027].corporations.holdco.nominal.lossCarryBackReductions.grip": 36000,
+  "years[year=2027].corporations.holdco.nominal.tax.netIncome": -50000,
+  "years[year=2027].corporations.holdco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2027].nominal.income": 72000,
+  "years[year=2027].nominal.sources.income": 72000,
+  "years[year=2028].corporations.holdco.nominal.tax.taxableIncome": 600000
+}

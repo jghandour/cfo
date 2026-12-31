@@ -1,0 +1,9 @@
+{
+  "years[year=2026].nominal.payrollDeductions": 1219.8,
+  "years[year=2026].nominal.taxWithheld": 1627.56,
+  "years[year=2026].corporations.opco.nominal.activeBusinessIncome": -25219.8,
+  "years[year=2026].household.income.nominal.salary": 24000,
+  "years[year=2027].household.income.nominal.salary": 24000,
+  "years[year=2026].corporations.opco.nominal.payroll": 25219.8,
+  "years[year=2026].nominal.payOverpayments": 0.05
+}

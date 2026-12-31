@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 29265,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 1659.21,
+  "years[year=2026].household.taxes.p1.nominal.workersBenefit": 1384.05,
+  "years[year=2026].nominal.personalTax": 1309.21,
+  "years[year=2026].nominal.taxOwing": -2279.72,
+  "years[year=2027].nominal.reassessedTax": 350,
+  "years[year=2027].nominal.taxOwing": 630.95,
+  "years[year=2028].nominal.taxSettled": 630.95
+}

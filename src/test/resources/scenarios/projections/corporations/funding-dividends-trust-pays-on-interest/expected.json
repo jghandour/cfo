@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.federalDividendTaxCredit": 2827.21,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 31308.75,
+  "years[year=2026].household.taxes.p2.nominal.netIncome": 9286.25,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalDividendTaxCredit": 311.54,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalTax": 307.5,
+  "years[year=2026].trusts.family-trust.nominal.tax.provincial.tax": 118.17,
+  "years[year=2026].nominal.income": 16150,
+  "years[year=2026].nominal.taxSettled": 300,
+  "years[year=2026].corporations.holdco.nominal.cash": 451700,
+  "years[year=2026].trusts.family-trust.nominal.tax.netIncome": 450
+}

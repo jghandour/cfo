@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.alexco.nominal.tax.federal.total": 27000,
+  "years[year=2026].corporations.alexco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2026].corporations.alexco.nominal.tax.taxableIncome": 300000,
+  "years[year=2026].corporations.jordanco.nominal.tax.federal.total": 27000,
+  "years[year=2026].corporations.jordanco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2026].corporations.jordanco.nominal.tax.taxableIncome": 300000,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 100000,
+  "years[year=2026].nominal.netWorth.household": 100000,
+  "years[year=2027].corporations.alexco.nominal.tax.totalTax": 33600,
+  "years[year=2027].corporations.jordanco.nominal.tax.totalTax": 33600
+}

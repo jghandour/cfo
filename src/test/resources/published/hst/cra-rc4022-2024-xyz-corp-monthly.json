@@ -1,0 +1,48 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4022, General Information for GST/HST Registrants",
+    "edition": "RC4022(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+    "read": "2026-11-01",
+    "section": "Reporting periods, When does your reporting period change?: \"Examples\" (XYZ Corp, annual, then quarterly and monthly)"
+  },
+  "quote": "XYZ Corp is a registrant with an annual reporting period and a fiscal year end of December 31 . In 2024, it had taxable sales of $2,000,000 in its first fiscal quarter. XYZ Corp has a quarterly reporting period beginning April 1, 2024 , as it went over $1,500,000 in its first fiscal quarter. In its second fiscal quarter, it had taxable sales of $4,500,000. As XYZ Corp went over $6,000,000 in its first two fiscal quarters, it has a monthly reporting period beginning July 1, 2024, which is the first day of its third fiscal quarter in its 2024 fiscal year.",
+  "notes": "The guide gives neither 2023's threshold amount (the request takes $1,000,000, at most $1,500,000 for the annual period it had) nor the third and fourth quarters' sales, which no threshold before the third quarter reads (the request takes none). The guide gives each quarter's sales: the request's months take each in the quarter's first month, which no figure checked here depends on (the thresholds read the quarters).",
+  "request": {
+    "sales": 6500000,
+    "priorSuppliesInCanada": 1000000,
+    "priorPeriod": "ANNUAL",
+    "months": [
+      {"sales": 2000000},
+      {"sales": 0},
+      {"sales": 0},
+      {"sales": 4500000},
+      {"sales": 0},
+      {"sales": 0},
+      {"sales": 0},
+      {"sales": 0},
+      {"sales": 0},
+      {"sales": 0},
+      {"sales": 0},
+      {"sales": 0}
+    ]
+  },
+  "expected": [
+    {
+      "as": "an annual reporting period",
+      "path": "reporting.period",
+      "value": "ANNUAL"
+    },
+    {
+      "as": "a quarterly reporting period beginning April 1, 2024",
+      "path": "reporting.annual.lastQuarter",
+      "value": 1
+    },
+    {
+      "as": "the first day of its third fiscal quarter",
+      "path": "reporting.monthlyFromQuarter",
+      "value": 3
+    }
+  ]
+}

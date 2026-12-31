@@ -1,0 +1,12 @@
+{
+  "years[year=2026].trusts.family-trust.nominal.tax.federalDividendTaxCredit": 4673.08,
+  "years[year=2026].corporations.opco.nominal.tax.netTax": -30667,
+  "years[year=2026].trusts.family-trust.nominal.tax.netIncome": 6750,
+  "years[year=2026].corporations.opco.nominal.tax.payments.dividendRefund": 30667,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule53.grip": 0,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalTaxOnTaxableIncome": 2227.5,
+  "years[year=2026].trusts.family-trust.nominal.tax.provincial.dividendTaxCredit": 1545.41,
+  "years[year=2026].trusts.family-trust.nominal.tax.provincial.taxOnTaxableIncome": 1385.78,
+  "years[year=2026].nominal.income": 90000,
+  "years[year=2026].household.taxes.p1.nominal.t3Slips[payerId=family-trust].nonEligibleDividends": 45000
+}

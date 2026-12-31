@@ -1,0 +1,89 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 60
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-savings",
+          "name": "Savings",
+          "_type": "SAVINGS",
+          "balance": 50000
+        },
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 100000
+        },
+        {
+          "id": "holdco-a",
+          "name": "A",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "SUMMARY",
+            "balance": 100000
+          }
+        },
+        {
+          "id": "holdco-b",
+          "name": "B",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "SUMMARY",
+            "balance": 300000
+          }
+        }
+      ],
+      "runningCosts": [
+        {
+          "name": "Renovation",
+          "amount": {
+            "_type": "FIXED",
+            "value": 200000,
+            "growth": {
+              "_type": "NONE"
+            }
+          },
+          "category": "NON_DEDUCTIBLE"
+        }
+      ]
+    }
+  ]
+}

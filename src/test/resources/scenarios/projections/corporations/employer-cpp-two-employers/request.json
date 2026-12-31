@@ -1,0 +1,118 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 50
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "incomes": [
+    {
+      "_type": "SALARY",
+      "id": "opco-salary",
+      "name": "opco-salary",
+      "personId": "p1",
+      "payerId": "opco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 74600
+      },
+      "frequency": "YEARLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-06-15"
+      }
+    },
+    {
+      "_type": "SALARY",
+      "id": "serviceco-salary",
+      "name": "serviceco-salary",
+      "personId": "p1",
+      "payerId": "serviceco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 74600
+      },
+      "frequency": "YEARLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-06-15"
+      }
+    }
+  ],
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 200000
+        }
+      },
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 100000,
+          "annualReturnRate": 0
+        }
+      ]
+    },
+    {
+      "id": "serviceco",
+      "name": "ServiceCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 200000
+        }
+      },
+      "accounts": [
+        {
+          "id": "serviceco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 100000,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ]
+}

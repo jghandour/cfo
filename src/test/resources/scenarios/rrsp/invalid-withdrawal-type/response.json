@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "withdrawals[0]._type",
+      "message": "must not be null"
+    }
+  ]
+}

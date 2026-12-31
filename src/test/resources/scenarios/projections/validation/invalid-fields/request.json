@@ -1,0 +1,103 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "retirementDate": "2030-01-01",
+      "lifeExpectancy": 90,
+      "cpp": {
+        "_type": "ESTIMATE",
+        "annualAt65": -1,
+        "starts": {
+          "_type": "AGE",
+          "personId": "p1",
+          "age": 59
+        }
+      },
+      "oas": {
+        "starts": {
+          "_type": "AGE",
+          "personId": "p1",
+          "age": 64
+        },
+        "residencyYears": 48
+      }
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1964-01-01",
+      "retirementDate": "2030-01-01",
+      "lifeExpectancy": 151
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p3",
+      "name": "Kim",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2030-01-01",
+      "lifeExpectancy": 90
+    }
+  ],
+  "supporterIds": [
+    "p2",
+    "p3"
+  ],
+  "assumptions": {
+    "inflationRate": 2.5,
+    "annualReturnRate": 0.05
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "survivorFactor": 0.7,
+    "expenses": [
+      {
+        "id": "travel",
+        "name": "Travel",
+        "amount": {
+          "_type": "FIXED",
+          "value": 5000
+        },
+        "schedule": [
+          {
+            "fromAge": 65,
+            "factor": 1.5
+          }
+        ]
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "a",
+      "name": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 1000
+      },
+      "_type": "TFSA"
+    },
+    {
+      "id": "rrsp",
+      "name": "RRSP",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": []
+      }
+    },
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "years[year=2026].corporations.opco.nominal.tax.netTax": 46783,
+  "years[year=2026].corporations.opco.nominal.netAssets": 353217,
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 353217,
+  "summary.estates[nominal.personId=p1].nominal.shares": 529358.16,
+  "summary.estates[nominal.personId=p2].nominal.sharesGain": 264913,
+  "summary.estates[nominal.personId=p2].nominal.shares": 397019.12
+}

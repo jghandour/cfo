@@ -1,0 +1,19 @@
+{
+  "year": 2026,
+  "owner": {
+    "type": "INDIVIDUAL"
+  },
+  "properties": [
+    {
+      "id": "pre-1982",
+      "type": "HOUSING_UNIT",
+      "personalUse": true,
+      "acquisitionDate": "1981-06-01",
+      "adjustedCostBase": 100000,
+      "disposition": {
+        "date": "2026-09-01",
+        "proceedsOfDisposition": 700000
+      }
+    }
+  ]
+}

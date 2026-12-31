@@ -1,0 +1,32 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "IT-511R, Interspousal and Certain Other Transfers and Loans of Property (archived)",
+    "edition": "February 21, 1994 (page details 2017-06-22)",
+    "section": "¶ 14, an example of the operation of subsection 74.3(1)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it511r/archived-interspousal-certain-other-transfers-loans-property.html",
+    "read": "2026-11-20",
+    "stored": "it-511r-1994-02.txt"
+  },
+  "quote": "An individual transfers, for no consideration, bonds which pay interest of $1,500 per annum to a family trust the beneficiaries of which are the individual's spouse and two children, one of whom is 16 years of age and the other 20 years of age. The trust's income before any deductions under subsection 104(6) or (12) is $2,700, including a taxable capital gain of $300, of which $180 was realized on the disposition of the bonds transferred from the individual. Each beneficiary has an equal entitlement to the trust income, all of which is payable in the year. The trust designated $100 of taxable capital gains for each beneficiary. The spouse and the 16 year old child are designated persons. The income from the transferred bonds for each designated person is the lesser of: the income of the designated person from the trust = $800 (i.e., 1/3 of ($2,700 − $300)), and (A × B) ÷ C, where A is the income of the trust from the transferred property ($1,500), B is the income of the designated person from the trust ($800), and C is the income of all the designated persons from the trust ($1,600). ($1,500 × $800) ÷ $1,600 = $750 Income of $750 is attributed to the individual from the spouse. The taxable capital gain from the transferred property for the spouse is the lesser of: the amount designated under subsection 104(21) for the spouse ($100), and the net taxable capital gain realized on the disposition of the transferred bonds ($180). A taxable capital gain of $100 is attributed to the individual from the spouse.",
+  "notes": "The spouse's side (s. 74.1(1) through s. 74.3(1)); the 16-year-old's, s. 74.1(2)'s, is out of the calculator's scope (Not covered). The bulletin gives no year: 2026, s. 74.3(1)(a) and (b) unchanged in substance, the spouses together and the individual resident all year. The spouse's $900 from the trust is one earning at the year's end: $800 of income (its kind unstated, given as interest, T1 line 12100) and the $100 of taxable capital gains designated (s. 104(21)); the other designated person's income from the trust is the 16-year-old's $800 ((a)(ii)(B)); the trust's income from the bonds is their $1,500 of interest ((a)(ii)), and its gains from disposing of them the $180. The bulletin's gains are taxable (3/4 in 1994): the designated $100 and the $180 are given as they are, one inclusion rate for both (s. 38), so (b)'s lesser is the same before inclusion as after. The response's transferor lines are what's attributed to the individual.",
+  "request": {
+    "year": 2026,
+    "attributionPeriods": [{ "startDate": "2026-01-01", "endDate": "2026-12-31" }],
+    "earnings": [
+      {
+        "date": "2026-12-31",
+        "amounts": { "interestAndInvestmentIncome": 800, "trustCapitalGains": 100 }
+      }
+    ],
+    "trust": {
+      "lentOrTransferredProperty": [{ "property": "gift", "incomeFromProperty": { "interestAndInvestmentIncome": 1500 } }],
+      "otherDesignatedPersonsIncome": 800,
+      "gainsFromProperty": 180
+    }
+  },
+  "expected": [
+    { "path": "transferor.interestAndInvestmentIncome", "as": "$750" },
+    { "path": "transferor.trustCapitalGains", "as": "$100" }
+  ]
+}

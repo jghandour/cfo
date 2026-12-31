@@ -1,0 +1,33 @@
+{
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PROBATE"
+      }
+    ]
+  },
+  "province": "ON",
+  "valueOfEstate": 400000.5,
+  "tax": 5265,
+  "provincial": {
+    "_type": "ON",
+    "realEstate": 200000,
+    "bankAccounts": 20000,
+    "investments": 150000,
+    "vehiclesAndVessels": 25000,
+    "otherAssets": 5001,
+    "totalEstateAssets": 400001,
+    "roundedEstateAssets": 401000,
+    "taxOverExemption": 5265,
+    "taxPayable": 5265,
+    "deposit": 6000,
+    "netTaxOwing": -735
+  },
+  "singleWillTax": 5265,
+  "dualWillSaving": 0,
+  "outsideEstateValue": 0,
+  "realEstateOutsideProvince": 0,
+  "secondaryWillValue": 0
+}

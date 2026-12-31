@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.accounts.rrsp.nominal.withdrawals": 20000,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 26086.96,
+  "years[year=2026].household.taxes.p1.nominal.income.rrspIncome": 20000,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 50000,
+  "years[year=2026].household.taxes.p1.nominal.nonEligibleTaxableDividends": 30000,
+  "years[year=2026].household.taxes.p1.nominal.t5Slips[payerId=holdco].nonEligibleDividends": 26086.96,
+  "years[year=2026].household.taxes.p1.nominal.taxableDividends": 30000,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 50000,
+  "years[year=2027].household.taxes.p1.nominal.income.nonEligibleDividends": 43478.26,
+  "years[year=2027].household.taxes.p1.nominal.t5Slips[payerId=holdco].nonEligibleDividends": 43478.26
+}

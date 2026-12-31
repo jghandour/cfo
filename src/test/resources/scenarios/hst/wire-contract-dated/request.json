@@ -1,0 +1,14 @@
+{
+  "sales": 100000,
+  "taxableExpenses": 4000,
+  "priorPeriod": "QUARTERLY",
+  "fiscalYearStart": "2026-01-01",
+  "quickElectionDay": "2026-04-01",
+  "priorQuarterRevenue": [
+    28250,
+    28250,
+    28250,
+    28250,
+    28250
+  ]
+}

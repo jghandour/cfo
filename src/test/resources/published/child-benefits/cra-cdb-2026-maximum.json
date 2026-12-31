@@ -1,0 +1,36 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Child disability benefit (CDB)",
+    "edition": "page details 2026-06-15",
+    "section": "How much you can expect to receive",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "One child of 6 to 17 eligible for the disability tax credit, at an adjusted family net income of $82,847, the most it has with no reduction."
+  ],
+  "quote": "For the period of July 2026 to June 2027, you could get up to $3,480 ($290.00 per month) for each child who is eligible for the DTC. The benefit starts being reduced when the adjusted family net income is greater than $82,847. The reduction is calculated as follows:",
+  "request": {
+    "benefitYear": 2026,
+    "netIncome": 82847,
+    "children": [
+      {
+        "birthDate": "2015-01-15",
+        "disabilityTaxCredit": true
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/annual/childDisabilityBenefit",
+      "value": 3480,
+      "quoted": "$3,480"
+    },
+    {
+      "path": "/months/0/monthly/childDisabilityBenefit",
+      "value": 290,
+      "quoted": "$290.00 per month"
+    }
+  ]
+}

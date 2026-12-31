@@ -1,0 +1,19 @@
+Source: https://www.parl.ca/Content/Bills/362/Government/C-32/C-32_1/C-32_1.pdf
+Act: BUDGET_IMPLEMENTATION_ACT_2000_C14_FIRST_READING
+Version: Bill C-32, 36th Parliament, 2nd Session, first reading 2000-04-07 (enacted as S.C. 2000, c. 14)
+Downloaded: 2026-12-16
+Note: This is not the official version of the law. It is a plain-text copy made from the Parliament of Canada's bill PDF (the first-reading print, whose explanatory notes give the text each clause replaces; English only, the lines kept as extracted), for checking this project's citations; for the official text, see parl.ca.
+Contents: the explanatory notes to clause 37 (s. 117.1(1)'s formula as it read before the amendment, and s. 117.1(4)(a))
+----------------------------------------------------------------------
+
+Income Tax Act
+Clause 37: (1) The amendment would replace ‘‘(A/B) –
+1.03’’ with ‘‘(A/B) – 1’’.
+(2) New.
+(3) The relevant portion of subsection 117.1(4) reads
+as follows:
+(4) In this section, the Consumer Price Index for any 12 month period
+is the result arrived at by
+(a) aggregating the Consumer Price Index, as published by Statistics
+Canada under the authority of the Statistics Act, adjusted in such
+manner as may be prescribed, for each month in that period;

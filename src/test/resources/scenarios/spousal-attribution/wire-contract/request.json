@@ -1,0 +1,48 @@
+{
+  "year": 2027,
+  "attributionPeriods": [
+    {
+      "startDate": "2027-01-01",
+      "endDate": "2027-12-31"
+    }
+  ],
+  "earnings": [
+    {
+      "date": "2027-12-31",
+      "amounts": {
+        "interestAndInvestmentIncome": 1000.0,
+        "trustCapitalGains": 500.0
+      }
+    }
+  ],
+  "trust": {
+    "lentOrTransferredProperty": [
+      {
+        "property": "holdings",
+        "incomeFromProperty": {
+          "interestAndInvestmentIncome": 2000.0
+        },
+        "holding": {
+          "parts": {
+            "alex": 0.55,
+            "sam": 0.45
+          },
+          "propertysParts": [
+            "sam"
+          ]
+        }
+      }
+    ],
+    "otherDesignatedPersonsIncome": 1000.0,
+    "gainsFromProperty": 1000.0,
+    "holdingOfGainsAndLosses": {
+      "parts": {
+        "alex": 0.55,
+        "sam": 0.45
+      },
+      "propertysParts": [
+        "sam"
+      ]
+    }
+  }
+}

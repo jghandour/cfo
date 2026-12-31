@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.runningCosts": 5242.74,
+  "years[year=2026].corporations.holdco.nominal.tax.aggregateInvestmentIncome": 4200,
+  "years[year=2026].corporations.holdco.nominal.tax.netTax": 2107,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-investments.income": 7360,
+  "years[year=2026].corporations.holdco.nominal.tax.federal.abatement": 420,
+  "years[year=2026].corporations.holdco.nominal.investmentIncome": 14600,
+  "years[year=2026].corporations.holdco.nominal.tax.federal.refundableInvestmentTax": 448,
+  "years[year=2026].corporations.holdco.nominal.tax.refundableDividendTaxOnHand.nerdtohAtEndOfYear": 1288,
+  "years[year=2026].corporations.holdco.nominal.portfolio": 365000,
+  "years[year=2026].corporations.holdco.nominal.tax.federal.basicTax": 1596
+}

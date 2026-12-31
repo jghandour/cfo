@@ -1,0 +1,196 @@
+{
+  "startDate": "2026-01-01",
+  "harvestLosses": false,
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 61
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "fund-sale",
+        "name": "Fund sale",
+        "amount": {
+          "_type": "FIXED",
+          "value": 20000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-02-01"
+        },
+        "fromAccountId": "holdco-fund",
+        "toAccountId": "holdco-savings"
+      },
+      {
+        "id": "holdco-sale",
+        "name": "HoldCo sells XEQT",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "fromAccountId": "holdco-xeqt",
+        "toAccountId": "holdco-savings"
+      },
+      {
+        "id": "alex-buy",
+        "name": "Alex buys XEQT",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-10"
+        },
+        "fromAccountId": "chequing",
+        "toAccountId": "alex-xeqt"
+      },
+      {
+        "id": "alex-sale",
+        "name": "Alex sells XEQT",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-06-01"
+        },
+        "fromAccountId": "alex-xeqt",
+        "toAccountId": "chequing"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 20000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "alex-xeqt",
+      "name": "XEQT",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "alex-xeqt-units",
+            "name": "All-equity ETF",
+            "balance": 0,
+            "adjustedCostBase": 0,
+            "annualReturnRate": 0,
+            "security": "XEQT"
+          }
+        ]
+      }
+    },
+    {
+      "id": "alex-old",
+      "name": "XEQT held long",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "alex-old-units",
+            "name": "All-equity ETF",
+            "balance": 5000,
+            "adjustedCostBase": 5000,
+            "annualReturnRate": 0,
+            "security": "XEQT"
+          }
+        ]
+      }
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 50000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-savings",
+          "name": "Savings",
+          "_type": "SAVINGS",
+          "balance": 0,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-fund",
+          "name": "Fund",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "fund",
+                "name": "Fund",
+                "balance": 40000,
+                "adjustedCostBase": 20000,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "holdco-xeqt",
+          "name": "XEQT",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "xeqt",
+                "name": "All-equity ETF",
+                "balance": 10000,
+                "adjustedCostBase": 15000,
+                "annualReturnRate": 0,
+                "security": "XEQT"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

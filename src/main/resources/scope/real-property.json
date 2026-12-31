@@ -1,0 +1,63 @@
+{
+  "slug": "real-property",
+  "entries": [
+    {
+      "id": "real-property-pre-1982-residence",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "40(6)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.realty.ValidRealProperty$Validator",
+      "roadmap": null,
+      "behavior": "A housing unit acquired before 1982 (or rolled over from a spouse who acquired it before 1982) is refused at validation.",
+      "reason": "Pre-1982 principal residence ownership and single-taxpayer designation rules are out of scope."
+    },
+    {
+      "id": "real-property-omitted-pre-rules",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "54.1"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "110.6(19)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The 1994 capital gains election adjustment D (s. 110.6(19)), employer-relocation extensions beyond four years (s. 54.1), and subjacent land over one-half hectare (s. 54 \"principal residence\" (e)) have no fields and are taken as nil / not applicable.",
+      "reason": "Historical 1994 elections, employer relocations, and excess-land splits are outside the household planning scope."
+    },
+    {
+      "id": "real-property-projection-unwired-corporate-fields",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.realty.RealPropertyCalculator$Owner.principalBusinessRealProperty",
+        "com.jagsits.financial.realty.RealPropertyCalculator$Building.subjacentLandId",
+        "com.jagsits.financial.realty.RealPropertyCalculator$DepreciableClass.additions",
+        "com.jagsits.financial.realty.RealPropertyCalculator$DepreciableClass.hasPropertyAtYearEnd",
+        "com.jagsits.financial.realty.RealPropertyCalculator$DepreciableClass.capitalCostAllowanceClaimed",
+        "com.jagsits.financial.realty.RealPropertyCalculator$Rental.personalPortion",
+        "com.jagsits.financial.realty.RealPropertyCalculator$Rental.coOwnerOtherExpenses"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The projection does not model principal-business real-property corporations (Reg. 1100(12)), separate land-only subjacent properties, mid-plan class additions, manual CCA overrides (governed by realPropertyPolicy.capitalCostAllowance), explicit personal-portion overrides (worked from incomeUseShare), or separate co-owner expenses.",
+      "reason": "These fields exist on the standalone real-property calculator for direct API callers; the household projection either derives them from its own model or excludes them as out of scope."
+    }
+  ]
+}

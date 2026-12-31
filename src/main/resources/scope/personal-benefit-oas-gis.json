@@ -1,0 +1,71 @@
+{
+  "slug": "personal-benefit-oas-gis",
+  "entries": [
+    {
+      "id": "gis-separation-incarceration-ministerial-and-sponsorship",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "OLD_AGE_SECURITY_ACT", "section": "11(7)(e)" },
+        { "act": "OLD_AGE_SECURITY_ACT", "section": "12(5.1)" },
+        { "act": "OLD_AGE_SECURITY_ACT", "section": "14(1.1)" },
+        { "act": "OLD_AGE_SECURITY_ACT", "section": "14(1.2)" },
+        { "act": "OLD_AGE_SECURITY_ACT", "section": "15" },
+        { "act": "OLD_AGE_SECURITY_ACT", "section": "19(1)(a)" },
+        { "act": "OLD_AGE_SECURITY_ACT", "section": "19(6)(d)" },
+        { "act": "OLD_AGE_SECURITY_ACT", "section": "19(8)" },
+        { "act": "OLD_AGE_SECURITY_ACT", "section": "21(9)(c)" },
+        { "act": "OLD_AGE_SECURITY_ACT", "section": "22(2.1)" },
+        { "act": "OLD_AGE_SECURITY_ACT", "section": "27.1" },
+        { "act": "OLD_AGE_SECURITY_ACT", "section": "32" },
+        { "act": "ONTARIO_GUARANTEED_ANNUAL_INCOME_ACT", "section": "2(1)(c)" },
+        { "act": "ONTARIO_GUARANTEED_ANNUAL_INCOME_ACT", "section": "2(1)(d)" },
+        { "act": "ONTARIO_GUARANTEED_ANNUAL_INCOME_ACT", "section": "8(2)(a)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses spousal separation directions (OAS Act ss. 15, 19(1)(a), (8)), incarceration (s. 22(2.1)), Ministerial enhancement for married pensioners (s. 12(5.1)), Ministerial reconsideration or error remedies (ss. 27.1, 32), Ontario wilful misrepresentation or fraud (GAIA s. 8(2)(a)), specially qualified individual grandfathering (March 1996 / January 2001), GAINS residence tests at approval (GAIA s. 2(1)(c), (d): taken as met by a GIS recipient living in Ontario), Ministerial base-year income estimates where application is waived (s. 14(1.1), (1.2)), IRPA sponsorship undertakings (ss. 11(7)(e), 19(6)(d), 21(9)(c)), business cessation in a base year's income, or taxation/probate of a reassessment payment owed to an estate; supplements are worked out as if none applied.",
+      "reason": "Household financial plans do not model incarceration, sponsorship undertakings, fraud, or Ministerial discretion."
+    },
+    {
+      "id": "gis-non-us-countries-abroad",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.personal.benefit.oas.KnownCountriesAbroad$Validator",
+      "roadmap": null,
+      "behavior": "Any periodAbroad naming a country other than the United States is refused on its country field.",
+      "reason": "Only Canada and the United States are in scope for household plans."
+    },
+    {
+      "id": "gis-planning-standalone-fields",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "OLD_AGE_SECURITY_ACT", "section": "14" }
+      ],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.personal.benefit.oas.GisRequest$BaseYearReturn.cppDeathBenefit",
+        "com.jagsits.financial.personal.benefit.oas.GisRequest$EstimatedIncome.otherBaseYearIncome",
+        "com.jagsits.financial.personal.benefit.oas.GisRequest$PersonalInformation.allowanceApplicationReceived",
+        "com.jagsits.financial.personal.benefit.oas.GisRequest$PersonalInformation.allowanceApproved",
+        "com.jagsits.financial.personal.benefit.oas.GisRequest.employmentIncome",
+        "com.jagsits.financial.personal.benefit.oas.GisRequest.otherBaseYear",
+        "com.jagsits.financial.personal.benefit.oas.GisRequest.spouseBenefitInPeriod",
+        "com.jagsits.financial.personal.benefit.oas.GisRequest.spouseEmploymentIncome",
+        "com.jagsits.financial.personal.benefit.oas.GisRequest.spouseIncome",
+        "com.jagsits.financial.personal.benefit.oas.GisRequest.spouseResidencyYears",
+        "com.jagsits.financial.personal.benefit.oas.GisRequest.year"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "In the projection, GisRequests always passes month, baseYearReturn/spouseBaseYearReturn, and personalInformation/spouseInformation (assuming timely Allowance application on entitlement) rather than standalone year/income/employmentIncome/otherBaseYear/spouse* shortcuts; EstimatedIncomes derives base-year income from baseYearReturn rather than otherBaseYearIncome and does not yet model self-employment cessation statements; and CPP death benefits are received by the estate as T3 property income rather than on an individual's T1 under s. 56(1)(a.1), so BaseYearReturn.cppDeathBenefit stays nil (standalone callers can set all of them).",
+      "reason": "These fields either duplicate structured plan inputs (baseYearReturn, personalInformation) or represent standalone-only shortcuts and unmodelled self-employment cessation statements."
+    }
+  ]
+}

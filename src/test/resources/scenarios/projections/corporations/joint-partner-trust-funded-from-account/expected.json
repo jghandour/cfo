@@ -1,0 +1,12 @@
+{
+  "years[year=2027].trusts.joint-trust.nominal.investments": 98661.75,
+  "years[year=2027].nominal.income": 4949.7,
+  "years[year=2027].trusts.joint-trust.nominal.taxPaid": 1338.25,
+  "years[year=2026].trusts.joint-trust.nominal.tax.provincial.tax": 513.25,
+  "years[year=2026].trusts.joint-trust.nominal.balanceDueDay.dueDate": "2027-03-31",
+  "years[year=2026].trusts.joint-trust.nominal.tax.federalTax": 825,
+  "years[year=2026].trusts.joint-trust.nominal.tax.netIncome": 2500,
+  "years[year=2026].trusts.joint-trust.nominal.investments": 100000,
+  "years[year=2026].trusts.joint-trust.nominal.step5.totalTax": 1338.25,
+  "years[year=2026].trusts.joint-trust.nominal.tax.minimumTax.minimumAmount": 512.5
+}

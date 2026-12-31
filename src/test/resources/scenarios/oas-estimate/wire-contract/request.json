@@ -1,0 +1,15 @@
+{
+  "birthDate": "1961-05-15",
+  "residencyYears": 15,
+  "periodsAbroad": [
+    {
+      "type": "CEASED_TO_RESIDE",
+      "from": "2027-08-20"
+    }
+  ],
+  "inflationRate": 0,
+  "otherNetIncome": 0,
+  "starts": {
+    "_type": "EACH_AGE"
+  }
+}

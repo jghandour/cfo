@@ -1,0 +1,85 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Canada Groceries and Essentials Benefit (the GST/HST credit, ITA s. 122.5) for the benefit year July 2026 to June 2027, on 2025 adjusted family net income, paid quarterly (July, October, January, April); all of it in July when a quarter would be under $50.",
+      "The year's amount: the individual's amount, their spouse's (or, without a spouse, the same for their first child), the child amount for each other child under 19, and for someone without a spouse the single supplement (in full with a child; else 2% of their own net income over the phase-in threshold, up to it); less 5% of adjusted family net income over the threshold.",
+      "The amounts here are CRA's for July 2026, the 25% increase's own amounts for the five benefit years from July 2026 (through April 2031): ITA s. 122.5(3.005) writes them out ($445, $445, $234, $234, the $11,564 and $46,432 thresholds) and (4.6) sets the regular ones (s. 122.5(3)) to nil for those months. They're indexed \"for a taxation year that begins after 2026\" (s. 117.1(2)(m.1)): from July 2027, a year's factor first moving its own July's payments, as the regular amounts' does ((3.005)'s own thresholds for July 2026 are (3)'s through 2026's factor), each July from the enacted amount by the years' factors, rounded once. After increase.lastYear the regular amounts and thresholds (s. 122.5(3), regular) return: the Act's $213, $213, $112, $112, $6,911 and $27,749, indexed every year since by s. 117.1(2)(m) though deemed nil meanwhile (s. 122.5(4.6)), so here July 2026's: $356, $356, $187, $187, $11,564 and $46,432. Each year is indexed from the year before's amount unrounded (s. 117.1(1)(a): \"the amount that would, but for subsection (3), be the amount to be used ... for the preceding taxation year\"), so unrounded.regular holds the Act's amounts through CRA's indexation ratios for 2003 to 2026 (1.6, 3.3, 1.7, 2.2, 2.2, 1.9, 2.5, 0.6, 1.4, 2.8, 2.0, 0.9, 1.7, 1.3, 1.4, 1.5, 2.2, 1.9, 1.0, 2.4, 6.3, 4.7, 2.7 and 2.0%), unrounded: $356.41, $187.41, $11,563.98 and $46,431.63, which round to CRA's and to the thresholds (3.005) writes out. The thresholds aren't increased: (3.005)'s are its own, $11,564 and $46,432 exactly, indexed from them.",
+      "Amounts and thresholds are indexed each July to the CPI (ITA s. 117.1(2)(m), and (m.1) for the increase's), rounded to the dollar. The January 2026 one-time additional payment (s. 122.5(3.004), on the 2024 taxation year) belongs to the July 2025 benefit year (reference/benefits/credit/2025/federal.json)."
+    ]
+  },
+  "year": 2026,
+  "individual": 445,
+  "spouse": 445,
+  "child": 234,
+  "singleSupplement": 234,
+  "singleSupplementThreshold": 11564,
+  "singleSupplementRate": 0.02,
+  "threshold": 46432,
+  "reductionRate": 0.05,
+  "increase": {
+    "lastYear": 2030
+  },
+  "regular": {
+    "individual": 356,
+    "spouse": 356,
+    "child": 187,
+    "singleSupplement": 187,
+    "singleSupplementThreshold": 11564,
+    "threshold": 46432
+  },
+  "smallQuarterlyPayment": 50,
+  "additionalPayment": null,
+  "indexing": {
+    "ratioDecimals": 3,
+    "roundTo": 1,
+    "rounding": "HALF_UP"
+  },
+  "unrounded": {
+    "regular": {
+      "individual": 356.4069649770,
+      "spouse": 356.4069649770,
+      "child": 187.4064792367,
+      "singleSupplement": 187.4064792367,
+      "singleSupplementThreshold": 11563.9837321882,
+      "threshold": 46431.6285030374
+    }
+  },
+  "sources": [
+    {
+      "name": "CRA - GST/HST credit payment amounts by base year (2024: $349, $184, $11,337, $45,521; 2025: the increased amounts)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/goods-services-tax-harmonized-sales-tax-gst-hst-credit/goods-services-tax-harmonized-sales-tax-gst-hst-credit-payment-amounts-tax-year-2016.html",
+      "retrieved": "2026-10-28"
+    },
+    {
+      "name": "CRA - Canada Groceries and Essentials Benefit: payment amounts",
+      "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-groceries-essentials-benefit/how-much/payment-amounts.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "CRA - RC4210 Canada Groceries and Essentials Benefit",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Finance Canada - Backgrounder: the new Canada Groceries and Essentials Benefit (25% for five years from July 2026)",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/01/the-new-canada-groceries-and-essentials-benefit.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Income Tax Act, s. 122.5 (the formula: 2% phase-in of the single supplement, 5% reduction)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.5.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Income Tax Act, s. 117.1(1) and (3) (each amount adjusted from the year before's unrounded, to the dollar)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-117.1.html",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "CRA - Indexation adjustment for personal income tax and benefit amounts (the s. 117.1 ratio of each year)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "retrieved": "2026-11-01"
+    }
+  ]
+}

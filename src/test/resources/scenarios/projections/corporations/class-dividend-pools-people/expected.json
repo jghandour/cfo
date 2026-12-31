@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.activeBusinessIncome": 50000,
+  "years[year=2026].corporations.holdco.nominal.tax.federal.abatement": 5000,
+  "years[year=2026].corporations.holdco.nominal.tax.provincial.basicTax": 5750,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule89.capitalDividendsPayable[date=2026-07-01].capitalDividends": 20000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule89.capitalDividendsPayable[date=2026-07-01].date": "2026-07-01",
+  "years[year=2026].corporations.holdco.nominal.tax.taxableIncome": 50000,
+  "years[year=2026].household.dividends.p1.nominal.capital": 10000,
+  "years[year=2026].household.dividends.p2.nominal.capital": 10000,
+  "years[year=2026].nominal.dividends.capital": 20000,
+  "years[year=2027].corporations.holdco.nominal.tax.provincial.basicTax": 5750
+}

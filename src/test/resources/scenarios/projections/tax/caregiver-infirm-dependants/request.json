@@ -1,0 +1,68 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1956-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 70
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "adult",
+      "name": "Adult child",
+      "birthDate": "1996-03-01",
+      "infirm": true
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "child",
+      "name": "Child",
+      "birthDate": "2016-03-01",
+      "infirm": true
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 100000
+    },
+    {
+      "id": "rrif",
+      "name": "RRIF",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 1000000
+      }
+    }
+  ],
+  "drawdown": {
+    "conversions": [
+      {
+        "_type": "RRIF",
+        "accountId": "rrif",
+        "converts": {
+          "_type": "AGE",
+          "personId": "p1",
+          "age": 65
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.income.nominal.alex-salary": 60000,
+  "years[year=2026].household.income.nominal.alex-sharedco-salary": 60000,
+  "years[year=2026].household.taxes.alex.nominal.federalCredits.eiPremiums": 0,
+  "years[year=2026].household.taxes.alex.nominal.provincial.credits.eiPremiums": 0,
+  "years[year=2026].household.taxes.sam.nominal.federalCredits.eiPremiums": 978,
+  "years[year=2026].household.taxes.sam.nominal.provincial.credits.eiPremiums": 978
+}

@@ -1,0 +1,491 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Repayments to your Registered Retirement Savings Plan under the Lifelong Learning Plan",
+    "edition": "page modified 2025-12-19",
+    "section": "Your options in the year you turn 71: \"Example\" (Henry)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/repayments-your-rrsp-under.html",
+    "read": "2026-11-14",
+    "stored": "cra-llp-repayments-2025-12.txt"
+  },
+  "quote": "In 2018, at the age of 64, Henry made an LLP withdrawal of $9,000. His repayment period began in 2023. The required annual repayment is $900. In 2025, he reaches the age of 71. Henry’s LLP balance at the beginning of 2025 is $7,200 and he can choose to make an LLP repayment, or to include $900 in his income. In 2025, Henry decides to contribute $3,000 to his PRPP and to designate that amount as a repayment under the LLP. This leaves him with an unpaid balance of $4,200 at the end of 2025. Henry will have to include $600 ($4,200 ÷ 7) in income for each year from 2026 to 2032. If he did not repay any of the $7,200, he would have to include $900 in income each year from 2025 to 2032. If he repaid the entire $7,200, he would not have to include any of this amount in his income.",
+  "notes": "The $9,000 received in 2018; a qualifying student each year to 2022, so the repayment period begins in the participation period's sixth year, 2023 (s. 146.02(1) \"repayment period\" (a)(iv)); 2023's and 2024's $900 designated. Born 1954 (64 in 2018, 71 in 2025). Each year's request carries the years before as the LLP statement of account would: what was designated, and what was included for want of a repayment (s. 146.02(4) B, C). The $3,000 to his PRPP is given as a contribution (a PRPP is an RRSP for these rules, s. 147.5(12)), designated in full; his deduction room is not in the source (none given: the designated amount is no premium, s. 146(1)). No contribution after 2025: none can be made after the year he turns 71, so none designated. The days are not in the source.",
+  "cases": [
+    {
+      "name": "2025, $3,000 repaid",
+      "request": {
+        "year": 2025,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 1800,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        },
+        "contributions": [
+          {
+            "date": "2025-06-01",
+            "amount": 3000,
+            "lifelongLearningPlanRepayment": 3000
+          }
+        ],
+        "unusedRoom": 0
+      },
+      "expected": [
+        {
+          "as": "$900",
+          "path": "lifelongLearningPlan.minimumRepayment"
+        },
+        {
+          "as": "$3,000",
+          "path": "lifelongLearningPlan.designatedRepayment"
+        },
+        {
+          "as": "$4,200",
+          "path": "lifelongLearningPlan.balanceAtYearEnd"
+        }
+      ]
+    },
+    {
+      "name": "2026, after $3,000 repaid",
+      "request": {
+        "year": 2026,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 4800,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$600",
+          "path": "lifelongLearningPlan.shortfall"
+        }
+      ]
+    },
+    {
+      "name": "2027, after $3,000 repaid",
+      "request": {
+        "year": 2027,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 4800,
+          "amountsIncluded": 600,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$600",
+          "path": "lifelongLearningPlan.shortfall"
+        }
+      ]
+    },
+    {
+      "name": "2028, after $3,000 repaid",
+      "request": {
+        "year": 2028,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 4800,
+          "amountsIncluded": 1200,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$600",
+          "path": "lifelongLearningPlan.shortfall"
+        }
+      ]
+    },
+    {
+      "name": "2029, after $3,000 repaid",
+      "request": {
+        "year": 2029,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 4800,
+          "amountsIncluded": 1800,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$600",
+          "path": "lifelongLearningPlan.shortfall"
+        }
+      ]
+    },
+    {
+      "name": "2030, after $3,000 repaid",
+      "request": {
+        "year": 2030,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 4800,
+          "amountsIncluded": 2400,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$600",
+          "path": "lifelongLearningPlan.shortfall"
+        }
+      ]
+    },
+    {
+      "name": "2031, after $3,000 repaid",
+      "request": {
+        "year": 2031,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 4800,
+          "amountsIncluded": 3000,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$600",
+          "path": "lifelongLearningPlan.shortfall"
+        }
+      ]
+    },
+    {
+      "name": "2032, after $3,000 repaid",
+      "request": {
+        "year": 2032,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 4800,
+          "amountsIncluded": 3600,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$600",
+          "path": "lifelongLearningPlan.shortfall"
+        }
+      ]
+    },
+    {
+      "name": "2025, none repaid",
+      "request": {
+        "year": 2025,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 1800,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$900",
+          "path": "lifelongLearningPlan.shortfall"
+        }
+      ]
+    },
+    {
+      "name": "2026, none repaid",
+      "request": {
+        "year": 2026,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 1800,
+          "amountsIncluded": 900,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$900",
+          "path": "lifelongLearningPlan.shortfall"
+        }
+      ]
+    },
+    {
+      "name": "2027, none repaid",
+      "request": {
+        "year": 2027,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 1800,
+          "amountsIncluded": 1800,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$900",
+          "path": "lifelongLearningPlan.shortfall"
+        }
+      ]
+    },
+    {
+      "name": "2028, none repaid",
+      "request": {
+        "year": 2028,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 1800,
+          "amountsIncluded": 2700,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$900",
+          "path": "lifelongLearningPlan.shortfall"
+        }
+      ]
+    },
+    {
+      "name": "2029, none repaid",
+      "request": {
+        "year": 2029,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 1800,
+          "amountsIncluded": 3600,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$900",
+          "path": "lifelongLearningPlan.shortfall"
+        }
+      ]
+    },
+    {
+      "name": "2030, none repaid",
+      "request": {
+        "year": 2030,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 1800,
+          "amountsIncluded": 4500,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$900",
+          "path": "lifelongLearningPlan.shortfall"
+        }
+      ]
+    },
+    {
+      "name": "2031, none repaid",
+      "request": {
+        "year": 2031,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 1800,
+          "amountsIncluded": 5400,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$900",
+          "path": "lifelongLearningPlan.shortfall"
+        }
+      ]
+    },
+    {
+      "name": "2032, none repaid",
+      "request": {
+        "year": 2032,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 1800,
+          "amountsIncluded": 6300,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$900",
+          "path": "lifelongLearningPlan.shortfall"
+        }
+      ]
+    },
+    {
+      "name": "2025, the $7,200 repaid",
+      "request": {
+        "year": 2025,
+        "birthDate": "1954-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 9000,
+          "repaymentsDesignated": 1800,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2018,
+          "qualifyingStudentYears": [
+            2018,
+            2019,
+            2020,
+            2021,
+            2022
+          ]
+        },
+        "contributions": [
+          {
+            "date": "2025-06-01",
+            "amount": 7200,
+            "lifelongLearningPlanRepayment": 7200
+          }
+        ],
+        "unusedRoom": 0
+      },
+      "expected": [
+        {
+          "as": "$7,200",
+          "path": "lifelongLearningPlan.designatedRepayment"
+        },
+        {
+          "as": "he would not have to include any of this amount in his income",
+          "path": "lifelongLearningPlan.shortfall",
+          "value": 0
+        },
+        {
+          "as": "If he repaid the entire $7,200",
+          "path": "lifelongLearningPlan.balanceAtYearEnd",
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

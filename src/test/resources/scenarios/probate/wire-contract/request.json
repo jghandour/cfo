@@ -1,0 +1,32 @@
+{
+  "assets": [
+    {
+      "_type": "REAL_ESTATE",
+      "name": "Rental (half, as tenants in common)",
+      "fairMarketValue": 600000,
+      "ownerShare": 0.5,
+      "encumbrances": 100000
+    },
+    {
+      "_type": "BANK_ACCOUNT",
+      "name": "Chequing",
+      "balance": 20000
+    },
+    {
+      "_type": "INVESTMENT",
+      "name": "Brokerage account",
+      "fairMarketValue": 150000
+    },
+    {
+      "_type": "VEHICLE_OR_VESSEL",
+      "name": "Car",
+      "fairMarketValue": 25000
+    },
+    {
+      "_type": "OTHER",
+      "name": "Household contents",
+      "fairMarketValue": 5000.5
+    }
+  ],
+  "deposit": 6000
+}

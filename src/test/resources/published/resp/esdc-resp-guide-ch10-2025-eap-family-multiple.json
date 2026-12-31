@@ -1,0 +1,74 @@
+{
+  "source": {
+    "publisher": "Employment and Social Development Canada",
+    "document": "Registered Education Savings Plan provider user guide, Chapter 10: Post-secondary education and education assistance payment",
+    "edition": "version 4.0 (page modified 2025-09-18)",
+    "section": "10.6.3. Example: Family plan with more than one EAP requested",
+    "url": "https://www.canada.ca/en/employment-social-development/services/student-financial-aid/education-savings/resp/resp-promoters/user-guide/chapter-10.html",
+    "read": "2026-12-11",
+    "stored": "esdc-resp-guide-ch10-eap-2025-09.txt"
+  },
+  "quote": "A subscriber requests an EAP of $985 (A) for a beneficiary who is a resident of Canada and is part of a family plan. The subscriber informs the promoter that the beneficiary already received a total of $6,800 in CESG from prior EAPs. Accumulated income: $1,320. BCTESG: $600. Beneficiary’s CLB: $350. CESG: $5,800. Fair market value: $8,070. 10.6.3.1. Determine the total amount available to the beneficiary for an EAP (C) C equals the total amount of the combined notional accounts available to the beneficiary for an EAP. In this example, C is equal to the sum of the amounts of the following notional accounts: - the accumulated income ($1,320) - the BCTESG ($600) - the beneficiary’s CLB ($350) - the CESG ($5,800) Therefore, C equals $8,070.",
+  "notes": "CESR s. 10(2)(b) caps the CESG portion at the $400 remaining under the $7,200 lifetime cap ($7,200 − $6,800). The guide runs a second calculation series on the remaining $307.93 across CLB, accumulated income, and BCTESG; the Regulations prescribe only one calculation per EAP (docs/model/resp.md, EAP apportionment), leaving each non-CESG portion at the guide's first-series figure.",
+  "cases": [
+    {
+      "name": "apportionment",
+      "quote": "Table 6: Second partial EAP total | EAP calculation | Accumulated income | BCTESG | Beneficiary’s CLB | CESG | 1st series of the calculation | $161.12 | $73.23 | $42.72 | $400 | 2nd series of the calculation | $179.06 | $81.39 | $47.48 | $0 | Total | $340.18 | $154.62 | $90.20 | $400 The second partial EAP total is equal to the sum of the second portions attributable of the beneficiary’s CLB ($47.48), the accumulated income ($179.06), the BCTESG ($81.29) totalling $307.93. 10.6.3.12. Final EAP total The final EAP total is equal to the sum of the first and the second series of partial EAP total. The result should equal the EAP amount requested. When adding the amounts from the first set of calculations ($677.07) to the second set of calculation ($307.93), the result is $985. This is equivalent to the initial EAP amount requested.",
+      "request": {
+        "year": 2025,
+        "birthDate": "2006-01-01",
+        "residentInCanada": true,
+        "beneficiaryEligibleForEap": true,
+        "priorEapCesg": 6800,
+        "accumulatedIncomeBalance": 1320,
+        "provincialGrantBalance": 600,
+        "clbAccountBalance": 350,
+        "grantAccountBalance": 5800,
+        "withdrawals": [
+          {
+            "date": "2025-09-01",
+            "amount": 985,
+            "type": "EAP"
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$985",
+          "path": "eapApportionment.totalEap"
+        },
+        {
+          "as": "$400",
+          "path": "eapApportionment.cesgPortion"
+        },
+        {
+          "as": "$90.20",
+          "path": "eapApportionment.clbPortion",
+          "sourceDeparts": {
+            "engine": 42.72,
+            "departs": "The guide runs a second calculation series across CLB, accumulated income, and BCTESG for the $307.93 cut from CESG by the $7,200 cap; the Regulations prescribe only the single A × B / C apportionment ($985 × $350 / $8,070 = $42.72).",
+            "provision": "Canada Education Savings Regulations s. 10(1): \"the amount determined by the formula A × B / C\""
+          }
+        },
+        {
+          "as": "$340.18",
+          "path": "eapApportionment.incomePortion",
+          "sourceDeparts": {
+            "engine": 161.12,
+            "departs": "The guide runs a second calculation series for the $307.93 cut from CESG; the Regulations prescribe only the single A × E / C apportionment ($985 × $1,320 / $8,070 = $161.12).",
+            "provision": "Canada Education Savings Regulations s. 10(2.1): \"the amount determined by the formula A × E / C\""
+          }
+        },
+        {
+          "as": "$154.62",
+          "path": "eapApportionment.provincialGrantPortion",
+          "sourceDeparts": {
+            "engine": 73.23,
+            "departs": "The guide runs a second calculation series for the $307.93 cut from CESG; the Regulations prescribe only the single apportionment ($985 × $600 / $8,070 = $73.23).",
+            "provision": "Canada Education Savings Regulations s. 10(1)–(2.2)"
+          }
+        }
+      ]
+    }
+  ]
+}

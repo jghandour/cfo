@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.accounts.opco-chequing.closing": 63000,
+  "years[year=2026].corporations.opco.nominal.accounts.opco-chequing.income": 3000,
+  "years[year=2026].corporations.opco.nominal.tax.aggregateInvestmentIncome": 3000,
+  "years[year=2026].corporations.opco.nominal.tax.federal.total": 1160,
+  "years[year=2026].corporations.opco.nominal.tax.payments.balance": 1505,
+  "years[year=2026].corporations.opco.nominal.tax.payments.balanceDue.dueDate": "2027-02-28",
+  "years[year=2026].corporations.opco.nominal.tax.totalTax": 1505,
+  "years[year=2027].corporations.opco.nominal.accounts.opco-chequing.closing": 64582.16,
+  "years[year=2027].corporations.opco.nominal.accounts.opco-chequing.income": 3087.16,
+  "years[year=2027].corporations.opco.nominal.tax.payments.lastYearBalanceDue.dueDate": "2027-02-28"
+}

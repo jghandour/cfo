@@ -1,0 +1,144 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 60,
+      "estateTrusteeIds": [
+        "kid"
+      ]
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kid",
+      "name": "Jordan",
+      "birthDate": "2000-01-01"
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "trusts": [
+    {
+      "id": "alex-family-trust",
+      "name": "Alex Family Trust",
+      "created": "2025-11-01",
+      "beneficiaries": [
+        {
+          "beneficiaryId": "p1"
+        },
+        {
+          "beneficiaryId": "kid"
+        }
+      ],
+      "allocation": {
+        "_type": "SHARES",
+        "shares": [
+          {
+            "beneficiaryId": "p1",
+            "share": 1
+          }
+        ]
+      }
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON",
+          "paidUpCapital": 10000
+        }
+      ],
+      "shareholders": [
+        {
+          "holderId": "holdco",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 95,
+              "adjustedCostBase": 50000
+            }
+          ]
+        },
+        {
+          "holderId": "alex-family-trust",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 5,
+              "adjustedCostBase": 500
+            }
+          ]
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 10000,
+          "annualReturnRate": 0
+        }
+      ]
+    },
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "stocks",
+                "name": "Stocks",
+                "balance": 40500,
+                "adjustedCostBase": 0,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

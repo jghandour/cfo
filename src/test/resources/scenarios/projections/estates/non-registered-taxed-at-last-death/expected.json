@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.accounts.investments.nominal.closing": 400000,
+  "years[year=2027].household.accounts.investments.nominal.personal.gainAtDeath": 400000,
+  "years[year=2027].household.taxes.p1.nominal.taxableCapitalGains": 200000,
+  "years[year=2027].household.taxes.p1.nominal.provincial.healthPremium": 750,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 5265
+}

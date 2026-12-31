@@ -1,0 +1,10 @@
+{
+  "years[year=2026].nominal.sources.requiredWithdrawals": 21600,
+  "years[year=2026].nominal.taxInstalments": 5000,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 96,
+  "years[year=2026].nominal.taxOwing": -4904,
+  "years[year=2027].nominal.taxInstalments": 2500,
+  "years[year=2027].household.taxes.p1.nominal.totalTax": 55.53,
+  "years[year=2027].nominal.taxOwing": -2444.47,
+  "years[year=2028].nominal.taxInstalments": 0
+}

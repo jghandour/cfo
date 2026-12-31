@@ -1,0 +1,95 @@
+{
+  "costAdditions": [
+    {
+      "accountId": "alex-alter-ego-trust-cash",
+      "amount": 180,
+      "date": "2026-03-31",
+      "disposedFrom": "alex-cash",
+      "disposedOn": "2026-03-01",
+      "ownerId": "alex-alter-ego-trust",
+      "security": "XEQT"
+    },
+    {
+      "accountId": "sam-family-trust-cash",
+      "amount": 30,
+      "date": "2026-03-31",
+      "disposedFrom": "alex-cash",
+      "disposedOn": "2026-03-01",
+      "ownerId": "sam-family-trust",
+      "security": "XEQT"
+    }
+  ],
+  "dispositions": [
+    {
+      "accountId": "alex-cash",
+      "adjustedCostBase": 1000,
+      "date": "2026-03-01",
+      "gainOrLoss": -90,
+      "outlays": 0,
+      "ownerId": "alex",
+      "proceeds": 700,
+      "security": "XEQT",
+      "superficialLoss": 210,
+      "suspendedLoss": 0,
+      "type": "SHARE",
+      "units": 100,
+      "lessDividendsReceived": 0
+    },
+    {
+      "accountId": "alex-alter-ego-trust-cash",
+      "adjustedCostBase": 100,
+      "date": "2026-04-10",
+      "gainOrLoss": 0,
+      "outlays": 0,
+      "ownerId": "alex-alter-ego-trust",
+      "proceeds": 60,
+      "security": "XEQT",
+      "superficialLoss": 0,
+      "suspendedLoss": 40,
+      "type": "SHARE",
+      "units": 10,
+      "lessDividendsReceived": 0
+    }
+  ],
+  "engine": {
+    "version": "0.0.1-SNAPSHOT",
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CAPITAL_PROPERTY_RULES"
+      }
+    ]
+  },
+  "schedule3": [
+    {
+      "personId": "alex",
+      "year": 2026,
+      "sharesGainOrLoss": -90,
+      "sharesProceeds": 700,
+      "bondsGainOrLoss": 0,
+      "bondsProceeds": 0
+    }
+  ],
+  "suspendedLosses": [
+    {
+      "disposedOn": "2026-04-10",
+      "loss": 40,
+      "security": "XEQT",
+      "transferorId": "alex-alter-ego-trust",
+      "type": "SHARE"
+    }
+  ],
+  "t3Schedule1": [
+    {
+      "bondsGainOrLoss": 0,
+      "bondsProceeds": 0,
+      "sharesGainOrLoss": 0,
+      "sharesProceeds": 60,
+      "suspendedLossesRealized": 0,
+      "trustId": "alex-alter-ego-trust",
+      "year": 2026,
+      "taxYearEnd": "2026-12-31"
+    }
+  ]
+}

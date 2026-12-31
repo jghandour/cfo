@@ -1,0 +1,1290 @@
+Source: https://www.canada.ca/en/revenue-agency/services/tax/individuals/life-events/doing-taxes-someone-died/prepare-returns/credits-deductions.html
+Form: CRA_DECEASED_CREDITS_DEDUCTIONS
+Version: page modified 2026-01-20
+Downloaded: 2026-11-22
+Note: This is not the official version. It is a plain-text copy of the page's main text as the CRA publishes it on canada.ca, extracted for checking this project's form lines and sources; for the official page, see canada.ca, which is authoritative.
+Contents: the page's main text (its navigation, header and footer left out), tables' cells joined with ' | ', non-breaking spaces as spaces.
+----------------------------------------------------------------------
+
+-
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Claim deductions and tax credits
+
+On this page
+
+- How to claim
+
+- Deductions and tax credits on the final return and optional T1 returns
+
+- Deductions and tax credits on a T3 Return
+
+How to claim
+
+Deductions and tax credits can be claimed on the final return for the person who died.
+
+However, if you are filing one or more optional T1 returns, you may also be able to:
+
+- split certain deductions or tax credits between the returns
+
+- when you split an amount, the total of the claims cannot be more than what would have been allowed if you were only filing the final return
+
+- for lines 30000 to 30450 and 30500, claim the full credit amount for each return that you file
+
+You cannot deduct personal expenses such as:
+
+- funeral expenses
+
+- probate fees
+
+- fees to administer the estate
+
+Keep in mind that you can only file an optional T1 return if the person who died had eligible income to report on the optional return.
+
+The T3 Trust Income Tax and Information Return (T3 Return) has separate deductions and credits that may be claimed by the estate after the date of death.
+
+Deductions and tax credits on the final return and optional T1 returns
+
+Filter by common topics:
+
+-
+
+-
+
+-
+
+-
+
+-
+
+Deductions and tax credits for the final return and optional T1 returns
+
+Line
+
+number
+
+Description
+Claim or split on
+filter category
+
+20700
+|
+Registered pension plan (RPP) deduction
+
+Can only be claimed on a Rights or Things Return if any related T4 income is reported on that return.
+
+|
+
+- Final
+
+- Rights or Things
+
+net-filter
+
+20800
+RRSP deduction
+|
+
+- Final
+
+net-filter
+
+20805
+FHSA deduction
+|
+
+- Final
+
+net-filter
+
+21000
+Deduction for elected split-pension amount
+|
+
+- Final
+
+net-filter
+
+21200
+|
+Annual union, professional, or like dues
+
+Can be claimed on a Rights or Things Return if income relating to the dues is reported on that return.
+
+|
+
+- Final
+
+- Rights or Things
+
+net-filter
+
+21300
+|
+Universal child care benefit (UCCB) repayment
+
+Can be claimed on a Rights or Things Return if the repayments related to the benefit were received after the date of death.
+
+|
+
+- Final
+
+- Rights or Things
+
+net-filter
+
+21400
+Child care expenses
+|
+
+- Final
+
+net-filter
+
+21500
+Disability supports deduction
+|
+
+- Final
+
+net-filter
+
+21699 and 21700
+|
+Business investment loss
+
+Can only be claimed on a Rights or Things Return or Partner or Proprietor Return if income relating to the investment loss is reported on those returns.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+net-filter
+
+21900
+|
+Moving expenses
+
+Can only be claimed on a Rights or Things Return if income relating to the moving expenses is reported on that return.
+
+|
+
+- Final
+
+- Rights or Things
+
+net-filter
+
+21999 and 22000
+|
+Support payments made
+
+Can only be claimed on a Rights or Things Return if the payment is applicable to that return.
+
+|
+
+- Final
+
+- Rights or Things
+
+net-filter
+
+22100
+Carrying charges, interest expenses, and other expenses
+|
+
+- Final
+
+net-filter
+
+22200
+Deduction for CPP or QPP contributions on self-employment income and other earnings
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+net-filter
+
+22215
+|
+Deduction for CPP or QPP enhanced contributions on employment income
+
+Refer to CPP or QPP contributions
+
+|
+
+- Final
+
+- Rights or Things
+
+net-filter
+
+22300
+|
+Deduction for PPIP premiums on self-employment income
+
+Quebec residents only. Can only be claimed on the optional T1 returns provided there are insurable earnings on those returns.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+net-filter
+
+22400
+|
+Exploration and development expenses
+
+Can only be claimed on a Rights or Things Return if income relating to the exploration or development is reported on that return.
+
+|
+
+- Final
+
+- Rights or Things
+
+net-filter
+
+22900
+|
+Other employment expenses
+
+Includes:
+
+- Salaried employees
+
+- Commission employees
+
+- Home office expenses for employees
+
+- Transportation employees
+
+- Forestry operations
+
+- Employed artists
+
+- Employed tradespersons (including apprentice mechanics)
+
+- Supplies
+
+- Labour Mobility Deduction
+
+Can only be claimed on a Rights or Things Return if income relating to the employment is reported on that return.
+
+|
+
+- Final
+
+- Rights or Things
+
+net-filter
+
+23100
+|
+Clergy residence deduction
+
+Can only be claimed on a Rights or Things Return if income relating to the residence is reported on that return.
+
+|
+
+- Final
+
+- Rights or Things
+
+net-filter
+
+23200
+|
+Other deductions
+
+Includes:
+
+- Income amounts repaid
+
+- Legal fees
+
+- Other deductible amounts
+
+Can only be claimed on a Rights or Things Return if income relating to the other deductions is reported on that return.
+
+|
+
+- Final
+
+- Rights or Things
+
+net-filter
+
+23500
+|
+Social benefits repayment
+
+Can only be claimed on the Rights or Things Return if OAS or EI benefits are reported on that return.
+
+|
+
+- Final
+
+- Rights or Things
+
+net-filter
+
+24400
+|
+Canadian Armed Forces personnel and police deduction
+
+Can be claimed on a Rights or Things Return if related employment income has been reported on that return.
+
+|
+
+- Final
+
+- Rights or Things
+
+taxable-filter
+
+24900
+|
+Security options deductions
+
+Can be claimed on a Rights or Things Return if related employment income has been reported on that return.
+
+|
+
+- Final
+
+- Rights or Things
+
+taxable-filter
+
+24901
+Additional security options deduction
+|
+
+- Final
+
+- Rights or Things
+
+taxable-filter
+
+25000
+|
+Other payments deduction
+
+Includes:
+
+- Workers' compensation benefits
+
+- Social assistance payments
+
+- Net federal supplements
+
+Net federal supplements can be claimed on a Rights or Things Return if related income has been reported on that return.
+
+|
+
+- Final
+
+- Rights or Things (for net federal supplements only)
+
+taxable-filter
+
+25100
+Limited partnership losses of other years
+|
+
+- Final
+
+taxable-filter
+
+25200
+Non-capital losses of other years
+|
+
+- Final
+
+taxable-filter
+
+25300
+Net capital losses of other years
+|
+
+- Final
+
+taxable-filter
+
+25400
+Capital gains deduction
+|
+
+- Final
+
+taxable-filter
+
+25500
+|
+Northern residents deductions
+
+Includes:
+
+- Residency deduction
+
+- Deduction for travel benefits
+
+|
+
+- Final
+
+taxable-filter
+
+25600
+|
+Additional deductions
+
+Includes:
+
+- Adult basic education tuition assistance
+
+- Employees of prescribed international organizations
+
+- Exempt foreign income
+
+- Vow of perpetual poverty
+
+|
+
+- Final
+
+- Rights or Things (for vow of perpetual poverty only)
+
+taxable-filter
+
+30000
+|
+Basic personal amount
+
+Claim the full credit on all returns you file.
+
+Prorate amount if non-resident for part of the final year
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+credits-filter
+
+30100
+|
+Age amount
+
+Claim the full credit on all returns you file.
+
+Prorate amount if non-resident for part of the final year
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+credits-filter
+
+30300
+|
+Spouse or common-law partner amount
+
+Claim the full credit on all returns you file.
+
+Prorate amount if non-resident for part of the final year
+
+Use the net income of the spouse or common-law partner for the whole year, not just up to the deceased's date of death.
+
+This amount is not allowed on early-filed returns.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+credits-filter
+
+30400
+|
+Amount for an eligible dependant
+
+Claim the full credit on all returns you file.
+
+Use the net income of the dependant for the whole year, not just up to the deceased's date of death.
+
+Prorate amount if non-resident for part of the final year
+
+This amount is not allowed on early-filed returns.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+credits-filter
+
+30425
+|
+Canada caregiver amount for spouse or common-law partner, or eligible dependant age 18 or older
+
+Claim the full credit on all returns you file
+
+Prorate amount if non-resident for part of the final year
+
+This amount is not allowed on early-filed returns.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+credits-filter
+
+30450
+|
+Canada caregiver amount for other infirm dependants age 18 or older
+
+Claim the full credit on all returns you file
+
+Use the net income of the dependant for the whole year, not just up to the deceased's date of death.
+
+Prorate amount if non-resident for part of the final year
+
+This amount is not allowed on early-filed returns.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+credits-filter
+
+30500
+|
+Canada caregiver amount for infirm children under 18 years of age
+
+Claim the full credit on all returns you file.
+
+Prorate amount if non-resident for part of the final year
+
+This amount is not allowed on early-filed returns.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+credits-filter
+
+30800
+CPP or QPP contributions through employment income
+|
+
+- Final
+
+- Rights or Things
+
+split-filter
+
+31000
+Base CPP or QPP contributions on self-employment income and other earnings
+|
+
+- Final
+
+- Partner or Proprietor
+
+split-filter
+
+31200
+|
+Employment insurance premiums through employment
+
+Can be claimed on a Rights or Things Return if related employment income has been reported on that return.
+
+|
+
+- Final
+
+- Rights or Things
+
+split-filter
+
+31220
+|
+Volunteer firefighters' amount
+
+The total amount claimed on all returns cannot exceed the allowable amount for the calendar year.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+split-filter
+
+31240
+|
+Search and rescue volunteers' amount
+
+The total amount claimed on all returns cannot exceed the allowable amount for the calendar year.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+split-filter
+
+31260
+Canada employment amount
+|
+
+- Final
+
+- Rights or Things
+
+split-filter
+
+31270
+|
+Home buyers' amount
+
+The total amount claimed on all returns cannot exceed the allowable amount for the calendar year.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+split-filter
+
+31285
+|
+Home accessibility expenses
+
+The total amount claimed on all returns cannot exceed the allowable amount for the calendar year.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+split-filter
+
+31300
+|
+Adoption expenses
+
+The total amount claimed on all returns cannot exceed the allowable amount for the calendar year.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+split-filter
+
+|
+|
+|
+
+31400
+|
+Pension income amount
+
+If pension or annuity income has been reported on line 11500 or line 12900 of the Rights or Things Return or Income from a Graduated Rate Estate Return, this amount can be claimed on that return.
+
+The total amount claimed on all returns cannot exceed the allowable amount for the calendar year.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Income from a Graduated Rate Estate
+
+split-filter
+
+31600
+|
+Disability amount for self
+
+The total amount claimed on all returns cannot exceed the allowable amount for the calendar year.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+split-filter
+
+31800
+|
+Disability amount transferred from a dependant
+
+The total amount claimed on all returns cannot exceed the allowable amount for the calendar year.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+split-filter
+
+31900
+|
+Interest paid on your student loans
+
+The total amount claimed on all returns cannot exceed the allowable amount for the calendar year.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+split-filter
+
+32300
+|
+Your tuition, education, and textbook amounts
+
+The total amount claimed on all returns cannot exceed the allowable amount for the calendar year.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+split-filter
+
+32400
+|
+Tuition amount transferred from a child or grandchild
+
+The total amount claimed on all returns cannot exceed the allowable amount for the calendar year.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+split-filter
+
+32600
+|
+Amounts transferred from your spouse or common-law partner
+
+Also applies to:
+
+- Disability tax credit
+
+|
+
+- Final
+
+split-filter
+
+33099 and 33199
+|
+Eligible medical expenses you can claim on your tax return
+
+The medical expenses can be split between the returns. Allowable medical expenses have to be reduced by the lesser of $2,834 or 3% of the total net income reported on all the returns in the same proportion as the medical expenses claimed.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+split-filter
+
+34200
+|
+Cultural and ecological gifts
+
+Refer to Donations and gifts
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+split-filter
+
+34900
+|
+Charitable Donations
+
+Refer to Donations and gifts
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+split-filter
+
+40425
+|
+Federal dividend tax credit
+
+If dividend income has been reported on the Rights or Things Return or the Income from a Graduated Rate Estate Return, this amount can be claimed.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Income from a Graduated Rate Estate
+
+refund-filter
+
+40427
+|
+Minimum tax carryover
+
+|
+
+- Final
+
+refund-filter
+
+41200
+|
+Investment tax credit
+
+|
+
+- Final
+
+refund-filter
+
+42200
+|
+Social benefits repayment
+
+Can only be claimed on the Rights or Things Return if OAS or EI benefits are reported there.
+
+|
+
+- Final
+
+- Rights or Things
+
+refund-filter
+
+45200
+|
+Refundable medical expense supplement
+
+If the deceased individual was married or living common-law do not include their spouse’s or common-law partner’s income for the calculation of this supplement.
+
+|
+
+- Final
+
+refund-filter
+
+45300
+Canada workers benefit (CWB)
+|
+
+- Final
+
+refund-filter
+
+45350
+|
+Canada training credit (CTC)
+
+The total amount claimed on all returns cannot exceed the allowable amount for the calendar year.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+- Income from a Graduated Rate Estate
+
+refund-filter
+
+45355
+|
+Multigenerational home renovation tax credit (MHRTC)
+
+The total amount claimed on all returns cannot exceed the allowable amount for the calendar year.
+
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+refund-filter
+
+46900
+Eligible educator school supply tax credit
+|
+
+- Final
+
+refund-filter
+
+47555
+Canadian journalism labour tax credit
+|
+
+- Final
+
+refund-filter
+
+47556
+Return of fuel charge proceeds to farmers tax credit
+|
+
+- Final
+
+- Rights or Things
+
+- Partner or Proprietor
+
+refund-filter
+
+Deductions and tax credits on a T3 Return
+
+Filter items
+
+Showing 1 to 40 of 40 entries
+
+Deductions and tax credits on a T3 Return
+
+Line number
+Description
+Found on
+
+15
+Carrying charges and interest expenses
+Line 17 of Schedule 8
+
+16 to 18
+Trustee fees
+|
+
+19
+Allowable business investment losses
+|
+
+20
+Other deductions from total income
+|
+
+23
+Taxable benefits (Upkeep, maintenance, and taxes of a property used or occupied by a beneficiary)
+|
+
+24
+Value of other benefits to a beneficiary
+|
+
+27
+Amounts paid or payable to beneficiaries
+|
+
+34
+Non-capital losses of other years
+|
+
+35
+Net-capital losses of other years
+|
+
+36
+Foreign income exempt from tax in Canada
+|
+
+37
+Non-profit organizations (subparagraph 149(5)(f)(i))
+|
+
+38
+|
+Farming or fishing losses of other years
+
+Refer to Farming and fishing income property
+
+|
+
+39
+|
+Restricted farm losses of other years
+
+Refer to Farming and fishing income property
+
+|
+
+40
+Limited partnership losses of other years
+|
+
+41
+Restricted interest and financing expenses of other years
+Line 537 of Schedule 130
+|
+
+42
+Other deductions
+|
+
+53
+Refundable Quebec abatement
+Line 36 of Schedule 11, or line 71 of Schedule 12
+
+54
+Refundable investment tax credit
+Form T2038(IND)
+
+55
+Clean technology investment tax credit
+Form T1098
+
+56
+Clean electricity tax credit
+Form T1098
+
+57
+|
+Capital gains refund
+
+Line 58 does not apply for GREs and other testamentary trusts.
+
+Form T184
+
+58
+Part XII.2 tax credit
+Box 38 of a T3 slip
+
+60
+Newfoundland and Labrador research and development tax credit
+|
+
+61
+British Columbia mining exploration tax credit
+|
+
+62
+Federal environmental trust tax credit
+|
+
+63
+British Columbia environmental trust tax credit
+|
+
+64
+Saskatchewan environmental trust tax credit
+|
+
+65
+Canadian journalism labour tax credit
+|
+
+66
+Yukon research and development tax credit
+|
+
+67
+Manitoba paid work experience tax credit
+|
+
+68
+Manitoba odour-control tax credit
+|
+
+69
+Manitoba green energy equipment tax credit
+|
+
+70
+Return of fuel charge proceeds to farmers tax credit
+|
+
+71
+British Columbia clean building tax credit
+|
+
+72
+Ontario environmental tax credit
+|
+
+73
+Yukon Business Carbon Price Rebate
+|
+
+74
+Yukon mining carbon price rebate
+|
+
+75
+Manitoba cultural industries printing tax credit
+|
+
+76
+Manitoba Rental Housing Construction Incentive Tax Credit
+|
+
+14 of Schedule 11
+Dividend tax credit for eligible dividends
+Line 24 of Schedule 8
+
+15 of Schedule 11
+Dividend tax credit for dividends other than eligible dividends
+Line 31 of Schedule 8
+
+25 of Schedule 11
+Federal foreign tax credit
+Form T3 FFT
+
+30 of Schedule 11A
+Donations and gifts tax credit
+Cannot exceed Schedule 11 line 13 minus line 16; if negative, enter "0"
+
+For more details on specific deductions and tax credits on the T3 Return, refer to the Guide T4013, T3 Trust Guide.
+
+If the deceased was a resident of Canada for part of the time from January 1 to the date of death, you may have to prorate the personal amounts. To do so, multiply the personal amount by the number of days the deceased lived in Canada and divide the result by the number of days in the year. The result is the amount you can claim on the deceased's return. If the deceased immigrated to Canada in the year of death, see Benefits, credits, and taxes for newcomers. If the deceased emigrated from Canada in the year of death, see Leaving Canada (emigrants).
+
+-
+
+Page details
+
+2026-01-20

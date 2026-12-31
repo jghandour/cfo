@@ -1,0 +1,18 @@
+{
+  "withdrawalLimits": {
+    "age": 70,
+    "balance": 40000,
+    "jurisdiction": "FED",
+    "firstYear": false,
+    "year": 2026,
+    "firstYearMonths": 12,
+    "qualifyingFund": false,
+    "ageAtYearEnd": 71,
+    "_type": "LIF",
+    "fromAnotherLif": 0,
+    "fromAnotherLifAtSetUp": 0,
+    "lastYearEarnings": 0,
+    "lastYearTransferringFundEarnings": 0,
+    "fund": "LIFE_INCOME_FUND"
+  }
+}

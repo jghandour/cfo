@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "date",
+      "message": "must not be before 2017-01-01"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4022, General Information for GST/HST Registrants",
+    "edition": "RC4022(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+    "read": "2026-11-01",
+    "section": "Instalment payments, Instalment interest: \"Example\""
+  },
+  "quote": "Your net tax for the 2023 fiscal year was $4,000. You estimate that your net tax for 2024 would be $3,200. You chose to make quarterly instalments of $1,000 each based on your 2023 net tax and you paid each one by its due date. At the end of 2024 you calculated your net tax and it was actually $5,500. Since your 2024 instalment payments were equal to one quarter of your net tax for 2023 you will not be charged instalment interest.",
+  "notes": "With 2024's net tax $5,500, the instalment base is the lesser, 2023's $4,000 (ETA s. 237(2)), and each instalment $1,000. The net tax is the HST collected on $42,307.69 at 13% ($5,499.9997, to the cent), the business excluded from the quick method as in the estimate example.",
+  "request": {
+    "sales": 42307.69,
+    "priorNetTax": 4000,
+    "excludedBusiness": true
+  },
+  "expected": [
+    {
+      "as": "$5,500",
+      "path": "reporting.netTax"
+    },
+    {
+      "as": "$1,000",
+      "path": "reporting.annual.instalment"
+    }
+  ]
+}

@@ -1,0 +1,910 @@
+{
+  "source": {
+    "publisher": "ESDC",
+    "document": "Canada Pension Plan: Pensions and benefits monthly amounts",
+    "edition": "page details 2026-09-29",
+    "section": "Canada Pension Plan pensions and benefits - Monthly and maximum payment amounts",
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/payment-amounts.html",
+    "read": "2026-10-31"
+  },
+  "notes": [
+    "The table's maximums, each for a benefit beginning in January 2026 (or, for the survivor's pension, of a contributor whose pension began then); a contributor's request who always earned more than the YMPE ($200,000 a year from 17). The combined survivor's and retirement pension ($1,531.56) and survivor's and disability benefit ($1,756.14) aren't here: the request takes the survivor's own pension by its parts, which the table doesn't give, and the response gives the survivor's pension, not the combination."
+  ],
+  "cases": [
+    {
+      "quote": "Retirement pension (at age 65) $1,507.65. CPP maximum amounts in this table are for benefits beginning in January 2026.",
+      "request": {
+        "birthDate": "1960-12-15",
+        "source": {
+          "_type": "EARNINGS",
+          "earnings": {
+            "1977": 200000,
+            "1978": 200000,
+            "1979": 200000,
+            "1980": 200000,
+            "1981": 200000,
+            "1982": 200000,
+            "1983": 200000,
+            "1984": 200000,
+            "1985": 200000,
+            "1986": 200000,
+            "1987": 200000,
+            "1988": 200000,
+            "1989": 200000,
+            "1990": 200000,
+            "1991": 200000,
+            "1992": 200000,
+            "1993": 200000,
+            "1994": 200000,
+            "1995": 200000,
+            "1996": 200000,
+            "1997": 200000,
+            "1998": 200000,
+            "1999": 200000,
+            "2000": 200000,
+            "2001": 200000,
+            "2002": 200000,
+            "2003": 200000,
+            "2004": 200000,
+            "2005": 200000,
+            "2006": 200000,
+            "2007": 200000,
+            "2008": 200000,
+            "2009": 200000,
+            "2010": 200000,
+            "2011": 200000,
+            "2012": 200000,
+            "2013": 200000,
+            "2014": 200000,
+            "2015": 200000,
+            "2016": 200000,
+            "2017": 200000,
+            "2018": 200000,
+            "2019": 200000,
+            "2020": 200000,
+            "2021": 200000,
+            "2022": 200000,
+            "2023": 200000,
+            "2024": 200000,
+            "2025": 200000,
+            "2026": 200000
+          }
+        },
+        "inflationRate": 0.025,
+        "asOfYear": 2026,
+        "starts": {
+          "_type": "EACH_AGE",
+          "detailStartAge": 65
+        }
+      },
+      "expected": [
+        {
+          "path": "/estimates/5/pension/firstPayment",
+          "value": "2026-01",
+          "quoted": "January 2026"
+        },
+        {
+          "path": "/estimates/5/pension/nominal/monthly",
+          "value": 1507.65,
+          "quoted": "$1,507.65"
+        }
+      ]
+    },
+    {
+      "quote": "Post-retirement benefit (at age 65) $54.69. CPP maximum amounts in this table are for benefits beginning in January 2026.",
+      "notes": [
+        "Aged 65 on January 1, 2026, the retirement pension paid since January 2025, earning more than the YAMPE in 2025: the benefit 2025's earnings earn, paid from January 2026."
+      ],
+      "request": {
+        "birthDate": "1960-12-15",
+        "source": {
+          "_type": "EARNINGS",
+          "earnings": {
+            "1977": 200000,
+            "1978": 200000,
+            "1979": 200000,
+            "1980": 200000,
+            "1981": 200000,
+            "1982": 200000,
+            "1983": 200000,
+            "1984": 200000,
+            "1985": 200000,
+            "1986": 200000,
+            "1987": 200000,
+            "1988": 200000,
+            "1989": 200000,
+            "1990": 200000,
+            "1991": 200000,
+            "1992": 200000,
+            "1993": 200000,
+            "1994": 200000,
+            "1995": 200000,
+            "1996": 200000,
+            "1997": 200000,
+            "1998": 200000,
+            "1999": 200000,
+            "2000": 200000,
+            "2001": 200000,
+            "2002": 200000,
+            "2003": 200000,
+            "2004": 200000,
+            "2005": 200000,
+            "2006": 200000,
+            "2007": 200000,
+            "2008": 200000,
+            "2009": 200000,
+            "2010": 200000,
+            "2011": 200000,
+            "2012": 200000,
+            "2013": 200000,
+            "2014": 200000,
+            "2015": 200000,
+            "2016": 200000,
+            "2017": 200000,
+            "2018": 200000,
+            "2019": 200000,
+            "2020": 200000,
+            "2021": 200000,
+            "2022": 200000,
+            "2023": 200000,
+            "2024": 200000
+          }
+        },
+        "inflationRate": 0.025,
+        "asOfYear": 2026,
+        "starts": {
+          "_type": "ONE_START",
+          "firstPayment": "2025-01",
+          "scheduleUntil": "2026-12",
+          "postRetirementEarnings": [
+            {
+              "year": 2025,
+              "earnings": 200000
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/postRetirementBenefits/0/monthly",
+          "value": 54.69,
+          "quoted": "$54.69"
+        }
+      ]
+    },
+    {
+      "quote": "Disability benefit $1,741.20. CPP maximum amounts in this table are for benefits beginning in January 2026.",
+      "notes": [
+        "A contributor born June 15, 1970, who always earned more than the YMPE (from 18 to 2025), deemed disabled in December 2025: the disability pension commences in 2026 (from April, s. 69), on the contributory period to December 2025 and 2026's MPEA, as the retirement pension at 65 first paid in January 2026 is; the retirement pension asked at 65."
+      ],
+      "request": {
+        "birthDate": "1970-06-15",
+        "source": {
+          "_type": "EARNINGS",
+          "earnings": {
+            "1988": 200000,
+            "1989": 200000,
+            "1990": 200000,
+            "1991": 200000,
+            "1992": 200000,
+            "1993": 200000,
+            "1994": 200000,
+            "1995": 200000,
+            "1996": 200000,
+            "1997": 200000,
+            "1998": 200000,
+            "1999": 200000,
+            "2000": 200000,
+            "2001": 200000,
+            "2002": 200000,
+            "2003": 200000,
+            "2004": 200000,
+            "2005": 200000,
+            "2006": 200000,
+            "2007": 200000,
+            "2008": 200000,
+            "2009": 200000,
+            "2010": 200000,
+            "2011": 200000,
+            "2012": 200000,
+            "2013": 200000,
+            "2014": 200000,
+            "2015": 200000,
+            "2016": 200000,
+            "2017": 200000,
+            "2018": 200000,
+            "2019": 200000,
+            "2020": 200000,
+            "2021": 200000,
+            "2022": 200000,
+            "2023": 200000,
+            "2024": 200000,
+            "2025": 200000
+          },
+          "disabilities": [
+            {
+              "from": "2025-12"
+            }
+          ]
+        },
+        "inflationRate": 0,
+        "asOfYear": 2026,
+        "starts": {
+          "_type": "ONE_START",
+          "firstPayment": "2035-07",
+          "scheduleUntil": "2035-07"
+        }
+      },
+      "expected": [
+        {
+          "path": "/disabilities/0/monthly",
+          "value": 1741.2,
+          "quoted": "$1,741.20"
+        }
+      ]
+    },
+    {
+      "quote": "Post-retirement disability benefit $610.46. CPP maximum amounts in this table are for benefits beginning in January 2026.",
+      "notes": [
+        "A contributor born June 15, 1962, who always earned more than the YMPE (from 18 to 2025), their retirement pension first paid in July 2022 at 60, deemed disabled in June 2025: the post-retirement disability benefit from October 2025 (s. 70.01), 2026's amount."
+      ],
+      "request": {
+        "birthDate": "1962-06-15",
+        "source": {
+          "_type": "EARNINGS",
+          "earnings": {
+            "1980": 200000,
+            "1981": 200000,
+            "1982": 200000,
+            "1983": 200000,
+            "1984": 200000,
+            "1985": 200000,
+            "1986": 200000,
+            "1987": 200000,
+            "1988": 200000,
+            "1989": 200000,
+            "1990": 200000,
+            "1991": 200000,
+            "1992": 200000,
+            "1993": 200000,
+            "1994": 200000,
+            "1995": 200000,
+            "1996": 200000,
+            "1997": 200000,
+            "1998": 200000,
+            "1999": 200000,
+            "2000": 200000,
+            "2001": 200000,
+            "2002": 200000,
+            "2003": 200000,
+            "2004": 200000,
+            "2005": 200000,
+            "2006": 200000,
+            "2007": 200000,
+            "2008": 200000,
+            "2009": 200000,
+            "2010": 200000,
+            "2011": 200000,
+            "2012": 200000,
+            "2013": 200000,
+            "2014": 200000,
+            "2015": 200000,
+            "2016": 200000,
+            "2017": 200000,
+            "2018": 200000,
+            "2019": 200000,
+            "2020": 200000,
+            "2021": 200000,
+            "2022": 200000,
+            "2023": 200000,
+            "2024": 200000,
+            "2025": 200000
+          },
+          "disabilities": [
+            {
+              "from": "2025-06"
+            }
+          ]
+        },
+        "inflationRate": 0,
+        "asOfYear": 2026,
+        "starts": {
+          "_type": "ONE_START",
+          "firstPayment": "2022-07",
+          "scheduleUntil": "2026-12"
+        }
+      },
+      "expected": [
+        {
+          "path": "/disabilities/0/inPay/2026-01",
+          "value": 610.46,
+          "quoted": "$610.46"
+        }
+      ]
+    },
+    {
+      "quote": "Survivor's pension – younger than 65 $803.54. CPP maximum amounts in this table are for benefits beginning in January 2026.",
+      "notes": [
+        "A contributor who always earned more than the YMPE, their pension first paid in January 2026 at 65, dies that month; the survivor's pension from February, the survivor with none of their own."
+      ],
+      "request": {
+        "birthDate": "1960-12-15",
+        "source": {
+          "_type": "EARNINGS",
+          "earnings": {
+            "1977": 200000,
+            "1978": 200000,
+            "1979": 200000,
+            "1980": 200000,
+            "1981": 200000,
+            "1982": 200000,
+            "1983": 200000,
+            "1984": 200000,
+            "1985": 200000,
+            "1986": 200000,
+            "1987": 200000,
+            "1988": 200000,
+            "1989": 200000,
+            "1990": 200000,
+            "1991": 200000,
+            "1992": 200000,
+            "1993": 200000,
+            "1994": 200000,
+            "1995": 200000,
+            "1996": 200000,
+            "1997": 200000,
+            "1998": 200000,
+            "1999": 200000,
+            "2000": 200000,
+            "2001": 200000,
+            "2002": 200000,
+            "2003": 200000,
+            "2004": 200000,
+            "2005": 200000,
+            "2006": 200000,
+            "2007": 200000,
+            "2008": 200000,
+            "2009": 200000,
+            "2010": 200000,
+            "2011": 200000,
+            "2012": 200000,
+            "2013": 200000,
+            "2014": 200000,
+            "2015": 200000,
+            "2016": 200000,
+            "2017": 200000,
+            "2018": 200000,
+            "2019": 200000,
+            "2020": 200000,
+            "2021": 200000,
+            "2022": 200000,
+            "2023": 200000,
+            "2024": 200000,
+            "2025": 200000
+          }
+        },
+        "inflationRate": 0.025,
+        "asOfYear": 2026,
+        "starts": {
+          "_type": "ONE_START",
+          "firstPayment": "2026-01",
+          "scheduleUntil": "2026-12",
+          "death": {
+            "date": "2026-01-15",
+            "survivor": {
+              "birthDate": "1970-06-15"
+            }
+          }
+        }
+      },
+      "expected": [
+        {
+          "path": "/death/survivorPension/0/month",
+          "value": "2026-02",
+          "quoted": "2026",
+          "reads": "the first month paid, in 2026"
+        },
+        {
+          "path": "/death/survivorPension/0/paid",
+          "value": 803.54,
+          "quoted": "$803.54"
+        }
+      ]
+    },
+    {
+      "quote": "Survivor's pension – 65 and older $904.59. CPP maximum amounts in this table are for benefits beginning in January 2026.",
+      "notes": [
+        "A contributor who always earned more than the YMPE, their pension first paid in January 2026 at 65, dies that month; the survivor's pension from February, the survivor with none of their own."
+      ],
+      "request": {
+        "birthDate": "1960-12-15",
+        "source": {
+          "_type": "EARNINGS",
+          "earnings": {
+            "1977": 200000,
+            "1978": 200000,
+            "1979": 200000,
+            "1980": 200000,
+            "1981": 200000,
+            "1982": 200000,
+            "1983": 200000,
+            "1984": 200000,
+            "1985": 200000,
+            "1986": 200000,
+            "1987": 200000,
+            "1988": 200000,
+            "1989": 200000,
+            "1990": 200000,
+            "1991": 200000,
+            "1992": 200000,
+            "1993": 200000,
+            "1994": 200000,
+            "1995": 200000,
+            "1996": 200000,
+            "1997": 200000,
+            "1998": 200000,
+            "1999": 200000,
+            "2000": 200000,
+            "2001": 200000,
+            "2002": 200000,
+            "2003": 200000,
+            "2004": 200000,
+            "2005": 200000,
+            "2006": 200000,
+            "2007": 200000,
+            "2008": 200000,
+            "2009": 200000,
+            "2010": 200000,
+            "2011": 200000,
+            "2012": 200000,
+            "2013": 200000,
+            "2014": 200000,
+            "2015": 200000,
+            "2016": 200000,
+            "2017": 200000,
+            "2018": 200000,
+            "2019": 200000,
+            "2020": 200000,
+            "2021": 200000,
+            "2022": 200000,
+            "2023": 200000,
+            "2024": 200000,
+            "2025": 200000
+          }
+        },
+        "inflationRate": 0.025,
+        "asOfYear": 2026,
+        "starts": {
+          "_type": "ONE_START",
+          "firstPayment": "2026-01",
+          "scheduleUntil": "2026-12",
+          "death": {
+            "date": "2026-01-15",
+            "survivor": {
+              "birthDate": "1955-06-15"
+            }
+          }
+        }
+      },
+      "expected": [
+        {
+          "path": "/death/survivorPension/0/month",
+          "value": "2026-02",
+          "quoted": "2026",
+          "reads": "the first month paid, in 2026"
+        },
+        {
+          "path": "/death/survivorPension/0/paid",
+          "value": 904.59,
+          "quoted": "$904.59"
+        }
+      ]
+    },
+    {
+      "quote": "Children of disabled or deceased contributor benefit – under age 18 $307.81. CPP maximum amounts in this table are for benefits beginning in January 2026.",
+      "notes": [
+        "A contributor born June 15, 1970, who always earned more than the YMPE (from 18 to 2025), deemed disabled in December 2025, the disability pension from April 2026 (s. 69); their child born March 1, 2015, 11 in 2026: the disabled contributor's child's benefit from April 2026 (s. 74(2)(a))."
+      ],
+      "request": {
+        "birthDate": "1970-06-15",
+        "source": {
+          "_type": "EARNINGS",
+          "earnings": {
+            "1988": 200000,
+            "1989": 200000,
+            "1990": 200000,
+            "1991": 200000,
+            "1992": 200000,
+            "1993": 200000,
+            "1994": 200000,
+            "1995": 200000,
+            "1996": 200000,
+            "1997": 200000,
+            "1998": 200000,
+            "1999": 200000,
+            "2000": 200000,
+            "2001": 200000,
+            "2002": 200000,
+            "2003": 200000,
+            "2004": 200000,
+            "2005": 200000,
+            "2006": 200000,
+            "2007": 200000,
+            "2008": 200000,
+            "2009": 200000,
+            "2010": 200000,
+            "2011": 200000,
+            "2012": 200000,
+            "2013": 200000,
+            "2014": 200000,
+            "2015": 200000,
+            "2016": 200000,
+            "2017": 200000,
+            "2018": 200000,
+            "2019": 200000,
+            "2020": 200000,
+            "2021": 200000,
+            "2022": 200000,
+            "2023": 200000,
+            "2024": 200000,
+            "2025": 200000
+          },
+          "disabilities": [
+            {
+              "from": "2025-12"
+            }
+          ]
+        },
+        "inflationRate": 0,
+        "asOfYear": 2026,
+        "starts": {
+          "_type": "ONE_START",
+          "firstPayment": "2035-07",
+          "scheduleUntil": "2035-07",
+          "children": [
+            {
+              "birthDate": "2015-03-01"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/children/0/inPay/2026-04",
+          "value": 307.81,
+          "quoted": "$307.81"
+        }
+      ]
+    },
+    {
+      "quote": "Children of disabled or deceased contributor benefit – full-time student $307.81. CPP maximum amounts in this table are for benefits beginning in January 2026.",
+      "notes": [
+        "A contributor born June 15, 1970, who always earned more than the YMPE (from 18 to 2025), deemed disabled in December 2025, the disability pension from April 2026 (s. 69); their child born March 1, 2006, 20 in 2026, at university full-time from September 2024 to April 2028 (s. 42(1) 'dependent child' (b)(i))."
+      ],
+      "request": {
+        "birthDate": "1970-06-15",
+        "source": {
+          "_type": "EARNINGS",
+          "earnings": {
+            "1988": 200000,
+            "1989": 200000,
+            "1990": 200000,
+            "1991": 200000,
+            "1992": 200000,
+            "1993": 200000,
+            "1994": 200000,
+            "1995": 200000,
+            "1996": 200000,
+            "1997": 200000,
+            "1998": 200000,
+            "1999": 200000,
+            "2000": 200000,
+            "2001": 200000,
+            "2002": 200000,
+            "2003": 200000,
+            "2004": 200000,
+            "2005": 200000,
+            "2006": 200000,
+            "2007": 200000,
+            "2008": 200000,
+            "2009": 200000,
+            "2010": 200000,
+            "2011": 200000,
+            "2012": 200000,
+            "2013": 200000,
+            "2014": 200000,
+            "2015": 200000,
+            "2016": 200000,
+            "2017": 200000,
+            "2018": 200000,
+            "2019": 200000,
+            "2020": 200000,
+            "2021": 200000,
+            "2022": 200000,
+            "2023": 200000,
+            "2024": 200000,
+            "2025": 200000
+          },
+          "disabilities": [
+            {
+              "from": "2025-12"
+            }
+          ]
+        },
+        "inflationRate": 0,
+        "asOfYear": 2026,
+        "starts": {
+          "_type": "ONE_START",
+          "firstPayment": "2035-07",
+          "scheduleUntil": "2035-07",
+          "children": [
+            {
+              "birthDate": "2006-03-01",
+              "school": [
+                {
+                  "from": "2024-09",
+                  "to": "2028-04",
+                  "attendance": "FULL_TIME"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/children/0/inPay/2026-04",
+          "value": 307.81,
+          "quoted": "$307.81"
+        }
+      ]
+    },
+    {
+      "quote": "Children of disabled or deceased contributor benefit – part-time student $153.91. CPP maximum amounts in this table are for benefits beginning in January 2026.",
+      "notes": [
+        "A contributor born June 15, 1970, who always earned more than the YMPE (from 18 to 2025), deemed disabled in December 2025, the disability pension from April 2026 (s. 69); their child born March 1, 2006, 20 in 2026, at university part-time from September 2024 to April 2028 (s. 42(1) 'dependent child' (b)(ii), 59(2))."
+      ],
+      "request": {
+        "birthDate": "1970-06-15",
+        "source": {
+          "_type": "EARNINGS",
+          "earnings": {
+            "1988": 200000,
+            "1989": 200000,
+            "1990": 200000,
+            "1991": 200000,
+            "1992": 200000,
+            "1993": 200000,
+            "1994": 200000,
+            "1995": 200000,
+            "1996": 200000,
+            "1997": 200000,
+            "1998": 200000,
+            "1999": 200000,
+            "2000": 200000,
+            "2001": 200000,
+            "2002": 200000,
+            "2003": 200000,
+            "2004": 200000,
+            "2005": 200000,
+            "2006": 200000,
+            "2007": 200000,
+            "2008": 200000,
+            "2009": 200000,
+            "2010": 200000,
+            "2011": 200000,
+            "2012": 200000,
+            "2013": 200000,
+            "2014": 200000,
+            "2015": 200000,
+            "2016": 200000,
+            "2017": 200000,
+            "2018": 200000,
+            "2019": 200000,
+            "2020": 200000,
+            "2021": 200000,
+            "2022": 200000,
+            "2023": 200000,
+            "2024": 200000,
+            "2025": 200000
+          },
+          "disabilities": [
+            {
+              "from": "2025-12"
+            }
+          ]
+        },
+        "inflationRate": 0,
+        "asOfYear": 2026,
+        "starts": {
+          "_type": "ONE_START",
+          "firstPayment": "2035-07",
+          "scheduleUntil": "2035-07",
+          "children": [
+            {
+              "birthDate": "2006-03-01",
+              "school": [
+                {
+                  "from": "2024-09",
+                  "to": "2028-04",
+                  "attendance": "PART_TIME"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/children/0/inPay/2026-04",
+          "value": 153.91,
+          "quoted": "$153.91"
+        }
+      ]
+    },
+    {
+      "quote": "Death benefit (one-time payment) $2,500.00",
+      "notes": [
+        "A contributor who always earned more than the YMPE dies in March 2026, their pension paid since January, leaving a survivor."
+      ],
+      "request": {
+        "birthDate": "1960-12-15",
+        "source": {
+          "_type": "EARNINGS",
+          "earnings": {
+            "1977": 200000,
+            "1978": 200000,
+            "1979": 200000,
+            "1980": 200000,
+            "1981": 200000,
+            "1982": 200000,
+            "1983": 200000,
+            "1984": 200000,
+            "1985": 200000,
+            "1986": 200000,
+            "1987": 200000,
+            "1988": 200000,
+            "1989": 200000,
+            "1990": 200000,
+            "1991": 200000,
+            "1992": 200000,
+            "1993": 200000,
+            "1994": 200000,
+            "1995": 200000,
+            "1996": 200000,
+            "1997": 200000,
+            "1998": 200000,
+            "1999": 200000,
+            "2000": 200000,
+            "2001": 200000,
+            "2002": 200000,
+            "2003": 200000,
+            "2004": 200000,
+            "2005": 200000,
+            "2006": 200000,
+            "2007": 200000,
+            "2008": 200000,
+            "2009": 200000,
+            "2010": 200000,
+            "2011": 200000,
+            "2012": 200000,
+            "2013": 200000,
+            "2014": 200000,
+            "2015": 200000,
+            "2016": 200000,
+            "2017": 200000,
+            "2018": 200000,
+            "2019": 200000,
+            "2020": 200000,
+            "2021": 200000,
+            "2022": 200000,
+            "2023": 200000,
+            "2024": 200000,
+            "2025": 200000
+          }
+        },
+        "inflationRate": 0.025,
+        "asOfYear": 2026,
+        "starts": {
+          "_type": "ONE_START",
+          "firstPayment": "2026-01",
+          "scheduleUntil": "2026-12",
+          "death": {
+            "date": "2026-03-15",
+            "survivor": {
+              "birthDate": "1962-06-15"
+            }
+          }
+        }
+      },
+      "expected": [
+        {
+          "path": "/death/deathBenefit",
+          "value": 2500,
+          "quoted": "$2,500.00"
+        }
+      ]
+    },
+    {
+      "quote": "The estate of a contributor who dies before collecting a retirement or disability pension and does not leave behind a survivor is entitled to an additional $2,500.",
+      "notes": [
+        "A contributor who always earned more than the YMPE dies in March 2026, their pension asked from January 2027, with no survivor: the death benefit's $2,500 and the additional $2,500."
+      ],
+      "request": {
+        "birthDate": "1960-12-15",
+        "source": {
+          "_type": "EARNINGS",
+          "earnings": {
+            "1977": 200000,
+            "1978": 200000,
+            "1979": 200000,
+            "1980": 200000,
+            "1981": 200000,
+            "1982": 200000,
+            "1983": 200000,
+            "1984": 200000,
+            "1985": 200000,
+            "1986": 200000,
+            "1987": 200000,
+            "1988": 200000,
+            "1989": 200000,
+            "1990": 200000,
+            "1991": 200000,
+            "1992": 200000,
+            "1993": 200000,
+            "1994": 200000,
+            "1995": 200000,
+            "1996": 200000,
+            "1997": 200000,
+            "1998": 200000,
+            "1999": 200000,
+            "2000": 200000,
+            "2001": 200000,
+            "2002": 200000,
+            "2003": 200000,
+            "2004": 200000,
+            "2005": 200000,
+            "2006": 200000,
+            "2007": 200000,
+            "2008": 200000,
+            "2009": 200000,
+            "2010": 200000,
+            "2011": 200000,
+            "2012": 200000,
+            "2013": 200000,
+            "2014": 200000,
+            "2015": 200000,
+            "2016": 200000,
+            "2017": 200000,
+            "2018": 200000,
+            "2019": 200000,
+            "2020": 200000,
+            "2021": 200000,
+            "2022": 200000,
+            "2023": 200000,
+            "2024": 200000,
+            "2025": 200000
+          }
+        },
+        "inflationRate": 0.025,
+        "asOfYear": 2026,
+        "starts": {
+          "_type": "ONE_START",
+          "firstPayment": "2027-01",
+          "scheduleUntil": "2027-01",
+          "death": {
+            "date": "2026-03-15"
+          }
+        }
+      },
+      "expected": [
+        {
+          "path": "/death/deathBenefit",
+          "value": 5000,
+          "quoted": "an additional $2,500",
+          "reads": "the death benefit's $2,500 (the row above) and the additional $2,500"
+        }
+      ]
+    }
+  ]
+}

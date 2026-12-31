@@ -1,0 +1,246 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 61,
+      "opening": {
+        "tfsaRoom": 100000
+      }
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 61
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "alex-tfsa",
+        "name": "Alex's TFSA buys",
+        "amount": {
+          "_type": "FIXED",
+          "value": 4000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-02-15"
+        },
+        "fromAccountId": "chequing",
+        "toAccountId": "tfsa"
+      },
+      {
+        "id": "holdco-sells",
+        "name": "HoldCo cashes out",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "fromAccountId": "holdco-investments",
+        "toAccountId": "holdco-savings"
+      },
+      {
+        "id": "opco-buys",
+        "name": "OpCo buys",
+        "amount": {
+          "_type": "FIXED",
+          "value": 2000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-10"
+        },
+        "fromAccountId": "opco-chequing",
+        "toAccountId": "opco-investments"
+      },
+      {
+        "id": "sam-buys",
+        "name": "Sam buys",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-20"
+        },
+        "fromAccountId": "sam-chequing",
+        "toAccountId": "sam-broker"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 10000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "sam-chequing",
+      "name": "Sam's chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p2",
+      "balance": 10000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "tfsa",
+      "name": "TFSA",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "tfsa-equity",
+            "name": "All-equity ETF",
+            "security": "XEQT",
+            "balance": 0,
+            "annualReturnRate": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "sam-broker",
+      "name": "Sam's broker",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p2",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "sam-equity",
+            "name": "All-equity ETF",
+            "security": "XEQT",
+            "balance": 0,
+            "annualReturnRate": 0,
+            "adjustedCostBase": 0
+          }
+        ]
+      }
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 50000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-savings",
+          "name": "Savings",
+          "_type": "SAVINGS",
+          "balance": 0,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "holdco-equity",
+                "name": "All-equity ETF",
+                "security": "XEQT",
+                "balance": 20000,
+                "annualReturnRate": 0,
+                "adjustedCostBase": 30000
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 50000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "opco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "opco-equity",
+                "name": "All-equity ETF",
+                "security": "XEQT",
+                "balance": 0,
+                "annualReturnRate": 0,
+                "adjustedCostBase": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ]
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.closing": 65000,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.withdrawals": 15000,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-investments.withdrawals": 10000,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-savings.closing": 15000,
+  "years[year=2026].corporations.holdco.nominal.cash": 80000,
+  "years[year=2026].corporations.holdco.nominal.realizedGain": 5000,
+  "years[year=2026].corporations.holdco.nominal.tax.federal.basicTax": 950,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule1.taxableCapitalGains": 2500,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": 5000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.taxableCapitalGains": 2500
+}

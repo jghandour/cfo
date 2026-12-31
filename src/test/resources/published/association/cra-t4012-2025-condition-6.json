@@ -1,0 +1,129 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "T4012 T2 Corporation – Income Tax Guide",
+    "edition": "T4012(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-2-page-2-t2-return.html",
+    "read": "2026-11-11",
+    "section": "Chapter 2, Schedule 9, Related and Associated Corporations: When is a corporation associated? Condition 6"
+  },
+  "quote": "Under subsection 256(2), two corporations that are not associated with each other will be considered associated if they are associated with the same corporation (the third corporation). Corp AB owns 100% of the issued share capital of Corp CD. It also owns 25% of the class A shares (other than shares of a specified class) of Corp XY, whose controlling shareholder is Billy. Billy's brother controls Corp AB. Corps AB, CD, and XY are associated.",
+  "notes": "Corp XY's only class is its class A, voting common, Billy holding 75%; Billy's brother holds all of Corp AB. s. 256(1)(a), (c) (AB with XY: AB's 25% deemed the brother's in part, s. 256(1.2)(d), and AB itself related to Billy's brother, s. 256(1.5)), (2).",
+  "request": {
+    "year": 2026,
+    "individuals": [
+      {
+        "id": "billy"
+      },
+      {
+        "id": "billys-brother"
+      }
+    ],
+    "corporations": [
+      {
+        "id": "ab",
+        "name": "Corp AB"
+      },
+      {
+        "id": "cd",
+        "name": "Corp CD"
+      },
+      {
+        "id": "xy",
+        "name": "Corp XY"
+      }
+    ],
+    "periods": [
+      {
+        "startDate": "2026-01-01",
+        "relatedIndividuals": [
+          {
+            "personIds": [
+              "billy",
+              "billys-brother"
+            ]
+          }
+        ],
+        "corporations": [
+          {
+            "corporationId": "ab",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "billys-brother",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          },
+          {
+            "corporationId": "cd",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "ab",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          },
+          {
+            "corporationId": "xy",
+            "shareClasses": [
+              {
+                "id": "class-a",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "ab",
+                "shareClassId": "class-a",
+                "shares": 25
+              },
+              {
+                "holderId": "billy",
+                "shareClassId": "class-a",
+                "shares": 75
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "Corps AB, CD, and XY are associated",
+      "path": "associatedGroups",
+      "value": [
+        {
+          "corporationIds": [
+            "ab",
+            "cd",
+            "xy"
+          ]
+        }
+      ]
+    }
+  ]
+}

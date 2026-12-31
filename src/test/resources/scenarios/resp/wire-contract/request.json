@@ -1,0 +1,23 @@
+{
+  "year": 2026,
+  "birthDate": "2015-05-01",
+  "planOpenedYear": 2015,
+  "priorLifetimeContributions": 45000,
+  "contributions": [
+    {
+      "date": "2026-03-10",
+      "amount": 4000
+    }
+  ],
+  "otherContributions": [
+    {
+      "date": "2026-03-10",
+      "amount": 2000
+    },
+    {
+      "date": "2026-06-15",
+      "amount": 600,
+      "bySubscriber": true
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "year": 2026,
+  "_type": "LIF",
+  "jurisdiction": "FED",
+  "fund": "RESTRICTED_LIFE_INCOME_FUND",
+  "age": 59,
+  "ageAtYearEnd": 60,
+  "balance": 80500,
+  "unlocking": {
+    "birthDate": "1966-03-01",
+    "applicationDate": "2026-01-20",
+    "transferredInDate": "2025-12-15",
+    "transferredIn": 80000,
+    "fundsInFund": 82000
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PAYROLL_REMITTANCES"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PAYROLL_TAX"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "payrollTax": {
+    "_type": "ON",
+    "balanceDue": 0,
+    "due": {
+      "dueDate": "2027-03-15",
+      "paymentDate": "2027-03-15"
+    },
+    "exemption": 1000000,
+    "exemptionThreshold": 5000000,
+    "instalments": [
+      {
+        "amount": 1560,
+        "dueDate": "2026-10-15",
+        "paymentDate": "2026-10-15"
+      },
+      {
+        "amount": 2340,
+        "dueDate": "2026-11-15",
+        "paymentDate": "2026-11-16"
+      },
+      {
+        "amount": 2340,
+        "dueDate": "2026-12-15",
+        "paymentDate": "2026-12-15"
+      },
+      {
+        "amount": 2340,
+        "dueDate": "2027-01-15",
+        "paymentDate": "2027-01-15"
+      }
+    ],
+    "instalmentsPaid": 8580,
+    "rate": 0.0195,
+    "remuneration": 1440000,
+    "tax": 8580,
+    "taxableRemuneration": 440000
+  },
+  "remitting": {
+    "type": "REGULAR"
+  },
+  "t4Summary": {
+    "cpp": 0,
+    "eiPremiums": 0,
+    "employerCpp": 0,
+    "employerEi": 0,
+    "employerSecondAdditionalCpp": 0,
+    "employmentIncome": 0,
+    "incomeTaxDeducted": 0,
+    "secondAdditionalCpp": 0,
+    "slips": 0,
+    "totalDeductions": 0,
+    "rppContributions": 0
+  },
+  "year": 2026
+}

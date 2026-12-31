@@ -1,0 +1,6 @@
+{
+  "years[year=2026].corporations.opco.nominal.netAssets": 100000,
+  "years[year=2026].corporations.opco.nominal.tax.netCapitalLosses.2025-12-31": 30000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 100000,
+  "summary.estates[nominal.personId=p1].nominal.secondaryWill": 100000
+}

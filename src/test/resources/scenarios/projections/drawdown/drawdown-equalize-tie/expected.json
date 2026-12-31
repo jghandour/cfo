@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.accounts.rrsp-alex.nominal.withdrawals": 1,
+  "years[year=2026].household.accounts.rrsp-alex.nominal.closing": 999,
+  "years[year=2026].household.accounts.rrsp-sam.nominal.withdrawals": 0,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 100000.9,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 57501,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 1154.55,
+  "years[year=2026].household.taxes.p2.nominal.netIncome": 57500,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 1833.06
+}

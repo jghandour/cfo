@@ -1,0 +1,172 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Guidance on the application of the split income rules for adults",
+    "edition": "page modified 2019-07-10",
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults.html",
+    "read": "2026-11-11",
+    "section": "Examples, Example 4A: Dividends paid to adult children active in the seasonal family business"
+  },
+  "notes": [
+    "The guidance gives no year and no amounts: each case is of 2026, a year the calculator offers (s. 120.4 has read the same for these rules since 2018 and reads no yearly figure for them), and each dividend is a fictional $10,000, grossed up.",
+    "The guidance wrote of the December 2017 proposals before Royal Assent; enacted, s. 120.4(1) says 'attained the age of 24 years before the year' for its 'age 25 or over' and 'attained the age of 17 years but not 24' for its 'between the age of 18 and 24', and (1.1)(c)(i) 'attained the age of 64 years before the year' for 'over 65'. Each age is typed as the person's age at the end of 2026 (born June 15).",
+    "Its general assumption, that each amount 'would otherwise be split income from a Related Business', is typed as each corporation carrying on a business (carriesOnBusiness) with a source individual owning 10% or more of its value or actively engaged in it; a shareholder's part the guidance doesn't give is typed and said so.",
+    "A trust's distribution of a corporation's dividend, designated under s. 104(19), is a taxable dividend on the trust's shares: typed as the corporation's dividend to a beneficiary with no shares of their own (votes and value nil), as the projection asks it (docs/model/trusts.md)."
+  ],
+  "cases": [
+    {
+      "name": "child-1",
+      "quote": "The following examples are intended to provide general guidance on how the Agency intends to administer the different Excluded Amounts. The examples assume that all of the taxpayers are residents of Canada at all relevant times and that the amounts received by the individual would otherwise be split income from a Related Business unless the payment is of an Excluded Amount. It is also assumed in the examples that, unless otherwise stated, shares of a corporation were not acquired as a consequence of the death of a person, and individuals between the age of 18 and 24 did not otherwise make a capital contribution to the Related Business with Arm’s Length Capital. Where relevant, the examples indicate where the payment could be considered more than one kind of Excluded Amounts but such additional comments are generally for illustrative purposes only and may depend on a review of the facts and circumstances of the particular case. Example 4: Dividends paid to adult children active in the family business Facts - Farmco carries on an active farming business. All of the issued and outstanding shares of Farmco are held by Father, Mother and Children’s Trust, a discretionary trust for the benefit of Child 1 and Child 2. Father, Mother and Children’s Trust each owns separate class of Farmco shares. - All the family members currently work full-time in the business and are involved in almost all aspects of the farming operations, as required. - Child 1 is age 25 and has a university degree. Child 1’s work includes assisting Mother with the administration and marketing of the business in order to gain work experience to help with his future career. Child 1 works in the business at least an average of 20 hours per week during the taxation year. - Child 2 is age 20 and has indicated an interest in succeeding Father and Mother in running the farming business. As a result, Father and Mother are involving Child 2 more in the discussion of management decisions to learn how to run the business, but actual decisions continue to be made by Father and Mother. Child 2 works in the business at least an average of 20 hours per week during the taxation year. - Farmco pays dividends to Children’s Trust which are then distributed equally to each of Child 1 and Child 2. The children include the distribution in computing their income. - The total amount received by each Child is similar but is not the same as the salary that Farmco would pay to an arm’s length employee. Example 4A: Dividends paid to adult children active in the seasonal family business Facts - The same facts as Example 4 except that Opco carries on a seasonal farming business and only operates for 40 weeks in the taxation year. Child 1 worked in the business 40 hours per week but only during 20 weeks. Child 2 worked in the business at least an average of 20 hours per week during the 40-week period that the farming business operates. Conclusion The Proposals will not apply to the amounts received by Child 1 and Child 2 from Children’s Trust. No change in treatment. Explanation The amounts distributed to each of Child 1 and Child 2 will be split income unless they are Excluded Amounts. In the circumstances, the distribution of the dividend paid by Farmco will be an Excluded Amount because it is received from an Excluded Business in respect of each of Child 1 and Child 2. They will each be deemed to be Actively Engaged in the business because each works in the business at least an average of 20 hours per week during the portion of the taxation year that the farming business operates.",
+      "notes": [
+        "Father and Mother each own a class of Farmco and the Children's Trust the third: their parts aren't given, typed at 40% each. Every family member works full-time in the farming business. Each child gets the trust's distribution of Farmco's dividend. Child 1 is 25, Child 2 is 20.",
+        "The business operates 40 weeks of the year; Child 1 worked 40 hours a week for 20 of them: 40 x 20 / 40 = 20 hours a week on average 'during the portion of the year in which the business operates' (s. 120.4(1.1)(a)), the request's averageWeeklyHours."
+      ],
+      "request": {
+        "year": 2026,
+        "individual": {
+          "id": "child-1",
+          "birthDate": "2001-06-15",
+          "sourceIndividuals": [
+            "father",
+            "mother",
+            "child-2"
+          ],
+          "holdings": [
+            {
+              "corporationId": "farmco",
+              "averageWeeklyHours": 20,
+              "votes": 0,
+              "value": 0
+            }
+          ]
+        },
+        "corporations": [
+          {
+            "id": "farmco",
+            "servicesIncome": false,
+            "professionalCorporation": false,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": true,
+            "shareholders": [
+              {
+                "personId": "father",
+                "value": 0.4
+              },
+              {
+                "personId": "mother",
+                "value": 0.4
+              }
+            ],
+            "activelyEngaged": [
+              "father",
+              "mother",
+              "child-1",
+              "child-2"
+            ]
+          }
+        ],
+        "dividends": [
+          {
+            "corporationId": "farmco",
+            "taxableAmount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/dividends/0/excluded",
+          "quoted": "the distribution of the dividend paid by Farmco will be an Excluded Amount",
+          "value": true
+        },
+        {
+          "path": "/dividends/0/exclusion",
+          "quoted": "each works in the business at least an average of 20 hours per week during the portion of the taxation year that the farming business operates",
+          "value": "EXCLUDED_BUSINESS"
+        },
+        {
+          "path": "/splitIncome",
+          "quoted": "the distribution of the dividend paid by Farmco will be an Excluded Amount",
+          "value": 0,
+          "reads": "none of it: the source gives no amount"
+        }
+      ]
+    },
+    {
+      "name": "child-2",
+      "quote": "The following examples are intended to provide general guidance on how the Agency intends to administer the different Excluded Amounts. The examples assume that all of the taxpayers are residents of Canada at all relevant times and that the amounts received by the individual would otherwise be split income from a Related Business unless the payment is of an Excluded Amount. It is also assumed in the examples that, unless otherwise stated, shares of a corporation were not acquired as a consequence of the death of a person, and individuals between the age of 18 and 24 did not otherwise make a capital contribution to the Related Business with Arm’s Length Capital. Where relevant, the examples indicate where the payment could be considered more than one kind of Excluded Amounts but such additional comments are generally for illustrative purposes only and may depend on a review of the facts and circumstances of the particular case. Example 4: Dividends paid to adult children active in the family business Facts - Farmco carries on an active farming business. All of the issued and outstanding shares of Farmco are held by Father, Mother and Children’s Trust, a discretionary trust for the benefit of Child 1 and Child 2. Father, Mother and Children’s Trust each owns separate class of Farmco shares. - All the family members currently work full-time in the business and are involved in almost all aspects of the farming operations, as required. - Child 1 is age 25 and has a university degree. Child 1’s work includes assisting Mother with the administration and marketing of the business in order to gain work experience to help with his future career. Child 1 works in the business at least an average of 20 hours per week during the taxation year. - Child 2 is age 20 and has indicated an interest in succeeding Father and Mother in running the farming business. As a result, Father and Mother are involving Child 2 more in the discussion of management decisions to learn how to run the business, but actual decisions continue to be made by Father and Mother. Child 2 works in the business at least an average of 20 hours per week during the taxation year. - Farmco pays dividends to Children’s Trust which are then distributed equally to each of Child 1 and Child 2. The children include the distribution in computing their income. - The total amount received by each Child is similar but is not the same as the salary that Farmco would pay to an arm’s length employee. Example 4A: Dividends paid to adult children active in the seasonal family business Facts - The same facts as Example 4 except that Opco carries on a seasonal farming business and only operates for 40 weeks in the taxation year. Child 1 worked in the business 40 hours per week but only during 20 weeks. Child 2 worked in the business at least an average of 20 hours per week during the 40-week period that the farming business operates. Conclusion The Proposals will not apply to the amounts received by Child 1 and Child 2 from Children’s Trust. No change in treatment. Explanation The amounts distributed to each of Child 1 and Child 2 will be split income unless they are Excluded Amounts. In the circumstances, the distribution of the dividend paid by Farmco will be an Excluded Amount because it is received from an Excluded Business in respect of each of Child 1 and Child 2. They will each be deemed to be Actively Engaged in the business because each works in the business at least an average of 20 hours per week during the portion of the taxation year that the farming business operates.",
+      "notes": [
+        "Father and Mother each own a class of Farmco and the Children's Trust the third: their parts aren't given, typed at 40% each. Every family member works full-time in the farming business. Each child gets the trust's distribution of Farmco's dividend. Child 1 is 25, Child 2 is 20.",
+        "Child 2 worked 'at least an average of 20 hours per week during the 40-week period that the farming business operates' (typed 20)."
+      ],
+      "request": {
+        "year": 2026,
+        "individual": {
+          "id": "child-2",
+          "birthDate": "2006-06-15",
+          "sourceIndividuals": [
+            "father",
+            "mother",
+            "child-1"
+          ],
+          "holdings": [
+            {
+              "corporationId": "farmco",
+              "averageWeeklyHours": 20,
+              "votes": 0,
+              "value": 0
+            }
+          ]
+        },
+        "corporations": [
+          {
+            "id": "farmco",
+            "servicesIncome": false,
+            "professionalCorporation": false,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": true,
+            "shareholders": [
+              {
+                "personId": "father",
+                "value": 0.4
+              },
+              {
+                "personId": "mother",
+                "value": 0.4
+              }
+            ],
+            "activelyEngaged": [
+              "father",
+              "mother",
+              "child-1",
+              "child-2"
+            ]
+          }
+        ],
+        "dividends": [
+          {
+            "corporationId": "farmco",
+            "taxableAmount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/dividends/0/excluded",
+          "quoted": "the distribution of the dividend paid by Farmco will be an Excluded Amount",
+          "value": true
+        },
+        {
+          "path": "/dividends/0/exclusion",
+          "quoted": "each works in the business at least an average of 20 hours per week during the portion of the taxation year that the farming business operates",
+          "value": "EXCLUDED_BUSINESS"
+        },
+        {
+          "path": "/splitIncome",
+          "quoted": "the distribution of the dividend paid by Farmco will be an Excluded Amount",
+          "value": 0,
+          "reads": "none of it: the source gives no amount"
+        }
+      ]
+    }
+  ]
+}

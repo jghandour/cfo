@@ -1,0 +1,35 @@
+{
+  "plan": {
+    "startDate": "2026-01-01",
+    "people": [
+      {
+        "_type": "TAXPAYER",
+        "id": "alex",
+        "name": "Alex",
+        "birthDate": "1962-06-15",
+        "retirementDate": "2028-07-01",
+        "lifeExpectancy": 90
+      }
+    ],
+    "assumptions": {
+      "inflationRate": 0.02,
+      "wageGrowthRate": 0.02,
+      "shelterRate": 0.02
+    },
+    "budget": {
+      "ageBasisPersonId": "alex"
+    }
+  },
+  "bands": [
+    {
+      "personId": "kim"
+    },
+    {
+      "personId": "alex",
+      "starts": {
+        "_type": "RETIREMENT",
+        "personId": "kim"
+      }
+    }
+  ]
+}

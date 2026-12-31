@@ -1,0 +1,356 @@
+{
+  "source": {
+    "publisher": "Ontario Ministry of Finance",
+    "document": "Employer Health Tax (EHT)",
+    "edition": "ontario.ca guide, read 2026-11-01",
+    "url": "https://www.ontario.ca/document/employer-health-tax-eht",
+    "read": "2026-11-01",
+    "section": "\"Tax rates and how to calculate EHT\", Example (a)"
+  },
+  "notes": [
+    "The employer's whole Ontario remuneration as one employee's year: $25,000 a week, 52 weeks."
+  ],
+  "quote": "Example (a): An employer has total Ontario remuneration of $1,300,000 before deducting the exemption. They will use a tax rate of 1.95% because the payroll is over $400,000 before the exemption is deducted. The EHT calculation would be: $1,300,000 (total Ontario remuneration) minus $1,000,000 (exemption) equals $300,000 $300,000 (remuneration after deducting exemption) multiplied by 1.95% (tax rate) is $5,850 EHT owing.",
+  "request": {
+    "employees": [
+      {
+        "pays": [
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 25000,
+            "age": 40
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/payrollTax/remuneration",
+      "value": 1300000,
+      "quoted": "$1,300,000 (total Ontario remuneration)"
+    },
+    {
+      "path": "/payrollTax/exemption",
+      "value": 1000000,
+      "quoted": "$1,000,000 (exemption)"
+    },
+    {
+      "path": "/payrollTax/rate",
+      "value": 0.0195,
+      "quoted": "1.95% (tax rate)"
+    },
+    {
+      "path": "/payrollTax/tax",
+      "value": 5850,
+      "quoted": "$5,850 EHT owing"
+    }
+  ]
+}

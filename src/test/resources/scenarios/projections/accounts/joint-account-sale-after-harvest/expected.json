@@ -1,0 +1,11 @@
+{
+  "years[year=2026].household.accounts.joint.nominal.realizedGain": 800,
+  "years[year=2026].household.accounts.joint.nominal.harvestedLoss": 800,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 0,
+  "years[year=2026].household.taxes.p2.nominal.income.sharesGainOrLoss": 0,
+  "years[year=2027].household.accounts.joint.nominal.realizedGain": 8000,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 4000,
+  "years[year=2027].household.taxes.p1.nominal.taxableCapitalGains": 2000,
+  "years[year=2027].household.taxes.p2.nominal.income.sharesGainOrLoss": 4000,
+  "years[year=2027].household.taxes.p2.nominal.taxableCapitalGains": 2000
+}

@@ -1,0 +1,9 @@
+{
+  "years[year=2026].household.governmentPensions.p1.nominal.cpp.retirement": 6000,
+  "years[year=2026].household.governmentPensions.p1.nominal.cpp.postRetirement": 1200,
+  "years[year=2026].household.governmentPensions.p1.nominal.cpp.total": 7200,
+  "years[year=2026].nominal.cashBalance": 8200,
+  "years[year=2027].household.governmentPensions.p1.nominal.cpp.retirement": 6162,
+  "years[year=2027].household.governmentPensions.p1.nominal.cpp.postRetirement": 1232.4,
+  "years[year=2027].household.governmentPensions.p1.nominal.cpp.total": 7394.4
+}

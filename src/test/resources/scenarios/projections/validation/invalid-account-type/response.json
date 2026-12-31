@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "accounts[1]._type",
+      "message": "is not a recognized type"
+    }
+  ]
+}

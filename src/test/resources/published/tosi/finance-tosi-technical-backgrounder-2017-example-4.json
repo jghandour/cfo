@@ -1,0 +1,186 @@
+{
+  "source": {
+    "publisher": "Finance",
+    "document": "Technical Backgrounder on Measures to Address Income Sprinkling",
+    "edition": "page modified 2017-12-21 (on the December 13, 2017 draft proposals)",
+    "url": "https://www.canada.ca/en/department-finance/news/2017/12/technical_backgrounderonmeasurestoaddressincomesprinkling.html",
+    "read": "2026-11-11",
+    "section": "Retirement and inherited property, Example 4"
+  },
+  "notes": [
+    "Finance's backgrounder describes the December 13, 2017 draft; each case is codified only where the enacted s. 120.4 (law/ita-2026-11-29.txt) gives the same rule, said in its notes. It gives no year and no amounts: each case is of 2026 and each dividend a fictional $10,000, grossed up.",
+    "Each age is the person's age at the end of 2026 (born June 15) unless the notes say otherwise."
+  ],
+  "cases": [
+    {
+      "name": "casey",
+      "quote": "Example 4: Casey is 70 years old and owns shares of a corporation that carries on a consulting business. Prior to her retirement, she worked on a full-time basis for thirty years in the business. Due to her significant labour contributions over the years, Casey meets the five-year deeming rule and the business is an excluded business for her. The business would also be an excluded business for Casey's 60-year-old spouse, Charlie, who has not worked in the business.",
+      "notes": [
+        "Casey, 70, retired after 30 years full-time in the consulting business; Charlie, 60, her spouse, never worked in it. Their parts of the shares aren't given, typed half each; a consulting business's income is from services, so no excluded shares.",
+        "Enacted, 'excluded business' (b) is the draft's five-year rule: any five prior years."
+      ],
+      "request": {
+        "year": 2026,
+        "individual": {
+          "id": "casey",
+          "birthDate": "1956-06-15",
+          "sourceIndividuals": [
+            "charlie"
+          ],
+          "holdings": [
+            {
+              "corporationId": "consulting",
+              "averageWeeklyHours": 0,
+              "votes": 0.5,
+              "value": 0.5,
+              "priorYearsActivelyEngaged": 30
+            }
+          ]
+        },
+        "spouse": {
+          "id": "charlie",
+          "birthDate": "1966-06-15",
+          "sourceIndividuals": [
+            "casey"
+          ],
+          "holdings": [
+            {
+              "corporationId": "consulting",
+              "averageWeeklyHours": 0,
+              "votes": 0.5,
+              "value": 0.5
+            }
+          ]
+        },
+        "corporations": [
+          {
+            "id": "consulting",
+            "servicesIncome": true,
+            "professionalCorporation": false,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": true,
+            "shareholders": [
+              {
+                "personId": "casey",
+                "value": 0.5
+              },
+              {
+                "personId": "charlie",
+                "value": 0.5
+              }
+            ]
+          }
+        ],
+        "dividends": [
+          {
+            "corporationId": "consulting",
+            "taxableAmount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/dividends/0/excluded",
+          "quoted": "Casey meets the five-year deeming rule and the business is an excluded business for her",
+          "value": true
+        },
+        {
+          "path": "/dividends/0/exclusion",
+          "quoted": "Casey meets the five-year deeming rule and the business is an excluded business for her",
+          "value": "EXCLUDED_BUSINESS"
+        },
+        {
+          "path": "/splitIncome",
+          "quoted": "Casey meets the five-year deeming rule and the business is an excluded business for her",
+          "value": 0,
+          "reads": "none of it: the source gives no amount"
+        }
+      ]
+    },
+    {
+      "name": "charlie",
+      "quote": "Recognizing the special challenges of planning for retirement and managing retirement income, the revised income sprinkling proposals will be better aligned with the existing pension income splitting rules. In particular, the TOSI rules will not apply to income received by an individual from a related business if the individual's spouse made the contributions to the business and has attained the age of 65 years in or before the year the amounts are received. Special rules will apply in respect of a deceased individual, so that the surviving spouse continues to benefit from the contributions made by the deceased individual. Example 4: Casey is 70 years old and owns shares of a corporation that carries on a consulting business. Prior to her retirement, she worked on a full-time basis for thirty years in the business. Due to her significant labour contributions over the years, Casey meets the five-year deeming rule and the business is an excluded business for her. The business would also be an excluded business for Casey's 60-year-old spouse, Charlie, who has not worked in the business.",
+      "notes": [
+        "Casey, 70, retired after 30 years full-time in the consulting business; Charlie, 60, her spouse, never worked in it. Their parts of the shares aren't given, typed half each; a consulting business's income is from services, so no excluded shares.",
+        "Enacted, s. 120.4(1.1)(c)(i) gives the draft's rule: an amount excluded for the spouse, if it were theirs, is excluded if the spouse attained 64 before the year (the draft's 'attained the age of 65 years in or before the year'). Casey's excluded business makes Charlie's dividend excluded."
+      ],
+      "request": {
+        "year": 2026,
+        "individual": {
+          "id": "charlie",
+          "birthDate": "1966-06-15",
+          "sourceIndividuals": [
+            "casey"
+          ],
+          "holdings": [
+            {
+              "corporationId": "consulting",
+              "averageWeeklyHours": 0,
+              "votes": 0.5,
+              "value": 0.5
+            }
+          ]
+        },
+        "spouse": {
+          "id": "casey",
+          "birthDate": "1956-06-15",
+          "sourceIndividuals": [
+            "charlie"
+          ],
+          "holdings": [
+            {
+              "corporationId": "consulting",
+              "averageWeeklyHours": 0,
+              "votes": 0.5,
+              "value": 0.5,
+              "priorYearsActivelyEngaged": 30
+            }
+          ]
+        },
+        "corporations": [
+          {
+            "id": "consulting",
+            "servicesIncome": true,
+            "professionalCorporation": false,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": true,
+            "shareholders": [
+              {
+                "personId": "casey",
+                "value": 0.5
+              },
+              {
+                "personId": "charlie",
+                "value": 0.5
+              }
+            ]
+          }
+        ],
+        "dividends": [
+          {
+            "corporationId": "consulting",
+            "taxableAmount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/dividends/0/excluded",
+          "quoted": "The business would also be an excluded business for Casey's 60-year-old spouse, Charlie",
+          "value": true
+        },
+        {
+          "path": "/dividends/0/exclusion",
+          "quoted": "The business would also be an excluded business for Casey's 60-year-old spouse, Charlie",
+          "value": "SPOUSE_AGED_64"
+        },
+        {
+          "path": "/splitIncome",
+          "quoted": "The business would also be an excluded business for Casey's 60-year-old spouse, Charlie",
+          "value": 0,
+          "reads": "none of it: the source gives no amount"
+        }
+      ]
+    }
+  ]
+}

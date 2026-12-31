@@ -1,0 +1,12 @@
+{
+  "years[year=2027].household.taxes.p1.nominal.federalDividendTaxCredit": 5192.31,
+  "years[year=2027].household.taxes.p1.nominal.netIncome": 57500,
+  "years[year=2028].corporations.opco.nominal.tax.netTax": 82500,
+  "years[year=2027].corporations.opco.nominal.lossCarryBackReductions.grip": 72000,
+  "years[year=2027].corporations.opco.nominal.tax.nonCapitalLoss": 200000,
+  "years[year=2026].corporations.opco.nominal.tax.schedule53.grip": 72000,
+  "years[year=2028].corporations.opco.nominal.tax.schedule53.grip": 72000,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.excess": 0,
+  "years[year=2027].household.taxes.p1.nominal.provincial.dividendTaxCredit": 1142.12,
+  "years[year=2027].nominal.income": 50000
+}

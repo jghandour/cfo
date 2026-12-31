@@ -1,0 +1,9 @@
+{
+  "years[year=2026].household.governmentPensions.p2.nominal.cpp.disability": 15670.8,
+  "years[year=2026].nominal.cashBalance": 115670.8,
+  "years[year=2027].household.governmentPensions.p2.nominal.cpp.disability": 21458.52,
+  "years[year=2027].household.contributionRoom.p2.nominal.rrsp.newRoom": 2820.74,
+  "years[year=2028].household.governmentPensions.p2.nominal.cpp.disability": 21458.52,
+  "years[year=2028].household.contributionRoom.p2.nominal.rrsp.newRoom": 3862.53,
+  "summary.estates[nominal.personId=p2].nominal.probate.tax": 1680
+}

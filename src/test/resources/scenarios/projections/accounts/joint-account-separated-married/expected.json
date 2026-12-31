@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.accounts.investments.nominal.closing": 104000,
+  "years[year=2027].household.accounts.investments.nominal.personal.rolledOverAtDeath": 64896.01,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 0,
+  "years[year=2028].household.taxes.p2.nominal.income.interestAndInvestmentIncome": 4326.4,
+  "years[year=2029].household.accounts.investments.nominal.personal.gainAtDeath": 40000,
+  "years[year=2029].household.taxes.p2.nominal.income.sharesGainOrLoss": 40000,
+  "years[year=2029].household.taxes.p2.nominal.provincial.healthPremium": 269.97,
+  "years[year=2029].household.taxes.p2.nominal.totalTax": 269.97
+}

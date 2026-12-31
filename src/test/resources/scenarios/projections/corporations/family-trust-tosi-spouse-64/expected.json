@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.netWorth.household": 113381.53,
+  "years[year=2027].nominal.netWorth.household": 113381.53,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 2824.03,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 3794.44,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.age": 5822.8,
+  "years[year=2026].household.taxes.p1.nominal.provincial.credits.age": 3073.5,
+  "years[year=2026].nominal.taxOwing": 6618.47,
+  "years[year=2027].nominal.taxSettled": 2824.03,
+  "years[year=2026].household.taxes.p1.nominal.provincial.dividendTaxCredit": 2060.55,
+  "years[year=2026].nominal.income": 120000
+}

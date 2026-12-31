@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-d.closing": 80000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule1.taxableCapitalGains": 30000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": 60000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.taxableCapitalGains": 30000,
+  "years[year=2026].corporations.subco.nominal.accounts.subco-b.closing": 80000,
+  "years[year=2027].corporations.holdco.nominal.tax.cdaBeforeDividends[date=2027-03-01].balance": 20000,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule6.shares": -20000,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule7.allowableCapitalLosses": 10000,
+  "years[year=2027].corporations.subco.nominal.tax.schedule6.shares": -20000,
+  "years[year=2027].corporations.subco.nominal.tax.schedule7.allowableCapitalLosses": 10000
+}

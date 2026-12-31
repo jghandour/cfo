@@ -1,0 +1,46 @@
+{
+  "year": 2027,
+  "status": "verified",
+  "notes": {
+    "indexing": "A projected year's maximum insurable earnings is last year's before rounding × the plan's wage growth, rounded down to $100 (EI Act s. 4(3)-(4)); the premium rate stays the last published (s. 66 sets each year's).",
+    "general": [
+      "Rates outside Quebec. Employers pay 1.4 times the employee premium (employerFactor).",
+      "Owner-managers who control more than 40% of a corporation's voting shares are generally not in insurable employment with it."
+    ],
+    "maxEmployeePremium": 1161.12,
+    "maxEmployerPremium": 1625.57
+  },
+  "maxInsurableEarnings": 70800,
+  "maxInsurableEarningsBeforeRounding": 70898.49,
+  "indexing": {
+    "ratioDecimals": null,
+    "roundTo": 100,
+    "rounding": "DOWN"
+  },
+  "employeeRate": 0.0164,
+  "employerFactor": 1.4,
+  "premiumsRefundedEarnings": 2000,
+  "overpaymentRefundedOver": 1,
+  "sources": [
+    {
+      "name": "Office of the Chief Actuary (OSFI), 2027 Actuarial Report on the Employment Insurance Premium Rate, Appendix C and Table 23: Table 23 gives the 2027 maximum insurable earnings before rounding as $70,898.49, rounded down to $70,800",
+      "url": "https://www.osfi-bsif.gc.ca/en/oca/actuarial-reports/2027-actuarial-report-employment-insurance-premium-rate",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "CRA - EI premium rates and maximums (2027, outside Quebec: $70,800 | 1.64 | $1,161.12 | $1,625.57)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "Employment Insurance Act s.4 (maximum yearly insurable earnings: the preceding year's before rounding × the wage ratio, rounded down to $100)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/E-5.6/section-4.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Employment Insurance Act s.96(4), (5) (premiums refunded on insurable earnings up to $2,000, and above it up to $2,000 less the earnings net of premiums, if more than $1)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/E-5.6/section-96.html",
+      "retrieved": "2026-10-30"
+    }
+  ]
+}

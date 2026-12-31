@@ -1,0 +1,9 @@
+{
+  "years[year=2026].household.accounts.rrif.nominal.personal.minimumWithdrawal": 3333.34,
+  "years[year=2026].household.accounts.rrif.nominal.personal.taxedAtDeath": 96666.66,
+  "years[year=2026].household.taxes.p2.nominal.income.pensionIncome": 96666.66,
+  "years[year=2026].household.taxes.p2.nominal.federalCredits.pension": 2000,
+  "years[year=2026].household.taxes.p1.nominal.pensionSplit": 42775.5,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 4294.43,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 7536.35
+}

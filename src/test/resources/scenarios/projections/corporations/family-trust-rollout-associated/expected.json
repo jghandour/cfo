@@ -1,0 +1,12 @@
+{
+  "years[year=2027].nominal.childBenefits": 4429.5,
+  "years[year=2026].nominal.income": 50000,
+  "years[year=2026].nominal.netWorth.corporations": 10000,
+  "years[year=2027].nominal.netWorth.corporations": 10000,
+  "years[year=2026].corporations.holdco.nominal.cash": 0,
+  "years[year=2026].corporations.opco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2027].corporations.opco.nominal.tax.provincial.businessLimit": 500000,
+  "years[year=2026].household.dependantTaxes.kid.nominal.provincial.healthPremium": 600,
+  "summary.totals.nominal.childBenefits": 4429.5,
+  "summary.milestones[type=END_OF_PLAN].nominal.corporations": 10000
+}

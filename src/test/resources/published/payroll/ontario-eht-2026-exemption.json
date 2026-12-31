@@ -1,0 +1,106 @@
+{
+  "source": {
+    "publisher": "Ontario Ministry of Finance",
+    "document": "Employer Health Tax (EHT)",
+    "edition": "ontario.ca guide, read 2026-11-01",
+    "url": "https://www.ontario.ca/document/employer-health-tax-eht",
+    "read": "2026-11-01",
+    "section": "\"EHT tax exemption example\""
+  },
+  "notes": [
+    "$150,000 a month. The page gives what's taxed, not the tax: $800,000 at 1.95% (the rate over $400,000) is $15,600."
+  ],
+  "quote": "If you are an eligible employer with a total Ontario payroll of $1,800,000 per year, you would claim the exemption on the first $1,000,000 and pay EHT on the remaining $800,000 of your payroll for the year.",
+  "request": {
+    "employees": [
+      {
+        "pays": [
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 150000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 150000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 150000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 150000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 150000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 150000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 150000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 150000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 150000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 150000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 150000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 150000,
+            "age": 40
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/payrollTax/remuneration",
+      "value": 1800000,
+      "quoted": "$1,800,000 per year"
+    },
+    {
+      "path": "/payrollTax/exemption",
+      "value": 1000000,
+      "quoted": "the first $1,000,000"
+    }
+  ]
+}

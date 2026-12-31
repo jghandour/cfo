@@ -1,0 +1,12 @@
+{
+  "years[year=2027].household.taxes.p1.nominal.taxableIncome": 4761.9,
+  "years[year=2027].household.taxes.p2.nominal.taxableIncome": 142.86,
+  "years[year=2026].trusts.family-trust.nominal.investments": 100000,
+  "years[year=2027].trusts.family-trust.nominal.investments": 100000,
+  "years[year=2027].trusts.family-trust.nominal.tax.slips[name=Casey].otherIncome": 95.24,
+  "years[year=2026].nominal.income": 3000,
+  "years[year=2027].nominal.income": 3000,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 5000,
+  "years[year=2026].trusts.family-trust.nominal.cash": 0,
+  "years[year=2027].trusts.family-trust.nominal.cash": 0
+}

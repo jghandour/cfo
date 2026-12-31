@@ -1,0 +1,94 @@
+{
+  "startDate": "2028-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1978-01-01",
+      "retirementDate": "2027-12-31",
+      "lifeExpectancy": 51
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "parentco",
+      "name": "ParentCo",
+      "shareholders": [
+        {
+          "holderId": "p1"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "parentco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0
+        }
+      ]
+    },
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "parentco"
+        }
+      ],
+      "instalments": "MONTHLY",
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0
+        },
+        {
+          "id": "holdco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "SUMMARY",
+            "balance": 1000000,
+            "adjustedCostBase": 200000,
+            "annualReturnRate": 0
+          },
+          "realizeGains": {
+            "amount": {
+              "_type": "FIXED",
+              "value": 100000
+            }
+          }
+        }
+      ],
+      "opening": {
+        "federalTax": 24000,
+        "provincialTax": 6000
+      },
+      "closes": {
+        "_type": "DATE",
+        "date": "2028-12-31"
+      }
+    }
+  ]
+}

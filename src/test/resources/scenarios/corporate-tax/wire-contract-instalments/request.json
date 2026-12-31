@@ -1,0 +1,31 @@
+{
+  "year": 2026,
+  "corporations": [
+    {
+      "id": "parent",
+      "name": "Parent",
+      "activeBusinessIncome": 200000,
+      "instalments": "MONTHLY",
+      "opening": {
+        "federalTax": 24000,
+        "provincialTax": 6000
+      },
+      "subsidiaryDistributions": [
+        {
+          "corporationId": "subsidiary",
+          "distributionDate": "2026-04-30"
+        }
+      ]
+    },
+    {
+      "id": "subsidiary",
+      "name": "Subsidiary",
+      "taxYearStart": "2026-01-01",
+      "taxYearEnd": "2026-04-30",
+      "opening": {
+        "federalTax": 12000,
+        "provincialTax": 3000
+      }
+    }
+  ]
+}

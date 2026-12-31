@@ -1,0 +1,95 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-s9/5000-s9-25e.pdf
+Form: T1_SCHEDULE_9
+Version: 5000-S9 E (25)
+Downloaded: 2026-11-14
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+T1-2025 Schedule 9
+Protected B
+when completed
+Donations and Gifts
+Complete this schedule to claim an amount on line 34900 of your return if one or both of the following apply: 
+ You or your spouse or common-law partner made a gift in 2025 to a qualified donee
+ You or your spouse or common-law partner have unused donations from any of the previous 5 years (previous 10 years for 
+ecological gifts) that you want to claim for 2025
+Note: If you already claimed an amount on your 2024 return for a donation made between January 1 and February 28, 2025, 
+you cannot claim the same amount on your 2025 return.
+The eligible amount of the gift should be reported on an official receipt, information slip (T4, T4A, or T5013), or certificate 
+(for cultural or ecological gifts).
+For more information about donations and gifts, including claiming gifts made to charities in the United States, see Guide P113, 
+Gifts and Income Tax. For information on capital gains and recaptured capital cost allowance related to dispositions of capital 
+property from making gifts to qualified donees, see Guide T4037, Capital Gains.
+For a list of charities and other qualified donees, go to canada.ca/charities-giving.
+Attach a copy of this schedule to your paper return.
+1
+Donations made to registered charities, registered Canadian amateur athletic associations, 
+registered journalism organizations and registered housing corporations resident in Canada 
+set up only to provide low-cost housing for the aged
+32900 2
+Donations made to the Government of Canada or a province or territory, registered municipalities 
+in Canada, or registered municipal or public bodies performing functions of government in Canada +
+33300 3Donations made to registered universities outside Canada +
+33400 4
+Donations made to the United Nations and its agencies, and registered foreign charities that have 
+received a gift from the Government of Canada +
+5Total eligible amount of charitable donations Add lines 1 to 4. =
+6AEnter your net income from line 23600 of your return. ×  75% =
+33700 B
+Gifts of capital property that are depreciable property 
+(complete the chart on page 2) 
+33900 C
+Gifts of capital property 
+(complete the chart on page 2) +
+7DAmount B plus amount C = ×  25% = +
+8Line 6 plus line 7 =
+9Total charitable donations limit Enter whichever is less: amount A or line 8.
+34000 10Enter whichever is less: amount from line 5 or line 9.
+34200 11Eligible amount of ecological gifts and cultural gifts (see Guide P113) +
+12Line 10 plus line 11 =
+13Enter whichever is less: amount from line 12 or $200. –
+14Line 12 minus line 13 =
+34210 15
+Total ecological gifts made after February 10, 2014, and before 2016 included 
+in the amount on line 11 –
+16Line 14 minus line 15 (if negative, enter "0") =
+17Enter your taxable income from line 26000 of your return.
+18Income threshold –
+19Line 17 minus line 18 (if negative, enter "0") =
+5000-S9 E (25) (Ce formulaire est disponible en français.) Page 1 of 2
+ 253,414.00
+=== page 2
+Protected B when completed
+Allowable donations for 2025
+EAmount from line 14 of the previous page
+20FEnter whichever is less: amount from line 16 or line 19. – ×  33% =
+21GAmount E minus amount F = × 29% = +
+22HAmount from line 13 of the previous page × 14.5% = +
+23Allowable donations for 2025
+Add lines 20 to 22. 
+Enter this amount on line 34900 of your return. =
+Chart for line 33700 – Gifts of capital property that is depreciable property
+Complete a separate chart for each class if you included recaptured depreciation from more than one class. Add the results 
+and enter the total on line 33700 of the previous page.
+If you donated more than one property in 2025 in this class, complete lines 2 and 3 for each property and enter the total on 
+line 4 of the chart. 
+Class of property:
+1Amount of recaptured depreciation included on your 2025 return 
+2Net proceeds of disposition of property donated in 2025 for this class 
+3Capital cost of property donated in 2025 for this class
+4Enter whichever is less: amount from line 2 or line 3. 
+5
+Enter whichever is less: amount from line 1 or line 4. 
+Enter this amount on line 33700 of the previous page.
+Chart for line 33900 – Gifts of capital property
+1Amount of current-year taxable capital gains from capital property donated in 2025
+2Amount of current-year capital gains deduction from capital property donated in 2025 –
+3
+Line 1 minus Line 2 
+Enter this amount on line 33900 on the previous page. =
+Note: If you received an advantage in respect of the donation of property, only include the portion of taxable capital gains 
+and recapture of depreciation that related to the gift portion of your donation in your calculations. 
+See the privacy notice on your return.
+5000-S9 E (25) Page 2 of 2

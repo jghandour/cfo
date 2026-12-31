@@ -1,0 +1,29 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4210 Canada Groceries and Essentials Benefit",
+    "edition": "For the 2026-2027 payment period (page details 2026-07-02)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+    "read": "2026-11-01",
+    "section": "If the recipient has died, Example 2"
+  },
+  "notes": [
+    "Pat dies February 28, 2026, before the payment period from July 2026: nothing is paid for it (s. 122.5(2)(a)). Single, no children; the income is typed at nil."
+  ],
+  "quote": "Pat is a divorced CGEB recipient who has no eligible children. Pat died on February 28, 2026. Pat’s mother called to tell the CRA of her child’s death and wanted to know if the estate would continue to get Pat’s payments. The estate is not eligible for the CGEB for periods after Pat's death.",
+  "request": {
+    "benefitYear": 2026,
+    "individual": {
+      "birthDate": "1960-01-15",
+      "netIncome": 0,
+      "died": "2026-02-28"
+    }
+  },
+  "expected": [
+    {
+      "path": "/paid/groceriesAndEssentials",
+      "value": 0,
+      "quoted": "The estate is not eligible for the CGEB for periods after Pat's death."
+    }
+  ]
+}

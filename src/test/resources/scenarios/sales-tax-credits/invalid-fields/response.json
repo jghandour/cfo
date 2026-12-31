@@ -1,0 +1,39 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "individual.children[0].birthDate",
+      "message": "must not be null"
+    },
+    {
+      "field": "inflationRate",
+      "message": "must be less than or equal to 0.2"
+    },
+    {
+      "field": "spouse.netIncome",
+      "message": "must not be null"
+    },
+    {
+      "field": "firstMonth",
+      "message": "must be a month of the benefit year, 2026-07 to 2027-06"
+    },
+    {
+      "field": "individual.children[1].died",
+      "message": "must not be before the birth date"
+    },
+    {
+      "field": "individual.birthDate",
+      "message": "must not be null"
+    },
+    {
+      "field": "spouse.died",
+      "message": "must not be before the birth date"
+    },
+    {
+      "field": "lastMonth",
+      "message": "must be a month of the benefit year, 2026-07 to 2027-06"
+    }
+  ]
+}

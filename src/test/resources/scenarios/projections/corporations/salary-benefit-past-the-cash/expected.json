@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.payrollDeductions": 2005.2,
+  "years[year=2026].household.income.nominal.salary": 1200,
+  "years[year=2027].household.income.nominal.salary": 1200,
+  "years[year=2028].household.income.nominal.salary": 1200,
+  "years[year=2027].household.taxes.p1.nominal.netIncome": 39672.72,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 36863,
+  "years[year=2026].corporations.opco.nominal.payrollRemittancesOwing": 434.2,
+  "years[year=2026].corporations.opco.nominal.payroll": 5210.4,
+  "years[year=2027].household.taxes.p1.nominal.cppDeduction": 365.38,
+  "years[year=2027].household.taxes.p1.nominal.income.employmentIncome": 40038.1
+}

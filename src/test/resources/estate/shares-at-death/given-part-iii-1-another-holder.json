@@ -1,0 +1,44 @@
+{
+  "year": 2026,
+  "finalReturns": {
+    "people": [
+      {
+        "dateOfDeath": "2026-06-15",
+        "id": "p1",
+        "name": "Alex",
+        "age": 80
+      }
+    ]
+  },
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "windUp": {
+        "cash": 1000
+      },
+      "opening": {
+        "notional": {
+          "grip": 1000
+        }
+      }
+    }
+  ],
+  "holdings": [
+    {
+      "holderId": "p1",
+      "corporationId": "holdco",
+      "payoutShare": 0.5,
+      "sharesAdjustedCostBase": 500,
+      "way": "DOUBLE_TAX",
+      "distributions": {
+        "windUp": {
+          "paidUpCapital": 0,
+          "capital": 0,
+          "eligible": 600,
+          "nonEligible": 0
+        }
+      }
+    }
+  ]
+}

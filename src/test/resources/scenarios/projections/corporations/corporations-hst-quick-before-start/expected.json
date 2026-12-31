@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.accounts.opco-chequing.closing": 98422.75,
+  "years[year=2026].corporations.opco.nominal.activeBusinessIncome": 64375.1,
+  "years[year=2026].corporations.opco.nominal.tax.federal.basicTax": 24463,
+  "years[year=2026].corporations.opco.nominal.tax.federal.smallBusinessDeduction": 12231,
+  "years[year=2026].corporations.opco.nominal.tax.netTax": 7529,
+  "years[year=2026].corporations.opco.nominal.tax.provincial.basicTax": 7403,
+  "years[year=2026].corporations.opco.nominal.tax.provincial.smallBusinessDeduction": 5668,
+  "years[year=2026].corporations.opco.nominal.tax.provincial.taxableIncome": 64375,
+  "years[year=2026].corporations.opco.nominal.tax.taxableIncome": 64375,
+  "years[year=2026].corporations.opco.nominal.tax.totalTax": 7529
+}

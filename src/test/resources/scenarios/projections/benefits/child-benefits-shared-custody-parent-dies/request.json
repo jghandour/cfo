@@ -1,0 +1,61 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1980-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 47
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1982-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 46
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kid",
+      "name": "Jordan",
+      "birthDate": "2016-05-10",
+      "eligibleDependantClaimantId": "p1",
+      "sharedCustody": [
+        {
+          "from": "2027-01"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ],
+      "startDate": "2010-01-01",
+      "endDate": "2020-06-01"
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0
+    }
+  ]
+}

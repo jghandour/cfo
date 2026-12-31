@@ -1,0 +1,175 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1955-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 73
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1955-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 73
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ],
+      "startDate": "2000-01-01"
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "sam-funds",
+        "name": "Sam funds Alex's investments",
+        "amount": {
+          "_type": "FIXED",
+          "value": 20000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-01-01"
+        },
+        "fromAccountId": "sam-chequing",
+        "toAccountId": "investments"
+      },
+      {
+        "id": "alex-buys",
+        "name": "Alex buys XEQT",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-10"
+        },
+        "fromAccountId": "chequing",
+        "toAccountId": "alex-xeqt"
+      },
+      {
+        "id": "alex-sells",
+        "name": "Alex sells XEQT",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-06-30"
+        },
+        "fromAccountId": "alex-xeqt",
+        "toAccountId": "chequing"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 20000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "sam-chequing",
+      "name": "Sam's chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p2",
+      "balance": 20000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "investments",
+      "name": "Alex's investments",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "bond-fund",
+            "name": "Bond fund",
+            "balance": 100000,
+            "annualReturnRate": 0.05,
+            "security": "BOND",
+            "adjustedCostBase": 100000,
+            "yields": {
+              "interestRate": 0.05
+            }
+          },
+          {
+            "id": "equity",
+            "name": "All-equity ETF",
+            "balance": 100000,
+            "annualReturnRate": 0,
+            "security": "XEQT",
+            "adjustedCostBase": 150000
+          }
+        ]
+      }
+    },
+    {
+      "id": "alex-xeqt",
+      "name": "Alex's XEQT account",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "alex-equity",
+            "name": "All-equity ETF",
+            "balance": 0,
+            "annualReturnRate": 0,
+            "security": "XEQT",
+            "adjustedCostBase": 0
+          }
+        ]
+      }
+    }
+  ],
+  "trusts": [
+    {
+      "id": "family-trust",
+      "name": "Family trust",
+      "created": "2026-01-01",
+      "transfers": [
+        {
+          "fromAccountId": "investments"
+        }
+      ],
+      "beneficiaries": [
+        {
+          "beneficiaryId": "p1"
+        }
+      ]
+    }
+  ]
+}

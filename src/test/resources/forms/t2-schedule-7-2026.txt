@@ -1,0 +1,373 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2sch7/t2sch7-26e.pdf
+Form: T2_SCHEDULE_7
+Version: T2 SCH 7 E (26)
+Downloaded: 2026-11-07
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+Schedule 7 
+Code 2202
+Protected B 
+when completed
+Aggregate Investment Income and Income Eligible for the 
+Small Business Deduction (2022 and later tax years)
+Corporation's name Business number Tax year-end
+    Year          Month   Day
+• Use this schedule if you are a Canadian-controlled private corporation (CCPC) throughout the tax year, or a substantive CCPC at any time in the tax year, to 
+calculate your aggregate investment income and foreign investment income, as defined in subsection 129(4), to determine the refundable portion of Part I tax.
+• Use this schedule if you are a CCPC throughout the tax year to calculate:
+– your adjusted aggregate investment income, as defined in subsection 125(7), for the purpose of the business limit reduction 
+– your specified partnership income, as defined in subsection 125(7), if you are a member (or designated member) of one or more partnerships and
+– your income from an active business carried on in Canada eligible for the small business deduction including any specified corporate income, 
+as defined in subsection 125(7)
+• Use this schedule if another CCPC is making an assignment of business limit under subsection 125(3.2) to you.
+• Use this schedule if you are a member of a partnership to assign specified partnership business limit to a designated member under subsection 125(8).
+Note: If you are an individual, a trust, or a corporation that is not a CCPC, only complete Table 1 (columns A1, B1, C1, G1, H1 and J1) and Table 3 to make 
+this assignment. Individuals and trusts can attach the pages with these completed tables to their respective tax returns.
+• All legislative references are to the Income Tax Act.
+• For more information, see Small Business Deduction and Refundable Portion of Part I Tax in Guide T4012, T2 Corporation – Income Tax.
+Part 1 – Aggregate investment income
+Aggregate investment income is all world source income.
+002Eligible portion of taxable capital gains for the year ...........................................................
+012Eligible portion of allowable capital losses for the year (including allowable business investment losses) .......................................
+022Net capital losses of previous years claimed on line 332 on the corporation income tax return (T2 return) 
+ASubtotal (line 012 plus line 022) Ź
+BLine 002 minus amount A (if negative, enter "0")
+032Total income from property (include income from a specified investment business carried on in Canada other than income from a source outside Canada) ....................
+042Exempt income ...........................................
+052Amounts received from AgriInvest Fund No. 2 that were included in computing the corporation's income for the year ..................
+062
+Taxable dividends deductible (amount 1C on Schedule 3, Dividends 
+Received, Taxable Dividends Paid and Part IV Tax Calculation, minus 
+related expenses) .........................................
+072Business income from an interest in a trust that is considered property income under paragraph 108(5)(a) .....................
+CSubtotal (add lines 042, 052, 062 and 072) Ź
+DSubtotal (line 032 minus amount C) Ź
+EAmount B plus amount D 
+082Total losses from property (include losses from a specified investment business carried on in Canada other than a loss from a source outside Canada) .............................................................
+092Amount E minus line 082 (if negative, enter "0") (enter on line 440 of the T2 return) ..................................
+T2 SCH 7 E (26) (Ce formulaire est disponible en français.) Page 1 of 7
+
+=== page 2
+Protected B when completed
+Part 2 – Adjusted aggregate investment income 
+705Eligible portion of taxable capital gains for the year  (other than taxable capital gains from the disposition of an active asset 13 ) .........................................
+710Eligible portion of allowable capital losses for the year (including allowable business investment losses) (other than allowable capital losses from the disposition of an active asset 13 ) .......................................
+FSubtotal (line 705 minus line 710) (if negative, enter "0")
+715Total income from property 14 ......................................................
+720Exempt income ...........................................
+725Amounts received from AgriInvest Fund No. 2 that were included in computing the corporation's income for the year ..................
+730Dividends from connected corporations ........................
+735Business income from an interest in a trust that is considered property income under paragraph 108(5)(a) .....................
+GSubtotal (add lines 720, 725, 730 and 735) Ź
+HSubtotal (line 715 minus amount G) Ź
+IAmount F plus amount H 
+740Total losses from property 14  ............................................................................
+741Amount, if any, deducted under subsection 91(4) in computing the corporation's income for the year .....................
+745Adjusted aggregate investment income (amount I minus line 740, plus line 741) (if negative, enter "0") ................
+(enter the total of line 745 and the adjusted aggregate investment income of all associated corporations on line 417 of the T2 return for the tax year ending 
+in the following calendar year)
+Part 3 – Foreign investment income
+Foreign investment income is all income from sources outside Canada.
+001Eligible portion of taxable capital gains for the year ...........................................................
+009Eligible portion of allowable capital losses for the year (including allowable business investment losses) ..................
+JSubtotal (line 001 minus line 009) (if negative, enter "0")
+019Total income from property from a source outside Canada (net of related expenses) ...........
+029Exempt income ...........................................
+049Taxable dividends deductible (amount 1C on Schedule 3, minus related expenses) .........................................
+059Business income from an interest in a trust that is considered property income under paragraph 108(5)(a) .....................
+KSubtotal (add lines 029, 049, and 059) Ź
+LSubtotal (line 019 minus amount K) Ź
+MAmount J plus amount L
+069Total losses from property from a source outside Canada .....................................................
+079Amount M minus line 069 (if negative, enter "0") (enter on line 445 of the T2 return) .................................
+T2 SCH 7 E (26) Page 2 of 7
+=== page 3
+Protected B when completed
+Part 4 – Specified partnership income
+Table 1 – Specified partnership income
+200
+A1 
+Partnership name
+300
+B1 
+Total income (loss) 
+of partnership from 
+an active business
+310
+C1 
+Your share of 
+amount in  
+column B1
+311
+D1 
+Income of the corporation from 
+providing (directly or indirectly) 
+services or property to the 
+partnership 
+315
+E1
+Adjustments (add or deduct the prorated amounts 
+calculated under section 34.2 1 and deduct expenses the 
+corporation incurred to earn partnership income)
+320
+F1
+Corporation's income (loss) in 
+respect of the partnership 2
+(add columns C1, D1 and E1)
+325
+G1 
+Number of days in 
+the partnership's 
+fiscal period 15
+330
+H1
+Prorated business limit 2 and 3
+(column C1 ÷ column B1) ×
+[$500,000 × (column G1 ÷ 365)]
+(if column C1 is negative, enter "0") 
+350Total
+335
+I1 
+Specified partnership business 
+limit assigned to you 
+(from column H2 in Table 2) 5
+336
+J1 
+Specified partnership business limit 
+assigned by you 
+(from column F3 in Table 3) 6
+K1 
+ Specified partnership 
+business limit amount 
+(column H1 plus 
+column I1 minus 
+column J1)
+L1 
+Column F1 minus 
+column K1 
+(if negative, enter "0")
+340
+M1 
+Lesser of columns F1 and K1 
+(if column F1 is negative, 
+enter "0") 4
+Total 385 360
+370Corporation's losses for the year from an active business carried on in Canada (other than as a member of a partnership) – enter as a positive amount ...................
+380Specified partnership loss of the corporation for the year – enter as a positive amount (total of all negative amounts in column F1) .........................................
+NSubtotal (line 370 plus line 380)
+390Amount at line 385 or amount N, whichever is less ...........................................................
+400Specified partnership income (line 360 plus line 390) .......................................................
+(enter at amount R in Part 5)
+T2 SCH 7 E (26) Page 3 of 7
+=== page 4
+Protected B when completed
+Part 4 – Specified partnership income (continued)
+Tables 2 and 3 are used to make an assignment of specified partnership business limit under subsection 125(8). A person that is a member of a partnership can make an assignment of 
+specified partnership business limit under subsection 125(8) to a designated member.
+If you are a CCPC that is a designated member and are receiving specified partnership business limit from a person that is a member of the partnership, complete Table 2.
+If you are a member of the partnership and are assigning a specified partnership business limit to a designated member, complete Table 3.
+Table 2 – A member is assigning to you specified partnership business limit under subsection 125(8)
+405
+A2 
+Partnership name
+406
+B2 
+Name of the member
+410
+C2 
+Business number of 
+the member  
+(if applicable)
+411
+D2 
+Social insurance 
+number of the 
+member  
+(if applicable)
+412
+E2  
+Trust account 
+number of the 
+member  
+(if applicable)
+415
+F2 
+Tax year start of 
+the member 
+(YYYYMMDD)
+416
+G2 
+Tax year-end of 
+the member 
+(YYYYMMDD)
+420
+H2 
+Specified 
+partnership 
+business limit 
+assigned to you by 
+the member 7
+Table 3 – You are assigning to a designated member (CCPC) specified partnership business limit under subsection 125(8)
+425
+A3 
+Partnership name
+426
+B3 
+Name of the designated member
+430
+C3 
+Business number of 
+the designated 
+member
+435
+D3 
+Tax year start of 
+the designated 
+member 
+(YYYYMMDD)
+436
+E3 
+Tax year-end of 
+the designated 
+member 
+(YYYYMMDD)
+440
+F3 
+Specified partnership business 
+limit assigned by you to the 
+designated member 8
+T2 SCH 7 E (26) Page 4 of 7
+=== page 5
+Protected B when completed
+Part 5 – Partnership income not eligible for the small business deduction
+OCorporation's income from active businesses carried on in Canada as a member or designated member of a partnership (after deducting related expenses) – from line 350 in Part 4 (if the net amount is negative, enter "0" on line 450) .....................
+PSpecified partnership loss (from line 380 in Part 4) .................................................................
+QSubtotal (amount O plus amount P)
+RSpecified partnership income (from line 400 in Part 4) ..............................................................
+450Partnership income not eligible for the small business deduction (amount Q minus amount R) .....................
+(enter at amount Z in Part 6)
+Part 6 – Income eligible for the small business deduction
+SNet income for income tax purposes from line 300 of the T2 return .............................
+TAllowable business investment loss from line 406 of  Schedule 1, Net Income (Loss) for Income Tax Purposes ....................................
+USubtotal (amount S plus amount T) Ź
+500Foreign business income after deducting related expenses 9 ..............................
+VTaxable capital gains from line 113 of Schedule 1 ..........................................
+WNet property income (line 032 10 minus the total of lines 042, 052 and 082 9 in Part 1).
+520Personal services business income and other income after deducting related expenses 9 .......
+XSubtotal (add line 500, amount V, amount W and line 520) Ź
+YNet amount (amount U minus amount X) ........................................................................
+ZPartnership income not eligible for the small business deduction (line 450 in Part 5) . ...............
+530Partnership income allocated to your corporation under subsection 96(1.1) ...................
+540Income referred to in clause 125(1)(a)(i)(C) ...........................................
+AAIncome referred to in clause 125(1)(a)(i)(B) (from line 615 in Part 7) ............................
+BBSubtotal (add amount Z, line 530, line 540 and amount AA) Ź
+CCSpecified corporate income (from line 625 in Part 7) ...............................................................
+DDIncome eligible for the small business deduction (amount Y minus amount BB, plus amount CC) ........................
+(enter amount DD on line 400 of the T2 return – if negative, enter "0")
+Part 7 – Specified corporate income and assignment under subsection 125(3.2)
+600
+EE 
+Business number of the 
+corporation
+610
+FF 
+Income described under 
+clause 125(1)(a)(i)(B) from the 
+corporation identified in 
+column EE 11
+620
+GG 
+Business limit assigned from 
+the corporation identified in 
+column EE 12
+Total 615 625
+See the privacy notice on your return.
+T2 SCH 7 E (26) Page 5 of 7
+=== page 6
+Endnotes 
+1 Do not include expenses that were deducted in computing the income of the corporation in column D1.
+In general, amounts included under subsections 34.2(2) and 34.2(3), or claimed under subsection 34.2(4) are deemed to have the same character 
+and be in the same proportions as the partnership income they relate to. For example, if a corporation receives $100,000 of partnership income for 
+the partnership's fiscal period ending in its tax year, and that income is made up of $40,000 of active business income, $30,000 of income from 
+property, and $30,000 as a taxable capital gain, the corporation's adjusted stub period accrual (ASPA) in respect of the partnership would be 40% 
+active business income, 30% property income, and 30% taxable capital gains. Add or deduct only the portion of the following amounts that are 
+characterized as active business income in accordance with subsection 34.2(5):
+Add:
+– the ASPA under subsection 34.2(2) (column 4 of Schedule 73, Income Inclusion Summary for Corporations that are Members of Partnerships)
+– the income inclusion for a new corporate member of a partnership under subsection 34.2(3) (column 6 of Schedule 73)
+Deduct:
+– the previous-year ASPA under subsection 34.2(4) (column 5 of Schedule 73)
+– the previous-year income inclusion for a new corporate member of a partnership under subsection 34.2(4) (column 7 of Schedule 73)
+2 When a partnership carries on more than one business, one of which generates income and another of which realizes a loss, the loss is not netted 
+against the partnership's income when calculating the prorated business limit (column H1). Enter on line 380 the total of all losses from column F1.
+3 If you are a designated member of the partnership, enter "0".
+4 You must enter "0" if the partnership provides services or property to either:
+(A) a private corporation (directly or indirectly in any manner whatever) in the year, if:
+•you (or one of your shareholders) or a person that does not deal at arm's length with you (or one of your shareholders) holds a 
+direct or indirect interest in the private corporation and
+•it is not the case that all or substantially all of the partnership's income for the year from an active business is from providing 
+services or property to:
+– persons (other than the private corporation) that deal at arm's length with the partnership and each person that holds a direct or 
+indirect interest in the partnership or
+– partnerships with which the partnership deals at arm's length, other than a partnership in which a person that does not deal at 
+arm's length with you holds a direct or indirect interest or
+(B) a particular partnership (directly or indirectly in any manner whatever) in the year, if:
+•you (or one of your shareholders) do not deal at arm's length with the particular partnership or a person that holds a direct or 
+indirect interest in the particular partnership and
+•it is not the case that all or substantially all of the partnership's income for the year from an active business is from providing 
+services or property to:
+– persons that deal at arm's length with the partnership and each person that holds a direct or indirect interest in the partnership or
+– partnerships (other than the particular partnership) with which the partnership deals at arm's length, other than a partnership in 
+which a person that does not deal at arm's length with you holds a direct or indirect interest
+5 If you are a CCPC that is a designated member receiving an assignment of a specified partnership business limit, complete Table 2 to 
+determine the amounts to enter in Table 1 column I1.
+6 If you are a member of the partnership and you are assigning a specified partnership business limit, complete Table 3 to determine the amounts to 
+enter in Table 1 column J1.
+7 Add the amounts in column H2 that are for the same partnership and enter the total in Table 1 column I1, in the row of the applicable partnership.
+8 Add the amounts in column F3 that are for the same partnership and enter the total in Table 1 column J1, in the row of the applicable partnership. 
+This amount cannot be higher than the amount of prorated business limit you would otherwise be entitled to in Table 1 column H1 for that 
+partnership. 
+9 If negative, enter amount in brackets, and add instead of subtracting.
+10 Net of related expenses.
+11 This amount is [as defined in subsection 125(7) specified corporate income (a)(i)] the total of all amounts, each of which is your income from an 
+active business for the year from providing services or property to a private corporation (directly or indirectly, in any manner whatever) if:
+(A) at any time in the year, you (or one of your shareholders) or a person that does not deal at arm's length with you (or one of your 
+shareholders) holds a direct or indirect interest in the private corporation,
+(B) it is not the case that all or substantially all of your income for the year from an active business is from providing services or property to:
+(I) persons (other than the private corporation) with which you deal at arm's length or
+(II) partnerships with which you deal at arm's length, other than a partnership in which a person that does not deal at arm's length with you 
+holds a direct or indirect interest.
+Do not include specified farming or fishing income. If the conditions described in subsection 125(10) are met, do not include income from an 
+associated corporation.
+12 The amount of business limit that a CCPC can assign to you cannot be greater than the amount in column FF that is from providing services or 
+property directly to that CCPC. If there is an amount included in column FF that is deductible by that CCPC in respect of the amount of its income 
+referred to in clause 125(1)(a)(i)(A) or (B) for its tax year, you need to deduct it from column FF for the purpose of determining the amount that can 
+be assigned to you.
+T2 SCH 7 E (26) Page 6 of 7
+=== page 7
+Endnotes (continued)
+13 Active asset, of a particular corporation at any time, means property that is:
+(A) used at that time principally in an active business carried on primarily in Canada by the particular corporation or by a Canadian-controlled 
+private corporation that is related to the particular corporation,
+(B) a share of the capital stock of another corporation if, at that time,
+•the other corporation is connected with the particular corporation (within the meaning assigned by subsection 186(4) on the assumption 
+that the other corporation is at that time a payer corporation within the meaning of that subsection), and
+•the share would be a qualified small business corporation share (as defined in subsection 110.6(1)) if: 
+– the references in that definition to an "individual" were references to the particular corporation and
+– that definition were read without reference to "the individual's spouse or common-law partner" or
+(C) an interest in a partnership, if:
+•at that time, the fair market value of the particular corporation's interest in the partnership is equal to or greater than 10% of the total fair 
+market value of all interests in the partnership,
+•throughout the 24-month period ending before that time, more than 50% of the fair market value of the property of the partnership was 
+attributable to property described in this paragraph or in paragraph (A) or (B) and
+•at that time, all or substantially all of the fair market value of the property of the partnership was attributable to property described in this 
+paragraph or in paragraph (A) or (B).
+14 Income or loss from property of a particular corporation, for the purpose of calculating the corporation's adjusted aggregate investment income, 
+includes income or loss from a specified investment business, as well as all amounts in respect of a life insurance policy that are included in computing 
+the corporation's income for the year (even if those amounts were not included in the computation of the corporation's aggregate investment income in 
+Part 1).
+15 The maximum number of days that can be entered in column G1 for a partnership's fiscal period is 365, it is not adjusted for a leap year.
+T2 SCH 7 E (26) Page 7 of 7

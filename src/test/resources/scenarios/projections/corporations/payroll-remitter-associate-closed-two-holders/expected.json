@@ -1,0 +1,9 @@
+{
+  "years[year=2026].nominal.taxWithheld": 42619.72,
+  "years[year=2026].corporations.opco.nominal.cash": 150000,
+  "years[year=2027].corporations.opco.nominal.cash": 150000,
+  "years[year=2029].corporations.opco.nominal.cash": 50000,
+  "years[year=2026].corporations.holdco.nominal.cash": 0,
+  "years[year=2028].nominal.netWorth.corporations": 50000,
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 50000
+}

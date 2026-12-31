@@ -1,0 +1,285 @@
+{
+  "allowance": {
+    "annual": {
+      "base": 8170.38,
+      "topUp": 292.17,
+      "total": 8462.55
+    },
+    "monthly": {
+      "base": 1361.05,
+      "topUp": 48.67,
+      "total": 1409.72
+    }
+  },
+  "annual": {
+    "base": 0,
+    "topUp": 0,
+    "total": 0
+  },
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "OAS",
+        "year": 2026
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "month": "2026-01",
+  "monthly": {
+    "base": 0,
+    "topUp": 0,
+    "total": 0
+  },
+  "months": [
+    {
+      "allowance": {
+        "base": 1361.05,
+        "topUp": 48.67,
+        "total": 1409.72
+      },
+      "eligibility": {
+        "benefit": "ALLOWANCE",
+        "spouse": "RECEIVES_OAS",
+        "spouseBenefitInPeriod": false
+      },
+      "gis": {
+        "base": 0,
+        "topUp": 0,
+        "total": 0
+      },
+      "month": "2026-01",
+      "provincialSupplement": 0
+    },
+    {
+      "allowance": {
+        "base": 1361.05,
+        "topUp": 48.67,
+        "total": 1409.72
+      },
+      "eligibility": {
+        "benefit": "ALLOWANCE",
+        "spouse": "RECEIVES_OAS",
+        "spouseBenefitInPeriod": false
+      },
+      "gis": {
+        "base": 0,
+        "topUp": 0,
+        "total": 0
+      },
+      "month": "2026-02",
+      "provincialSupplement": 0
+    },
+    {
+      "allowance": {
+        "base": 1361.05,
+        "topUp": 48.67,
+        "total": 1409.72
+      },
+      "eligibility": {
+        "benefit": "ALLOWANCE",
+        "spouse": "RECEIVES_OAS",
+        "spouseBenefitInPeriod": false
+      },
+      "gis": {
+        "base": 0,
+        "topUp": 0,
+        "total": 0
+      },
+      "month": "2026-03",
+      "provincialSupplement": 0
+    },
+    {
+      "allowance": {
+        "base": 1362.41,
+        "topUp": 48.72,
+        "total": 1411.13
+      },
+      "eligibility": {
+        "benefit": "ALLOWANCE",
+        "spouse": "RECEIVES_OAS",
+        "spouseBenefitInPeriod": false
+      },
+      "gis": {
+        "base": 0,
+        "topUp": 0,
+        "total": 0
+      },
+      "month": "2026-04",
+      "provincialSupplement": 0
+    },
+    {
+      "allowance": {
+        "base": 1362.41,
+        "topUp": 48.72,
+        "total": 1411.13
+      },
+      "eligibility": {
+        "benefit": "ALLOWANCE",
+        "spouse": "RECEIVES_OAS",
+        "spouseBenefitInPeriod": false
+      },
+      "gis": {
+        "base": 0,
+        "topUp": 0,
+        "total": 0
+      },
+      "month": "2026-05",
+      "provincialSupplement": 0
+    },
+    {
+      "allowance": {
+        "base": 1362.41,
+        "topUp": 48.72,
+        "total": 1411.13
+      },
+      "eligibility": {
+        "benefit": "ALLOWANCE",
+        "spouse": "RECEIVES_OAS",
+        "spouseBenefitInPeriod": false
+      },
+      "gis": {
+        "base": 0,
+        "topUp": 0,
+        "total": 0
+      },
+      "month": "2026-06",
+      "provincialSupplement": 0
+    },
+    {
+      "eligibility": {
+        "benefit": "ALLOWANCE_FOR_THE_SURVIVOR",
+        "spouse": "NONE",
+        "spouseBenefitInPeriod": false
+      },
+      "gis": {
+        "base": 0,
+        "topUp": 0,
+        "total": 0
+      },
+      "month": "2026-07",
+      "survivorAllowance": {
+        "base": 1528.37,
+        "topUp": 173.97,
+        "total": 1702.34
+      },
+      "provincialSupplement": 0
+    },
+    {
+      "eligibility": {
+        "benefit": "ALLOWANCE_FOR_THE_SURVIVOR",
+        "spouse": "NONE",
+        "spouseBenefitInPeriod": false
+      },
+      "gis": {
+        "base": 0,
+        "topUp": 0,
+        "total": 0
+      },
+      "month": "2026-08",
+      "survivorAllowance": {
+        "base": 1528.37,
+        "topUp": 173.97,
+        "total": 1702.34
+      },
+      "provincialSupplement": 0
+    },
+    {
+      "eligibility": {
+        "benefit": "ALLOWANCE_FOR_THE_SURVIVOR",
+        "spouse": "NONE",
+        "spouseBenefitInPeriod": false
+      },
+      "gis": {
+        "base": 0,
+        "topUp": 0,
+        "total": 0
+      },
+      "month": "2026-09",
+      "survivorAllowance": {
+        "base": 1528.37,
+        "topUp": 173.97,
+        "total": 1702.34
+      },
+      "provincialSupplement": 0
+    },
+    {
+      "eligibility": {
+        "benefit": "ALLOWANCE_FOR_THE_SURVIVOR",
+        "spouse": "NONE",
+        "spouseBenefitInPeriod": false
+      },
+      "gis": {
+        "base": 0,
+        "topUp": 0,
+        "total": 0
+      },
+      "month": "2026-10",
+      "survivorAllowance": {
+        "base": 1549.77,
+        "topUp": 176.41,
+        "total": 1726.18
+      },
+      "provincialSupplement": 0
+    },
+    {
+      "eligibility": {
+        "benefit": "ALLOWANCE_FOR_THE_SURVIVOR",
+        "spouse": "NONE",
+        "spouseBenefitInPeriod": false
+      },
+      "gis": {
+        "base": 0,
+        "topUp": 0,
+        "total": 0
+      },
+      "month": "2026-11",
+      "survivorAllowance": {
+        "base": 1549.77,
+        "topUp": 176.41,
+        "total": 1726.18
+      },
+      "provincialSupplement": 0
+    },
+    {
+      "eligibility": {
+        "benefit": "ALLOWANCE_FOR_THE_SURVIVOR",
+        "spouse": "NONE",
+        "spouseBenefitInPeriod": false
+      },
+      "gis": {
+        "base": 0,
+        "topUp": 0,
+        "total": 0
+      },
+      "month": "2026-12",
+      "survivorAllowance": {
+        "base": 1549.77,
+        "topUp": 176.41,
+        "total": 1726.18
+      },
+      "provincialSupplement": 0
+    }
+  ],
+  "provincialSupplement": {
+    "annual": 0,
+    "monthly": 0
+  },
+  "survivorAllowance": {
+    "annual": {
+      "base": 9234.42,
+      "topUp": 1051.14,
+      "total": 10285.56
+    },
+    "monthly": {
+      "base": 0,
+      "topUp": 0,
+      "total": 0
+    }
+  },
+  "year": 2026,
+  "countedIncome": 0,
+  "employmentExemption": 0
+}

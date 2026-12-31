@@ -1,0 +1,18 @@
+{
+  "act": "INCOME_TAX_ACT",
+  "area": "personal-corporate-attribution",
+  "provisions": [
+    "74.4(2)",
+    "74.4(3)",
+    "74.4(4)",
+    "74.5(4)",
+    "74.5(5)",
+    "74.5(6)",
+    "74.5(7)",
+    "74.5(11)",
+    "84(3)",
+    "90(1)",
+    "120.4(1) \"specified individual\""
+  ],
+  "pending": []
+}

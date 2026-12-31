@@ -1,0 +1,12 @@
+{
+  "years[year=2026].trusts.family-trust.nominal.tax.federalDividendTaxCredit": 207.69,
+  "years[year=2026].trusts.family-trust.nominal.tax.provincial.tax": 78.78,
+  "years[year=2026].trusts.family-trust.nominal.cash": 500,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 4025,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalTax": 205,
+  "years[year=2026].trusts.family-trust.nominal.tax.netIncome": 300,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 3500,
+  "years[year=2026].trusts.family-trust.nominal.tax.slips[name=Casey].nonEligibleDividends": 2500,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.excess": 0,
+  "years[year=2026].household.taxes.p1.nominal.provincial.dividendTaxCredit": 120.2
+}

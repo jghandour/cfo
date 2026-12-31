@@ -1,0 +1,55 @@
+{
+  "year": 2025,
+  "status": "verified",
+  "notes": {
+    "indexing": "A projected year's maximum insurable earnings is last year's before rounding \u00d7 the plan's wage growth, rounded down to $100 (EI Act s. 4(3)-(4)).",
+    "general": [
+      "Rates outside Quebec. Employers pay 1.4 times the employee premium (employerFactor).",
+      "Owner-managers who control more than 40% of a corporation's voting shares are generally not in insurable employment with it."
+    ],
+    "maxEmployeePremium": 1077.48
+  },
+  "maxInsurableEarnings": 65700,
+  "maxInsurableEarningsBeforeRounding": 65769.03,
+  "indexing": {
+    "ratioDecimals": null,
+    "roundTo": 100,
+    "rounding": "DOWN"
+  },
+  "employeeRate": 0.0164,
+  "employerFactor": 1.4,
+  "premiumsRefundedEarnings": 2000,
+  "overpaymentRefundedOver": 1,
+  "sources": [
+    {
+      "name": "Office of the Chief Actuary (OSFI), 2027 Actuarial Report on the Employment Insurance Premium Rate, Table 23: the 2025 maximum insurable earnings unrounded, $65,769.03, applicable $65,700",
+      "url": "https://www.osfi-bsif.gc.ca/en/oca/actuarial-reports/2027-actuarial-report-employment-insurance-premium-rate",
+      "retrieved": "2026-11-06"
+    },
+    {
+      "name": "CRA T4127 Payroll Deductions Formulas, 120th edition (Jan 1, 2025), Table 8.7 (outside Quebec: $65,700, employee rate 1.64%, employer 2.296%, maximum premiums $1,077.48 and $1,508.47)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-25e.pdf",
+      "retrieved": "2026-11-06"
+    },
+    {
+      "name": "Employment Insurance Act s.4 (maximum yearly insurable earnings: the preceding year's before rounding \u00d7 the wage ratio, rounded down to $100)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/E-5.6/section-4.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Employment Insurance Act s.96(4), (5) (premiums refunded on insurable earnings up to $2,000, and above it up to $2,000 less the earnings net of premiums, if more than $1)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/E-5.6/section-96.html",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "CRA - T2204 Employee Overpayment of Employment Insurance Premiums (line 15 applies the $1 to every refund; the Act, s. 96(5) only)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t2204.html",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "Employment Insurance Insurable Earnings and Collection of Premiums Regulations s. 3(3), (4): an employee's premium is at least $0.01 and is rounded to the nearest cent, half up",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-97-33/section-3.html",
+      "retrieved": "2026-11-06"
+    }
+  ]
+}

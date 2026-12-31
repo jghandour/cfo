@@ -1,0 +1,376 @@
+{
+  "taxYear": 2025,
+  "status": "verified",
+  "notes": {
+    "unrounded": "unrounded: each amount s. 23(1) indexes, before s. 23(4)'s rounding, which the next year is indexed from (s. 23(2) A: \"the amount that would have been used for the preceding taxation year if it had not been rounded to a whole dollar\"): the amount in the Act from its base year (s. 6(1)'s $40,120 and $80,242 of 2014; s. 9's 2009 amounts, $8,881, $7,541 less $754, $4,336 over $32,280, $1,228, $7,175 and $4,185, $10,835 and the medical threshold's $2,010; s. 9(6.1)'s $21,195 base and $16,401 floor of 2017; s. 16(1)'s $4,006 and $5,127 of 2010; s. 20(4) and (5)'s $205 and $379 of 2009) × each later year's factor from the stored Ontario CPI (docs/model/personal-tax.md, Indexing and years), to ten decimals. Each rounds to the amount above (checked at start).",
+    "trustAdditionalTaxSurtaxRate": "Taxation Act, 2007 s. 19.2(6): a trust s. 7.1(1) or (2) applies to (a trust other than a graduated rate estate or qualified disability trust) pays a surtax on its additional tax for minimum tax purposes of 56% of its basic additional tax (s. 19.2(3.1)), in place of s. 19.2(4)'s; T3ON line 13402, Chart 2.",
+    "credits.donations.trustAboveFirstTierRate": "Taxation Act, 2007 s. 9(21), II (a): 17.41% on the gifts past $200 for a trust s. 7.1(1) or (2) applies to (a trust other than a graduated rate estate or qualified disability trust), 11.16% for anyone else (T3ON line 12).",
+    "indexing": "Taxation Act, 2007 (Ontario), s. 23: each year's amount is last year's unrounded one × (B/C), B and C Ontario's CPI averaged over the 12 months to September 30 of the year before and the 12 months before those (s. 23(2), (5)), the ratio less one rounded to the nearest thousandth (s. 23(3)) and the result to the nearest dollar, half up (s. 23(4)). Indexed: the brackets except $150,000 (s. 6(1); $220,000 isn't listed), the credits of s. 9, the medical expense amounts, the surtax thresholds (s. 16) and the tax reduction (s. 20). CRA's 2025 to 2026 values fit it (age amount 6,223 to 6,342 and pension amount 1,762 to 1,796 only from unrounded amounts).",
+    "general": [
+      "Ontario 2026 Budget (non-eligible dividend credit falling to 1.9863% from January 1, 2027) isn't part of 2025's rules.",
+      "Medical expense threshold: lesser of 3% of net income or $2,885 for 2025: s. 9(20)'s $2,010 (2009's) indexed every year from 2010 under s. 23 (CRA's 2025 ON428 line 40).",
+      "Indexed from the statute's 2009 amounts as 2026's are (s. 23(1)); CRA's 2025 ON428 and Worksheet ON428 give the chain's 2025 figures (pension $1,762, age $6,223 over $46,330, disability $10,298 and its $6,007 supplement, medical $2,885, spouse and eligible dependant $10,823, caregiver $6,008) and the Ontario tax reduction ($294 and $544 per dependant).",
+      "Donations (ON428): 5.05% (creditRate) on the first $200 and 11.16% on the rest, before the surtax; the same 75% of net income limit as federally.",
+      "Ontario caregiver amount: s. 9(6.1)'s A × ($21,195 − E.1), E.1 the greater of the dependant's income and $16,401, both 2017's, each indexed on its own (s. 23(1) para. 2.1): base $26,562 less the greater of the income and the floor $20,554 (reducedWhenIncomeExceeds), at most $6,008, reduced by the dependant's net income over $20,554 (nil at $26,562); line 58185, infirm dependants 18+, not a spouse (Taxation Act, 2007 s. 9(6.1): only a person described in ITA s. 118(1)(d)(ii)(B), a dependant of 18 or older; a spouse is (A); infirmSpouse false), so no excess over the spouse amount either (s. 9(7.1) takes s. 118(1)(b) and (e) only). Worksheet ON428 (2025) gives the $26,562 base (line 1) and the maximum $6,008 (line 3); the $20,554 threshold is the base less the maximum, as s. 9(6.1)'s 2017 amounts chained by s. 23 give it ($26,561.73 and $20,553.86). Ontario has no amount for an infirm child under 18.",
+      "LIFT (Low-income Individuals and Families Tax credit, Schedule ON428-A, ON428 line 85): 5.05% of employment income (T1 lines 10100 and 10400) up to $875, reduced by 5% of the greater of adjusted individual net income over $32,500 and adjusted family net income over $65,000; it can't exceed Ontario tax after the tax reduction (the health premium isn't reduced). Not indexed."
+    ],
+    "indexation": {
+      "factor": 1.028,
+      "policy": "CPI, except the $150,000 and $220,000 thresholds, which are not indexed"
+    },
+    "credits.disabilitySupplement": "s. 9(12) M: $4,185 (2009's) indexed every year from 2010, $6,007 for 2025 (CRA's 2025 Worksheet ON428 line 58440), reduced by child care (s. 63) and medical care or supervision (s. 118.2) expenses over $3,518 ($2,451 of 2009 indexed every year from 2010, $3,517.81 unrounded).",
+    "credits.medicalAttendantCareCap": "Taxation Act, 2007 s. 23(1) para. 3 indexes ITA s. 118.2(2)(b.1)'s $10,000 ($20,000 in the year of death) cap for Ontario's s. 9(20) medical expense credit from 2001 (continuing Income Tax Act (Ontario) s. 4.0.1; 2001 to 2009 factors 2.7%, 3.5%, 1.7%, 2.9%, 1.9%, 2.2%, 2.1%, 1.5%, 2.3%, then 2010 to 2025): $17,626.6286997315 ($35,253.2573994631) unrounded for 2025, rounding to CRA's 2025 5006-PC and RC4065 figures of $17,627 ($35,253).",
+    "taxReduction.perDependant": "ON428 line 75: per dependent child 18 or under (born 2007 or later): for a couple residing together on December 31, on the higher income's return (s. 20(2)); otherwise the eligible individual's (s. 20(6)(b)), the one claiming the child. s. 20(5)'s $379 (2009's) indexed every year from 2010 (s. 23(1) para. 5): $544 for 2025 (ON428 lines 60969 and 60970); the basic reduction, s. 20(4)'s $205, $294. Line 76: the same amount for each infirm dependant (s. 20(7)): one the couple is entitled to the eligible dependant amount (line 58160), the Ontario caregiver amount (line 58185, or would be at 18) or the disability amount (line 58480) for, and a spouse whose disability amount transfers (line 58640).",
+    "splitIncomeRate": "Taxation Act, 2007, s. 12.1(2): split income (TOSI) is taxed at the top marginal tax rate, 20.53% (s. 3(1), its definition), the 13.16% top bracket with the surtax in it; the tax isn't in the surtax's base (the gross tax amount counts additional tax under ss. 11 and 12 only, s. 16(2)). ON428 line 61510.",
+    "dividendTaxCredit.note": "Taxation Act, 2007 s. 19.1: the credit is a share of the federal gross-up (s. 82(1)(b)(i) and (ii)): 22.895% of the non-eligible one (para. (a.3), years ending 2020 to 2026), 36.3158% of the eligible one (para. (b)), not the worksheet's rounded 2.9863% and 10% of the taxable amount.",
+    "surtax.note": "Calculated on basic Ontario tax before dividend tax credits; the 36% is in addition to the 20%.",
+    "credits.tuitionTransferMax": "No Ontario tuition credit to transfer: the Taxation Act, 2007 s. 9(19) CC is the lesser of $6,141 times the lowest rate and the tuition and education credits under s. 9(15) and (16), which apply only to taxation years ending before January 1, 2018, so nil (s. 9(17) X, (18)).",
+    "credits.homeBuyersAmount": "No Ontario counterpart of the federal home buyers' amount (ITA s. 118.05): the Taxation Act, 2007's s. 9 has none, and ON428 no line for it.",
+    "credits.adoptionExpensesMax": "s. 9(11) J(a): $10,835 (2009's) indexed every year from 2010 (s. 23(1) para. 2), $15,551.01 unrounded for 2025, so $15,551 (ON428 line 58330), for each eligible child of a federal s. 118.01(2) claim, on the same expenses less the same assistance (K − L). Deducted before a spouse's transfer (s. 9(17) AA).",
+    "credits.spouse.note":"Taxation Act, 2007 s. 9(3) (spouse, ON428 line 58120) and s. 9(4) (eligible dependant, line 58160) are the same formula, A × [$7,541 − (B − $754)] (2009's, indexed), on the spouse's or dependant's income; neither adds anything for infirmity (infirmAddition 0). s. 9(7.1): an infirm eligible dependant 18+ adds what s. 9(6.1)'s caregiver amount for them would exceed s. 9(4)'s by (line 58185's worksheet, its line 4).",
+    "healthPremium.note": "Premium = min(cap, base + rate × (taxable income − from)) for the highest tier reached; $0 up to $20,000. Not reduced by the Ontario tax reduction. Thresholds and caps are not indexed.",
+    "taxReduction.note": "Reduction = max(0, 2 × (basic + perDependant × (children up to dependantMaxAge + infirm dependants)) − ON428 line 73 (Ontario tax + surtax − the Ontario dividend tax credit + the tax on split income, s. 20(10))), capped at line 73 less the tax on split income net of the disability credits (s. 12.1(4)).",
+    "minimumTax": [
+      "Ontario additional tax for minimum tax purposes (ON428 line 72, Worksheet ON428): the lowest rate divided by the federal minimum tax rate (Taxation Act, 2007 s. 19.2(3.1) I: 5.05 / 20.5, which the worksheet rounds to 24.63%) of the federal AMT (T691 Part 5 line 11), plus the surtax it adds; with it there's no Ontario tax reduction (line 80). The Ontario minimum tax carryover (lines 56-60): the lesser of that share (s. 15(4) G) of the federal carryover applied (line 40427) and Ontario tax after credits less the Ontario dividend tax credit, off before the surtax.",
+      "Ontario lowered both rates from 33.67% to keep its effective AMT rate at 5.05% beside the federal 20.5% (2024 Fall Economic Statement): the additional tax from 2024, the carryover from 2025."
+    ]
+  },
+  "brackets": [
+    {
+      "from": 0,
+      "rate": 0.0505,
+      "indexed": true
+    },
+    {
+      "from": 52886,
+      "rate": 0.0915,
+      "indexed": true
+    },
+    {
+      "from": 105775,
+      "rate": 0.1116,
+      "indexed": true
+    },
+    {
+      "from": 150000,
+      "rate": 0.1216,
+      "indexed": false
+    },
+    {
+      "from": 220000,
+      "rate": 0.1316,
+      "indexed": false
+    }
+  ],
+  "indexing": {
+    "ratioDecimals": 3,
+    "roundTo": 1,
+    "rounding": "HALF_UP"
+  },
+  "creditRate": 0.0505,
+  "credits": {
+    "basicPersonal": {
+      "_type": "FLAT",
+      "amount": 12747
+    },
+    "spouse": {
+      "base": {
+        "_type": "FLAT",
+        "amount": 10823
+      },
+      "reducedWhenDependantIncomeExceeds": 1082,
+      "infirmAddition": 0
+    },
+    "age": {
+      "fromAge": 65,
+      "amount": 6223,
+      "incomeThreshold": 46330,
+      "reductionRate": 0.15
+    },
+    "pensionIncomeFromAge": 65,
+    "pensionIncomeMax": 1762,
+    "pensionIncomeMaxIndexed": true,
+    "disability": 10298,
+    "disabilitySupplement": {
+      "amount": 6007,
+      "careExpenseThreshold": 3518,
+      "underAge": 18
+    },
+    "homeBuyersAmount": 0,
+    "tuitionTransferMax": 0,
+    "adoptionExpensesMax": 15551,
+    "canadaEmployment": 0,
+    "medicalExpenseThreshold": 2885,
+    "medicalExpenseIncomeRate": 0.03,
+    "medicalAttendantCareCap": 17627,
+    "medicalAttendantCareDeathCap": 35253,
+    "medicalAttendantCareCapIndexed": true,
+    "medicalDependantCap": 15551,
+    "donations": {
+      "firstTier": 200,
+      "aboveFirstTierRate": 0.1116,
+      "highIncomeRate": null,
+      "trustAboveFirstTierRate": 0.1741,
+      "netIncomeLimitShare": 0.75,
+      "atDeathNetIncomeLimitShare": 1,
+      "firstTierIndexed": false
+    },
+    "caregiver": {
+      "adultFromAge": 18,
+      "infirmSpouse": false,
+      "infirmAdult": {
+        "amount": null,
+        "base": 26562,
+        "reducedWhenIncomeExceeds": 20554
+      },
+      "infirmChildUnder18": 0
+    }
+  },
+  "dividendTaxCredit": {
+    "eligible": {
+      "grossUpCreditRate": 0.363158,
+      "changes": []
+    },
+    "nonEligible": {
+      "grossUpCreditRate": 0.22895,
+      "changes": []
+    }
+  },
+  "surtax": {
+    "tiers": [
+      {
+        "onProvincialTaxOver": 5710,
+        "rate": 0.2
+      },
+      {
+        "onProvincialTaxOver": 7307,
+        "rate": 0.36
+      }
+    ]
+  },
+  "healthPremium": {
+    "tiers": [
+      {
+        "from": 20000,
+        "base": 0,
+        "rate": 0.06,
+        "cap": 300
+      },
+      {
+        "from": 36000,
+        "base": 300,
+        "rate": 0.06,
+        "cap": 450
+      },
+      {
+        "from": 48000,
+        "base": 450,
+        "rate": 0.25,
+        "cap": 600
+      },
+      {
+        "from": 72000,
+        "base": 600,
+        "rate": 0.25,
+        "cap": 750
+      },
+      {
+        "from": 200000,
+        "base": 750,
+        "rate": 0.25,
+        "cap": 900
+      }
+    ],
+    "indexed": false
+  },
+  "taxReduction": {
+    "basic": 294,
+    "perDependant": 544,
+    "dependantMaxAge": 18
+  },
+  "sources": [
+    {
+      "name": "Taxation Act, 2007 (Ontario), s. 19.2(6): the surtax on additional tax of a trust s. 7.1(1) or (2) applies to, 56% of its basic additional tax",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "name": "Taxation Act, 2007 (Ontario), s. 9(21): the gift credit, its II: 17.41% for a trust s. 7.1(1) or (2) applies to, 11.16% otherwise",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "name": "CRA T4127 Payroll Deductions Formulas, 120th edition (Jan 1, 2025), Tables 8.1-8.2",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-25e.pdf",
+      "retrieved": "2026-11-06"
+    },
+    {
+      "name": "CRA - Form ON428 Ontario Tax (5006-C), 2025: the brackets' amounts are T4127's; lines 9 to 17 (basic $12,747, age $6,223, spouse and eligible dependant $10,823), 27 (pension $1,762), 40 (medical $2,885), 66 to 68 (surtax over $5,710 and $7,307), 60969 and 60970 ($544) and 73 ($294)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-c/5006-c-25e.pdf",
+      "retrieved": "2026-11-06"
+    },
+    {
+      "name": "CRA - Worksheet ON428 (5006-D), 2025: age amount $6,223 over $46,330, caregiver $6,008 from a $26,562 base, disability $10,298 and its $6,007 supplement, surtax chart",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-d/5006-d-25e.pdf",
+      "retrieved": "2026-11-06"
+    },
+    {
+      "name": "Taxation Act, 2007 (Ontario), ss. 9(11), 9(12), 9(20), 20(4), 20(5) and 23(1)-(3): the 2009 amounts and their annual adjustment",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Statistics Canada, table 18-10-0004-01, Consumer Price Index, monthly, not seasonally adjusted: Ontario, all-items (vector 41691919), October 2007 to September 2025",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Taxation Act, 2007 (Ontario), ss. 3(1) (top marginal tax rate), 12.1(2) (tax on split income) and 16 (the surtax and its gross tax amount)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Taxation Act, 2007 (Ontario), s. 23: annual adjustment (Ontario CPI, the ratio to a thousandth, amounts to the dollar)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "name": "CRA - Schedule ON428-A (5006-A), 2025: the LIFT credit (5.05% to $875; 5% over $32,500, or $65,000 of family net income)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-a/5006-a-25e.pdf",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "name": "CRA - Form ON428 (5006-C), 2025: line 40's medical expense threshold ($2,885)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-c/5006-c-25e.pdf",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "name": "CRA - Worksheet ON428 (5006-D), 2025: line 58440's maximum for a person under 18",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-d/5006-d-25e.pdf",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "name": "TaxTips.ca - Eligible dividend tax credit rates (cross-check)",
+      "url": "https://www.taxtips.ca/dtc/eligible-dividends/eligible-dividend-tax-credit-rates.htm",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "TaxTips.ca - Non-eligible dividend tax credit rates (cross-check)",
+      "url": "https://www.taxtips.ca/dtc/non-eligible-dividend-tax-credit.htm",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "Taxation Act, 2007 (Ontario), s. 23: annual adjustment",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "CRA Form ON428 Ontario Tax (2025), lines 56-60 and 72",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-c/5006-c-25e.pdf",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "CRA Worksheet ON428 (2025), line 72",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-d/5006-d-25e.pdf",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Taxation Act, 2007 (Ontario), s. 21.1(3.1): the low-income individuals and families tax credit (LIFT: $875 or the lowest rate on employment income, less 5% over $32,500 or $65,000 of adjusted income)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Taxation Act, 2007 (Ontario), s. 24(2): the Ontario Health Premium",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Taxation Act, 2007 (Ontario), s. 103.0.2(3): the Ontario childcare access and relief from expenses (CARE) tax credit's applicable rate, 0.75 to $20,000 of family adjusted income, then 0.02 off for each $2,500, $5,000 or $3,600 or part thereof over $20,000, $40,000 and $60,000 (not indexed: s. 23(1) doesn't list it); Schedule ON479-A 2025 (5006-TCA E (25)) prints the same rates",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-11-13"
+    }
+  ],
+  "lift": {
+    "rate": 0.0505,
+    "maximum": 875,
+    "reductionRate": 0.05,
+    "individualThreshold": 32500,
+    "familyThreshold": 65000,
+    "indexed": false
+  },
+  "care": {
+    "stepRate": 0.02,
+    "bands": [
+      { "over": 0, "rate": 0.75, "step": null },
+      { "over": 20000, "rate": 0.75, "step": 2500 },
+      { "over": 40000, "rate": 0.59, "step": 5000 },
+      { "over": 60000, "rate": 0.51, "step": 3600 }
+    ]
+  },
+  "splitIncomeRate": 0.2053,
+  "trustAdditionalTaxSurtaxRate": 0.56,
+  "unrounded": {
+    "brackets": [
+      {
+        "from": 0
+      },
+      {
+        "from": 52886.3798410801
+      },
+      {
+        "from": 105775.3960919229
+      },
+      {},
+      {}
+    ],
+    "credits": {
+      "basicPersonal": {
+        "amount": 12746.5163517420
+      },
+      "spouse": {
+        "base": {
+          "amount": 10823.2721324723
+        },
+        "reducedWhenDependantIncomeExceeds": 1082.1836875592,
+        "infirmAddition": 0
+      },
+      "age": {
+        "amount": 6223.2738319056,
+        "incomeThreshold": 46330.0920880793
+      },
+      "pensionIncomeMax": 1762.4954487039,
+      "disability": 10297.9681143733,
+      "disabilitySupplement": {
+        "amount": 6006.5500430177,
+        "careExpenseThreshold": 3517.8146130075
+      },
+      "adoptionExpensesMax": 15551.0082953637,
+      "canadaEmployment": 0,
+      "medicalExpenseThreshold": 2884.8663289046,
+      "medicalAttendantCareCap": 17626.6286997315,
+      "medicalAttendantCareDeathCap": 35253.2573994631,
+      "medicalDependantCap": 15551.0082953637,
+      "caregiver": {
+        "infirmAdult": {
+          "base": 26561.7334669908,
+          "reducedWhenIncomeExceeds": 20553.8565978823
+        },
+        "infirmChildUnder18": 0
+      }
+    },
+    "surtax": {
+      "tiers": [
+        {
+          "onProvincialTaxOver": 5709.6713619547
+        },
+        {
+          "onProvincialTaxOver": 7307.4101529560
+        }
+      ]
+    },
+    "taxReduction": {
+      "basic": 294.2276604107,
+      "perDependant": 543.9623575397
+    }
+  }
+}

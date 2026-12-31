@@ -1,0 +1,870 @@
+{
+  "_type": "ONE_START",
+  "asOfYear": 2026,
+  "death": {
+    "deathBenefit": 2500,
+    "qualification": {
+      "_type": "COUNTED",
+      "contributedYears": 31,
+      "countedYears": 43,
+      "qualifies": true
+    },
+    "survivorBasis": {
+      "_type": "EARNINGS",
+      "adjustmentFactor": 1,
+      "base": 617.96,
+      "firstAdditional": 1.85,
+      "firstPayment": "2026-06",
+      "mpea": 69180,
+      "nominal": {
+        "monthly": 619.81,
+        "yearly": 7437.72
+      },
+      "secondAdditional": 0,
+      "startAge": 65,
+      "years": [
+        {
+          "countedMonths": 0,
+          "earnings": 0,
+          "excluded": "DROPOUT",
+          "months": 7,
+          "year": 1984,
+          "ympe": 12133.33,
+          "ympeShare": 0
+        },
+        {
+          "countedMonths": 0,
+          "earnings": 0,
+          "excluded": "DROPOUT",
+          "months": 12,
+          "year": 1985,
+          "ympe": 23400,
+          "ympeShare": 0
+        },
+        {
+          "countedMonths": 0,
+          "earnings": 0,
+          "excluded": "DROPOUT",
+          "months": 12,
+          "year": 1986,
+          "ympe": 25800,
+          "ympeShare": 0
+        },
+        {
+          "countedMonths": 0,
+          "earnings": 0,
+          "excluded": "DROPOUT",
+          "months": 12,
+          "year": 1987,
+          "ympe": 25900,
+          "ympeShare": 0
+        },
+        {
+          "countedMonths": 0,
+          "earnings": 0,
+          "excluded": "DROPOUT",
+          "months": 12,
+          "year": 1988,
+          "ympe": 26500,
+          "ympeShare": 0
+        },
+        {
+          "countedMonths": 0,
+          "earnings": 0,
+          "excluded": "DROPOUT",
+          "months": 12,
+          "year": 1989,
+          "ympe": 27700,
+          "ympeShare": 0
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 1990,
+          "ympe": 28900,
+          "ympeShare": 0.692042
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 1991,
+          "ympe": 30500,
+          "ympeShare": 0.655738
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 1992,
+          "ympe": 32200,
+          "ympeShare": 0.621118
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 1993,
+          "ympe": 33400,
+          "ympeShare": 0.598802
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 1994,
+          "ympe": 34400,
+          "ympeShare": 0.581395
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 1995,
+          "ympe": 34900,
+          "ympeShare": 0.573066
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 1996,
+          "ympe": 35400,
+          "ympeShare": 0.564972
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 1997,
+          "ympe": 35800,
+          "ympeShare": 0.558659
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 1998,
+          "ympe": 36900,
+          "ympeShare": 0.542005
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 1999,
+          "ympe": 37400,
+          "ympeShare": 0.534759
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2000,
+          "ympe": 37600,
+          "ympeShare": 0.531915
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2001,
+          "ympe": 38300,
+          "ympeShare": 0.522193
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2002,
+          "ympe": 39100,
+          "ympeShare": 0.511509
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2003,
+          "ympe": 39900,
+          "ympeShare": 0.501253
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2004,
+          "ympe": 40500,
+          "ympeShare": 0.493827
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2005,
+          "ympe": 41100,
+          "ympeShare": 0.486618
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2006,
+          "ympe": 42100,
+          "ympeShare": 0.475059
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2007,
+          "ympe": 43700,
+          "ympeShare": 0.457666
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2008,
+          "ympe": 44900,
+          "ympeShare": 0.445434
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2009,
+          "ympe": 46300,
+          "ympeShare": 0.431965
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2010,
+          "ympe": 47200,
+          "ympeShare": 0.423729
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2011,
+          "ympe": 48300,
+          "ympeShare": 0.414079
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2012,
+          "ympe": 50100,
+          "ympeShare": 0.399202
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2013,
+          "ympe": 51100,
+          "ympeShare": 0.391389
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2014,
+          "ympe": 52500,
+          "ympeShare": 0.380952
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2015,
+          "ympe": 53600,
+          "ympeShare": 0.373134
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2016,
+          "ympe": 54900,
+          "ympeShare": 0.364299
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2017,
+          "ympe": 55300,
+          "ympeShare": 0.361664
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2018,
+          "ympe": 55900,
+          "ympeShare": 0.357782
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2019,
+          "ympe": 57400,
+          "ympeShare": 0.348432
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 20000,
+          "months": 12,
+          "year": 2020,
+          "ympe": 58700,
+          "ympeShare": 0.340716
+        },
+        {
+          "countedMonths": 0,
+          "earnings": 0,
+          "excluded": "DROPOUT",
+          "months": 12,
+          "year": 2021,
+          "ympe": 61600,
+          "ympeShare": 0
+        },
+        {
+          "countedMonths": 5,
+          "earnings": 0,
+          "excluded": "DROPOUT",
+          "months": 12,
+          "year": 2022,
+          "ympe": 64900,
+          "ympeShare": 0
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 0,
+          "months": 12,
+          "year": 2023,
+          "ympe": 66600,
+          "ympeShare": 0
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 0,
+          "months": 12,
+          "year": 2024,
+          "ympe": 68500,
+          "ympeShare": 0
+        },
+        {
+          "countedMonths": 12,
+          "earnings": 0,
+          "months": 12,
+          "year": 2025,
+          "ympe": 71300,
+          "ympeShare": 0
+        },
+        {
+          "countedMonths": 5,
+          "earnings": 0,
+          "months": 5,
+          "year": 2026,
+          "ympe": 31083.33,
+          "ympeShare": 0
+        }
+      ]
+    },
+    "survivorPension": [
+      {
+        "disabilityPension": 0,
+        "month": "2026-06",
+        "paid": 470.6,
+        "reduction": 0,
+        "retirementPension": 0
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2026-07",
+        "paid": 470.6,
+        "reduction": 0,
+        "retirementPension": 0
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2026-08",
+        "paid": 470.6,
+        "reduction": 0,
+        "retirementPension": 0
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2026-09",
+        "paid": 470.6,
+        "reduction": 0,
+        "retirementPension": 0
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2026-10",
+        "paid": 510.49,
+        "reduction": 0,
+        "retirementPension": 0
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2026-11",
+        "paid": 510.49,
+        "reduction": 0,
+        "retirementPension": 0
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2026-12",
+        "paid": 510.49,
+        "reduction": 0,
+        "retirementPension": 0
+      },
+      {
+        "disabilityPension": 0,
+        "month": "2027-01",
+        "paid": 524.27,
+        "reduction": 0,
+        "retirementPension": 0
+      }
+    ]
+  },
+  "engine": {
+    "tables": [
+      {
+        "estimatedFrom": 2028,
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CPP",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CPP_PENSION"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "YMPE_HISTORY"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "pension": {
+    "_type": "EARNINGS",
+    "adjustmentFactor": 1,
+    "base": 717.29,
+    "firstAdditional": 2.06,
+    "firstPayment": "2031-06",
+    "mpea": 76700,
+    "nominal": {
+      "monthly": 719.35,
+      "yearly": 8632.2
+    },
+    "secondAdditional": 0,
+    "startAge": 65,
+    "years": [
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 7,
+        "year": 1984,
+        "ympe": 12133.33,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 12,
+        "year": 1985,
+        "ympe": 23400,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 12,
+        "year": 1986,
+        "ympe": 25800,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 12,
+        "year": 1987,
+        "ympe": 25900,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 12,
+        "year": 1988,
+        "ympe": 26500,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 12,
+        "year": 1989,
+        "ympe": 27700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 1990,
+        "ympe": 28900,
+        "ympeShare": 0.692042
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 1991,
+        "ympe": 30500,
+        "ympeShare": 0.655738
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 1992,
+        "ympe": 32200,
+        "ympeShare": 0.621118
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 1993,
+        "ympe": 33400,
+        "ympeShare": 0.598802
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 1994,
+        "ympe": 34400,
+        "ympeShare": 0.581395
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 1995,
+        "ympe": 34900,
+        "ympeShare": 0.573066
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 1996,
+        "ympe": 35400,
+        "ympeShare": 0.564972
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 1997,
+        "ympe": 35800,
+        "ympeShare": 0.558659
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 1998,
+        "ympe": 36900,
+        "ympeShare": 0.542005
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 1999,
+        "ympe": 37400,
+        "ympeShare": 0.534759
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 28800,
+        "months": 12,
+        "year": 2000,
+        "ympe": 37600,
+        "ympeShare": 0.765957
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 29150,
+        "months": 12,
+        "year": 2001,
+        "ympe": 38300,
+        "ympeShare": 0.761097
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 29550,
+        "months": 12,
+        "year": 2002,
+        "ympe": 39100,
+        "ympeShare": 0.755754
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 29950,
+        "months": 12,
+        "year": 2003,
+        "ympe": 39900,
+        "ympeShare": 0.750627
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 30250,
+        "months": 12,
+        "year": 2004,
+        "ympe": 40500,
+        "ympeShare": 0.746914
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 30550,
+        "months": 12,
+        "year": 2005,
+        "ympe": 41100,
+        "ympeShare": 0.743309
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 31050,
+        "months": 12,
+        "year": 2006,
+        "ympe": 42100,
+        "ympeShare": 0.73753
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 31850,
+        "months": 12,
+        "year": 2007,
+        "ympe": 43700,
+        "ympeShare": 0.728833
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 32450,
+        "months": 12,
+        "year": 2008,
+        "ympe": 44900,
+        "ympeShare": 0.722717
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 33150,
+        "months": 12,
+        "year": 2009,
+        "ympe": 46300,
+        "ympeShare": 0.715983
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 2010,
+        "ympe": 47200,
+        "ympeShare": 0.423729
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 2011,
+        "ympe": 48300,
+        "ympeShare": 0.414079
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 2012,
+        "ympe": 50100,
+        "ympeShare": 0.399202
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 2013,
+        "ympe": 51100,
+        "ympeShare": 0.391389
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 2014,
+        "ympe": 52500,
+        "ympeShare": 0.380952
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 2015,
+        "ympe": 53600,
+        "ympeShare": 0.373134
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 2016,
+        "ympe": 54900,
+        "ympeShare": 0.364299
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 2017,
+        "ympe": 55300,
+        "ympeShare": 0.361664
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 2018,
+        "ympe": 55900,
+        "ympeShare": 0.357782
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 2019,
+        "ympe": 57400,
+        "ympeShare": 0.348432
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 20000,
+        "months": 12,
+        "year": 2020,
+        "ympe": 58700,
+        "ympeShare": 0.340716
+      },
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 12,
+        "year": 2021,
+        "ympe": 61600,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 12,
+        "year": 2022,
+        "ympe": 64900,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 7,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 12,
+        "year": 2023,
+        "ympe": 66600,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2024,
+        "ympe": 68500,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2025,
+        "ympe": 71300,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2026,
+        "ympe": 74600,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2027,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2028,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2029,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2030,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 5,
+        "earnings": 0,
+        "months": 5,
+        "year": 2031,
+        "ympe": 31958.33,
+        "ympeShare": 0
+      }
+    ]
+  }
+}

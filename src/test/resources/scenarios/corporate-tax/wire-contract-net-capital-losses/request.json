@@ -1,0 +1,59 @@
+{
+  "year": 2027,
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "taxYearEnd": "2027-06-30",
+      "activeBusinessIncome": 50000,
+      "opening": {
+        "netCapitalLosses": {
+          "2026-06-30": 1000
+        }
+      },
+      "subsidiaryDistributions": [
+        {
+          "corporationId": "opco",
+          "distributionDate": "2027-06-15",
+          "windingUpCommenced": "2027-02-01"
+        }
+      ]
+    },
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "taxYearStart": "2027-01-01",
+      "taxYearEnd": "2027-12-31",
+      "activeBusinessIncome": -5000,
+      "investmentIncome": {
+        "capitalGains": -2000
+      },
+      "opening": {
+        "netCapitalLosses": {
+          "2026-12-31": 1000
+        }
+      },
+      "windUp": {
+        "distributedOnWindingUp": true,
+        "shareClasses": [
+          {
+            "id": "common",
+            "paidUpCapital": 100
+          }
+        ],
+        "shareholders": [
+          {
+            "corporationId": "holdco",
+            "holdings": [
+              {
+                "shareClassId": "common",
+                "shares": 100,
+                "adjustedCostBase": 100
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "years[year=2026].household.accounts.lira-alex.nominal.personal.unlocked": 50000,
+  "years[year=2026].household.accounts.lira-alex.nominal.closing": 50000,
+  "years[year=2026].household.accounts.rrsp-alex.nominal.closing": 50000,
+  "years[year=2027].household.accounts.lira-alex.nominal.personal.minimumWithdrawal": 1470.59,
+  "years[year=2027].household.accounts.lira-alex.nominal.personal.maximumWithdrawal": 3253.48,
+  "years[year=2027].household.accounts.lira-alex.nominal.personal.rolledOverAtDeath": 48529.41,
+  "years[year=2027].household.accounts.rrsp-alex.nominal.personal.rolledOverAtDeath": 50000,
+  "years[year=2027].household.accounts.rrsp-sam.nominal.closing": 98529.41,
+  "years[year=2028].household.taxes.p2.nominal.income.rrspIncome": 98529.41
+}

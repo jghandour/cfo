@@ -1,0 +1,342 @@
+{
+  "benefitYear": 2026,
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "BENEFIT_PAYMENT_DATES"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "BENEFIT_PAYMENT_DATES"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "SALES_TAX_CREDITS",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "SALES_TAX_CREDITS",
+        "year": 2026
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "months": [
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 890,
+        "paid": 222.5,
+        "paymentDate": "2026-07-03"
+      },
+      "month": "2026-07",
+      "provincialBenefit": {
+        "_type": "ON",
+        "energyAndPropertyTaxCredit": {
+          "annual": 603,
+          "paidTo": "INDIVIDUAL"
+        },
+        "northernEnergyCredit": {
+          "annual": 290,
+          "paidTo": "INDIVIDUAL"
+        },
+        "paid": 137.42,
+        "paymentDate": "2026-07-10",
+        "paidToSpouse": 0
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 756,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": true
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 890,
+        "paid": 0
+      },
+      "month": "2026-08",
+      "provincialBenefit": {
+        "_type": "ON",
+        "energyAndPropertyTaxCredit": {
+          "annual": 603,
+          "paidTo": "INDIVIDUAL"
+        },
+        "northernEnergyCredit": {
+          "annual": 290,
+          "paidTo": "INDIVIDUAL"
+        },
+        "paid": 137.41,
+        "paymentDate": "2026-08-10",
+        "paidToSpouse": 0
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 756,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": true
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 890,
+        "paid": 0
+      },
+      "month": "2026-09",
+      "provincialBenefit": {
+        "_type": "ON",
+        "energyAndPropertyTaxCredit": {
+          "annual": 603,
+          "paidTo": "INDIVIDUAL"
+        },
+        "northernEnergyCredit": {
+          "annual": 290,
+          "paidTo": "INDIVIDUAL"
+        },
+        "paid": 137.42,
+        "paymentDate": "2026-09-10",
+        "paidToSpouse": 0
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 756,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": true
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 890,
+        "paid": 222.5,
+        "paymentDate": "2026-10-05"
+      },
+      "month": "2026-10",
+      "provincialBenefit": {
+        "_type": "ON",
+        "energyAndPropertyTaxCredit": {
+          "annual": 603,
+          "paidTo": "INDIVIDUAL"
+        },
+        "northernEnergyCredit": {
+          "annual": 290,
+          "paidTo": "INDIVIDUAL"
+        },
+        "paid": 137.42,
+        "paymentDate": "2026-10-09",
+        "paidToSpouse": 0
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 756,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": true
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 890,
+        "paid": 0
+      },
+      "month": "2026-11",
+      "provincialBenefit": {
+        "_type": "ON",
+        "energyAndPropertyTaxCredit": {
+          "annual": 603,
+          "paidTo": "INDIVIDUAL"
+        },
+        "northernEnergyCredit": {
+          "annual": 290,
+          "paidTo": "INDIVIDUAL"
+        },
+        "paid": 137.41,
+        "paymentDate": "2026-11-10",
+        "paidToSpouse": 0
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 756,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": true
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 890,
+        "paid": 0
+      },
+      "month": "2026-12",
+      "provincialBenefit": {
+        "_type": "ON",
+        "energyAndPropertyTaxCredit": {
+          "annual": 603,
+          "paidTo": "INDIVIDUAL"
+        },
+        "northernEnergyCredit": {
+          "annual": 290,
+          "paidTo": "INDIVIDUAL"
+        },
+        "paid": 137.42,
+        "paymentDate": "2026-12-10",
+        "paidToSpouse": 0
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 756,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": true
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 890,
+        "paid": 222.5,
+        "paymentDate": "2027-01-05"
+      },
+      "month": "2027-01",
+      "provincialBenefit": {
+        "_type": "ON",
+        "energyAndPropertyTaxCredit": {
+          "annual": 603,
+          "paidTo": "INDIVIDUAL"
+        },
+        "paid": 113.25,
+        "paymentDate": "2027-01-08",
+        "paidToSpouse": 0
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 756,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": true
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 890,
+        "paid": 0
+      },
+      "month": "2027-02",
+      "provincialBenefit": {
+        "_type": "ON",
+        "energyAndPropertyTaxCredit": {
+          "annual": 603,
+          "paidTo": "INDIVIDUAL"
+        },
+        "paid": 113.25,
+        "paymentDate": "2027-02-10",
+        "paidToSpouse": 0
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 756,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": true
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 890,
+        "paid": 0
+      },
+      "month": "2027-03",
+      "provincialBenefit": {
+        "_type": "ON",
+        "energyAndPropertyTaxCredit": {
+          "annual": 603,
+          "paidTo": "INDIVIDUAL"
+        },
+        "paid": 113.25,
+        "paymentDate": "2027-03-10",
+        "paidToSpouse": 0
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 756,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": true
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 890,
+        "paid": 222.5,
+        "paymentDate": "2027-04-05"
+      },
+      "month": "2027-04",
+      "provincialBenefit": {
+        "_type": "ON",
+        "energyAndPropertyTaxCredit": {
+          "annual": 603,
+          "paidTo": "INDIVIDUAL"
+        },
+        "paid": 113.25,
+        "paymentDate": "2027-04-09",
+        "paidToSpouse": 0
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 756,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": true
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 890,
+        "paid": 0
+      },
+      "month": "2027-05",
+      "provincialBenefit": {
+        "_type": "ON",
+        "energyAndPropertyTaxCredit": {
+          "annual": 603,
+          "paidTo": "INDIVIDUAL"
+        },
+        "paid": 113.25,
+        "paymentDate": "2027-05-10",
+        "paidToSpouse": 0
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 756,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": true
+    },
+    {
+      "children": 0,
+      "groceriesAndEssentials": {
+        "annual": 890,
+        "paid": 0
+      },
+      "month": "2027-06",
+      "provincialBenefit": {
+        "_type": "ON",
+        "energyAndPropertyTaxCredit": {
+          "annual": 603,
+          "paidTo": "INDIVIDUAL"
+        },
+        "paid": 113.25,
+        "paymentDate": "2027-06-10",
+        "paidToSpouse": 0
+      },
+      "provincialSalesTaxCredit": {
+        "annual": 756,
+        "paidTo": "INDIVIDUAL"
+      },
+      "spouse": true
+    }
+  ],
+  "paid": {
+    "groceriesAndEssentials": 890,
+    "provincialBenefit": 1504,
+    "total": 2394
+  },
+  "province": "ON"
+}

@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 49535,
+  "years[year=2027].household.childBenefits.p1.nominal.canadaChildBenefit": 1585.18,
+  "years[year=2027].household.childBenefits.p1.nominal.provincialChildBenefit": 7.13,
+  "years[year=2027].household.childBenefits.p2.nominal.canadaChildBenefit": 1765.5,
+  "years[year=2027].household.childBenefits.p2.nominal.provincialChildBenefit": 449.25,
+  "years[year=2028].household.childBenefits.p1.nominal.provincialChildBenefit": 456.38,
+  "years[year=2028].household.childBenefits.p2.nominal.canadaChildBenefit": 3531,
+  "years[year=2028].household.childBenefits.p2.nominal.provincialChildBenefit": 898.5
+}

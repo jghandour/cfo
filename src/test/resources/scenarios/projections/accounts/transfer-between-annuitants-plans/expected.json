@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.accounts.rrsp.nominal.closing": 3000,
+  "years[year=2026].household.accounts.spousal-a.nominal.closing": 3000,
+  "years[year=2026].household.accounts.rrif-a.nominal.personal.transferredDirectly": 3840,
+  "years[year=2026].household.accounts.rrif-a.nominal.personal.minimumWithdrawal": 160,
+  "years[year=2026].household.accounts.rrif-b.nominal.closing": 4840,
+  "years[year=2026].household.taxes.p1.nominal.income.pensionIncome": 160,
+  "years[year=2027].household.accounts.rrif-b.nominal.personal.minimumWithdrawal": 201.67,
+  "years[year=2027].household.taxes.p1.nominal.taxableIncome": 10840
+}

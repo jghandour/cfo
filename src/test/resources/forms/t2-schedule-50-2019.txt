@@ -1,0 +1,47 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2sch50/t2sch50-19e.pdf
+Form: T2_SCHEDULE_50
+Version: T2 SCH 50 E (19)
+Downloaded: 2026-11-07
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+Schedule 50 
+Code 0602
+Protected B 
+when completed
+Shareholder Information
+(2006 and later tax years)
+Corporation's name Business number Tax year-end
+  Year             Month     Day 
+ All private corporations must complete this schedule for any shareholder who holds 10% or more of the corporation's common and/or preferred shares. 
+ Provide only one number (business number, partnership account number, social insurance number or trust number) per shareholder.
+100
+Name of shareholder
+(after name, indicate in brackets if the shareholder
+is a corporation, partnership, individual, or trust)
+200
+Business number or
+partnership account number 
+(9 digits, 2 letters, and 4 digits.
+If not registered, enter "NR")
+300
+Social insurance
+number
+(9 digits)
+350
+Trust
+number
+(T followed
+by 8 digits)
+400
+Percentage
+common
+shares
+500
+Percentage
+preferred
+shares
+T2 SCH 50 E (19) (Ce formulaire et disponible en français.)
+

@@ -1,0 +1,7 @@
+{
+  "years[year=2026].corporations.holdco.nominal.paidUpCapitalReturned": 71.43,
+  "years[year=2026].household.dividends.p1.nominal.nonEligible": 14928.57,
+  "years[year=2026].corporations.holdco.nominal.freeze.remaining": 195000,
+  "years[year=2027].corporations.holdco.nominal.freeze.remaining": 180000,
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 179142.86
+}

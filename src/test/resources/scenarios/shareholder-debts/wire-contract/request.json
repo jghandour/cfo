@@ -1,0 +1,28 @@
+{
+  "startDate": "2026-01-01",
+  "endDate": "2027-12-31",
+  "advances": [
+    {
+      "id": "loan-2025",
+      "year": 2025,
+      "amount": 8000
+    },
+    {
+      "id": "loan-2026",
+      "year": 2026,
+      "date": "2026-03-01",
+      "amount": 5000
+    }
+  ],
+  "repayments": [
+    {
+      "date": "2026-06-30",
+      "amount": 5000,
+      "advanceId": "loan-2026"
+    },
+    {
+      "date": "2027-06-30",
+      "amount": 3000
+    }
+  ]
+}

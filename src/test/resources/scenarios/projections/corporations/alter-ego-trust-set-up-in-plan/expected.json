@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.dividends.p1.nominal.total": 1000,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 2300,
+  "years[year=2026].nominal.dividends.total": 1000,
+  "years[year=2026].nominal.income": 2000,
+  "years[year=2026].nominal.sources.income": 2000,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.federalTax": 9553.5,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.provincial.tax": 5943.44,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.taxableCapitalGains": 28950,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.taxableIncome": 28950,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.totalTax": 15496.94
+}

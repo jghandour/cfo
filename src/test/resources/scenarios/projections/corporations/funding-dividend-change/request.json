@@ -1,0 +1,113 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2027-01-01",
+      "lifeExpectancy": 62
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "living",
+        "name": "Living",
+        "amount": {
+          "_type": "FIXED",
+          "value": 40000
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-01"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "drawdown": {
+    "sources": [
+      {
+        "_type": "DIVIDENDS",
+        "corporationId": "holdco",
+        "pool": "NON_ELIGIBLE",
+        "ends": {
+          "_type": "RETIREMENT",
+          "personId": "p1"
+        }
+      },
+      {
+        "_type": "DIVIDENDS",
+        "corporationId": "holdco",
+        "pool": "CAPITAL_DIVIDEND_ACCOUNT",
+        "starts": {
+          "_type": "RETIREMENT",
+          "personId": "p1"
+        }
+      },
+      {
+        "_type": "DIVIDENDS",
+        "corporationId": "holdco",
+        "pool": "GENERAL_RATE_INCOME_POOL",
+        "starts": {
+          "_type": "RETIREMENT",
+          "personId": "p1"
+        }
+      },
+      {
+        "_type": "DIVIDENDS",
+        "corporationId": "holdco",
+        "pool": "NON_ELIGIBLE",
+        "starts": {
+          "_type": "RETIREMENT",
+          "personId": "p1"
+        }
+      }
+    ]
+  },
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "opening": {
+        "notional": {
+          "cda": 40000
+        }
+      },
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 200000,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ]
+}

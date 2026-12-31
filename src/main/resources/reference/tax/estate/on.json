@@ -1,0 +1,50 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Ontario Estate Administration Tax (Estate Administration Tax Act, 1998), paid when an estate certificate (probate) is applied for: for an application on or after January 1, 2020, $15 for each $1,000 or part of $1,000 by which the value of the estate exceeds $50,000 (s. 2(6.1)); none on an estate of $50,000 or less. The $50,000 isn't indexed.",
+      "Value of the estate (s. 1(1)): all the property that belonged to the deceased at death, less the actual value of any encumbrance on real property. Other debts (unsecured loans, credit cards, a line of credit) don't come off. Ontario's page lists what's out: real estate outside Ontario, property that passes to a joint owner by survivorship, accounts and insurance with a beneficiary designation.",
+      "Multiple wills: property governed by a will that isn't submitted for probate (a secondary will, typically for private company shares, which can be transferred without a certificate) isn't in the value of the probated estate (Granovsky Estate v. Ontario, 1998). The tax is on the primary (probated) will's estate."
+    ],
+    "separationRevokesGiftsFrom": "Succession Law Reform Act s. 17(3), (5): a will's gifts to a spouse separated at the death (s. 17(4)) are revoked only where the event that separates them (three years apart, a separation agreement, a court order or a family arbitration award) is on or after the day 2021, c. 4, Sched. 9, s. 4(2) came into force, January 1, 2022 (the Act's amendment table), and for the three years only where they began to live apart on or after it.",
+    "ministryClosedOn": "The Estate Information Return is given when the Ministry of Finance receives it (O. Reg. 310/14 s. 2), within 180 days after the certificate is issued (s. 3(1)); a time limit expiring on a day the place for doing so isn't open during its regular hours runs to the next day it is (Legislation Act, 2006 s. 89(2)), as a holiday's runs past it (s. 89(1)). The Ministry is open 8:30 am to 5:00 pm, Monday to Friday (the guide to the return, 9955E: 'If the date for giving an Information Return to the Ministry of Finance falls on a weekend or a holiday, the due date is extended to the next business day').",
+    "encumbranceDeduction": "Every real property's encumbrance comes off the value of all the property ('less the actual value of any encumbrance on real property', s. 1(1)), so an underwater property's excess reduces the rest: the Ministry's guide to the Estate Information Return (9955E, Section D) has each property's 'Net Value = Value of Percentage Owned − Encumbrances. Note: The Net Value may be negative', summed with the other assets. An encumbrance on anything else (a car loan) doesn't come off."
+  },
+  "exemptValue": 50000,
+  "taxRate": 0.015,
+  "valueRoundedUpTo": 1000,
+  "separationRevokesGiftsFrom": "2022-01-01",
+  "ministryClosedOn": ["SATURDAY", "SUNDAY"],
+  "sources": [
+    {
+      "name": "Ontario - Estate Administration Tax",
+      "url": "https://www.ontario.ca/page/estate-administration-tax",
+      "retrieved": "2026-10-19"
+    },
+    {
+      "name": "Estate Administration Tax Act, 1998, S.O. 1998, c. 34, Sched. (ss. 1(1), 2(6.1))",
+      "url": "https://www.ontario.ca/laws/statute/98e34",
+      "retrieved": "2026-10-19"
+    },
+    {
+      "name": "Ontario Ministry of Finance - Guide to the Estate Information Return (9955E, 2019/12), Filing Requirements and Section D",
+      "url": "https://forms.mgcs.gov.on.ca/dataset/0b2647cd-52c1-4d3b-a7f0-7e2d3b3f01ca/resource/aae987c1-6a16-4dbf-a2d6-2871079adf40/download/9955e_guide.pdf",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "Legislation Act, 2006, S.O. 2006, c. 21, Sched. F, s. 89(1), (2)",
+      "url": "https://www.ontario.ca/laws/statute/06l21",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "Succession Law Reform Act, R.S.O. 1990, c. S.26 (s. 17(3), (4), (5))",
+      "url": "https://www.ontario.ca/laws/statute/90s26",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "name": "Taxation Act, 2007 (Ontario), s. 7.1(1) (the basic personal income tax of a trust other than a graduated rate estate; read for the estate's turn)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-11-10"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "How much you can get - Canada child benefit (CCB)",
+    "edition": "page details 2026-10-22",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+    "read": "2026-11-01",
+    "section": "Maximum Canada child benefit: \"Examples\""
+  },
+  "notes": [
+    "The page names the month only; the birth date is typed on the 15th, a day with no rule of its own (a birthday on the 1st is at the beginning of the month, ITA s. 122.61(1), Interpretation Act s. 30).",
+    "At an adjusted family net income of $30,000, under the $38,237 the reduction starts at, so each month is the maximum's twelfth, which the page gives for each age.",
+    "months/0 is July 2026, months/11 June 2027."
+  ],
+  "quote": "For each child: under 6 years of age: $8,157 per year ($679.75 per month) 6 to 17 years of age: $6,883 per year ($573.58 per month) For a child turning 18 in December 2026, the last payment will be in December 2026 at the 6 to 17 years of age rate.",
+  "request": {
+    "benefitYear": 2026,
+    "netIncome": 30000,
+    "children": [
+      {
+        "birthDate": "2008-12-15"
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/months/5/children",
+      "value": 1,
+      "quoted": "the last payment will be in December 2026"
+    },
+    {
+      "path": "/months/5/monthly/canadaChildBenefit",
+      "value": 573.58,
+      "quoted": "$6,883 per year ($573.58 per month)"
+    },
+    {
+      "path": "/months/6/children",
+      "value": 0,
+      "quoted": "the last payment will be in December 2026"
+    },
+    {
+      "path": "/months/6/monthly/canadaChildBenefit",
+      "value": 0,
+      "quoted": "the last payment will be in December 2026"
+    }
+  ]
+}

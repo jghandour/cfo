@@ -1,0 +1,46 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4022, General Information for GST/HST Registrants",
+    "edition": "RC4022(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+    "read": "2026-11-01",
+    "section": "Small supplier, Determining the effective date of registration for small supplier: \"Example 1\""
+  },
+  "quote": "First quarter (January 1, 2024 to March 31, 2024) $ 2,000 Second quarter (April 1, 2024 to June 30, 2024) $10,000 Third quarter (July 1, 2024 to September 30, 2024) $38,000 In this case, a sale that exceeded the small supplier limit was made on September 23. Therefore, in the third quarter, you cease immediately to be a small supplier since you have exceeded the limit. You have to charge the GST/HST on the September 23 sale that made you exceed the $30,000 limit, even if you are not yet registered.",
+  "request": {
+    "sales": 0,
+    "smallSupplier": {
+      "fromYear": 2024,
+      "fromQuarter": 1,
+      "quarters": [
+        {
+          "taxableSupplies": 2000
+        },
+        {
+          "taxableSupplies": 10000
+        },
+        {
+          "taxableSupplies": 38000,
+          "overThresholdOn": "2024-09-23"
+        }
+      ]
+    }
+  },
+  "expected": [
+    {
+      "as": "$38,000",
+      "path": "smallSupplier.quarters[2].taxableSupplies"
+    },
+    {
+      "as": "you cease immediately to be a small supplier",
+      "path": "smallSupplier.smallSupplier",
+      "value": false
+    },
+    {
+      "as": "September 23",
+      "path": "smallSupplier.notSmallSupplierFrom",
+      "value": "2024-09-23"
+    }
+  ]
+}

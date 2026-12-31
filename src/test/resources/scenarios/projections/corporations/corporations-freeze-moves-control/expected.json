@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.alexco.nominal.tax.taxableIncome": 300000,
+  "years[year=2026].corporations.samco.nominal.tax.taxableIncome": 250000,
+  "years[year=2027].corporations.alexco.nominal.tax.netTax": 33600,
+  "years[year=2027].corporations.alexco.nominal.tax.taxableIncome": 300000,
+  "years[year=2027].corporations.alexco.nominal.tax.totalTax": 33600,
+  "years[year=2027].corporations.samco.nominal.tax.federal.smallBusinessDeduction": 38000,
+  "years[year=2027].corporations.samco.nominal.tax.netTax": 35650,
+  "years[year=2027].corporations.samco.nominal.tax.provincial.smallBusinessDeduction": 18600,
+  "years[year=2027].corporations.samco.nominal.tax.taxableIncome": 250000,
+  "years[year=2027].corporations.samco.nominal.tax.totalTax": 35650
+}

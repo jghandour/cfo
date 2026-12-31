@@ -1,0 +1,33 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4114 Canada child benefit and related federal, provincial, and territorial programs",
+    "edition": "2026 (for the payments from July 2026 to June 2027)",
+    "section": "Related programs: Ontario child benefit",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4114/canada-child-benefit.html",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "One child of 6 to 17 in Ontario at an adjusted family net income of $26,865, the most with no reduction.",
+    "$146.66 is $1,760 ÷ 12 cut to the cent ($146.666...): a figure marked cut is the engine's nearest cent or a cent less."
+  ],
+  "quote": "You may be entitled to a benefit of up to $146.66 per month for each child under 18 years of age. If your adjusted family net income is over $26,865, you may get part of the benefit.",
+  "request": {
+    "benefitYear": 2026,
+    "netIncome": 26865,
+    "province": "ON",
+    "children": [
+      {
+        "birthDate": "2015-01-15"
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/months/0/monthly/provincialChildBenefit",
+      "value": 146.66,
+      "quoted": "$146.66 per month for each child",
+      "cut": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "years[year=2026].corporations.holdco.nominal.cash": 33500,
+  "years[year=2026].corporations.holdco.nominal.tax.netIncome": -16800,
+  "years[year=2026].nominal.spending": 16800,
+  "summary.estates[nominal.personId=p1].nominal.shares": 33500,
+  "years[year=2026].trace.corporations.holdco[13].amount": 400,
+  "summary.totals.nominal.spending": 16800,
+  "years[year=2026].trace.corporations.holdco[1].date": "2026-01-01",
+  "years[year=2026].trace.corporations.holdco[11].amount": 1000
+}

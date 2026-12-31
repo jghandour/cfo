@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.governmentPensions.p1.nominal.cpp.retirement": 12000,
+  "years[year=2027].household.governmentPensions.p1.nominal.cpp.retirement": 12324,
+  "years[year=2027].household.governmentPensions.p1.real.cpp.retirement": 12042.21,
+  "years[year=2028].household.governmentPensions.p1.nominal.cpp.retirement": 12607.44,
+  "years[year=2029].household.governmentPensions.p1.nominal.cpp.retirement": 12897.36,
+  "summary.estates[nominal.personId=p1].nominal.probate.provincial.returnDue.paymentDate": "2030-07-02"
+}

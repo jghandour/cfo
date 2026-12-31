@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.income": 17916.44,
+  "years[year=2026].corporations.holdco.nominal.cash": 81983.56,
+  "years[year=2026].corporations.holdco.nominal.netAssets": 80987.56,
+  "years[year=2027].corporations.holdco.nominal.cash": 80987.56,
+  "years[year=2028].corporations.holdco.nominal.cash": 80987.56,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 18016.44,
+  "years[year=2027].corporations.holdco.nominal.taxPaid": 996,
+  "years[year=2026].corporations.holdco.nominal.tax.netTax": 996,
+  "years[year=2026].interCorporateLoans.loan-1.nominal.interestIncluded": 1983.56,
+  "years[year=2026].interCorporateLoans.loan-1.nominal.interestRate": 0.05
+}

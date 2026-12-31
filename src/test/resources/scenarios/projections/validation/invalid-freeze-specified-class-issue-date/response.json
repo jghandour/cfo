@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "corporations[0].freeze.specifiedClassTerms.issueDate",
+      "message": "is not a recognized field"
+    }
+  ]
+}

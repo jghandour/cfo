@@ -1,0 +1,96 @@
+{
+  "year": 2026,
+  "finalReturns": {
+    "people": [
+      {
+        "dateOfDeath": "2026-06-15",
+        "id": "p1",
+        "name": "Alex",
+        "age": 80
+      }
+    ]
+  },
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "windUp": {
+        "cash": 140000,
+        "paidUpCapital": 100000
+      },
+      "opening": {
+        "notional": {
+          "nonEligibleRdtoh": 40000
+        }
+      }
+    },
+    {
+      "id": "midco",
+      "name": "MidCo",
+      "windUp": {
+        "subsidiaries": [
+          {
+            "corporationId": "opco",
+            "payoutShare": 0.606557
+          }
+        ]
+      },
+      "opening": {
+        "notional": {
+          "cda": 1000000
+        }
+      }
+    },
+    {
+      "id": "topco",
+      "name": "TopCo",
+      "windUp": {
+        "subsidiaries": [
+          {
+            "corporationId": "midco",
+            "payoutShare": 1
+          }
+        ]
+      }
+    }
+  ],
+  "fixedClaims": [
+    {
+      "id": "preferred",
+      "corporationId": "opco",
+      "redemptionValue": 100000
+    }
+  ],
+  "holdings": [
+    {
+      "holderId": "p1",
+      "corporationId": "opco",
+      "sharesAdjustedCostBase": 0,
+      "sharesPaidUpCapital": 0,
+      "way": "LOSS_CARRY_BACK"
+    }
+  ],
+  "otherHoldings": [
+    {
+      "corporationId": "opco",
+      "holderCorporationId": "midco",
+      "payoutShare": 0,
+      "sharesPaidUpCapital": 100000,
+      "fixedClaimShares": [
+        {
+          "claimId": "preferred",
+          "share": 1
+        }
+      ]
+    },
+    {
+      "corporationId": "midco",
+      "holderCorporationId": "topco",
+      "payoutShare": 1
+    },
+    {
+      "corporationId": "topco",
+      "payoutShare": 1
+    }
+  ]
+}

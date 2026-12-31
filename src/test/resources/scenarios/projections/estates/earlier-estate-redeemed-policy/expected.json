@@ -1,0 +1,10 @@
+{
+  "years[year=2026].corporations.samco.nominal.netAssets": 313358,
+  "years[year=2026].corporations.samco.nominal.tax.cda.closing": 100000,
+  "years[year=2026].corporations.samco.nominal.tax.grip.closing": 36000,
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 328920.4,
+  "summary.estates[nominal.personId=p1].nominal.sharesFinalReturnTax": 0,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 328920.4,
+  "years[year=2026].household.taxes.p1.nominal.income.capitalLossesTransferred": 296916.7,
+  "years[year=2027].corporations.samco.nominal.dividendsPaid.toPeople.capital": 94007.4
+}

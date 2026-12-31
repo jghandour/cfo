@@ -1,0 +1,46 @@
+{
+  "year": 2026,
+  "spouse": {
+    "id": "spouse-a",
+    "birthDate": "1981-06-15",
+    "sourceIndividuals": [
+      "spouse-b"
+    ],
+    "holdings": [
+      {
+        "corporationId": "professionalco",
+        "averageWeeklyHours": 40,
+        "votes": 0.5,
+        "value": 0.5
+      }
+    ]
+  },
+  "corporations": [
+    {
+      "id": "professionalco",
+      "servicesIncome": true,
+      "professionalCorporation": true,
+      "ownBusinessIncome": true,
+      "carriesOnBusiness": true,
+      "shareholders": [
+        {
+          "personId": "spouse-a",
+          "value": 0.5
+        },
+        {
+          "personId": "spouse-b",
+          "value": 0.5
+        }
+      ],
+      "activelyEngaged": [
+        "spouse-a"
+      ]
+    }
+  ],
+  "dividends": [
+    {
+      "corporationId": "professionalco",
+      "taxableAmount": 10000
+    }
+  ]
+}

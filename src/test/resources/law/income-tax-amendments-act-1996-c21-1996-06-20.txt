@@ -1,0 +1,58 @@
+Source: https://www.parl.ca/Content/Bills/352/Government/C-36/C-36_4/C-36_4.pdf
+Act: INCOME_TAX_AMENDMENTS_1996_C21
+Version: S.C. 1996, c. 21 (Bill C-36), assented to 1996-06-20
+Downloaded: 2026-12-16
+Note: This is not the official version of the law. It is a plain-text copy made from the Parliament of Canada's bill PDF (the royal-assent print; English only, the lines kept as extracted), for checking this project's citations; for the official text, see parl.ca.
+Contents: an extract of sections 22 (s. 117.1(1)(b)) and 46 (Part I.2 replaced: s. 180.2(2), with its application subsection)
+----------------------------------------------------------------------
+
+22. (1) Paragraph 117.1(1)(b) of the Act is
+replaced by the following:
+(b) the amounts expressed in dollars in
+subsection 117(2), paragraphs (c) and (d) of
+the description of B in subsection 118(1),
+subsections 118(2), 118.2(1) and 118.3(1)
+and Part I.2
+(2) Subsection (1) applies to the 1996 and
+subsequent taxation years.
+
+[...]
+
+46. (1) Part I.2 of the Act is replaced by
+the following:
+PART I.2
+TAX ON OLD AGE SECURITY
+BENEFITS
+
+[...]
+
+(2) Every individual shall pay a tax under
+this Part for each taxation year equal to the
+amount determined by the formula
+A(1 - B)
+where
+A is the lesser of
+(a) the amount, if any, by which
+(i) the total of all amounts each of
+which is the amount of any pension,
+supplement or spouse’s allowance un-
+der the Old Age Security Act included
+in computing the individual’s income
+under Part I for the year
+exceeds
+(ii) the amount of any deduction
+allowed under subparagraph 60(n)(i)
+in computing the individual’s income
+under Part I for the year, and
+(b) 15% of the amount, if any, by which
+the individual’s adjusted income for the
+year exceeds $50,000; and
+B is the rate of tax payable by the individual
+under Part XIII on amounts described in
+paragraph (a) of the description of A.
+
+[...]
+
+(3) Subsections 180.2(2), (5) and (6) of the
+Act, as enacted by subsection (1), apply to
+the 1996 and subsequent taxation years.

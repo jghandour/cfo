@@ -1,0 +1,63 @@
+{
+  "slug": "real-property-land-transfer-tax",
+  "entries": [
+    {
+      "id": "ltt-ontario-excluded-rules",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "ONTARIO_LAND_TRANSFER_TAX_ACT",
+          "section": "1(2)"
+        },
+        {
+          "act": "ONTARIO_LAND_TRANSFER_TAX_ACT",
+          "section": "1(3)"
+        },
+        {
+          "act": "ONTARIO_LAND_TRANSFER_TAX_ACT",
+          "section": "1(6)"
+        },
+        {
+          "act": "ONTARIO_LAND_TRANSFER_TAX_ACT",
+          "section": "2(2)"
+        },
+        {
+          "act": "ONTARIO_LAND_TRANSFER_TAX_ACT",
+          "section": "2(2.1)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The request has no field for Ontario's Non-Resident Speculation Tax (s. 2(2.1)), Toronto's Municipal Non-Resident Speculation Tax, mixed-use apportionment by the Minister (s. 2(2), § 760-11), statutory replacement land reduction (s. 1(2)), leasehold-to-freehold reduction (s. 1(3)), leases of 50 years or less (s. 1(6)), or a municipal land transfer tax other than Toronto's. The tax is worked out as if none applied.",
+      "reason": "The household's people are Canadian citizens or permanent residents and its corporations are Canadian; Toronto is the only Ontario municipality with a municipal land transfer tax."
+    },
+    {
+      "id": "ltt-pre-2017-conveyances",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "ONTARIO_LAND_TRANSFER_TAX_ACT",
+          "section": "2(1.1)"
+        },
+        {
+          "act": "ONTARIO_LAND_TRANSFER_TAX_ACT",
+          "section": "2(1.2)"
+        },
+        {
+          "act": "ONTARIO_LAND_TRANSFER_TAX_ACT",
+          "section": "9.2(2.1)(a)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.realty.ValidLandTransferTax$Validator",
+      "roadmap": null,
+      "behavior": "A conveyance dated before January 1, 2017 is refused on `date` (\"must not be before 2017-01-01\"), and a Toronto conveyance dated before March 1, 2017 is refused on `date` (\"must not be before 2017-03-01 for Toronto\").",
+      "reason": "Pre-2017 provincial rates, transitional agreements (ss. 2(1.1), 2(1.2), 9.2(2.1)(a)), and pre-March-1-2017 Toronto rates are outside the planner's horizon."
+    }
+  ]
+}

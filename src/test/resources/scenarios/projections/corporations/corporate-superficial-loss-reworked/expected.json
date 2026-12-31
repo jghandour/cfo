@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-fund.closing": 20000,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-savings.closing": 30000,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-xeqt.closing": 20000,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-xeqt.withdrawals": 10000,
+  "years[year=2026].corporations.holdco.nominal.tax.cdaBeforeDividends[date=2026-02-01].balance": 5000,
+  "years[year=2026].corporations.holdco.nominal.tax.cdaBeforeDividends[date=2026-12-20].balance": 4000,
+  "years[year=2026].corporations.holdco.nominal.tax.cdaBeforeDividends[date=2026-12-31].balance": 4000,
+  "years[year=2026].corporations.holdco.nominal.tax.provincial.basicTax": 460,
+  "years[year=2026].corporations.holdco.nominal.tax.provincial.total": 460,
+  "years[year=2027].corporations.holdco.nominal.accounts.holdco-savings.closing": 30000
+}

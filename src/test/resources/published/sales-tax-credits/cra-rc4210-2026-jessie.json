@@ -1,0 +1,35 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4210 Canada Groceries and Essentials Benefit",
+    "edition": "For the 2026-2027 payment period (page details 2026-07-02)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+    "read": "2026-11-01",
+    "section": "If the recipient has died, Example 1"
+  },
+  "notes": [
+    "Jessie is single with no children and no 2025 income ($445 a year, a quarter $111.25) and dies July 1, 2026: alive at the beginning of July, so not one who \"died before the specified month\" (s. 122.5(2)(a)) for July; no month after."
+  ],
+  "quote": "Jessie, a CGEB recipient, died on July 1, 2026. Jessie’s sister Judy called the CRA after she got Jessie’s July 2026 payment to find out if the estate is eligible for the CGEB. Since Jessie was alive on the 1st day of the month in which the CRA issued the payment, the estate is eligible for the July 2026 payment. However, no more payments will be issued.",
+  "request": {
+    "benefitYear": 2026,
+    "individual": {
+      "birthDate": "1960-01-15",
+      "netIncome": 0,
+      "died": "2026-07-01"
+    }
+  },
+  "expected": [
+    {
+      "path": "/months/0/groceriesAndEssentials/paid",
+      "value": 111.25,
+      "quoted": "the estate is eligible for the July 2026 payment",
+      "reads": "a quarter of $445"
+    },
+    {
+      "path": "/paid/groceriesAndEssentials",
+      "equals": "/months/0/groceriesAndEssentials/paid",
+      "quoted": "However, no more payments will be issued."
+    }
+  ]
+}

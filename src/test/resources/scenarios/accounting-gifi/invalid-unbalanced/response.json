@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "assets",
+      "message": "total assets must equal total liabilities plus equity at cent precision"
+    }
+  ]
+}

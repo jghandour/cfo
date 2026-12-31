@@ -1,0 +1,81 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Net tax owing = total federal and provincial tax minus tax withheld at source (ITA s. 156.1(1)). Instalments are required unless it is at most the instalment threshold, $3,000 (outside Quebec), for the year or for each of the two preceding years (s. 156.1(1) \"instalment threshold\" (b), (2)(b)).",
+      "Three ways to pay (s. 156(1)): a quarter of the year's estimated tax ((a)(i)) or of the preceding year's instalment base ((a)(ii)) on each date, or a quarter of the second preceding year's base in March and June and the rest of the preceding year's base over September and December ((b), CRA's no-calculation option).",
+      "The balance is due April 30 of the following year (ITA s. 248(1) \"balance-due day\" (c)).",
+      "A trust's balance is due 90 days after the end of its taxation year (trustBalanceDueDays; ITA s. 248(1) \"balance-due day\" (a)(ii): \"in any other case, the day that is 90 days after the end of the taxation year\").",
+      "Part XI.01 excess taxes (TFSA and FHSA) are due before July of the following calendar year (partXI01Due, June 30; ITA s. 207.07(1)).",
+      "Part X.1 (RRSP) and Part X.4 (RESP) excess taxes are due within 90 days after the end of the year (partXExcessTaxDueDays; ITA ss. 204.3(1), 204.92)."
+    ],
+    "instalments.dates": "ITA s. 156(1)(a): \"on or before March 15, June 15, September 15 and December 15 in the year\"",
+    "instalments.selfEmployedContributionsThreshold": "CPP Act s. 33(1): CPP contributions on self-employed earnings of $40 or less, or of a person not required to pay instalments of income tax, are paid on the balance-due day; otherwise a quarter on each instalment date (s. 33(3))."
+  },
+  "balanceDue": "04-30",
+  "trustBalanceDueDays": 90,
+  "partXI01Due": "06-30",
+  "partXExcessTaxDueDays": 90,
+  "instalments": {
+    "threshold": 3000,
+    "selfEmployedContributionsThreshold": 40,
+    "dates": [
+      "03-15",
+      "06-15",
+      "09-15",
+      "12-15"
+    ]
+  },
+  "sources": [
+    {
+      "name": "Canada Pension Plan s. 33(1): contributions of $40 or less paid on the balance-due day",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-8/section-33.html",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "name": "Income Tax Act s. 204.3(1): Part X.1 RRSP excess-tax return and payment within 90 days after year end",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-204.3.html",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "name": "Income Tax Act s. 204.92: Part X.4 RESP excess-tax return and payment within 90 days after year end",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-204.92.html",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "name": "Income Tax Act s. 207.07(1): Part XI.01 TFSA and FHSA excess-tax return and payment before July of the following year",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-207.07.html",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "name": "Income Tax Act s. 248(1), \"balance-due day\" (a): a trust's, 90 days after the end of its taxation year",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-248.html",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "name": "Income Tax Act s. 156(1): the instalment dates and options (a quarter of the estimate or of last year's base on each)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-156.html",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "name": "Income Tax Act s. 156.1(1): the $3,000 instalment threshold and net tax owing",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-156.1.html",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "name": "CRA - Who has to pay (required tax instalments for individuals)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/income-tax-instalments/who-pays-instalments.html",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "CRA - Payment due dates (required tax instalments for individuals)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/income-tax-instalments/due-dates.html",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "CRA - How do you calculate your instalment payments?",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/making-payments-individuals/paying-your-income-tax-instalments/you-calculate-your-instalment-payments.html",
+      "retrieved": "2026-10-10"
+    }
+  ]
+}

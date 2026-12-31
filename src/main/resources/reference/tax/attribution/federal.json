@@ -1,0 +1,21 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Federal rules for the corporate attribution rule (Income Tax Act s. 74.4(2)), read by the corporate attribution calculator. The Act's figures, unchanged by year and not indexed."
+    ],
+    "specifiedShareholderThreshold": "s. 248(1) \"specified shareholder\": owning not less than 10% of the issued shares of any class of the capital stock of the corporation or a related one at any time in the year.",
+    "specifiedIndividualAge": "s. 120.4(1) \"specified individual\" (b): an individual who has not attained the age of 17 years before the year and has a parent resident in Canada at any time in the year.",
+    "designatedPersonUnderAge": "s. 74.5(5)(b) \"designated person\": a person who is under 18 years of age and either does not deal at arm's length with the individual or is the individual's niece or nephew."
+  },
+  "specifiedShareholderThreshold": 0.1,
+  "specifiedIndividualAge": 17,
+  "designatedPersonUnderAge": 18,
+  "sources": [
+    {
+      "name": "Income Tax Act, s. 248(1) \"specified shareholder\", s. 120.4(1) \"specified individual\" and s. 74.5(5)(b) \"designated person\"",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-74.5.html",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,841 @@
+{
+  "corporations": {
+    "holdco": {
+      "additions": {
+        "cda": {
+          "capitalDividendsReceived": 0,
+          "capitalGains": 0,
+          "lifeInsurance": 0
+        },
+        "eligibleRdtoh": {
+          "connectedDividends": 0,
+          "lossReduction": 0,
+          "partI": 0,
+          "portfolioDividends": 0,
+          "transferred": 0
+        },
+        "grip": {
+          "afterTaxIncome": 0,
+          "eligibleDividendsReceived": 0,
+          "postWindUp": 0
+        },
+        "nonEligibleRdtoh": {
+          "connectedDividends": 0,
+          "lossReduction": 0,
+          "partI": 0,
+          "portfolioDividends": 0,
+          "transferred": 0
+        }
+      },
+      "adjustedAggregateInvestmentIncome": 0,
+      "aggregateInvestmentIncome": 0,
+      "artificialDesignation": 0,
+      "artificialDesignationTax": 0,
+      "cda": {
+        "additions": 0,
+        "closing": 0,
+        "opening": 0,
+        "reductions": 0
+      },
+      "dividendRefund": {
+        "additionalNonEligible": 0,
+        "eligible": 0,
+        "nonEligible": 0,
+        "total": 0
+      },
+      "dividendsToRecoverRdtoh": {
+        "eligible": 0,
+        "nonEligible": 0
+      },
+      "donationsDeducted": 0,
+      "elections": [
+        {
+          "amount": 0,
+          "election": "T2 Schedule 4 line 225",
+          "policy": "MOST_THE_YEAR_CAN_USE"
+        },
+        {
+          "election": "ITA s. 157(1.1)",
+          "option": "QUARTERLY",
+          "policy": "QUARTERLY_WHERE_IT_QUALIFIES"
+        }
+      ],
+      "eligibleRdtoh": {
+        "additions": 0,
+        "closing": 0,
+        "opening": 0,
+        "reductions": 0
+      },
+      "federal": {
+        "abatement": 5000,
+        "basicTax": 19000,
+        "generalTaxReduction": 0,
+        "nonBusinessForeignTaxCredit": 0,
+        "personalServicesBusinessIncome": 0,
+        "personalServicesTax": 0,
+        "personalServicesTaxableIncome": 0,
+        "refundableInvestmentTax": 0,
+        "smallBusinessDeduction": 9500,
+        "smallBusinessIncome": 50000,
+        "total": 4500
+      },
+      "foreignTaxDeduction": 0,
+      "fullRateTaxableIncome": 0,
+      "grip": {
+        "additions": 0,
+        "closing": 0,
+        "opening": 0,
+        "reductions": 0
+      },
+      "name": "HoldCo",
+      "netCapitalLoss": 0,
+      "netCapitalLossDeduction": 0,
+      "netCapitalLosses": {
+        "2026-06-30": 1000
+      },
+      "netIncome": 50000,
+      "netTax": 5600,
+      "nextOpening": {
+        "adjustedAggregateInvestmentIncome": 0,
+        "associated": false,
+        "businessLimit": 500000,
+        "dividendRefundFromEligibleRdtoh": 0,
+        "dividendRefundFromNonEligibleRdtoh": 0,
+        "earlierYearsAdjustedAggregateInvestmentIncome": 0,
+        "eligibleDividendsPaid": 0,
+        "excessiveEligibleDividendDesignations": 0,
+        "federalTax": 4500,
+        "netCapitalLosses": {
+          "2026-06-30": 1000
+        },
+        "noTaxationYearEndedLastCalendarYear": false,
+        "nonCapitalLosses": 0,
+        "notional": {
+          "cda": 0,
+          "cdaCapitalDividendsPaid": 0,
+          "cdaCapitalDividendsReceived": 0,
+          "cdaLifeInsurance": 0,
+          "cdaNetGains": -1000,
+          "eligibleRdtoh": 0,
+          "grip": 0,
+          "nonEligibleRdtoh": 0
+        },
+        "partIIITaxOwing": 0,
+        "provincialSecondInstalmentBase": 0,
+        "provincialTax": 1100,
+        "secondInstalmentBase": 0,
+        "smallBusinessDeductionClaimed": true,
+        "taxOwing": 5600,
+        "taxOwingDue": "2027-08-30",
+        "taxYearStart": "2026-07-01",
+        "taxableCapital": 0,
+        "taxableIncome": 50000,
+        "woundUpSubsidiaries": [
+          {
+            "businessLimit": 500000,
+            "distributionDate": "2027-06-15",
+            "firstInstalmentBase": 0,
+            "gripAddition": 0,
+            "netCapitalLosses": {
+              "2027-06-30": 1000,
+              "2028-06-30": 1000
+            },
+            "nonCapitalLosses": {
+              "2028-06-30": 5000
+            },
+            "province": "ON",
+            "provincialFirstInstalmentBase": 0,
+            "taxableIncome": 0,
+            "windingUpCommenced": "2027-02-01"
+          }
+        ]
+      },
+      "nextYearBusinessLimit": 500000,
+      "nonCapitalLoss": 0,
+      "nonCapitalLossDeduction": 0,
+      "nonCapitalLosses": 0,
+      "nonEligibleRdtoh": {
+        "additions": 0,
+        "closing": 0,
+        "opening": 0,
+        "reductions": 0
+      },
+      "partIII1Tax": 0,
+      "partIIITax": 0,
+      "partIV": {
+        "lossReduction": 0,
+        "portfolioDividends": 0
+      },
+      "partIVTax": 0,
+      "payments": {
+        "balance": 5600,
+        "balanceDue": {
+          "dueDate": "2027-08-30",
+          "paymentDate": "2027-08-30"
+        },
+        "dividendRefund": 0,
+        "federalBase": 0,
+        "frequency": "QUARTERLY",
+        "instalmentsDue": false,
+        "instalmentsPaid": 0,
+        "lastYearBalance": 0,
+        "lastYearBalanceDue": {
+          "dueDate": "2026-08-30",
+          "paymentDate": "2026-08-31"
+        },
+        "provincialBase": 0,
+        "qualifiesForQuarterly": true,
+        "totalCredits": 0
+      },
+      "provincial": {
+        "_type": "ON",
+        "basicTax": 5750,
+        "businessLimit": 500000,
+        "businessLimitSubtotal": 500000,
+        "deductionAfterJune2026": 4650,
+        "deductionBeforeJuly2026": 0,
+        "domesticFactor": 1,
+        "nonBusinessForeignTaxCredit": 0,
+        "smallBusinessDeduction": 4650,
+        "smallBusinessIncome": 50000,
+        "taxableCapitalReduction": 0,
+        "taxableIncome": 50000,
+        "total": 1100
+      },
+      "refundableDividendTaxOnHand": {
+        "erdtohAtEndOfPreviousYear": 0,
+        "erdtohAtEndOfYear": 0,
+        "erdtohDividendRefundForPreviousYear": 0,
+        "nerdtohAtEndOfPreviousYear": 0,
+        "nerdtohAtEndOfYear": 0,
+        "nerdtohDividendRefundForPreviousYear": 0,
+        "netErdtohTransferred": 0,
+        "netNerdtohTransferred": 0
+      },
+      "schedule1": {
+        "additions": 0,
+        "amortization": 0,
+        "capitalCostAllowance": 0,
+        "capitalDividends": 0,
+        "deductions": 0,
+        "donations": 0,
+        "foreignTaxDeduction": 0,
+        "gainOnDisposal": 0,
+        "incomeTaxes": 0,
+        "lossOnDisposal": 0,
+        "mealsAndEntertainment": 0,
+        "netIncome": 50000,
+        "netIncomePerStatements": 50000,
+        "otherAdditions": 0,
+        "otherDeductions": 0,
+        "taxableCapitalGains": 0
+      },
+      "schedule2": {
+        "applied": 0,
+        "available": 0,
+        "beginningBalance": 0,
+        "closingBalance": 0,
+        "currentYear": 0,
+        "expired": 0,
+        "maximumDeduction": 0,
+        "netIncomeLimit": 37500,
+        "openingBalance": 0
+      },
+      "schedule3": {
+        "connectedToEligibleRdtoh": 0,
+        "eligibleDividendsPaid": 0,
+        "lossReduction": 0,
+        "partIVBeforeDeductions": 0,
+        "partIVTax": 0,
+        "portfolioToEligibleRdtoh": 0,
+        "taxableDividendsPaid": 0
+      },
+      "schedule4": {
+        "capital": {
+          "applied": 0,
+          "available": 2000,
+          "beforeCarryBack": 2000,
+          "carryBackToFirstYear": 0,
+          "carryBackToSecondYear": 0,
+          "carryBackToThirdYear": 0,
+          "closing": 2000,
+          "currentYear": 0,
+          "opening": 2000,
+          "transferred": 0
+        },
+        "loss": {
+          "currentYearLoss": 0,
+          "netCapitalLossesDeducted": 0,
+          "netIncome": 50000,
+          "taxableDividendsDeductible": 0
+        },
+        "nonCapital": {
+          "applied": 0,
+          "appliedForPartIV": 0,
+          "available": 0,
+          "beforeCarryBack": 0,
+          "beginning": 0,
+          "carryBackForPartIVToFirstYear": 0,
+          "carryBackForPartIVToSecondYear": 0,
+          "carryBackForPartIVToThirdYear": 0,
+          "carryBackToFirstYear": 0,
+          "carryBackToSecondYear": 0,
+          "carryBackToThirdYear": 0,
+          "closing": 0,
+          "currentYear": 0,
+          "expired": 0,
+          "opening": 0,
+          "transferred": 0
+        }
+      },
+      "schedule53": {
+        "afterTaxIncome": 0,
+        "aggregateInvestmentIncome": 0,
+        "eligibleDividendsPaidLastYear": 0,
+        "eligibleDividendsReceived": 0,
+        "excessiveDesignationsLastYear": 0,
+        "firstPreviousYear": 0,
+        "futureTaxConsequences": 0,
+        "grip": 0,
+        "gripAtPreviousYearEnd": 0,
+        "gripBeforeAdjustment": 0,
+        "incomeTaxableAtTheGeneralRate": 0,
+        "postWindUp": 0,
+        "secondPreviousYear": 0,
+        "section113Dividends": 0,
+        "smallBusinessIncome": 50000,
+        "taxableIncome": 50000,
+        "thirdPreviousYear": 0
+      },
+      "schedule55": {
+        "elected": 0,
+        "eligibleDividendsPaid": 0,
+        "excessiveDesignation": 0,
+        "grip": 0,
+        "partIII1Tax": 0,
+        "taxed": 0
+      },
+      "schedule6": {
+        "bonds": 0,
+        "capitalGainsDividends": 0,
+        "capitalGainsOrLosses": 0,
+        "giftedSecuritiesCapitalGains": 0,
+        "otherProperties": 0,
+        "shares": 0,
+        "realEstate": 0,
+        "taxableCapitalGains": 0,
+        "totalCapitalLosses": 0
+      },
+      "schedule7": {
+        "adjustedAggregateInvestmentIncome": 0,
+        "adjustedAllowableCapitalLosses": 0,
+        "adjustedGainsAndPropertyIncome": 0,
+        "adjustedNetGains": 0,
+        "adjustedNetPropertyIncome": 0,
+        "adjustedPropertyIncome": 0,
+        "adjustedPropertyLosses": 0,
+        "adjustedTaxableCapitalGains": 0,
+        "aggregateInvestmentIncome": 0,
+        "allowableCapitalLosses": 0,
+        "connectedDividends": 0,
+        "foreignInvestmentIncome": 0,
+        "foreignPropertyIncome": 0,
+        "gainsAndPropertyIncome": 0,
+        "incomeEligible": 50000,
+        "incomeFromAssociatedNonCcpcCorporations": 0,
+        "incomeFromDesignatedCorporations": 0,
+        "netCapitalLossesClaimed": 0,
+        "netGains": 0,
+        "netPropertyIncome": 0,
+        "personalServicesBusinessIncome": 0,
+        "propertyIncome": 0,
+        "propertyLosses": 0,
+        "specifiedCorporateIncome": 0,
+        "taxableCapitalGains": 0,
+        "taxableDividendsDeductible": 0
+      },
+      "schedule89": {
+        "balance": 0,
+        "woundUpSubsidiaries": [
+          {
+            "capitalDividendsPayable": 0,
+            "capitalDividendsReceived": 0,
+            "capitalGains": -1000,
+            "corporationId": "opco",
+            "lifeInsurance": 0
+          }
+        ]
+      },
+      "smallBusinessDeduction": {
+        "businessLimit": {
+          "adjustedAggregateInvestmentIncome": 0,
+          "adjustedAggregateInvestmentIncomeOverThreshold": 0,
+          "businessLimit": 500000,
+          "businessLimitAfterAssignment": 500000,
+          "businessLimitAssigned": 0,
+          "largeCorporationAmount": 0,
+          "passiveIncomeReduction": 0,
+          "reducedBusinessLimit": 500000,
+          "reduction": 0,
+          "taxableCapitalReduction": 0
+        },
+        "incomeEligible": 50000,
+        "taxableIncomeLimit": 50000
+      },
+      "taxableDividendsDeductible": 0,
+      "taxableIncome": 50000,
+      "totalTax": 5600
+    },
+    "opco": {
+      "additions": {
+        "cda": {
+          "capitalDividendsReceived": 0,
+          "capitalGains": 0,
+          "lifeInsurance": 0
+        },
+        "eligibleRdtoh": {
+          "connectedDividends": 0,
+          "lossReduction": 0,
+          "partI": 0,
+          "portfolioDividends": 0,
+          "transferred": 0
+        },
+        "grip": {
+          "afterTaxIncome": 0,
+          "eligibleDividendsReceived": 0,
+          "postWindUp": 0
+        },
+        "nonEligibleRdtoh": {
+          "connectedDividends": 0,
+          "lossReduction": 0,
+          "partI": 0,
+          "portfolioDividends": 0,
+          "transferred": 0
+        }
+      },
+      "adjustedAggregateInvestmentIncome": 0,
+      "aggregateInvestmentIncome": 0,
+      "artificialDesignation": 0,
+      "artificialDesignationTax": 0,
+      "cda": {
+        "additions": 0,
+        "closing": 0,
+        "opening": 0,
+        "reductions": 0
+      },
+      "dividendRefund": {
+        "additionalNonEligible": 0,
+        "eligible": 0,
+        "nonEligible": 0,
+        "total": 0
+      },
+      "dividendsToRecoverRdtoh": {
+        "eligible": 0,
+        "nonEligible": 0
+      },
+      "donationsDeducted": 0,
+      "elections": [
+        {
+          "amount": 0,
+          "election": "T2 Schedule 4 line 225",
+          "policy": "MOST_THE_YEAR_CAN_USE"
+        },
+        {
+          "election": "ITA s. 157(1.1)",
+          "option": "MONTHLY",
+          "policy": "QUARTERLY_WHERE_IT_QUALIFIES"
+        }
+      ],
+      "eligibleRdtoh": {
+        "additions": 0,
+        "closing": 0,
+        "opening": 0,
+        "reductions": 0
+      },
+      "federal": {
+        "abatement": 0,
+        "basicTax": 0,
+        "generalTaxReduction": 0,
+        "nonBusinessForeignTaxCredit": 0,
+        "personalServicesBusinessIncome": 0,
+        "personalServicesTax": 0,
+        "personalServicesTaxableIncome": 0,
+        "refundableInvestmentTax": 0,
+        "smallBusinessDeduction": 0,
+        "smallBusinessIncome": 0,
+        "total": 0
+      },
+      "foreignTaxDeduction": 0,
+      "fullRateTaxableIncome": 0,
+      "grip": {
+        "additions": 0,
+        "closing": 0,
+        "opening": 0,
+        "reductions": 0
+      },
+      "name": "OpCo",
+      "netCapitalLoss": 1000,
+      "netCapitalLossDeduction": 0,
+      "netCapitalLosses": {
+        "2026-12-31": 1000,
+        "2027-12-31": 1000
+      },
+      "netIncome": -5000,
+      "netTax": 0,
+      "nextOpening": {
+        "adjustedAggregateInvestmentIncome": 0,
+        "associated": false,
+        "businessLimit": 500000,
+        "dividendRefundFromEligibleRdtoh": 0,
+        "dividendRefundFromNonEligibleRdtoh": 0,
+        "earlierYearsAdjustedAggregateInvestmentIncome": 0,
+        "eligibleDividendsPaid": 0,
+        "excessiveEligibleDividendDesignations": 0,
+        "federalTax": 0,
+        "netCapitalLosses": {
+          "2026-12-31": 1000,
+          "2027-12-31": 1000
+        },
+        "noTaxationYearEndedLastCalendarYear": false,
+        "nonCapitalLosses": 5000,
+        "nonCapitalLossesByYear": {
+          "2027-12-31": 5000
+        },
+        "notional": {
+          "cda": 0,
+          "cdaCapitalDividendsPaid": 0,
+          "cdaCapitalDividendsReceived": 0,
+          "cdaLifeInsurance": 0,
+          "cdaNetGains": -1000,
+          "eligibleRdtoh": 0,
+          "grip": 0,
+          "nonEligibleRdtoh": 0
+        },
+        "partIIITaxOwing": 0,
+        "provincialSecondInstalmentBase": 0,
+        "provincialTax": 0,
+        "secondInstalmentBase": 0,
+        "smallBusinessDeductionClaimed": false,
+        "taxOwing": 0,
+        "taxOwingDue": "2028-02-29",
+        "taxYearStart": "2027-01-01",
+        "taxableCapital": 0,
+        "taxableIncome": 0
+      },
+      "nextYearBusinessLimit": 500000,
+      "nonCapitalLoss": 5000,
+      "nonCapitalLossDeduction": 0,
+      "nonCapitalLosses": 5000,
+      "nonEligibleRdtoh": {
+        "additions": 0,
+        "closing": 0,
+        "opening": 0,
+        "reductions": 0
+      },
+      "partIII1Tax": 0,
+      "partIIITax": 0,
+      "partIV": {
+        "lossReduction": 0,
+        "portfolioDividends": 0
+      },
+      "partIVTax": 0,
+      "payments": {
+        "balance": 0,
+        "balanceDue": {
+          "dueDate": "2028-02-29",
+          "paymentDate": "2028-02-29"
+        },
+        "dividendRefund": 0,
+        "federalBase": 0,
+        "frequency": "MONTHLY",
+        "instalmentsDue": false,
+        "instalmentsPaid": 0,
+        "lastYearBalance": 0,
+        "lastYearBalanceDue": {
+          "dueDate": "2027-02-28",
+          "paymentDate": "2027-03-01"
+        },
+        "provincialBase": 0,
+        "qualifiesForQuarterly": false,
+        "totalCredits": 0
+      },
+      "provincial": {
+        "_type": "ON",
+        "basicTax": 0,
+        "businessLimit": 500000,
+        "businessLimitSubtotal": 500000,
+        "deductionAfterJune2026": 0,
+        "deductionBeforeJuly2026": 0,
+        "domesticFactor": 1,
+        "nonBusinessForeignTaxCredit": 0,
+        "smallBusinessDeduction": 0,
+        "smallBusinessIncome": 0,
+        "taxableCapitalReduction": 0,
+        "taxableIncome": 0,
+        "total": 0
+      },
+      "refundableDividendTaxOnHand": {
+        "erdtohAtEndOfPreviousYear": 0,
+        "erdtohAtEndOfYear": 0,
+        "erdtohDividendRefundForPreviousYear": 0,
+        "nerdtohAtEndOfPreviousYear": 0,
+        "nerdtohAtEndOfYear": 0,
+        "nerdtohDividendRefundForPreviousYear": 0,
+        "netErdtohTransferred": 0,
+        "netNerdtohTransferred": 0
+      },
+      "schedule1": {
+        "additions": 2000,
+        "amortization": 0,
+        "capitalCostAllowance": 0,
+        "capitalDividends": 0,
+        "deductions": 0,
+        "donations": 0,
+        "foreignTaxDeduction": 0,
+        "gainOnDisposal": 0,
+        "incomeTaxes": 0,
+        "lossOnDisposal": 2000,
+        "mealsAndEntertainment": 0,
+        "netIncome": -5000,
+        "netIncomePerStatements": -7000,
+        "otherAdditions": 0,
+        "otherDeductions": 0,
+        "taxableCapitalGains": 0
+      },
+      "schedule2": {
+        "applied": 0,
+        "available": 0,
+        "beginningBalance": 0,
+        "closingBalance": 0,
+        "currentYear": 0,
+        "expired": 0,
+        "maximumDeduction": 0,
+        "netIncomeLimit": 0,
+        "openingBalance": 0
+      },
+      "schedule3": {
+        "connectedToEligibleRdtoh": 0,
+        "eligibleDividendsPaid": 0,
+        "lossReduction": 0,
+        "partIVBeforeDeductions": 0,
+        "partIVTax": 0,
+        "portfolioToEligibleRdtoh": 0,
+        "taxableDividendsPaid": 0
+      },
+      "schedule4": {
+        "capital": {
+          "applied": 0,
+          "available": 4000,
+          "beforeCarryBack": 4000,
+          "carryBackToFirstYear": 0,
+          "carryBackToSecondYear": 0,
+          "carryBackToThirdYear": 0,
+          "closing": 4000,
+          "currentYear": 2000,
+          "opening": 2000,
+          "transferred": 0
+        },
+        "loss": {
+          "currentYearLoss": -5000,
+          "netCapitalLossesDeducted": 0,
+          "netIncome": -5000,
+          "taxableDividendsDeductible": 0
+        },
+        "nonCapital": {
+          "applied": 0,
+          "appliedForPartIV": 0,
+          "available": 5000,
+          "beforeCarryBack": 5000,
+          "beginning": 0,
+          "carryBackForPartIVToFirstYear": 0,
+          "carryBackForPartIVToSecondYear": 0,
+          "carryBackForPartIVToThirdYear": 0,
+          "carryBackToFirstYear": 0,
+          "carryBackToSecondYear": 0,
+          "carryBackToThirdYear": 0,
+          "closing": 5000,
+          "currentYear": 5000,
+          "expired": 0,
+          "opening": 0,
+          "transferred": 0
+        }
+      },
+      "schedule53": {
+        "afterTaxIncome": 0,
+        "aggregateInvestmentIncome": 0,
+        "eligibleDividendsPaidLastYear": 0,
+        "eligibleDividendsReceived": 0,
+        "excessiveDesignationsLastYear": 0,
+        "firstPreviousYear": 0,
+        "futureTaxConsequences": 0,
+        "grip": 0,
+        "gripAtPreviousYearEnd": 0,
+        "gripBeforeAdjustment": 0,
+        "incomeTaxableAtTheGeneralRate": 0,
+        "postWindUp": 0,
+        "secondPreviousYear": 0,
+        "section113Dividends": 0,
+        "smallBusinessIncome": 0,
+        "taxableIncome": 0,
+        "thirdPreviousYear": 0
+      },
+      "schedule55": {
+        "elected": 0,
+        "eligibleDividendsPaid": 0,
+        "excessiveDesignation": 0,
+        "grip": 0,
+        "partIII1Tax": 0,
+        "taxed": 0
+      },
+      "schedule6": {
+        "bonds": 0,
+        "capitalGainsDividends": 0,
+        "capitalGainsOrLosses": -2000,
+        "giftedSecuritiesCapitalGains": 0,
+        "otherProperties": -2000,
+        "shares": 0,
+        "realEstate": 0,
+        "taxableCapitalGains": 0,
+        "totalCapitalLosses": 2000
+      },
+      "schedule7": {
+        "adjustedAggregateInvestmentIncome": 0,
+        "adjustedAllowableCapitalLosses": 1000,
+        "adjustedGainsAndPropertyIncome": 0,
+        "adjustedNetGains": 0,
+        "adjustedNetPropertyIncome": 0,
+        "adjustedPropertyIncome": 0,
+        "adjustedPropertyLosses": 0,
+        "adjustedTaxableCapitalGains": 0,
+        "aggregateInvestmentIncome": 0,
+        "allowableCapitalLosses": 1000,
+        "connectedDividends": 0,
+        "foreignInvestmentIncome": 0,
+        "foreignPropertyIncome": 0,
+        "gainsAndPropertyIncome": 0,
+        "incomeEligible": 0,
+        "incomeFromAssociatedNonCcpcCorporations": 0,
+        "incomeFromDesignatedCorporations": 0,
+        "netCapitalLossesClaimed": 0,
+        "netGains": 0,
+        "netPropertyIncome": 0,
+        "personalServicesBusinessIncome": 0,
+        "propertyIncome": 0,
+        "propertyLosses": 0,
+        "specifiedCorporateIncome": 0,
+        "taxableCapitalGains": 0,
+        "taxableDividendsDeductible": 0
+      },
+      "schedule89": {
+        "balance": 0
+      },
+      "smallBusinessDeduction": {
+        "businessLimit": {
+          "adjustedAggregateInvestmentIncome": 0,
+          "adjustedAggregateInvestmentIncomeOverThreshold": 0,
+          "businessLimit": 500000,
+          "businessLimitAfterAssignment": 500000,
+          "businessLimitAssigned": 0,
+          "largeCorporationAmount": 0,
+          "passiveIncomeReduction": 0,
+          "reducedBusinessLimit": 500000,
+          "reduction": 0,
+          "taxableCapitalReduction": 0
+        },
+        "incomeEligible": 0,
+        "taxableIncomeLimit": 0
+      },
+      "taxableDividendsDeductible": 0,
+      "taxableIncome": 0,
+      "totalTax": 0,
+      "windUp": {
+        "capitalDividend": 0,
+        "capitalGain": 0,
+        "eligibleDividend": 0,
+        "fundsDistributed": 0,
+        "nonEligibleDividend": 0,
+        "paidUpCapitalReturned": 0,
+        "parentId": "holdco",
+        "shareClasses": [
+          {
+            "fundsDistributed": 0,
+            "id": "common",
+            "shareholders": [
+              {
+                "fundsDistributed": 0,
+                "holderId": "holdco"
+              }
+            ]
+          }
+        ],
+        "shareholders": [
+          {
+            "capitalDividend": 0,
+            "corporationId": "holdco",
+            "eligibleDividend": 0,
+            "nonEligibleDividend": 0,
+            "paidUpCapitalReturned": 0,
+            "parent": true,
+            "sharesGainOrLoss": 0,
+            "windUpDividendsExcluded": false
+          }
+        ],
+        "transferredToParent": {
+          "capitalDividendsPayable": 0,
+          "capitalDividendsReceived": 0,
+          "capitalGains": -1000,
+          "capitalLosses": 4000,
+          "eligibleRdtoh": 0,
+          "gripAddition": 0,
+          "lifeInsurance": 0,
+          "nonCapitalLosses": [
+            {
+              "amount": 5000,
+              "lossYearEnd": "2027-12-31"
+            }
+          ],
+          "nonEligibleRdtoh": 0
+        }
+      }
+    }
+  },
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CORPORATE_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "CORPORATE_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CORPORATE_TAX_PAYMENTS"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "CORPORATE_TAX_PAYMENTS"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CAPITAL_PROPERTY_RULES"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "netTax": 5600,
+  "year": 2027
+}

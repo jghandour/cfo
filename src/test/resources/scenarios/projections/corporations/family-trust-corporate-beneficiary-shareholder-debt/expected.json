@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 452.05,
+  "years[year=2027].household.taxes.p1.nominal.netIncome": 295.89,
+  "years[year=2026].corporations.opco.nominal.cash": 10000,
+  "years[year=2027].corporations.opco.nominal.cash": 30000,
+  "years[year=2026].corporations.holdco.nominal.cash": 0,
+  "years[year=2026].nominal.netWorth.corporations": 30000,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 20000,
+  "years[year=2027].corporations.opco.nominal.repaidByShareholders": 20000
+}

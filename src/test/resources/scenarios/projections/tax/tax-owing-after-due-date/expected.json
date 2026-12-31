@@ -1,0 +1,6 @@
+{
+  "years[year=2026].nominal.taxSettled": 4000,
+  "years[year=2026].nominal.cashBalance": 46000,
+  "summary.milestones[type=TODAY].nominal.household": 46000,
+  "years[year=2026].corporations.opco.nominal.netAssets": 90000
+}

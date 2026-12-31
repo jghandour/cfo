@@ -1,0 +1,78 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 60
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 62
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "coOwnerId": "p2",
+      "balance": 50000,
+      "annualReturnRate": 0
+    }
+  ],
+  "lifeInsurance": [
+    {
+      "id": "alex-term",
+      "_type": "TERM",
+      "insuredId": "p1",
+      "ownerId": "p1",
+      "beneficiaryId": "p2",
+      "deathBenefit": 200000,
+      "premium": 100,
+      "premiumFrequency": "MONTHLY",
+      "startDate": "2021-01-15",
+      "termYears": 10
+    },
+    {
+      "id": "sam-expired-term",
+      "_type": "TERM",
+      "insuredId": "p2",
+      "ownerId": "p2",
+      "deathBenefit": 300000,
+      "premium": 500,
+      "startDate": "2016-01-01",
+      "termYears": 10
+    },
+    {
+      "id": "sam-whole-life",
+      "_type": "WHOLE_LIFE",
+      "insuredId": "p2",
+      "ownerId": "p2",
+      "deathBenefit": 100000,
+      "premium": 2400,
+      "startDate": "2010-06-01",
+      "premiumYears": 20
+    }
+  ]
+}

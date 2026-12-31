@@ -1,0 +1,39 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Examples - Tax payable on excess TFSA amount",
+    "edition": "page modified 2026-05-20",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/tax-payable-on-tfsas/examples-tax-payable-on-excess-tfsa-amount.html",
+    "read": "2026-11-06",
+    "section": "Example 1 (Rosanna), the withdrawal on October 31"
+  },
+  "quote": "Rosanna is 31 years of age and a Canadian resident. She opened a TFSA on February 6, 2009, and contributed the maximum amount she could contribute for each year from 2009 to 2025. In February 2026, she contributed $4,500. Later in the year, she received a windfall of $4,600. She forgot that her contribution limit for 2026 was $7,000 and she decided to contribute the entire $4,600 to her TFSA on October 30, 2026. After making this contribution, Rosanna had an excess TFSA amount of $2,100 in her account. This is because her total contributions as of October 30th were $9,100 ($4,500 + $4,600 ) which exceeded her available contribution room of $7,000. Assuming Rosanna made no further TFSA contributions and no withdrawals during the remainder of 2026, she would have to pay a tax of $63 on her excess TFSA amount. This amount was calculated as 1% of the highest excess TFSA amount per month from October to December ($2,100 × 1% × 3 months = $63). If, after making her $4,600 contribution on October 30, 2026, Rosanna had realized her mistake and had withdrawn $2,100 on October 31st, she would still have to pay the 1% tax on the excess TFSA amount of $2,100 but only for the month of October. Her tax payable would have been $21 ($2,100 × 1% × 1 month).",
+  "notes": "As example 1, with the $2,100 withdrawn on October 31.",
+  "request": {
+    "year": 2026,
+    "birthDate": "1995-03-01",
+    "unusedRoom": 0,
+    "contributions": [
+      {
+        "date": "2026-02-02",
+        "amount": 4500
+      },
+      {
+        "date": "2026-10-30",
+        "amount": 4600
+      }
+    ],
+    "distributions": [
+      {
+        "date": "2026-10-31",
+        "amount": 2100
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$21",
+      "path": "excessTax"
+    }
+  ]
+}

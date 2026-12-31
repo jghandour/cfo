@@ -1,0 +1,4784 @@
+{
+  "slug": "personal-tax",
+  "entries": [
+    {
+      "id": "t2125-partnership-lines",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T2125",
+          "line": "5A"
+        },
+        {
+          "form": "T2125",
+          "line": "5B"
+        },
+        {
+          "form": "T2125",
+          "line": "9974"
+        },
+        {
+          "form": "T2125",
+          "line": "5C"
+        },
+        {
+          "form": "T2125",
+          "line": "9943"
+        },
+        {
+          "form": "T2125",
+          "line": "6A"
+        },
+        {
+          "form": "T2125",
+          "line": "6B"
+        },
+        {
+          "form": "T2125",
+          "line": "6C"
+        },
+        {
+          "form": "T2125",
+          "line": "6D"
+        },
+        {
+          "form": "T2125",
+          "line": "6E"
+        },
+        {
+          "form": "T2125",
+          "line": "6F"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "A T2125 is one business carried on alone: Part 5's partnership lines and Part 6 have no field, and line 5D is line 9369.",
+      "reason": "Partnerships are out of scope."
+    },
+    {
+      "id": "t2125-projection-expense-aggregation",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.advertising",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.badDebts",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.businessTaxesLicencesAndMemberships",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.deliveryFreightAndExpress",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.fuelCosts",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.insurance",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.interestAndBankCharges",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.managementAndAdministrationFees",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.motorVehicleExpenses",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.officeExpenses",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.officeStationeryAndSupplies",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.otherIncome",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.professionalFees",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.propertyTaxes",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.rent",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.repairsAndMaintenance",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.reservesDeductedLastYear",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.travelExpenses",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.utilities"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "In the projection, proprietorship running costs and Expense.businessPart aggregate non-meal deductible expenses onto T2125 line 9270 (otherExpenses) and meals onto line 8523 (standalone callers can still populate every individual T2125 expense line).",
+      "reason": "Owner's ruling (2026-12-03): projection proprietorships separate only 50%/80% meals and work-space-in-home expenses from general deductible expenses."
+    },
+    {
+      "id": "t2125-projection-deferred-cca-inventory-employees",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.capitalCostAllowance",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.closingInventory",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.directWageCosts",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.openingInventory",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.otherCosts",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.purchases",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.salariesWagesAndBenefits",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.subcontracts",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$T2125.workSpaceInHomeCapitalCostAllowance"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Proprietorship CCA, inventory/cost of goods sold, and employees are out of scope in the projection (standalone callers can set all of them).",
+      "reason": "Proprietorship CCA, inventory/COGS, and employee payroll are out of scope in the projection."
+    },
+    {
+      "id": "t1-filing-and-identification",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1",
+          "line": "first name"
+        },
+        {
+          "form": "T1",
+          "line": "last name"
+        },
+        {
+          "form": "T1",
+          "line": "mailing address"
+        },
+        {
+          "form": "T1",
+          "line": "email address"
+        },
+        {
+          "form": "T1",
+          "line": "social insurance number"
+        },
+        {
+          "form": "T1",
+          "line": "marital status"
+        },
+        {
+          "form": "T1",
+          "line": "date of marital status change"
+        },
+        {
+          "form": "T1",
+          "line": "language of correspondence"
+        },
+        {
+          "form": "T1",
+          "line": "current province of residence"
+        },
+        {
+          "form": "T1",
+          "line": "date of entry"
+        },
+        {
+          "form": "T1",
+          "line": "spouse first name"
+        },
+        {
+          "form": "T1",
+          "line": "spouse social insurance number"
+        },
+        {
+          "form": "T1",
+          "line": "spouse self-employed"
+        },
+        {
+          "form": "T1",
+          "line": "spouse net income"
+        },
+        {
+          "form": "T1",
+          "line": "spouse UCCB"
+        },
+        {
+          "form": "T1",
+          "line": "spouse UCCB repayment"
+        },
+        {
+          "form": "T1",
+          "line": "17200"
+        },
+        {
+          "form": "T1",
+          "line": "17100"
+        },
+        {
+          "form": "T1",
+          "line": "elections canada citizenship"
+        },
+        {
+          "form": "T1",
+          "line": "elections canada authorization"
+        },
+        {
+          "form": "T1",
+          "line": "indian act exempt income"
+        },
+        {
+          "form": "T1",
+          "line": "organ donor consent"
+        },
+        {
+          "form": "T1",
+          "line": "Ontario opportunities fund line 1"
+        },
+        {
+          "form": "T1",
+          "line": "46500"
+        },
+        {
+          "form": "T1",
+          "line": "46600"
+        },
+        {
+          "form": "T1",
+          "line": "49000"
+        },
+        {
+          "form": "T1",
+          "line": "48900"
+        },
+        {
+          "form": "T1",
+          "line": "48700"
+        },
+        {
+          "form": "T1",
+          "line": "48800"
+        },
+        {
+          "form": "T1",
+          "line": "48600"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest or PersonalTax; return is calculated for a full-year resident.",
+      "reason": "Filing/contact/preparer metadata, consent checkboxes, voluntary refund donation, part-year immigration, and Indian Act exempt income are out of scope."
+    },
+    {
+      "id": "t1-farming-and-fishing",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1",
+          "line": "14100"
+        },
+        {
+          "form": "T1",
+          "line": "14099"
+        },
+        {
+          "form": "T1",
+          "line": "14300"
+        },
+        {
+          "form": "T1",
+          "line": "14299"
+        },
+        {
+          "form": "T1",
+          "line": "47556"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; farming and fishing lines are taken as nil.",
+      "reason": "Farming and fishing income and fuel-charge credits are out of scope."
+    },
+    {
+      "id": "t1-self-employed-ei",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1",
+          "line": "31217"
+        },
+        {
+          "form": "T1",
+          "line": "42120"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; self-employed EI lines are nil.",
+      "reason": "Self-employed EI special-benefits opt-in agreements are out of scope."
+    },
+    {
+      "id": "t1-partnerships-and-resource-expenses",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1",
+          "line": "12200"
+        },
+        {
+          "form": "T1",
+          "line": "22400"
+        },
+        {
+          "form": "T1",
+          "line": "25100"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; partnership and resource lines are nil.",
+      "reason": "Partnerships and exploration/development resource deductions (T1229) are out of scope."
+    },
+    {
+      "id": "t1-student-loan-and-training-credit",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1",
+          "line": "31900"
+        },
+        {
+          "form": "T1",
+          "line": "45350"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; student loan interest and Canada training credits are nil.",
+      "reason": "Student loan interest and the Canada training credit are out of scope."
+    },
+    {
+      "id": "t1-emergency-services-and-volunteers",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1",
+          "line": "10105"
+        },
+        {
+          "form": "T1",
+          "line": "31220"
+        },
+        {
+          "form": "T1",
+          "line": "31240"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; volunteer credits and exemptions are nil.",
+      "reason": "Emergency services volunteer exemption, VFA, and SRVA are out of scope."
+    },
+    {
+      "id": "t1-clergy-forces-and-security-options",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1",
+          "line": "23100"
+        },
+        {
+          "form": "T1",
+          "line": "24400"
+        },
+        {
+          "form": "T1",
+          "line": "24900"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; clergy, CAF/police, and employee stock option deductions are nil.",
+      "reason": "Clergy residence, CAF/police deduction, and employee stock option deductions (T1212) are out of scope."
+    },
+    {
+      "id": "t1-abil-and-trust-partnership-credits",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1",
+          "line": "21700"
+        },
+        {
+          "form": "T1",
+          "line": "21699"
+        },
+        {
+          "form": "T1",
+          "line": "45600"
+        },
+        {
+          "form": "T1",
+          "line": "45700"
+        },
+        {
+          "form": "T1",
+          "line": "47555"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; ABIL, Part XII.2, GST370, and journalism credits are nil.",
+      "reason": "Allowable business investment losses, Part XII.2 trust/partnership credits, employee GST/HST rebate, and journalism labour credit are out of scope."
+    },
+    {
+      "id": "t1-political-and-specialty-federal-credits",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1",
+          "line": "41000"
+        },
+        {
+          "form": "T1",
+          "line": "40900"
+        },
+        {
+          "form": "T1",
+          "line": "41200"
+        },
+        {
+          "form": "T1",
+          "line": "41400"
+        },
+        {
+          "form": "T1",
+          "line": "41300"
+        },
+        {
+          "form": "T1",
+          "line": "45400"
+        },
+        {
+          "form": "T1",
+          "line": "131"
+        },
+        {
+          "form": "T1",
+          "line": "133"
+        },
+        {
+          "form": "T1",
+          "line": "31285"
+        },
+        {
+          "form": "T1",
+          "line": "45355"
+        },
+        {
+          "form": "T1",
+          "line": "46900"
+        },
+        {
+          "form": "T1",
+          "line": "46800"
+        },
+        {
+          "form": "T1",
+          "line": "25395"
+        },
+        {
+          "form": "T1",
+          "line": "127"
+        },
+        {
+          "form": "T1",
+          "line": "41600"
+        },
+        {
+          "form": "T1206",
+          "line": "26"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; specialty credits and non-provincial surtax are nil.",
+      "reason": "Political contributions, ITCs, labour-sponsored funds, logging, home accessibility, MHRTC, educator supplies, QBT deduction, and non-provincial surtax are out of scope."
+    },
+    {
+      "id": "t1-unmodelled-employment-and-transfer-income",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1",
+          "line": "10120"
+        },
+        {
+          "form": "T1",
+          "line": "10130"
+        },
+        {
+          "form": "T1",
+          "line": "10400"
+        },
+        {
+          "form": "T1",
+          "line": "11700"
+        },
+        {
+          "form": "T1",
+          "line": "11701"
+        },
+        {
+          "form": "T1",
+          "line": "11900"
+        },
+        {
+          "form": "T1",
+          "line": "11905"
+        },
+        {
+          "form": "T1",
+          "line": "12500"
+        },
+        {
+          "form": "T1",
+          "line": "12800"
+        },
+        {
+          "form": "T1",
+          "line": "12799"
+        },
+        {
+          "form": "T1",
+          "line": "13010"
+        },
+        {
+          "form": "T1",
+          "line": "14400"
+        },
+        {
+          "form": "T1",
+          "line": "14500"
+        },
+        {
+          "form": "T1",
+          "line": "21300"
+        },
+        {
+          "form": "T1",
+          "line": "21999"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; these income and transfer lines are taken as nil.",
+      "reason": "Unmodelled employment/transfer items (commissions 10120, wage-loss, other employment, UCCB, EI benefits, RDSP, support received, scholarships, WCB, social assistance) are out of scope."
+    },
+    {
+      "id": "t1-worksheet-subtotals-and-page-carries",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1",
+          "line": "21"
+        },
+        {
+          "form": "T1",
+          "line": "28"
+        },
+        {
+          "form": "T1",
+          "line": "14700"
+        },
+        {
+          "form": "T1",
+          "line": "34"
+        },
+        {
+          "form": "T1",
+          "line": "57"
+        },
+        {
+          "form": "T1",
+          "line": "70"
+        },
+        {
+          "form": "T1",
+          "line": "71"
+        },
+        {
+          "form": "T1",
+          "line": "72"
+        },
+        {
+          "form": "T1",
+          "line": "73"
+        },
+        {
+          "form": "T1",
+          "line": "74"
+        },
+        {
+          "form": "T1",
+          "line": "75"
+        },
+        {
+          "form": "T1",
+          "line": "84"
+        },
+        {
+          "form": "T1",
+          "line": "85"
+        },
+        {
+          "form": "T1",
+          "line": "96"
+        },
+        {
+          "form": "T1",
+          "line": "98"
+        },
+        {
+          "form": "T1",
+          "line": "101"
+        },
+        {
+          "form": "T1",
+          "line": "106"
+        },
+        {
+          "form": "T1",
+          "line": "108"
+        },
+        {
+          "form": "T1",
+          "line": "109"
+        },
+        {
+          "form": "T1",
+          "line": "110"
+        },
+        {
+          "form": "T1",
+          "line": "114"
+        },
+        {
+          "form": "T1",
+          "line": "119"
+        },
+        {
+          "form": "T1",
+          "line": "122"
+        },
+        {
+          "form": "T1",
+          "line": "125"
+        },
+        {
+          "form": "T1",
+          "line": "128"
+        },
+        {
+          "form": "T1",
+          "line": "130"
+        },
+        {
+          "form": "T1",
+          "line": "132"
+        },
+        {
+          "form": "T1",
+          "line": "143"
+        },
+        {
+          "form": "T1",
+          "line": "149"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Computed internally and rolled into the cited PersonalTax, CreditAmounts, and T1Step6 output lines.",
+      "reason": "Page-carry copies, tax-bracket sub-lines, and intermediate subtotals feeding already-cited T1 lines."
+    },
+    {
+      "id": "t1-deferred-other-provinces",
+      "status": "DEFERRED",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1",
+          "line": "permanent establishments"
+        },
+        {
+          "form": "T1",
+          "line": "44000"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": "Other provinces",
+      "behavior": "No field on PersonalTaxRequest; returns are single-province Ontario only.",
+      "reason": "Multi-province permanent establishments (T2203) and Quebec refundable abatement wait on other provinces."
+    },
+    {
+      "id": "t1-deferred-rpp-deduction",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1",
+          "line": "20700"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; RPP deduction is taken as nil.",
+      "reason": "Employer pensions (including registered pension plan deductions) are out of scope."
+    },
+    {
+      "id": "t1-deferred-lcge",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1",
+          "line": "25400"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "10699"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "10700"
+        },
+        {
+          "form": "T1A",
+          "line": "Part 2 Capital gains deduction for qualifying business transfers"
+        },
+        {
+          "form": "T1A",
+          "line": "Part 2 Capital gains deduction"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 87"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 89"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 90"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 91"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; lifetime capital gains exemption is nil.",
+      "reason": "The lifetime capital gains exemption (s. 110.6) and QSBCS lines are out of scope."
+    },
+    {
+      "id": "t1-deferred-foreign-property-t1135",
+      "status": "DEFERRED",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1",
+          "line": "26600"
+        },
+        {
+          "form": "T5",
+          "line": "27"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": "Backlog",
+      "behavior": "No field on PersonalTaxRequest or T5Slip; T1135 flag and foreign currency indicator are omitted.",
+      "reason": "Foreign holdings and currencies are on the backlog."
+    },
+    {
+      "id": "on428-internal-use",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "ON428",
+          "line": "56050"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on OntarioTaxAmounts; CRA internal-use header box.",
+      "reason": "CRA internal-use processing box."
+    },
+    {
+      "id": "on428-unmodelled-ontario-credits-and-ei",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "ON428",
+          "line": "58305"
+        },
+        {
+          "form": "ON428",
+          "line": "58520"
+        },
+        {
+          "form": "ON428",
+          "line": "62150"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; self-employed EI, student loan interest, and food-program donation credit are nil.",
+      "reason": "Self-employed EI, student loan interest, and farmers' community food program credits are out of scope."
+    },
+    {
+      "id": "on428-worksheet-and-intermediate-sub-lines",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "ON428",
+          "line": "1"
+        },
+        {
+          "form": "ON428",
+          "line": "2"
+        },
+        {
+          "form": "ON428",
+          "line": "3"
+        },
+        {
+          "form": "ON428",
+          "line": "4"
+        },
+        {
+          "form": "ON428",
+          "line": "5"
+        },
+        {
+          "form": "ON428",
+          "line": "6"
+        },
+        {
+          "form": "ON428",
+          "line": "7"
+        },
+        {
+          "form": "ON428",
+          "line": "11"
+        },
+        {
+          "form": "ON428",
+          "line": "12"
+        },
+        {
+          "form": "ON428",
+          "line": "14"
+        },
+        {
+          "form": "ON428",
+          "line": "15"
+        },
+        {
+          "form": "ON428",
+          "line": "18"
+        },
+        {
+          "form": "ON428",
+          "line": "24"
+        },
+        {
+          "form": "ON428",
+          "line": "25"
+        },
+        {
+          "form": "ON428",
+          "line": "26"
+        },
+        {
+          "form": "ON428",
+          "line": "28"
+        },
+        {
+          "form": "ON428",
+          "line": "31"
+        },
+        {
+          "form": "ON428",
+          "line": "35"
+        },
+        {
+          "form": "ON428",
+          "line": "37"
+        },
+        {
+          "form": "ON428",
+          "line": "38"
+        },
+        {
+          "form": "ON428",
+          "line": "39"
+        },
+        {
+          "form": "ON428",
+          "line": "40"
+        },
+        {
+          "form": "ON428",
+          "line": "41"
+        },
+        {
+          "form": "ON428",
+          "line": "45"
+        },
+        {
+          "form": "ON428",
+          "line": "47"
+        },
+        {
+          "form": "ON428",
+          "line": "48"
+        },
+        {
+          "form": "ON428",
+          "line": "51"
+        },
+        {
+          "form": "ON428",
+          "line": "52"
+        },
+        {
+          "form": "ON428",
+          "line": "53"
+        },
+        {
+          "form": "ON428",
+          "line": "55"
+        },
+        {
+          "form": "ON428",
+          "line": "56"
+        },
+        {
+          "form": "ON428",
+          "line": "58"
+        },
+        {
+          "form": "ON428",
+          "line": "59"
+        },
+        {
+          "form": "ON428",
+          "line": "61"
+        },
+        {
+          "form": "ON428",
+          "line": "62"
+        },
+        {
+          "form": "ON428",
+          "line": "63"
+        },
+        {
+          "form": "ON428",
+          "line": "64"
+        },
+        {
+          "form": "ON428",
+          "line": "65"
+        },
+        {
+          "form": "ON428",
+          "line": "66"
+        },
+        {
+          "form": "ON428",
+          "line": "67"
+        },
+        {
+          "form": "ON428",
+          "line": "69"
+        },
+        {
+          "form": "ON428",
+          "line": "70"
+        },
+        {
+          "form": "ON428",
+          "line": "71"
+        },
+        {
+          "form": "ON428",
+          "line": "73"
+        },
+        {
+          "form": "ON428",
+          "line": "74"
+        },
+        {
+          "form": "ON428",
+          "line": "77"
+        },
+        {
+          "form": "ON428",
+          "line": "78"
+        },
+        {
+          "form": "ON428",
+          "line": "79"
+        },
+        {
+          "form": "ON428",
+          "line": "81"
+        },
+        {
+          "form": "ON428",
+          "line": "83"
+        },
+        {
+          "form": "ON428",
+          "line": "84"
+        },
+        {
+          "form": "ON428",
+          "line": "86"
+        },
+        {
+          "form": "ON428",
+          "line": "Line 89 chart line 1"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Computed internally and rolled into the cited OntarioTaxAmounts fields.",
+      "reason": "Bracket chart lines, page carries, fixed rates, and intermediate arithmetic subtotals feeding cited ON428 lines."
+    },
+    {
+      "id": "on479-fertility-and-seniors-credits",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "ON479",
+          "line": "61268"
+        },
+        {
+          "form": "ON479",
+          "line": "3"
+        },
+        {
+          "form": "ON479",
+          "line": "4"
+        },
+        {
+          "form": "ON479",
+          "line": "5"
+        },
+        {
+          "form": "ON479",
+          "line": "6"
+        },
+        {
+          "form": "ON479",
+          "line": "7"
+        },
+        {
+          "form": "ON479",
+          "line": "8"
+        },
+        {
+          "form": "ON479",
+          "line": "9"
+        },
+        {
+          "form": "ON479",
+          "line": "10"
+        },
+        {
+          "form": "ON479",
+          "line": "11"
+        },
+        {
+          "form": "ON479",
+          "line": "12"
+        },
+        {
+          "form": "ON479",
+          "line": "13"
+        },
+        {
+          "form": "ON479",
+          "line": "63095"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; only Ontario CARE credit (line 63050) is modelled on ON479.",
+      "reason": "Ontario fertility treatment, seniors care at home, and seniors' public transit credits are out of scope."
+    },
+    {
+      "id": "on479-political-flowthrough-and-coop-credits",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "ON479",
+          "line": "63100"
+        },
+        {
+          "form": "ON479",
+          "line": "63110"
+        },
+        {
+          "form": "ON479",
+          "line": "63220"
+        },
+        {
+          "form": "ON479",
+          "line": "63260"
+        },
+        {
+          "form": "ON479",
+          "line": "63265"
+        },
+        {
+          "form": "ON479",
+          "line": "63270"
+        },
+        {
+          "form": "ON479",
+          "line": "63300"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; political, flow-through share, and co-op education credits are nil.",
+      "reason": "Ontario political contributions, flow-through shares, and co-operative education credits are out of scope."
+    },
+    {
+      "id": "on479-subtotals",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "ON479",
+          "line": "18"
+        },
+        {
+          "form": "ON479",
+          "line": "19"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Rolled into OntarioTaxAmounts.careCredit and refundableCredits().",
+      "reason": "Page subtotals equal to CARE line 63050 feeding already-cited ON479 line 21."
+    },
+    {
+      "id": "schedule-2-and-on-s2-rolled-up-sub-lines",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "ON_S2",
+          "line": "6"
+        },
+        {
+          "form": "ON_S2",
+          "line": "7"
+        },
+        {
+          "form": "ON_S2",
+          "line": "8"
+        },
+        {
+          "form": "T1_SCHEDULE_2",
+          "line": "8"
+        },
+        {
+          "form": "T1_SCHEDULE_2",
+          "line": "9"
+        },
+        {
+          "form": "T1_SCHEDULE_2",
+          "line": "10"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Summed by Schedule2.breakdown into spouseCreditsUsed.",
+      "reason": "Individual spouse credit sub-lines rolled into already-cited Schedule 2 line 11 and ON(S2) line 9."
+    },
+    {
+      "id": "on-s11-carryforward-repeat-sub-lines",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "ON_S11",
+          "line": "6"
+        },
+        {
+          "form": "ON_S11",
+          "line": "7"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Rolled into OntarioSchedule11Lines lines 1, 5, and 8.",
+      "reason": "Repeat copy lines feeding already-cited ON(S11) line 8."
+    },
+    {
+      "id": "schedule-3-farming-and-fishing",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "10999"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "11000"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "12399"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "12400"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; QFFP dispositions and foreclosures are nil.",
+      "reason": "Farming and fishing property dispositions are out of scope."
+    },
+    {
+      "id": "schedule-3-unmodelled-asset-classes",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "15200"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "15301"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "15499"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "15500"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; crypto-assets and mortgage foreclosures are nil.",
+      "reason": "Crypto-assets and mortgage foreclosures/repossessions are not modelled asset classes."
+    },
+    {
+      "id": "schedule-3-lpp-abil-and-partnerships",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "Part 3 LPP unapplied losses"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "15900"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "17800"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "19890"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; LPP, ABIL, and partnership 100%-inclusion gains are nil.",
+      "reason": "Listed personal property, ABILs, and partnerships are out of scope."
+    },
+    {
+      "id": "schedule-3-esbc-deferral-and-reserves",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "16100"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "19200"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; ESBC deferral and capital gains reserves are nil.",
+      "reason": "Section 44.1 ESBC deferral and Form T2017 capital gains reserves are out of scope."
+    },
+    {
+      "id": "schedule-3-intermediate-sub-lines",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "11"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "12"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "14"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "17"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "19100"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "22"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "23"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "24"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Rolled into T1Income.totalCapitalGains() (19700) and PersonalTax.taxableCapitalGains (19900).",
+      "reason": "Intermediate subtotals, copy lines, and inclusion-rate step feeding already-cited Schedule 3 lines 19700 and 19900."
+    },
+    {
+      "id": "schedule-3-flipped-property-screening",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "17905"
+        },
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "17906"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; flipped-property screening (ITA ss. 12(12)-(14)) is performed by RealPropertyCalculator, and resulting business income is reported via PersonalTaxRequest.T2125.",
+      "reason": "PersonalTaxRequest takes already-classified capital gains on Schedule 3 and flipped-property business income on Form T2125; Schedule 3 Part 1 screening (lines 17905/17906) lives in RealPropertyCalculator."
+    },
+    {
+      "id": "schedule-5-dependant-identification",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "55220"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "55295"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30400 dependant address"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30450 dependant name"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30450 dependant address"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; dependants are identified by PersonId and marital status by couple/monthsMarried.",
+      "reason": "Paper-form dependant name/SIN/address and marital end-date identification fields."
+    },
+    {
+      "id": "schedule-5-worksheet-sub-lines",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30300 line 1"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "51090"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30300 line 3"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30300 line 4"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30300 line 5"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30400 line 1"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "51100"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30400 line 3"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30400 line 5"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30425 line 1"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30425 line 2"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30425 line 3"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30425 line 4"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30425 line 5"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30450 line 1"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30450 line 2"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "30450 line 3"
+        },
+        {
+          "form": "T1_SCHEDULE_5",
+          "line": "51120"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Computed in Schedule1 and output on CreditAmounts lines 30300, 30400, 30425, and 30450.",
+      "reason": "Schedule 5 intermediate calculation sub-lines feeding already-cited CreditAmounts lines."
+    },
+    {
+      "id": "schedule-9-cultural-ecological-and-property-gifts",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "33700"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "33900"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "7"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "D"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "34200"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "34210"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "Chart 33700 class of property"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "Chart 33700 line 1"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "Chart 33700 line 2"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "Chart 33700 line 3"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "Chart 33700 line 4"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "Chart 33700 line 5"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "Chart 33900 line 1"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "Chart 33900 line 2"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "Chart 33900 line 3"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; cultural, ecological, and non-security capital/depreciable property gifts are nil.",
+      "reason": "Cultural/ecological gifts and non-qualifying property gift charts are out of scope."
+    },
+    {
+      "id": "schedule-9-donee-categories-and-sub-lines",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "1"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "32900"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "33300"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "33400"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "5"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "6"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "A"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "8"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "9"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "12"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "16"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "17"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "18"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "E"
+        },
+        {
+          "form": "T1_SCHEDULE_9",
+          "line": "H"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "All charitable gifts pool into donations/ownGifts and roll into allowableDonations (34000) and Schedule9Lines.",
+      "reason": "Donee-type breakdown and intermediate limit/page-carry sub-lines feeding already-cited Schedule 9 lines."
+    },
+    {
+      "id": "schedule-11-canada-training-credit",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_11",
+          "line": "2"
+        },
+        {
+          "form": "T1_SCHEDULE_11",
+          "line": "3"
+        },
+        {
+          "form": "T1_SCHEDULE_11",
+          "line": "4"
+        },
+        {
+          "form": "T1_SCHEDULE_11",
+          "line": "5"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; Canada training credit reduction is nil.",
+      "reason": "The Canada training credit is out of scope."
+    },
+    {
+      "id": "schedule-11-foreign-tuition",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_11",
+          "line": "32001"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No separate foreign tuition field; eligible tuition enters line 32000.",
+      "reason": "Foreign educational institution tuition (TL11A) is not modelled separately."
+    },
+    {
+      "id": "schedule-11-enrolment-months-and-impairment",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_11",
+          "line": "32005"
+        },
+        {
+          "form": "T1_SCHEDULE_11",
+          "line": "32010"
+        },
+        {
+          "form": "T1_SCHEDULE_11",
+          "line": "32020"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No T2202 month-count or student impairment boxes; CWB student status uses fullTimeStudentOver13Weeks.",
+      "reason": "Informational T2202 enrolment month counts and student impairment boxes are not modelled."
+    },
+    {
+      "id": "schedule-11-intermediate-and-page-carry-sub-lines",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_11",
+          "line": "6"
+        },
+        {
+          "form": "T1_SCHEDULE_11",
+          "line": "8"
+        },
+        {
+          "form": "T1_SCHEDULE_11",
+          "line": "15"
+        },
+        {
+          "form": "T1_SCHEDULE_11",
+          "line": "18"
+        },
+        {
+          "form": "T1_SCHEDULE_11",
+          "line": "19"
+        },
+        {
+          "form": "T1_SCHEDULE_11",
+          "line": "21"
+        },
+        {
+          "form": "T1_SCHEDULE_11",
+          "line": "22"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Rolled into existing Schedule11Lines fields.",
+      "reason": "Intermediate arithmetic and page-carry copies feeding already-cited Schedule 11 lines."
+    },
+    {
+      "id": "foreign-country-single-pool",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T2036",
+          "line": "T2036 country"
+        },
+        {
+          "form": "T2209",
+          "line": "T2209 country"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No country field; all foreign non-business income is treated as one country.",
+      "reason": "Per-country foreign tax credit breakdowns are out of scope."
+    },
+    {
+      "id": "t2209-foreign-business-tax-credit",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T2209",
+          "line": "43400"
+        },
+        {
+          "form": "T2209",
+          "line": "43900"
+        },
+        {
+          "form": "T2209",
+          "line": "5"
+        },
+        {
+          "form": "T2209",
+          "line": "6"
+        },
+        {
+          "form": "T2209",
+          "line": "7"
+        },
+        {
+          "form": "T2209",
+          "line": "8"
+        },
+        {
+          "form": "T2209",
+          "line": "9"
+        },
+        {
+          "form": "T2209",
+          "line": "10"
+        },
+        {
+          "form": "T2209",
+          "line": "11"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; foreign business tax credit and outside-Canada surtax are nil.",
+      "reason": "Foreign business income tax credit (s. 126(2)) is out of scope."
+    },
+    {
+      "id": "t2209-repeat-sub-line",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T2209",
+          "line": "12"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Rolled into T2209Lines.federalForeignTaxCredit (line 13).",
+      "reason": "Repeat copy of T2209 line 3 feeding already-cited line 13."
+    },
+    {
+      "id": "t4a-p-benefits-rolled-into-box-20",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T4A_P",
+          "line": "14"
+        },
+        {
+          "form": "T4A_P",
+          "line": "15"
+        },
+        {
+          "form": "T4A_P",
+          "line": "17"
+        },
+        {
+          "form": "T4A_P",
+          "line": "18"
+        },
+        {
+          "form": "T4A_P",
+          "line": "19"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Total taxable CPP benefits enter PersonalTaxRequest.Taxpayer.cppBenefits (T4A(P) box 20 / T1 line 11400).",
+      "reason": "Individual T4A(P) benefit-type boxes (other than disability box 16) are rolled into box 20 on PersonalTaxRequest."
+    },
+    {
+      "id": "t4a-p-tax-deducted-rolled-into-t1-43700",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T4A_P",
+          "line": "22"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Tax withheld enters aggregate PersonalTaxRequest.Taxpayer.incomeTaxDeducted (T1 line 43700).",
+      "reason": "Per-slip tax withholding boxes are pooled into T1 line 43700."
+    },
+    {
+      "id": "t4a-p-onset-date-and-month-counts",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T4A_P",
+          "line": "13"
+        },
+        {
+          "form": "T4A_P",
+          "line": "21"
+        },
+        {
+          "form": "T4A_P",
+          "line": "23"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Disabled months and retirement start month enter disabledMonths and cppRetirementPensionFirstPayment.",
+      "reason": "T4A(P) onset-date and summary month-count boxes are not modelled as slip fields."
+    },
+    {
+      "id": "t5-slip-admin-and-identification",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T5",
+          "line": "21"
+        },
+        {
+          "form": "T5",
+          "line": "22"
+        },
+        {
+          "form": "T5",
+          "line": "23"
+        },
+        {
+          "form": "T5",
+          "line": "28"
+        },
+        {
+          "form": "T5",
+          "line": "29"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on T5Slip; slip takes payer amounts only.",
+      "reason": "Slip report code, recipient SIN/BN, recipient type, transit, and account number are filing metadata."
+    },
+    {
+      "id": "t5-other-investment-boxes-rolled-into-12100",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T5",
+          "line": "14"
+        },
+        {
+          "form": "T5",
+          "line": "17"
+        },
+        {
+          "form": "T5",
+          "line": "30"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Other Canadian investment income rolls into interestAndInvestmentIncome (T1 line 12100).",
+      "reason": "Other income, royalties, and equity-linked note deemed interest are not broken out as T5Slip fields."
+    },
+    {
+      "id": "t5-deferred-annuities",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T5",
+          "line": "19"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on T5Slip; accrued annuity income is nil.",
+      "reason": "Annuities are out of scope."
+    },
+    {
+      "id": "federal-worksheet-home-accessibility-expenses",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31285 chart"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31285 line 1"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31285 line 2"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31285 line 3"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31285 line 4"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; line 31285 credit is nil.",
+      "reason": "Home accessibility expenses (T1 line 31285) are out of scope."
+    },
+    {
+      "id": "federal-worksheet-political-contributions",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "41000 line 1"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "41000 line 2"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "41000 line 3"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "41000 line 4"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "41000 line 5"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "41000 line 6"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; federal political contribution credit is nil.",
+      "reason": "Federal political contribution tax credits (T1 lines 40900/41000) are out of scope."
+    },
+    {
+      "id": "federal-worksheet-unmodelled-slips-and-income",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12000 line 2"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12000 line 4"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12000 line 7"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12000 line 9"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "40425 line 2"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "40425 line 4"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12100 line 1"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12100 line 3"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12100 line 4"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12100 line 5"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12100 line 7"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12100 line 8"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12100 line 10"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "23500 line 4"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "23500 line 7"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "23500 line 8"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "23500 line 9"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "23500 line 12"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "23500 line 13"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "23500 line 20"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "25000 line 2"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "25000 line 3"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "25000 line 6"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "25000 line 7"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31400 line 2"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31400 line 3"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31400 line 4"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31400 line 7"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Unmodelled slip types and sub-items are taken as nil; aggregate investment and pension inputs enter directly.",
+      "reason": "T4PS, T5013 partnerships, EI clawback, UCCB, RDSP, US IRA, and unmodelled slip sub-lines are out of scope."
+    },
+    {
+      "id": "federal-worksheet-dependant-return-credits-and-quebec",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31800 line 9"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Schedule1.dependantDisability computes dependant tax from basic personal and age credits alone.",
+      "reason": "Quebec alternate line 102 and additional dependant credits on line 98 are out of scope."
+    },
+    {
+      "id": "federal-worksheet-intermediates",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12000 line 6"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12000 line 8"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12000 line 12"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12000 line 13"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12000 line 15"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12000 line 16"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12000 line 17"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "12100 line 9"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "22100 line 1"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "22100 line 2"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "22100 line 3"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "23500 line 3"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "23500 line 5"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "23500 line 10"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "23500 line 11"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "23500 line 14"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "23500 line 17"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "23500 line 18"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "25000 line 4"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "25000 line 5"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "25000 line 8"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "30000 line 1"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "30000 line 2"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "30000 line 4"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "30000 line 5"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "30000 line 6"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "30000 line 7"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "30000 line 8"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "30000 line 9"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "30000 line 10"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "30100 line 1"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "30100 line 3"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "30100 line 4"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "30100 line 5"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "30100 line 6"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31400 line 5"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31400 line 6"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31600 line 1"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31600 line 2"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31600 line 4"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31600 line 5"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31600 line 6"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31800 line 1"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31800 line 2"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31800 line 4"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31800 line 5"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31800 line 6"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31800 line 7"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31800 line 8"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31800 line 10"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31800 line 12"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "31800 line 13"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "33199 line 1"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "33199 line 2"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "33199 line 3"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "34990 line 3"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "34990 line 5"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "34990 line 6"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "40425 line A"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "40425 line B"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "40425 line C"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "40425 line 6"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "40425 line 7"
+        },
+        {
+          "form": "T1_FEDERAL_WORKSHEET",
+          "line": "40425 line 8"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Computed directly in T1NetIncome, T1Return, Schedule1, and MedicalExpenses without exposing step-by-step worksheet lines.",
+      "reason": "Intermediate worksheet arithmetic, per-dependant columns, and rate constants feeding already-cited T1 output lines."
+    },
+    {
+      "id": "schedule-6-unmodelled-cwb-incomes-and-elections",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "38105"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "38106"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "38107"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "38109"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "9"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "11"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; tax-exempt income elections, scholarships, UCCB, and RDSP are nil.",
+      "reason": "Section 122.7(1.1) tax-exempt income election (T90), scholarships, UCCB, and RDSP are out of scope."
+    },
+    {
+      "id": "schedule-6-worksheet-intermediates",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "10"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "13"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "16"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "17"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "18"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "19"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "20"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "21"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "22"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "23"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "24"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "25"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "26"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "27"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "29"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "30"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "31"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "32"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "33"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "34"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "35"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "36"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "37"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "38"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "39"
+        },
+        {
+          "form": "T1_SCHEDULE_6",
+          "line": "41"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Computed inline in Schedule6 and rolled into already-cited Schedule6Lines outputs.",
+      "reason": "Intermediate CWB arithmetic sub-steps and threshold constants feeding already-cited Schedule 6 lines."
+    },
+    {
+      "id": "schedule-8-cpt20-elective-earnings",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 4 line 2"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 2"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "50399"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; Form CPT20 elective CPP earnings are nil.",
+      "reason": "Form CPT20 elective CPP contributions on employment earnings are out of scope."
+    },
+    {
+      "id": "schedule-8-worksheet-intermediates",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "2"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "3"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "4"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "5"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "6"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "7"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "14"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "15"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "17"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "18"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "30"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "31"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "32"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "33"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "34"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "35"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "37"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "38"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "39"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "40"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "41"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "42"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "43"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "44"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "45"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "46"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "47"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 4 line 3"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 4 line 4"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 4 line 5"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 4 line 6"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 4 line 7"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 4 line 8"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 4 line 9"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 4 line 13"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 4"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 5"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 6"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 7"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 8"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 9"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 10"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 11"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 12"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 13"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 14"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 15"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 16"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 17"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 18"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 19"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 20"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 21"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 22"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 23"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 24"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 25"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 26"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 27"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 28"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 29"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 30"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 31"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 32"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 33"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 34"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 35"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 36"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 37"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 38"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 39"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 40"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 41"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 42"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 46"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 48"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 51"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 52"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 53"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 54"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 55"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 56"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 58"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 59"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 60"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 61"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 62"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 63"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 64"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 65"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 66"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 67"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 68"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 71"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 72"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 73"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 74"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 75"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 76"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 77"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 78"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 79"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 80"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 81"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 82"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 83"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 84"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 85"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 86"
+        },
+        {
+          "form": "T1_SCHEDULE_8",
+          "line": "Part 5 line 87"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Computed internally in DefaultPayrollDeductionCalculator and rolled into cited Schedule8Lines and T1 lines.",
+      "reason": "Intermediate Schedule 8 Part 3/4/5 arithmetic sub-steps feeding already-cited CPP deduction, credit, payable, and overpayment lines."
+    },
+    {
+      "id": "t1032-deferred-rca-payments",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1032",
+          "line": "68026"
+        },
+        {
+          "form": "T1032",
+          "line": "5"
+        },
+        {
+          "form": "T1032",
+          "line": "6"
+        },
+        {
+          "form": "T1032",
+          "line": "7"
+        },
+        {
+          "form": "T1032",
+          "line": "8"
+        },
+        {
+          "form": "T1032",
+          "line": "24"
+        },
+        {
+          "form": "T1032",
+          "line": "25"
+        },
+        {
+          "form": "T1032",
+          "line": "26"
+        },
+        {
+          "form": "T1032",
+          "line": "27"
+        },
+        {
+          "form": "T1032",
+          "line": "28"
+        },
+        {
+          "form": "T1032",
+          "line": "29"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No T4A-RCA box 17 field on PersonalTaxRequest; qualifying RCA payments are nil.",
+      "reason": "Retirement compensation arrangements (RCAs) are out of scope."
+    },
+    {
+      "id": "t1032-identification-and-certification",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1032",
+          "line": "T1032 transferring spouse"
+        },
+        {
+          "form": "T1032",
+          "line": "T1032 receiving spouse"
+        },
+        {
+          "form": "T1032",
+          "line": "T1032 certification"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Taxpayers are identified structurally by PersonId with no paper signature block.",
+      "reason": "Paper-form identification and certification blocks."
+    },
+    {
+      "id": "t1032-t4a-box-128-and-veterans-benefits",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1032",
+          "line": "68025"
+        },
+        {
+          "form": "T1032",
+          "line": "3"
+        },
+        {
+          "form": "T1032",
+          "line": "9"
+        },
+        {
+          "form": "T1032",
+          "line": "10"
+        },
+        {
+          "form": "T1032",
+          "line": "11"
+        },
+        {
+          "form": "T1032",
+          "line": "12"
+        },
+        {
+          "form": "T1032",
+          "line": "13"
+        },
+        {
+          "form": "T1032",
+          "line": "14"
+        },
+        {
+          "form": "T1032",
+          "line": "15"
+        },
+        {
+          "form": "T1032",
+          "line": "16"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No field on PersonalTaxRequest; T4A box 128 and eligible veterans benefits are nil.",
+      "reason": "T4A box 128 and eligible veterans benefits are out of scope."
+    },
+    {
+      "id": "t1032-step5-tax-withheld-splitting",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1032",
+          "line": "68040"
+        },
+        {
+          "form": "T1032",
+          "line": "68050"
+        },
+        {
+          "form": "T1032",
+          "line": "37"
+        },
+        {
+          "form": "T1032",
+          "line": "38"
+        },
+        {
+          "form": "T1032",
+          "line": "39"
+        },
+        {
+          "form": "T1032",
+          "line": "40"
+        },
+        {
+          "form": "T1032",
+          "line": "41"
+        },
+        {
+          "form": "T1032",
+          "line": "42"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "incomeTaxDeducted is one aggregate per taxpayer with no pension-slip withholding split.",
+      "reason": "Step 5 tax-withheld reallocation is out of scope."
+    },
+    {
+      "id": "t1032-worksheet-intermediates",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1032",
+          "line": "17"
+        },
+        {
+          "form": "T1032",
+          "line": "20"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Computed inline in T1032.maximumSplit and T1032.lines.",
+      "reason": "Intermediate sum and 50% constant feeding already-cited T1032 lines 68030 and 21."
+    },
+    {
+      "id": "t1206-non-arms-length-share-dispositions",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1206",
+          "line": "A"
+        },
+        {
+          "form": "T1206",
+          "line": "B"
+        },
+        {
+          "form": "T1206",
+          "line": "C"
+        },
+        {
+          "form": "T1206",
+          "line": "D"
+        },
+        {
+          "form": "T1206",
+          "line": "E"
+        },
+        {
+          "form": "T1206",
+          "line": "F"
+        },
+        {
+          "form": "T1206",
+          "line": "G"
+        },
+        {
+          "form": "T1206",
+          "line": "Calculation of reserve (i)"
+        },
+        {
+          "form": "T1206",
+          "line": "Calculation of reserve (ii)"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "PersonalTaxRequest accepts TOSI income directly with no separate reserve schedule.",
+      "reason": "Deemed TOSI on non-arm's-length share dispositions and 4-year capital gains reserves are out of scope."
+    },
+    {
+      "id": "t1206-part4-multiple-jurisdictions",
+      "status": "DEFERRED",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1206",
+          "line": "53"
+        },
+        {
+          "form": "T1206",
+          "line": "54"
+        },
+        {
+          "form": "T1206",
+          "line": "55"
+        },
+        {
+          "form": "T1206",
+          "line": "56"
+        },
+        {
+          "form": "T1206",
+          "line": "57"
+        },
+        {
+          "form": "T1206",
+          "line": "57A"
+        },
+        {
+          "form": "T1206",
+          "line": "57B"
+        },
+        {
+          "form": "T1206",
+          "line": "57C"
+        },
+        {
+          "form": "T1206",
+          "line": "58"
+        },
+        {
+          "form": "T1206",
+          "line": "59"
+        },
+        {
+          "form": "T1206",
+          "line": "60"
+        },
+        {
+          "form": "T1206",
+          "line": "61"
+        },
+        {
+          "form": "T1206",
+          "line": "62"
+        },
+        {
+          "form": "T1206",
+          "line": "63"
+        },
+        {
+          "form": "T1206",
+          "line": "64"
+        },
+        {
+          "form": "T1206",
+          "line": "65"
+        },
+        {
+          "form": "T1206",
+          "line": "66"
+        },
+        {
+          "form": "T1206",
+          "line": "67"
+        },
+        {
+          "form": "T1206",
+          "line": "68"
+        },
+        {
+          "form": "T1206",
+          "line": "69"
+        },
+        {
+          "form": "T1206",
+          "line": "70"
+        },
+        {
+          "form": "T1206",
+          "line": "71"
+        },
+        {
+          "form": "T1206",
+          "line": "72"
+        },
+        {
+          "form": "T1206",
+          "line": "73"
+        },
+        {
+          "form": "T1206",
+          "line": "74"
+        },
+        {
+          "form": "T1206",
+          "line": "75"
+        },
+        {
+          "form": "T1206",
+          "line": "76"
+        },
+        {
+          "form": "T1206",
+          "line": "77"
+        },
+        {
+          "form": "T1206",
+          "line": "78"
+        },
+        {
+          "form": "T1206",
+          "line": "79"
+        },
+        {
+          "form": "T1206",
+          "line": "80"
+        },
+        {
+          "form": "T1206",
+          "line": "81"
+        },
+        {
+          "form": "T1206",
+          "line": "82"
+        },
+        {
+          "form": "T1206",
+          "line": "82A"
+        },
+        {
+          "form": "T1206",
+          "line": "82B"
+        },
+        {
+          "form": "T1206",
+          "line": "82C"
+        },
+        {
+          "form": "T1206",
+          "line": "83"
+        },
+        {
+          "form": "T1206",
+          "line": "84"
+        },
+        {
+          "form": "T1206",
+          "line": "85"
+        },
+        {
+          "form": "T1206",
+          "line": "86"
+        },
+        {
+          "form": "T1206",
+          "line": "87"
+        },
+        {
+          "form": "T1206",
+          "line": "88"
+        },
+        {
+          "form": "T1206",
+          "line": "89"
+        },
+        {
+          "form": "T1206",
+          "line": "90"
+        },
+        {
+          "form": "T1206",
+          "line": "91"
+        },
+        {
+          "form": "T1206",
+          "line": "92"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": "Other provinces",
+      "behavior": "Only single-province Ontario returns are supported; Part 4 multi-jurisdiction allocation is unused.",
+      "reason": "Form T2203 multiple-jurisdiction allocation and other provinces wait on multi-province support."
+    },
+    {
+      "id": "t1206-foreign-tax-credit-on-split-income",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1206",
+          "line": "68370"
+        },
+        {
+          "form": "T1206",
+          "line": "68380"
+        },
+        {
+          "form": "T1206",
+          "line": "23"
+        },
+        {
+          "form": "T1206",
+          "line": "49"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No foreign split-income field on PersonalTaxRequest; foreign income is treated as non-split.",
+      "reason": "Foreign tax credits on split income (lines 68370/23/49) are out of scope."
+    },
+    {
+      "id": "t1206-part2-part3-worksheet-intermediates",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1206",
+          "line": "10"
+        },
+        {
+          "form": "T1206",
+          "line": "13"
+        },
+        {
+          "form": "T1206",
+          "line": "14"
+        },
+        {
+          "form": "T1206",
+          "line": "15"
+        },
+        {
+          "form": "T1206",
+          "line": "27"
+        },
+        {
+          "form": "T1206",
+          "line": "29"
+        },
+        {
+          "form": "T1206",
+          "line": "33A"
+        },
+        {
+          "form": "T1206",
+          "line": "33B"
+        },
+        {
+          "form": "T1206",
+          "line": "33C"
+        },
+        {
+          "form": "T1206",
+          "line": "36"
+        },
+        {
+          "form": "T1206",
+          "line": "37"
+        },
+        {
+          "form": "T1206",
+          "line": "38"
+        },
+        {
+          "form": "T1206",
+          "line": "39"
+        },
+        {
+          "form": "T1206",
+          "line": "41"
+        },
+        {
+          "form": "T1206",
+          "line": "42"
+        },
+        {
+          "form": "T1206",
+          "line": "44"
+        },
+        {
+          "form": "T1206",
+          "line": "45"
+        },
+        {
+          "form": "T1206",
+          "line": "48"
+        },
+        {
+          "form": "T1206",
+          "line": "51"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Computed inline in T1206, Schedule1, OntarioTax, and OntarioTuitionAndTransfers.",
+      "reason": "Intermediate Part 2/Part 3 arithmetic steps and non-Ontario Chart C lines feeding cited T1206/ON428 totals."
+    },
+    {
+      "id": "t1a-identification-and-certification",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1A",
+          "line": "T1A identification"
+        },
+        {
+          "form": "T1A",
+          "line": "66550"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Taxpayer is identified by PersonId with no paper signature block.",
+      "reason": "Paper-form identification and signature/date blocks."
+    },
+    {
+      "id": "t1a-unmodelled-sources",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1A",
+          "line": "Part 2 Partnership (limited or non-active partners) income or loss"
+        },
+        {
+          "form": "T1A",
+          "line": "Part 2 Farming income or loss"
+        },
+        {
+          "form": "T1A",
+          "line": "Part 2 Fishing income or loss"
+        },
+        {
+          "form": "T1A",
+          "line": "Part 2 Capital gains reduction"
+        },
+        {
+          "form": "T1A",
+          "line": "Part 2 Non-taxable income"
+        },
+        {
+          "form": "T1A",
+          "line": "Part 2 Business investment loss"
+        },
+        {
+          "form": "T1A",
+          "line": "Part 2 Canadian Armed Forces personnel and police deduction"
+        },
+        {
+          "form": "T1A",
+          "line": "Part 2 Security options deductions"
+        },
+        {
+          "form": "T1A",
+          "line": "Part 2 Income exempt under a tax treaty, adult basic education tuition assistance, and deduction for employees of prescribed international organizations"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Treated as nil in T1NetIncome.yearsNonCapitalLoss.",
+      "reason": "Unmodelled income/deduction sources (partnerships, farming, fishing, ABIL, CAF, security options, adult education) are out of scope."
+    },
+    {
+      "id": "t1a-farming-fishing-and-lpp-carrybacks",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1A",
+          "line": "H"
+        },
+        {
+          "form": "T1A",
+          "line": "I"
+        },
+        {
+          "form": "T1A",
+          "line": "J"
+        },
+        {
+          "form": "T1A",
+          "line": "K"
+        },
+        {
+          "form": "T1A",
+          "line": "N"
+        },
+        {
+          "form": "T1A",
+          "line": "66300"
+        },
+        {
+          "form": "T1A",
+          "line": "66310"
+        },
+        {
+          "form": "T1A",
+          "line": "66320"
+        },
+        {
+          "form": "T1A",
+          "line": "O"
+        },
+        {
+          "form": "T1A",
+          "line": "Part 3 balance"
+        },
+        {
+          "form": "T1A",
+          "line": "P"
+        },
+        {
+          "form": "T1A",
+          "line": "66480"
+        },
+        {
+          "form": "T1A",
+          "line": "66490"
+        },
+        {
+          "form": "T1A",
+          "line": "66500"
+        },
+        {
+          "form": "T1A",
+          "line": "Q"
+        },
+        {
+          "form": "T1A",
+          "line": "Part 4 balance"
+        },
+        {
+          "form": "T1A",
+          "line": "T"
+        },
+        {
+          "form": "T1A",
+          "line": "66420"
+        },
+        {
+          "form": "T1A",
+          "line": "66430"
+        },
+        {
+          "form": "T1A",
+          "line": "66440"
+        },
+        {
+          "form": "T1A",
+          "line": "U"
+        },
+        {
+          "form": "T1A",
+          "line": "Part 6 balance"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field for Parts 3, 4, or 6; only Part 2 non-capital and Part 5 net capital carrybacks are accepted.",
+      "reason": "Farming, fishing, restricted farm, and listed personal property loss carrybacks are out of scope."
+    },
+    {
+      "id": "t1a-part2-worksheet-intermediates",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1A",
+          "line": "A"
+        },
+        {
+          "form": "T1A",
+          "line": "B"
+        },
+        {
+          "form": "T1A",
+          "line": "C"
+        },
+        {
+          "form": "T1A",
+          "line": "D"
+        },
+        {
+          "form": "T1A",
+          "line": "E"
+        },
+        {
+          "form": "T1A",
+          "line": "F"
+        },
+        {
+          "form": "T1A",
+          "line": "G"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Computed directly in T1NetIncome.of.",
+      "reason": "Part 2 intermediate column totals and s. 111(8) subtraction steps feeding non-capital loss L."
+    },
+    {
+      "id": "t691-film-rental-partnership-tax-shelter-resource",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T691",
+          "line": "Part 1 line 2"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 3"
+        },
+        {
+          "form": "T691",
+          "line": "67820"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 5"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 6"
+        },
+        {
+          "form": "T691",
+          "line": "67830"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 8"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 9"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 10"
+        },
+        {
+          "form": "T691",
+          "line": "67840"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 14"
+        },
+        {
+          "form": "T691",
+          "line": "67900"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 39"
+        },
+        {
+          "form": "T691",
+          "line": "67920"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 41"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 45"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 46"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 47"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 49"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 50"
+        },
+        {
+          "form": "T691",
+          "line": "Part 9 line 1"
+        },
+        {
+          "form": "T691",
+          "line": "Part 9 line 2"
+        },
+        {
+          "form": "T691",
+          "line": "Part 9 line 3"
+        },
+        {
+          "form": "T691",
+          "line": "Part 9 line 4"
+        },
+        {
+          "form": "T691",
+          "line": "Part 9 line 5"
+        },
+        {
+          "form": "T691",
+          "line": "67860"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Treated as nil in T691.of.",
+      "reason": "Film properties, rental/leasing CCA restriction, tax shelters, limited partnerships, and resource/flow-through deductions are out of scope."
+    },
+    {
+      "id": "t691-capital-gains-adjustments-and-security-options",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T691",
+          "line": "Part 1 line 16"
+        },
+        {
+          "form": "T691",
+          "line": "67880"
+        },
+        {
+          "form": "T691",
+          "line": "67870"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 25"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 28"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 29"
+        },
+        {
+          "form": "T691",
+          "line": "67910"
+        },
+        {
+          "form": "T691",
+          "line": "67914"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 32"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 35"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 36"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 37"
+        },
+        {
+          "form": "T691",
+          "line": "67918"
+        },
+        {
+          "form": "T691",
+          "line": "67922"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Treated as nil in T691.of; net capital losses deduct directly via taxable.lossDeduction().",
+      "reason": "Foreclosures, treaty-exempt/GRE capital gains, T1170, employee security options, and historical-rate capital loss AMT adjustments are out of scope."
+    },
+    {
+      "id": "t691-unmodelled-deductions-credits-and-non-resident",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T691",
+          "line": "Part 1 line 59"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 60"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 61"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 64"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 65"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 66"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 67"
+        },
+        {
+          "form": "T691",
+          "line": "67924"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 71"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 72"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 73"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 74"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 75"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 100"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 101"
+        },
+        {
+          "form": "T691",
+          "line": "Part 3 line 2"
+        },
+        {
+          "form": "T691",
+          "line": "Part 3 line 3"
+        },
+        {
+          "form": "T691",
+          "line": "Part 3 line 4"
+        },
+        {
+          "form": "T691",
+          "line": "Part 3 line 5"
+        },
+        {
+          "form": "T691",
+          "line": "Part 3 line 8"
+        },
+        {
+          "form": "T691",
+          "line": "Part 3 line 11"
+        },
+        {
+          "form": "T691",
+          "line": "Part 3 line 12"
+        },
+        {
+          "form": "T691",
+          "line": "Part 3 line 13"
+        },
+        {
+          "form": "T691",
+          "line": "Part 3 line 14"
+        },
+        {
+          "form": "T691",
+          "line": "Part 4 line 1"
+        },
+        {
+          "form": "T691",
+          "line": "67940"
+        },
+        {
+          "form": "T691",
+          "line": "Part 4 line 8"
+        },
+        {
+          "form": "T691",
+          "line": "Part 5 line 5"
+        },
+        {
+          "form": "T691",
+          "line": "Part 5 line 8"
+        },
+        {
+          "form": "T691",
+          "line": "Part 5 line 9"
+        },
+        {
+          "form": "T691",
+          "line": "Part 5 line 10"
+        },
+        {
+          "form": "T691",
+          "line": "Part 6 line 9"
+        },
+        {
+          "form": "T691",
+          "line": "Part 6 line 10"
+        },
+        {
+          "form": "T691",
+          "line": "Part 6 line 11"
+        },
+        {
+          "form": "T691",
+          "line": "Part 7 line 3"
+        },
+        {
+          "form": "T691",
+          "line": "Part 7 line 5"
+        },
+        {
+          "form": "T691",
+          "line": "Part 7 line 6"
+        },
+        {
+          "form": "T691",
+          "line": "Part 8 line 3"
+        },
+        {
+          "form": "T691",
+          "line": "Part 8 line 6"
+        },
+        {
+          "form": "T691",
+          "line": "Part 8 line 7"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Treated as nil in T691 and Schedule1.",
+      "reason": "Quebec PPIP, clergy/CAF, T691 lines 71-75, ITCs, logging, political, labour-sponsored, foreign business FTC, non-resident surtax, and T2203 allocations are out of scope."
+    },
+    {
+      "id": "t691-worksheet-intermediates",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T691",
+          "line": "Part 1 line 12"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 13"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 15"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 19"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 20"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 21"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 22"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 23"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 27"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 33"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 34"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 43"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 44"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 53"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 54"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 63"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 79"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 81"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 82"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 83"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 84"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 85"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 86"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 88"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 92"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 94"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 96"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 line 102"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 amount A"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 amount B"
+        },
+        {
+          "form": "T691",
+          "line": "Part 1 amount C"
+        },
+        {
+          "form": "T691",
+          "line": "Part 2 line 4"
+        },
+        {
+          "form": "T691",
+          "line": "Part 3 line 6"
+        },
+        {
+          "form": "T691",
+          "line": "Part 3 line 9"
+        },
+        {
+          "form": "T691",
+          "line": "Part 4 line 4"
+        },
+        {
+          "form": "T691",
+          "line": "Part 4 line 5"
+        },
+        {
+          "form": "T691",
+          "line": "Part 4 line 6"
+        },
+        {
+          "form": "T691",
+          "line": "Part 4 line 9"
+        },
+        {
+          "form": "T691",
+          "line": "Part 4 line 10"
+        },
+        {
+          "form": "T691",
+          "line": "Part 5 line 2"
+        },
+        {
+          "form": "T691",
+          "line": "Part 5 line 4"
+        },
+        {
+          "form": "T691",
+          "line": "Part 5 line 6"
+        },
+        {
+          "form": "T691",
+          "line": "Part 6 line 3"
+        },
+        {
+          "form": "T691",
+          "line": "Part 6 line 5"
+        },
+        {
+          "form": "T691",
+          "line": "Part 6 line 7"
+        },
+        {
+          "form": "T691",
+          "line": "Part 6 line 8"
+        },
+        {
+          "form": "T691",
+          "line": "Part 6 line 12"
+        },
+        {
+          "form": "T691",
+          "line": "Part 7 line 4"
+        },
+        {
+          "form": "T691",
+          "line": "Part 7 line 7"
+        },
+        {
+          "form": "T691",
+          "line": "Part 7 line 11"
+        },
+        {
+          "form": "T691",
+          "line": "Part 7 line 12"
+        },
+        {
+          "form": "T691",
+          "line": "Part 7 line 13"
+        },
+        {
+          "form": "T691",
+          "line": "Part 8 line 4"
+        },
+        {
+          "form": "T691",
+          "line": "Part 8 line 8"
+        },
+        {
+          "form": "T691",
+          "line": "Part 8 line 9"
+        },
+        {
+          "form": "T691",
+          "line": "Part 8 line 15"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Computed directly inside T691 and Schedule1 without exposing intermediate step lines.",
+      "reason": "Intermediate AMT subtotals, exemptions, and rate factors feeding already-cited T691 and T1 outputs."
+    },
+    {
+      "id": "t778-unmodelled-part-c-and-part-d-school-deduction",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T778",
+          "line": "Part C (a)"
+        },
+        {
+          "form": "T778",
+          "line": "12"
+        },
+        {
+          "form": "T778",
+          "line": "Part C (c)"
+        },
+        {
+          "form": "T778",
+          "line": "Part C (e)"
+        },
+        {
+          "form": "T778",
+          "line": "Part C (f)"
+        },
+        {
+          "form": "T778",
+          "line": "Part C lower net income person"
+        },
+        {
+          "form": "T778",
+          "line": "15"
+        },
+        {
+          "form": "T778",
+          "line": "16"
+        },
+        {
+          "form": "T778",
+          "line": "17"
+        },
+        {
+          "form": "T778",
+          "line": "67990"
+        },
+        {
+          "form": "T778",
+          "line": "19"
+        },
+        {
+          "form": "T778",
+          "line": "20"
+        },
+        {
+          "form": "T778",
+          "line": "21"
+        },
+        {
+          "form": "T778",
+          "line": "22"
+        },
+        {
+          "form": "T778",
+          "line": "23"
+        },
+        {
+          "form": "T778",
+          "line": "24"
+        },
+        {
+          "form": "T778",
+          "line": "25"
+        },
+        {
+          "form": "T778",
+          "line": "Part C (b)"
+        },
+        {
+          "form": "T778",
+          "line": "Part C (d)"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "PersonalTaxRequest models Parts B and C via weeksSupportingPersonUnavailable; Part D school deduction and Part C (a)/(c)/(e)/(f) flags have no field.",
+      "reason": "Part-time study months, separate confinement/prison flags, and Part D child care deduction while at school (s. 63(2.2), (2.3)) are out of scope."
+    },
+    {
+      "id": "t778-worksheet-intermediates",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T778",
+          "line": "1"
+        },
+        {
+          "form": "T778",
+          "line": "3"
+        },
+        {
+          "form": "T778",
+          "line": "67954"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Accumulated directly into T778Lines.annualLimit (line 4) in ChildCareDeductions.of.",
+      "reason": "Basic annual-limit tier products feeding already-cited T778 line 4."
+    },
+    {
+      "id": "ita-118-9-married-student-transfer-to-parent",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "PersonalTaxRequest.Taxpayer.tuitionDesignated has no recipient field and in a couple always designates the spouse under s. 118.8.",
+      "reason": "A married student's tuition transfer to a parent or grandparent under ITA s. 118.9 (when the spouse deducts nothing under s. 118 or s. 118.8) is out of scope."
+    },
+    {
+      "id": "planning-personal-tax-policy-and-claim-overrides",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.personal.tax.PersonalTaxPolicy.finalReturnClaims",
+        "com.jagsits.financial.personal.tax.PersonalTaxPolicy.foreignTaxCredit",
+        "com.jagsits.financial.personal.tax.PersonalTaxPolicy.foreignTaxDeduction",
+        "com.jagsits.financial.personal.tax.PersonalTaxPolicy.giftsCarriedBack",
+        "com.jagsits.financial.personal.tax.PersonalTaxPolicy.householdClaims",
+        "com.jagsits.financial.personal.tax.PersonalTaxPolicy.lossCarryBack",
+        "com.jagsits.financial.personal.tax.PersonalTaxPolicy.lossesClaimed",
+        "com.jagsits.financial.personal.tax.PersonalTaxPolicy.provincialChoice",
+        "com.jagsits.financial.personal.tax.PersonalTaxPolicy.rightsOrThingsReturn",
+        "com.jagsits.financial.personal.tax.PersonalTaxPolicy.separateReturnClaims",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Dependant.claims",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$RightsOrThingsReturn.claimsProvincialSpouseAmount",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$RightsOrThingsReturn.claimsSpouseAmount",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.adoptionExpenses",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.allowableMedicalExpenses",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.canadaEmploymentAmount",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.cppEiAmounts",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.disabilityAmount",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.disabilityAmountTransferredFromDependant",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.homeBuyersAmount",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.otherPaymentsDeduction",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.pensionAmount",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.provincialAdoptionExpenses",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.provincialAllowableMedicalExpenses",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.provincialCppEiAmounts",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.provincialDisabilityAmount",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.provincialDisabilityAmountTransferredFromDependant",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.provincialPensionAmount",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.provincialTuitionAmount",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.treatyExemptDeduction",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.tuitionAmount",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.tuitionTransferredFromChild",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$SeparateReturnClaims.usSocialSecurityDeduction",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.claimsProvincialSpouseAmount",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.claimsSpouseAmount",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.foreignNonBusinessIncomeTaxDeducted",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.foreignTaxCreditClaimed",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.minimumTaxCarryoverClaimed",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.netCapitalLossForYearClaimed",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.netCapitalLossesClaimed",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.nonCapitalLossesClaimed",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.t1032"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "In the projection, PersonalTaxPolicy sets pensionSplit (and giftsClaimed before shares at death) and defaults the remaining single-option policies; manual per-return claim and election overrides (spouse/provincial claims, dependant claims, T1032, loss/AMT/FTC/s. 20(12) claims) are left absent so the personal tax calculator chooses them under its policies.",
+      "reason": "Standalone manual claim overrides and single-option policy defaults are intentionally delegated to PersonalTaxPolicy in the projection."
+    },
+    {
+      "id": "planning-personal-tax-derived-and-payroll-fields",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.age",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.cppElectionRevoked",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.disabledMonths",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.eiExempt",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.instalmentBasesYearBefore",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.pensionableEarnings",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.pensionableMonths"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "In the projection, taxpayer age is derived from birthDate via withAgeIn(year), payroll CPP/EI deductions (including eiExempt, disabledMonths, pensionable earnings, and pensionable months) are computed by PayrollCalculator and passed through payDeductions or t4Slips, CPT30 revocations are not modelled in the plan, and personal instalment reminders are computed via PersonalTaxEngine.instalmentReminder rather than PersonalTaxRequest.",
+      "reason": "Standalone age shorthands, fallback payroll inputs, CPT30 revocations, and second-preceding-year instalment bases are intentionally omitted from planning's PersonalTaxRequest."
+    },
+    {
+      "id": "planning-personal-tax-unmodelled-taxpayer-items",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.adoptions",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.commissionEmployeeExpenses",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.disabilitySupportsDeduction",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.eligibleTuitionFees",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.employmentExpenses",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.fullTimeStudentOver13Weeks",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.movingExpenses",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.tuitionDesignated",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.usSocialSecurityBenefitsStateTaxed",
+        "com.jagsits.financial.personal.tax.PersonalTaxRequest$Taxpayer.usSocialSecurityStateTaxPaid"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "ProjectionRequest taxpayers have no fields for adoptions, employment/commission expenses, disability supports, moving expenses, adult school attendance/tuition/tuition designations (child dependants compute these in DependantReturns via PersonalTaxEngine), or U.S. state tax on Social Security benefits; standalone callers can still populate them.",
+      "reason": "Standalone-only T1 personal deductions, credits, and U.S. state tax inputs are not modelled on ProjectionRequest taxpayers."
+    },
+    {
+      "id": "planning-t3-slip-unused-boxes",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.personal.tax.T3Slip.capitalGains",
+        "com.jagsits.financial.personal.tax.T3Slip.otherIncome",
+        "com.jagsits.financial.personal.tax.T3Slip.qualifyingPensionIncome"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "In the projection, T3Slip carries trust-designated dividends and foreign non-business income/tax (boxes 49, 23, 25, 34); trust capital gains and other income are booked directly on Taxpayer.trustCapitalGains (Schedule 3 line 17600) and Taxpayer.otherIncome (line 13000), and plan trusts hold no qualifying pension income (box 31).",
+      "reason": "Projection trust payouts pass capital gains and other income via dedicated T1/Schedule 3 lines and do not distribute pension income."
+    }
+  ]
+}

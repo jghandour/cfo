@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.accounts.spousal.nominal.withdrawals": 12500,
+  "years[year=2026].household.taxes.p1.nominal.income.rrspIncome": 10000,
+  "years[year=2026].household.taxes.p2.nominal.income.rrspIncome": 2500,
+  "years[year=2026].household.contributionRoom.p2.nominal.rrsp.overContributionTax": 500,
+  "years[year=2026].nominal.taxWithheld": 2500,
+  "years[year=2027].household.taxes.p2.nominal.income.rrspIncome": 12000
+}

@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 13113.74,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 19836.49,
+  "years[year=2027].household.giftCarryBacks.p1.nominal.gifts": 45323.23,
+  "years[year=2027].household.giftCarryBacks.p1.nominal.refund": 18185.38,
+  "years[year=2027].household.spending.nominal.alex-gift": 90000,
+  "years[year=2027].household.spending.nominal.couple-gift": 10000
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2027].nominal.income": 5121.95,
+  "years[year=2028].nominal.income": 5243.76,
+  "years[year=2027].household.taxes.p1.nominal.netCapitalLossDeduction": 1174.23,
+  "years[year=2027].trusts.family-trust.nominal.tax.netCapitalLoss": 44.56,
+  "years[year=2027].trusts.family-trust.nominal.balanceDueDay.paymentDate": "2028-03-30",
+  "years[year=2026].trusts.family-trust.nominal.investments": 200000,
+  "years[year=2027].trusts.family-trust.nominal.investments": 200000,
+  "years[year=2028].trusts.family-trust.nominal.investments": 200000,
+  "years[year=2028].trusts.family-trust.nominal.tax.netCapitalLosses.2027-12-31": 44.56,
+  "years[year=2026].nominal.income": 5000
+}

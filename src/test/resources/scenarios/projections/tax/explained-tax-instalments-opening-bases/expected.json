@@ -1,0 +1,9 @@
+{
+  "years[year=2026].trace.household[_type=TaxInstalment,personId=p1,date=2026-03-16].amount": 1500,
+  "years[year=2026].trace.household[_type=TaxInstalment,personId=p1,date=2026-06-15].amount": 1500,
+  "years[year=2026].trace.household[_type=TaxInstalment,personId=p1,date=2026-09-15].amount": 3000,
+  "years[year=2026].trace.household[_type=TaxInstalment,personId=p1,date=2026-12-15].amount": 3000,
+  "years[year=2026].trace.household[_type=TaxInstalment,personId=p2,date=2026-03-16].amount": 4000.02,
+  "years[year=2026].trace.household[_type=TaxInstalment,personId=p2,date=2026-12-15].amount": 4000.02,
+  "years[year=2026].nominal.taxInstalments": 25000.08
+}

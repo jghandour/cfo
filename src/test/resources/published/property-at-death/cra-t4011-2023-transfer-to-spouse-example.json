@@ -1,0 +1,46 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "T4011 Preparing Returns for Deceased Persons",
+    "edition": "T4011(E) Rev. 23",
+    "section": "Chapter 4, Deemed proceeds of disposition for depreciable property: Deceased's deemed proceeds – Transfer to spouse or common-law partner, or testamentary spousal or common-law partner trust, Example",
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4011/t4011-23e.pdf",
+    "read": "2026-11-11"
+  },
+  "quote": "A woman had two trucks that were used in her business. The woman died in July 2023, and the will transferred one truck to her husband. Both of the conditions for transfer to a spouse or common-law partner are met. You have the following details: Undepreciated capital cost of the two trucks immediately before death $33,500 Capital cost of transferred truck $22,500 Capital cost of the two trucks $50,000 The deceased's deemed proceeds on the transferred truck are whichever of the following amounts is less: $22,500 $22,500 × $33,500 = $15,075 $50,000 The deemed proceeds are $15,075.",
+  "notes": "The guide gives only the transferred truck's deemed proceeds (s. 70(6)(d)(i)), which no year's table moves, so the request is of 2026, a year the calculator offers. The trucks were used in a business; the request takes their class as a rental's (T776), which changes only the line a recapture or terminal loss goes on, and the guide gives neither. The other truck's value isn't given: it's typed at $15,000, to the estate, and disposed of after the transferred one, as the guide's figure takes the transferred truck's cost amount of the whole class.",
+  "request": {
+    "dateOfDeath": "2026-07-15",
+    "spouse": {},
+    "depreciableClasses": [
+      {
+        "id": "class-10",
+        "classNumber": "10",
+        "undepreciatedCapitalCost": 33500
+      }
+    ],
+    "properties": [
+      {
+        "id": "transferred-truck",
+        "type": "DEPRECIABLE_PROPERTY",
+        "classId": "class-10",
+        "capitalCost": 22500,
+        "fairMarketValue": 20000,
+        "passesTo": "SPOUSE"
+      },
+      {
+        "id": "other-truck",
+        "type": "DEPRECIABLE_PROPERTY",
+        "classId": "class-10",
+        "capitalCost": 27500,
+        "fairMarketValue": 15000
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$15,075",
+      "path": "properties[0].deemedProceeds"
+    }
+  ]
+}

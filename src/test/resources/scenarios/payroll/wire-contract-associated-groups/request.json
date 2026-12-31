@@ -1,0 +1,23 @@
+{
+  "payrollTax": {
+    "establishmentDays": 146,
+    "otherRemuneration": [
+      {
+        "paid": "2026-06-30",
+        "amount": 600000
+      }
+    ],
+    "groups": [
+      {
+        "remuneration": 4600000,
+        "allocated": 400000,
+        "members": [
+          {
+            "remuneration": 4000000,
+            "allocated": 600000
+          }
+        ]
+      }
+    ]
+  }
+}

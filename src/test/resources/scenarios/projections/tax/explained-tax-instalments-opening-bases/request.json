@@ -1,0 +1,60 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 51,
+      "opening": {
+        "netTaxOwing": 9000,
+        "netTaxOwingYearBefore": 6000,
+        "instalmentBases": {
+          "partI": 6000,
+          "partI2": 1000,
+          "provincial": 3000
+        }
+      }
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 51,
+      "instalments": "QUARTERLY",
+      "opening": {
+        "netTaxOwing": 8000,
+        "netTaxOwingYearBefore": 2000,
+        "instalmentBases": {
+          "partI": 10000.02,
+          "partI2": 2000,
+          "provincial": 4000.02
+        }
+      }
+    }
+  ],
+  "supporterIds": [],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 100000,
+      "annualReturnRate": 0
+    }
+  ]
+}

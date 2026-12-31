@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "trusts[0].beneficiaries[0].personId",
+      "message": "is not a recognized field"
+    }
+  ]
+}

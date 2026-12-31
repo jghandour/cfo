@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.accounts.sam-broker.nominal.closing": 110000,
+  "years[year=2027].household.accounts.sam-broker.nominal.realizedGain": 5000,
+  "years[year=2027].household.accounts.sam-broker.nominal.personal.gainAtDeath": 10500,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 15500,
+  "years[year=2027].household.taxes.p1.nominal.taxableCapitalGains": 7750,
+  "years[year=2027].household.taxes.p2.nominal.income.sharesGainOrLoss": 0
+}

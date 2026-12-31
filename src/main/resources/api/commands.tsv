@@ -1,0 +1,99 @@
+accounting-compliance	POST	/api/v1/accounting/compliance	Corporate filings and minute book compliance
+accounting-compliance-years	GET	/api/v1/accounting/compliance/years	Corporate compliance years
+accounting-gifi	POST	/api/v1/accounting/gifi	Generate GIFI Schedules 100 and 125
+accounting-gifi-years	GET	/api/v1/accounting/gifi/years	GIFI statements years
+accounting-reconcile	POST	/api/v1/accounting/reconcile	Reconcile corporate tax return
+accounting-reconcile-years	GET	/api/v1/accounting/reconcile/years	Corporate tax reconciliation years
+books-delete	DELETE	/api/v1/books/{file}	Delete local corporate books
+books-get	GET	/api/v1/books/{file}	Get local corporate books
+books-list	GET	/api/v1/books	Local corporate books
+books-put	PUT	/api/v1/books/{file}	Save local corporate books
+budget-summary	POST	/api/v1/budget/summary	Budget summary
+capital-property	POST	/api/v1/capital-property	Capital property losses
+capital-property-years	GET	/api/v1/capital-property/years	Capital property years
+corporate-association	POST	/api/v1/corporate/association	Related and associated corporations
+corporate-association-years	GET	/api/v1/corporate/association/years	Corporate association years
+corporate-tax	POST	/api/v1/corporate/tax	Corporate tax
+corporate-tax-passive-income	POST	/api/v1/corporate/tax/passive-income	Passive income and the small business limit
+corporate-tax-passive-income-years	GET	/api/v1/corporate/tax/passive-income/years	Passive income years
+corporate-tax-years	GET	/api/v1/corporate/tax/years	Corporate tax years
+estate-income-tax	POST	/api/v1/estate/income-tax	The estate's income tax
+estate-income-tax-years	GET	/api/v1/estate/income-tax/years	Estate income tax years
+estate-probate	POST	/api/v1/estate/probate	Probate
+estate-probate-years	GET	/api/v1/estate/probate/years	Probate years
+estate-property-at-death	POST	/api/v1/estate/property-at-death	Property at death
+estate-property-at-death-years	GET	/api/v1/estate/property-at-death/years	Property at death years
+estate-shares-at-death	POST	/api/v1/estate/shares-at-death	Private shares at death
+estate-shares-at-death-years	GET	/api/v1/estate/shares-at-death/years	Shares at death years
+guide	GET	/api/v1/guide	The guide's sections
+guide-sections	GET	/api/v1/guide/sections/{area}/{section}	A section of the guide
+hst	POST	/api/v1/hst	HST methods
+hst-years	GET	/api/v1/hst/years	HST years
+investment-summary	POST	/api/v1/investment/summary	Portfolio summary
+names	GET	/api/v1/names	Names of codes
+optimizations	POST	/api/v1/optimizations	Plan search
+optimizations-compare	POST	/api/v1/optimizations/compare	Compare optimizer choices
+optimizations-options	POST	/api/v1/optimizations/options	Search options
+optimizations-project	POST	/api/v1/optimizations/project	Project optimizer choices
+optimizations-searches-delete	DELETE	/api/v1/optimizations/searches/{id}	Stop a search
+optimizations-searches-get	GET	/api/v1/optimizations/searches/{id}	Search progress
+optimizations-size	POST	/api/v1/optimizations/size	Search size
+optimizations-sweeps	POST	/api/v1/optimizations/sweeps	Rate sweeps
+payroll	POST	/api/v1/payroll	Payroll
+payroll-years	GET	/api/v1/payroll/years	Payroll years
+personal-benefit-child	POST	/api/v1/personal/benefit/child	Child benefits
+personal-benefit-child-years	GET	/api/v1/personal/benefit/child/years	Child benefits years
+personal-benefit-cpp-estimate	POST	/api/v1/personal/benefit/cpp/estimate	CPP estimate
+personal-benefit-cpp-estimate-years	GET	/api/v1/personal/benefit/cpp/estimate/years	CPP estimate years
+personal-benefit-cpp-statement	POST	/api/v1/personal/benefit/cpp/statement	CPP statement
+personal-benefit-oas-agreements	GET	/api/v1/personal/benefit/oas/agreements	Social security agreements
+personal-benefit-oas-estimate	POST	/api/v1/personal/benefit/oas/estimate	OAS estimate
+personal-benefit-oas-estimate-years	GET	/api/v1/personal/benefit/oas/estimate/years	OAS estimate years
+personal-benefit-oas-gis	POST	/api/v1/personal/benefit/oas/gis	Guaranteed Income Supplement
+personal-benefit-oas-gis-years	GET	/api/v1/personal/benefit/oas/gis/years	GIS years
+personal-benefit-sales-tax-credits	POST	/api/v1/personal/benefit/sales-tax-credits	Sales tax credits
+personal-benefit-sales-tax-credits-years	GET	/api/v1/personal/benefit/sales-tax-credits/years	Sales tax credits years
+personal-corporate-attribution	POST	/api/v1/personal/corporate-attribution	Corporate attribution
+personal-corporate-attribution-years	GET	/api/v1/personal/corporate-attribution/years	Corporate attribution years
+personal-registered-fhsa	POST	/api/v1/personal/registered/fhsa	FHSA room, deduction and excess contributions
+personal-registered-fhsa-years	GET	/api/v1/personal/registered/fhsa/years	FHSA years
+personal-registered-resp	POST	/api/v1/personal/registered/resp	RESP grants, EAP apportionment, excess contributions and AIP tax
+personal-registered-resp-years	GET	/api/v1/personal/registered/resp/years	RESP years
+personal-registered-rrsp	POST	/api/v1/personal/registered/rrsp	RRSP deduction, excess contributions and withdrawals
+personal-registered-rrsp-years	GET	/api/v1/personal/registered/rrsp/years	RRSP years
+personal-registered-tfsa	POST	/api/v1/personal/registered/tfsa	TFSA room and excess contributions
+personal-registered-tfsa-years	GET	/api/v1/personal/registered/tfsa/years	TFSA years
+personal-registered-withdrawal-limits	POST	/api/v1/personal/registered/withdrawal-limits	RRIF and LIF withdrawal limits
+personal-registered-withdrawal-limits-jurisdictions	GET	/api/v1/personal/registered/withdrawal-limits/jurisdictions	Locked-in jurisdictions
+personal-registered-withdrawal-limits-years	GET	/api/v1/personal/registered/withdrawal-limits/years	RRIF and LIF limits years
+personal-shareholder-debts	POST	/api/v1/personal/shareholder-debts	Shareholder debts
+personal-shareholder-debts-years	GET	/api/v1/personal/shareholder-debts/years	Shareholder debts years
+personal-spousal-attribution	POST	/api/v1/personal/spousal-attribution	Spousal attribution
+personal-spousal-attribution-years	GET	/api/v1/personal/spousal-attribution/years	Spousal attribution years
+personal-tax	POST	/api/v1/personal/tax	Personal tax
+personal-tax-marginal-rates	GET	/api/v1/personal/tax/marginal-rates	Marginal tax rates
+personal-tax-years	GET	/api/v1/personal/tax/years	Personal tax years
+personal-tosi	POST	/api/v1/personal/tosi	Tax on split income: exclusions
+personal-tosi-years	GET	/api/v1/personal/tosi/years	TOSI years
+plan-amounts	GET	/api/v1/plan-amounts	Plan amounts
+plans-delete	DELETE	/api/v1/plans/{file}	Delete a local plan
+plans-get	GET	/api/v1/plans/{file}	Get a local plan
+plans-list	GET	/api/v1/plans	Local plans
+plans-put	PUT	/api/v1/plans/{file}	Save a local plan
+projections	POST	/api/v1/projections	Projection
+projections-band-choices	POST	/api/v1/projections/band-choices	Band fill targets
+projections-calculator-requests	POST	/api/v1/projections/calculator-requests	Calculator requests from a plan
+projections-compare	POST	/api/v1/projections/compare	Compare two plans
+projections-input-summary	POST	/api/v1/projections/input-summary	Plan input summary
+projections-provinces	GET	/api/v1/projections/provinces	Plan provinces
+projections-top-ups	GET	/api/v1/projections/top-ups	Income target top-ups
+real-property	POST	/api/v1/real-property	Real property dispositions
+real-property-land-transfer-tax	POST	/api/v1/real-property/land-transfer-tax	Land transfer tax
+real-property-land-transfer-tax-years	GET	/api/v1/real-property/land-transfer-tax/years	Land transfer tax years
+real-property-years	GET	/api/v1/real-property/years	Real property years
+reference-tables	GET	/api/v1/reference/tables	Reference tables
+simulations-stress	POST	/api/v1/simulations/stress	Stress test
+simulations-stress-compare	POST	/api/v1/simulations/stress/compare	Compare one stress case
+simulations-stress-presets	GET	/api/v1/simulations/stress/presets	Stress presets
+simulations-stress-project	POST	/api/v1/simulations/stress/project	Project one stress case
+sources	GET	/api/v1/sources/{operationId}	Amount sources

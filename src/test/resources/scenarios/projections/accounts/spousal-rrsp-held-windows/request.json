@@ -1,0 +1,128 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1960-01-01",
+      "retirementDate": "2025-01-01",
+      "lifeExpectancy": 69
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1962-01-01",
+      "retirementDate": "2025-01-01",
+      "lifeExpectancy": 66
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "y2026",
+        "name": "2026",
+        "amount": {
+          "_type": "FIXED",
+          "value": 900
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-02"
+        },
+        "fromAccountId": "spousal"
+      },
+      {
+        "id": "y2027",
+        "name": "2027",
+        "amount": {
+          "_type": "FIXED",
+          "value": 900
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-03-01"
+        },
+        "fromAccountId": "spousal"
+      },
+      {
+        "id": "y2028",
+        "name": "2028",
+        "amount": {
+          "_type": "FIXED",
+          "value": 900
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2028-03-01"
+        },
+        "fromAccountId": "spousal"
+      }
+    ],
+    "transfers": [
+      {
+        "id": "premium",
+        "name": "Alex's premium to Sam's spousal RRSP",
+        "amount": {
+          "_type": "FIXED",
+          "value": 500
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2028-01-15"
+        },
+        "fromAccountId": "chequing",
+        "toAccountId": "spousal"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 100000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "spousal",
+      "name": "Spousal RRSP",
+      "_type": "SPOUSAL_RRSP",
+      "ownerId": "p2",
+      "contributorId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 10000
+      },
+      "priorContributions": {
+        "2024": 1000
+      }
+    }
+  ],
+  "drawdown": {
+    "sources": [
+      {
+        "_type": "ACCOUNT",
+        "accountId": "chequing"
+      }
+    ],
+    "spousalAttribution": "AVOID"
+  }
+}

@@ -1,0 +1,64 @@
+# Run by hand on main (Actions → Release → Run workflow): the maven-release-plugin. release:prepare tests the release
+# version, commits it, tags it vX.Y.Z and commits the next snapshot, pushing them to main; release:perform builds the
+# tag with the release profile: the jar and the Spring Boot image (Cloud Native Buildpacks). The image stays in the
+# runner's Docker and goes with it; nothing is pushed to a registry yet.
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      releaseVersion:
+        description: 'Release version (empty: the current snapshot without -SNAPSHOT)'
+        required: false
+      developmentVersion:
+        description: 'Next development version (empty: the next patch, as a snapshot)'
+        required: false
+
+# The release commits and the tag are pushed with the RELEASE_TOKEN secret (a fine-grained PAT for the repo admin,
+# which bypasses the branch and tag rulesets).
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          token: ${{ secrets.RELEASE_TOKEN }}
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: oracle
+          java-version: '25'
+          cache: maven
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Commit as GitHub Actions
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+      - name: Release
+        env:
+          RELEASE_VERSION: ${{ inputs.releaseVersion }}
+          DEVELOPMENT_VERSION: ${{ inputs.developmentVersion }}
+        run: |
+          versions=()
+          [ -n "$RELEASE_VERSION" ] && versions+=("-DreleaseVersion=$RELEASE_VERSION")
+          [ -n "$DEVELOPMENT_VERSION" ] && versions+=("-DdevelopmentVersion=$DEVELOPMENT_VERSION")
+          ./mvnw --batch-mode --no-transfer-progress "${versions[@]}" release:prepare release:perform
+
+      - name: Show the image
+        run: docker image ls cfo

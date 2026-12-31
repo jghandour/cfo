@@ -1,0 +1,19 @@
+{
+  "birthDate": "1961-05-15",
+  "source": {
+    "_type": "ESTIMATE",
+    "annualAt65": 12000
+  },
+  "inflationRate": 0,
+  "asOfYear": 2026,
+  "prices": {
+    "base": 2026,
+    "rate": 0,
+    "growth": 0.1
+  },
+  "starts": {
+    "_type": "ONE_START",
+    "firstPayment": "2026-06",
+    "scheduleUntil": "2029-12"
+  }
+}

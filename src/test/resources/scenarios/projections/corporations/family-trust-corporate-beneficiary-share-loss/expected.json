@@ -1,0 +1,12 @@
+{
+  "years[year=2026].trusts.family-trust.nominal.tax.netCapitalLoss": 8653.85,
+  "years[year=2026].corporations.holdco.nominal.tax.netTax": 767,
+  "years[year=2027].corporations.holdco.nominal.tax.netTax": 767,
+  "years[year=2026].trusts.family-trust.nominal.investments": 100000,
+  "years[year=2027].trusts.family-trust.nominal.investments": 100000,
+  "years[year=2027].trusts.family-trust.nominal.tax.netCapitalLosses.2026-12-31": 8653.85,
+  "years[year=2026].corporations.holdco.nominal.tax.taxableIncome": 0,
+  "years[year=2026].trusts.family-trust.nominal.tax.totalIncome": 4000,
+  "years[year=2027].trusts.family-trust.nominal.tax.totalIncome": 4000,
+  "summary.totals.nominal.income": 4000
+}

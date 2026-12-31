@@ -1,0 +1,175 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 51
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kid",
+      "name": "Kid",
+      "birthDate": "2008-07-01"
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "incomes": [
+    {
+      "id": "dividend",
+      "personId": "p1",
+      "_type": "DIVIDEND",
+      "payerId": "holdco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 2000
+      },
+      "frequency": "SINGLE",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-07-01"
+      },
+      "dividendType": "NON_ELIGIBLE"
+    }
+  ],
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true,
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 10
+            }
+          ]
+        },
+        {
+          "holderId": "family-trust",
+          "holdings": [
+            {
+              "shareClassId": "kid-preferred",
+              "shares": 10
+            }
+          ]
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "fund",
+                "name": "Fund",
+                "balance": 100000,
+                "adjustedCostBase": 50000,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        },
+        {
+          "id": "kid-preferred",
+          "_type": "PREFERRED",
+          "paidUpCapital": 10,
+          "redemptionValue": 10
+        }
+      ],
+      "transfers": [
+        {
+          "transferorId": "p1",
+          "date": "2026-03-31",
+          "value": 1000000,
+          "shareClassId": "common",
+          "shares": 10
+        }
+      ],
+      "dividends": [
+        {
+          "id": "to-kid-class",
+          "name": "On the preferred shares",
+          "shareClassId": "kid-preferred",
+          "amount": {
+            "_type": "FIXED",
+            "value": 1000
+          },
+          "type": "NON_ELIGIBLE",
+          "frequency": "SINGLE",
+          "starts": {
+            "_type": "DATE",
+            "date": "2026-06-01"
+          }
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "PARENT",
+      "parentId": "p1",
+      "childId": "kid"
+    }
+  ],
+  "trusts": [
+    {
+      "id": "family-trust",
+      "name": "Family trust",
+      "created": "2025-11-01",
+      "beneficiaries": [
+        {
+          "beneficiaryId": "kid"
+        }
+      ],
+      "allocation": {
+        "_type": "SHARES",
+        "shares": [
+          {
+            "beneficiaryId": "kid",
+            "share": 1
+          }
+        ]
+      }
+    }
+  ]
+}

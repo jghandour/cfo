@@ -1,0 +1,12 @@
+{
+  "years[year=2026].interCorporateLoans.upstream-1.nominal.deductiblePortion": 0,
+  "years[year=2026].interCorporateLoans.upstream-1.nominal.interestIncluded": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule33.taxableCapital": 50000,
+  "years[year=2026].corporations.opco.nominal.tax.schedule33.investmentAllowance": 50000,
+  "years[year=2026].corporations.opco.nominal.netAssets": 100000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule33.additions": 50000,
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 100000,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule33.taxableCapital": 50000,
+  "years[year=2027].corporations.opco.nominal.tax.schedule33.investmentAllowance": 50000,
+  "years[year=2027].corporations.opco.nominal.netAssets": 100000
+}

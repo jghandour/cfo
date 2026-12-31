@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.accounts.joint-investments.nominal.withdrawals": 102448.96,
+  "years[year=2026].household.taxes.p2.nominal.income.sharesGainOrLoss": 21224.48,
+  "years[year=2026].household.taxes.p2.nominal.taxableCapitalGains": 10612.24,
+  "years[year=2026].household.taxes.p2.nominal.taxableIncome": 10612.24,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.federalTax": 4789.21,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.provincial.tax": 2979.47,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.taxableCapitalGains": 14512.76,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.taxableIncome": 14512.76,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.totalTax": 7768.68,
+  "summary.milestones[type=END_OF_PLAN].nominal.familyShares": 102481.32
+}

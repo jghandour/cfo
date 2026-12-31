@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.accounts.resp.nominal.closing": 0,
+  "years[year=2026].household.accounts.resp.nominal.deposits": 2500,
+  "years[year=2026].household.accounts.resp.nominal.withdrawals": 2500,
+  "years[year=2027].household.accounts.resp.nominal.closing": 1200,
+  "years[year=2028].household.accounts.resp.nominal.closing": 1200
+}

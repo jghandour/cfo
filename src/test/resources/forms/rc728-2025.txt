@@ -1,0 +1,245 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/rc728/rc728-25e.pdf
+Form: RC728
+Version: RC728 E (25)
+Downloaded: 2026-12-01
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+2025 First Home Savings Account (FHSA) Return
+Protected B
+when completed
+Fill out this return if you have taxes payable on your excess FHSA amount, or on non-qualified investments, prohibited investments, or advantages in relation to
+your FHSAs. Before filling out this return, go to the sections "Important information" and "Definitions" on pages 2 to 4. Fill out all parts of Step 2 that apply to you.
+Report all amounts in Canadian dollars. In all cases, you must send the documentation to support all transactions.
+Step 1: Taxpayer identification
+Last name First name and initials Social insurance number (SIN)
+Address City Province/Territory/State
+Postal or ZIP code Country (if other than Canada) Telephone number
+Step 2: Calculating the amount of tax you have to pay
+Part A – Tax payable on excess FHSA amounts
+Note
+Before filling out this part, fill out Form RC728-SCH-A, Schedule A – 2025 Excess FHSA Amounts to determine the total of the excess FHSA
+amounts and enter the total on line 1 below.
+Tax on Excess FHSA amounts (Enter the total from line 13 of Section 3 from Schedule A)
+Report this amount on line A of Part E = $
+1
+Part B – Tax payable on non-qualified investments
+Fill out this part, if at any time in the calendar year, your FHSA trust acquired a non-qualified investment or a previously acquired qualified investment became
+non-qualified. If the investment is both a non-qualified investment and a prohibited investment, fill out Part C only.
+Date non-qualified investment was
+acquired or when a previously
+acquired qualified investment became
+non-qualified
+Number of shares
+or units Full description of investment
+Fair market value (FMV) at
+time of acquisition or when
+it became non-qualified
++
+Total FMV of the non-qualified investments = $
+Rate × 50%
+Multiply line 1 by line 2.
+Tax on non-qualified investments (report this amount on line B of Part E)= $
+1
+2
+3
+Note
+pages 2 and 3 of this return.
+If you disposed of a non-qualified investment, you may be entitled to a refund of taxes paid. For more information, go to the Important Information section on
+Part C – Tax payable on prohibited investments
+Fill out this part, if any time in the calendar year, your FHSA trust acquired a prohibited investment or a previously acquired investment became prohibited.
+Date prohibited investment was
+acquired or previously acquired
+investment became prohibited
+Number of shares
+or units Full description of investment
+Fair market value (FMV) at
+the time of acquisition or
+when it became prohibited
++
+Total FMV of the prohibited investments= $
+Rate × 50%
+Multiply line 1 by line 2.
+Tax on prohibited investments (report this amount on line C of Part E) = $
+Note
+and 3 of this return.
+If you disposed of a prohibited investment, you may be entitled to a refund of taxes paid. For more information, go to Important Information section on pages 2
+1
+2
+3
+RC728 E (25) (Ce formulaire est disponible en français.) Page 1 of 4
+
+=== page 2
+Protected B when completed
+Part D – Tax on advantages
+Fill out this part if you, or a person not dealing at arm's length with you (including the FHSA itself) were provided with, an advantage in relation to the FHSA
+during the calendar year.
+FHSA contract number – specify the advantage provided
+Fair market value (FMV) of
+the benefit or amount of
+loan or debt or the amount
+of registered plan strip
++
+Total of all amounts.
+Tax on advantages (report this amount on Line D of Part E)= $
+1
+Part E – Summary of taxes due
+Tax on excess FHSA amounts (line 1 of Part A) $
+Tax on non-qualified investments (line 3 of Part B) Tax on prohibited investments (line 3 of Part C) Tax on advantages (line 1 of Part D) Add lines A to D + $
++ $
++ $
+= $
+Total tax payable. This is your balance owing= $
+Minus: allowable refund of tax on non-qualified and/or prohibited investments– $
+A
+B
+C
+D
+E
+F
+G
+Step 3: Certification
+I certify that the information given on this return is correct and complete.
+Signature of taxpayer or authorized representative It is a serious offence to make a false return.
+Date (YYYYMMDD) Telephone number
+For professional tax preparers only
+Name
+Address City Province/Territory/State
+Postal or ZIP code Country (if other than Canada) Telephone number
+Personal information (including the SIN) is collected and used to administer or enforce the Income Tax Act and related programs and activities including
+administering tax, benefits, audit, compliance, and collection. The information collected may be disclosed to other federal, provincial, territorial, aboriginal,
+or foreign government institutions to the extent authorized by law. Failure to provide this information may result in paying interest or penalties, or in other
+actions. Under the Privacy Act, individuals have a right of protection, access to and correction of their personal information, and to file a complaint with the
+Privacy Commissioner of Canada regarding the handling of their personal information. Refer to Personal Information Bank CRA PPU 005 on Info Source
+at canada.ca/cra-info-source.
+Important information
+Filing due date
+If you are subject to FHSA taxes (Part XI.01) at any time during the year, you must file this return and pay the balance owing no later than June 30 after the end
+of the year in which there are FHSA taxes payable.
+When an individual dies before the due date of an FHSA return, both the filing and the balance due dates will be the later of:
+• June 30
+• 6 months after the date of death
+Exception to the due date
+When a due date falls on a Saturday, Sunday, or public holiday recognized by the Canada Revenue Agency (CRA), an exception to the due date will apply.
+For more information, go to canada.ca/filing-due-dates.
+My Payment
+My Payment is a self-service option that allows individuals and businesses to make payments online from an account at a participating Canadian financial
+institution. For more information, go to canada.ca/cra-my-payment.
+RC728 E (25) Page 2 of 4
+
+=== page 3
+Penalties
+If you file your return after the due date, you will be charged a late-filing penalty. The penalty is 5% of the balance owing plus 1% of the balance owing for each
+full month that the return is late, up to a maximum of 12 months.
+Interest
+If you have a balance owing, you will be charged compound daily interest starting July 1 of the year following the end of the calendar year. This includes any
+balance owing if the CRA reassesses your return. In addition, you will be charged interest on the penalties defined above, starting the day after your return is due.
+Refund of taxes paid on non-qualified or prohibited investments
+You may be entitled to a refund of the 50% tax on non-qualified or prohibited investments if the investment was disposed of, or ceased to be a non-qualified or
+prohibited investment, before the end of the calendar year after the year in which the tax arose (or such later time as is permitted by the Minister of National
+Revenue). However, no refund will be issued if it is reasonable to expect that you knew, or should have known, that the investment was or would become a
+non-qualified or a prohibited investment.
+The refund applies to the 50% tax on non-qualified or prohibited investments but not the 100% tax on advantages.
+Note
+If the 50% tax on non-qualified or prohibited investments and the entitlement to the refund of that tax arose in the same calendar year, then
+a remittance of the tax is not required. For example, no remittance of tax would be required if an FHSA trust acquired and disposed of a
+non-qualified investment in the same calendar year.
+How to claim a refund
+To claim a refund, you must:
+• send your request in writing
+• include appropriate documents detailing the information relating to the acquisition and disposition of the non-qualified or prohibited property.
+The documents must contain the following:
+– name and description of the property
+– number of shares or units
+– date the property was acquired or became non-qualified or prohibited property
+– date of the disposition or the date that the property became qualified or ceased to be prohibited
+You can attach the written request and the supporting documents to this return.
+If the disposition took place in the same year as the acquisition, enter the refundable amount on Line F in Step 2, Part E of this return, and attach the documents to
+the return.
+For more information about refund of taxes paid on non-qualified or prohibited investments, go to canada.ca/investments-fhsa.
+Where to send
+Send the completed form and any supporting documents to one of the following tax centres:
+Using your CRA account
+Submit documents related to the FHSA under the Savings and pensions topic. For more information, go to canada.ca/cra-submit-documents-online.
+By mail
+If your residential address is based in Ontario, Prince Edward Island, Newfoundland and Labrador, Yukon, Nunavut, Northwest Territories and the following
+Quebec cities: Montréal, Québec City, Laval, Sherbrooke, Gatineau, and Longueuil;
+Send the completed return and any supporting documents to:
+Canada Revenue Agency
+Sudbury Tax Centre
+FHSA Processing Unit
+Unit Post Office Box 20000, Station A
+Sudbury ON P3A 5C1
+If your residential address is based in Manitoba, Saskatchewan, Alberta, British Columbia, Nova Scotia, New Brunswick and the remaining areas of the province
+of Quebec not listed under the Sudbury Tax Centre;
+Send the completed return and any supporting documents to:
+Canada Revenue Agency
+Winnipeg Tax Centre
+FHSA Processing Unit
+Post Office Box 14000, Station Main
+Winnipeg MB R3C 3M2
+By fax
+Send the completed return and any supporting documents to the FHSA Processing Unit at 418-566-6335.
+If you need more information
+To get a list of all your FHSA transactions, you can go to your CRA account at canada.ca/cra-sign-in-services or contact your FHSA issuer.
+For more information about FHSA, go to canada.ca/fhsa or call our individual tax enquiries line at 1-800-959-8281. To get our forms or publications, go to
+canada.ca/cra-forms-publications or call our individual tax enquiries line at 1-800-959-8281.
+RC728 E (25) Page 3 of 4
+
+=== page 4
+Definitions
+Advantage – An advantage is any benefit, or debt that is conditional on the existence of the FHSA, subject to certain exceptions for normal investment activities
+and conventional incentive programs.
+An advantage also includes any benefit that is an increase in the total fair market value (FMV) of the property of the FHSA that is reasonably attributable to any
+one of the following:
+• a transaction or an event (or a series) that would not have occurred in a normal commercial or investment context between arm's length parties acting
+prudently, knowledgeably, and willingly, and one of the main purposes of which is to benefit from the tax-exempt status of the FHSA
+• a payment received in substitution for a payment for services rendered by the holder (or non-arm's length person) or for a return on investment on
+non-registered property
+• a swap transaction
+• a specified non-qualified investment income that has not been paid from the FHSA within 90 days of the holder receiving a notice from CRA requiring removal
+An advantage also includes a registered plan strip, or any benefit that is income or a capital gain that is reasonably attributable to one of the following:
+• a prohibited investment
+• an artificial diversion of an amount away from the FHSA
+For more information on advantages, go to Income Tax Folio S3-F10-C3, Advantages – RRSPs, RESPs, RRIFs, RDSPs, FHSAs and TFSAs.
+Arm's length – refers to a relationship or a transaction between unrelated persons who act in their own separate interests. An arm's length transaction is
+generally a transaction that reflects ordinary commercial dealings between parties acting in their own separate interests.
+For more information on arm's length, go to Income Tax Folio S1-F5-C1, Related Persons and Dealing at Arm's Length.
+Fair market value (FMV) – generally considered to mean the highest price expressed in terms of money that can be obtained in an open and unrestricted market
+between informed and prudent parties, who are dealing at arm's length, and under no compulsion to buy or sell.
+For more information on the valuation of securities of closely-held corporations, go to Information Circular IC89-3, Policy Statement on Business Equity Valuations.
+Full description of investment – The full description of investment includes the type, the name, the class of the investment, and the face value and maturity
+date of debt obligations.
+Non-arm's length – generally refers to a relationship or transaction between persons who are related to each other. However, a non-arms length relationship
+might also exist between unrelated individuals, partnerships, or corporations, depending on the circumstances. For more information, refer to the definition of
+Arm's length.
+For more information on non-arm's length, go to Income Tax Folio S1-F5-C1, Related Persons and Dealing at Arm's Length.
+Non-qualified investment – Any property that is not a qualified investment for the FHSA set up as a trust. For more information on non-qualified investments,
+go to Income Tax Folio S3-F10-C1, Qualified Investments – RRSPs, RESPs, RRIFs, RDSPs, FHSAs and TFSAs.
+Prohibited investment – this is property to which the FHSA holder is closely connected, and includes any of the following:
+• a debt of the holder
+• a debt or share of, or an interest in, a corporation, trust, or partnership in which the holder has a significant interest (generally a 10% or greater interest, taking
+into account non-arm's length holdings)
+• a debt or share of, or an interest in, a corporation, trust, or partnership with which the holder does not deal at arm's length
+A prohibited investment does not include a mortgage loan that is insured by the Canada Mortgage and Housing Corporation or by an approved private insurer.
+It also does not include certain investment funds and certain widely held investments which reflect a low risk of self-dealing.
+For more information on prohibited investments, go to Income Tax Folio S3-F10-C2, Prohibited Investments – RRSPs, RESPs, RRIFs, RDSPs, FHSAs and TFSAs.
+Qualified investment – an investment in properties (except real property), including money, guaranteed investment certificates, Canada savings bonds and
+provincial savings bonds, mutual funds, and most securities listed on a designated stock exchange. The types of investments that qualify for FHSAs are generally
+similar to those that qualify for RRSPs.
+For more information on qualified investments, go to Income Tax Folio S3-F10-C1, Qualified Investments – RRSPs, RESPs, RRIFs, RDSPs, FHSAs and TFSAs.
+Registered plan strip – the amount of a reduction in the FMV of the property of the FHSA, if the value is reduced as part of a transaction or event (or series) for
+which one of the main purposes is to enable the FHSA holder (or non-arm's length person) to obtain a benefit in respect of the property of the FHSA, or to obtain
+a benefit as a result of the reduction. Exceptions are provided for plan distributions that are included in income, or specifically excluded from income (such as a
+tax-deferred transfer between plans).
+For more information on a registered plan strip, go to Income Tax Folio S3-F10-C3, Advantages – RRSPs, RESPs, RRIFs, RDSPs, FHSAs and TFSAs.
+Specified non-qualified investment income – any income (excluding the dividend gross-up) or a capital gain that is reasonably attributable, directly or
+indirectly, to an amount that is taxable for any FHSA of the holder (for example, subsequent generation income earned on non-qualified investment income
+or on income from a business carried on by an FHSA).
+Swap transaction – this is any transfer of property between the FHSA and its holder (or non-arm's length person). Exceptions are provided for contributions
+to and distributions from the plan, purchase and sale transactions between an individual's two plans with the same tax attributes and transactions relating to
+insured mortgages.
+For more information on swap transactions, go to Income Tax Folio S3-F10-C3, Advantages – RRSPs, RESPs, RRIFs, RDSPs, FHSAs and TFSAs.
+RC728 E (25) Page 4 of 4

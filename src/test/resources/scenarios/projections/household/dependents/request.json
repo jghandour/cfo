@@ -1,0 +1,42 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1980-01-01",
+      "retirementDate": "2026-06-30",
+      "lifeExpectancy": 47
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kid1",
+      "name": "Kid 1",
+      "birthDate": "2015-03-01"
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kid2",
+      "name": "Kid 2",
+      "birthDate": "2027-05-01"
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.charitableGiftsByWill": 60000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 40000,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.actualDividends": 40000,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.taxableIncome": 46000,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.donationsClaimed": 12737.59,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.totalTax": 0,
+  "summary.estates[nominal.personId=p1].nominal.sharesEstateTax": 0
+}

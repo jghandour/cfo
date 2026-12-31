@@ -1,0 +1,54 @@
+{
+  "sales": 500000,
+  "businessType": "SERVICES",
+  "taxableExpenses": 600000,
+  "capitalPurchases": 3000000,
+  "priorSupplies": 500000,
+  "priorPurchases": 1000000,
+  "months": [
+    {
+      "sales": 125000,
+      "taxableExpenses": 500000,
+      "capitalPurchases": 2500000
+    },
+    {
+      "sales": 0
+    },
+    {
+      "sales": 0
+    },
+    {
+      "sales": 125000,
+      "taxableExpenses": 33333.33,
+      "capitalPurchases": 166666.66
+    },
+    {
+      "sales": 0
+    },
+    {
+      "sales": 0
+    },
+    {
+      "sales": 125000,
+      "taxableExpenses": 33333.33,
+      "capitalPurchases": 166666.66
+    },
+    {
+      "sales": 0
+    },
+    {
+      "sales": 0
+    },
+    {
+      "sales": 125000,
+      "taxableExpenses": 33333.34,
+      "capitalPurchases": 166666.68
+    },
+    {
+      "sales": 0
+    },
+    {
+      "sales": 0
+    }
+  ]
+}

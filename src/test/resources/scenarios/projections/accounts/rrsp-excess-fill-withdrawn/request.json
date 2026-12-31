@@ -1,0 +1,103 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 61,
+      "opening": {
+        "tfsaRoom": -5000
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "contribution",
+        "name": "RRSP contribution",
+        "amount": {
+          "_type": "FIXED",
+          "value": 12000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-02-01"
+        },
+        "fromAccountId": "savings",
+        "toAccountId": "rrsp"
+      }
+    ]
+  },
+  "drawdown": {
+    "incomeTargets": [
+      {
+        "id": "target-1",
+        "personId": "p1",
+        "ends": {
+          "_type": "AGE",
+          "personId": "p1",
+          "age": 61
+        },
+        "floor": {
+          "_type": "FIXED",
+          "value": 30000
+        },
+        "sources": [
+          {
+            "_type": "ACCOUNT",
+            "accountId": "rrsp"
+          }
+        ]
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 10000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "savings",
+      "name": "Savings",
+      "_type": "SAVINGS",
+      "ownerId": "p1",
+      "balance": 12000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "rrsp",
+      "name": "RRSP",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 100000
+      }
+    },
+    {
+      "id": "tfsa",
+      "name": "TFSA",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 20000
+      }
+    }
+  ]
+}

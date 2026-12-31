@@ -1,0 +1,110 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1961-06-15",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 68
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0.02,
+    "wageGrowthRate": 0.02,
+    "shelterRate": 0.02
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "living",
+        "name": "Living",
+        "group": "Essentials",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        }
+      },
+      {
+        "id": "health",
+        "name": "Health",
+        "group": "Essentials",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000,
+          "growth": {
+            "_type": "RATE",
+            "rate": 0.04
+          }
+        }
+      },
+      {
+        "id": "mortgage",
+        "name": "Mortgage",
+        "group": "Housing",
+        "notes": "Fixed rate; paid off at 66",
+        "amount": {
+          "_type": "FIXED",
+          "value": 12000,
+          "growth": {
+            "_type": "NONE"
+          }
+        },
+        "schedule": [
+          {
+            "fromAge": 0,
+            "toAge": 66,
+            "factor": 1
+          }
+        ]
+      },
+      {
+        "id": "travel",
+        "name": "Travel",
+        "group": "Lifestyle",
+        "amount": {
+          "_type": "FIXED",
+          "value": 5000
+        },
+        "schedule": [
+          {
+            "fromAge": 65,
+            "toAge": 66,
+            "factor": 1
+          },
+          {
+            "fromAge": 67,
+            "toAge": 68,
+            "factor": 0.5
+          }
+        ]
+      },
+      {
+        "id": "car",
+        "name": "Car",
+        "group": "Transportation",
+        "amount": {
+          "_type": "FIXED",
+          "value": 20000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2028-06-01"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ]
+}

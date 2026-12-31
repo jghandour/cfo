@@ -1,0 +1,37 @@
+{
+  "year": 2026,
+  "finalReturns": {
+    "people": [
+      {
+        "dateOfDeath": "2026-06-15",
+        "id": "p1",
+        "name": "Alex",
+        "age": 80,
+        "otherIncome": 300000
+      }
+    ]
+  },
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "taxYearEnd": "2026-12-31",
+      "windUp": {
+        "cash": 100000,
+        "paidUpCapital": 100
+      }
+    }
+  ],
+  "holdings": [
+    {
+      "holderId": "p1",
+      "corporationId": "opco",
+      "sharesAdjustedCostBase": 100,
+      "pipeline": {
+        "purchaserCorporationId": "newco",
+        "distributedOnWindingUp": false,
+        "outlaysAndExpenses": 2000
+      }
+    }
+  ]
+}

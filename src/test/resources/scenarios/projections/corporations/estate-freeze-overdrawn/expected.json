@@ -1,0 +1,10 @@
+{
+  "years[year=2026].nominal.sharesFinalReturnTax": 0,
+  "years[year=2027].nominal.sharesFinalReturnTax": 0,
+  "years[year=2027].corporations.holdco.nominal.paidUpCapitalReturned": 100,
+  "years[year=2027].corporations.holdco.nominal.accounts.holdco-chequing.deposits": 100,
+  "years[year=2026].corporations.holdco.nominal.cash": 200000,
+  "years[year=2027].corporations.holdco.nominal.freeze.redeemed": 10000,
+  "summary.freezes[nominal.corporationId=holdco].nominal.redeemed": 10000,
+  "summary.freezes[nominal.corporationId=holdco].nominal.freezors.p1.redeemed": 10000
+}

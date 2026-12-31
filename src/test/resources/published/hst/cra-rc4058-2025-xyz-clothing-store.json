@@ -1,0 +1,47 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4058, Quick Method of Accounting for GST/HST",
+    "edition": "RC4058(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4058/quick-method-accounting-gst-hst.html",
+    "read": "2026-11-01",
+    "section": "Duration of this election: \"Example\" (XYZ Clothing Store)"
+  },
+  "quote": "| Quarters ending | Amount | March 31, 2024 | $92,000 | June 30, 2024 | $98,000 | September 30, 2024 | $103,000 | December 31, 2024 | $123,000 | Total sales for fiscal year ended December 31, 2024 | $ 416,000 XYZ Clothing Store is a quarterly filer and used the quick method throughout 2024. To see how long its election would stay in effect, the store had to review its taxable sales (including the GST/HST) for the previous fiscal year. Since its worldwide taxable sales for 2024 were more than $400,000, it had to stop using the quick method at the end of the first fiscal quarter of 2025. This means it had to start calculating its GST/HST remittance using the regular method on April 1, 2025.",
+  "request": {
+    "sales": 0,
+    "priorRevenue": 416000,
+    "priorYearDays": 366,
+    "priorPeriod": "QUARTERLY",
+    "fiscalYearStart": "2025-01-01",
+    "quickElectionDay": "2024-01-01"
+  },
+  "expected": [
+    {
+      "as": "$ 416,000",
+      "path": "quickMethodElection.totalThresholdAmount",
+      "value": "416000",
+      "sourceMethod": {
+        "engine": "414863.39",
+        "method": "RC4058 compares 2024's sales with $400,000 as they are; s. 2(3)(a) annualizes them by the threshold period's 366 days: $416,000 × 365 / 366 = $414,863.39, still over.",
+        "provision": "Streamlined Accounting (GST/HST) Regulations s. 2(3)(a): \"(A + B) × (365 / C) ... C is the number of days in the threshold period\"; s. 15(3)(b): the threshold period of an election in effect at the year's start is \"the fiscal year of the registrant immediately preceding the particular fiscal year\"."
+      }
+    },
+    {
+      "as": "at the end of the first fiscal quarter of 2025",
+      "path": "quick.lastQuarter",
+      "value": 1
+    },
+    {
+      "as": "at the end of the first fiscal quarter of 2025",
+      "path": "quickMethodElection.lastDay",
+      "value": "2025-03-31"
+    },
+    {
+      "as": "more than $400,000",
+      "path": "quick.inEffectNextYear",
+      "value": false
+    }
+  ],
+  "notes": "A store in Winnipeg, Manitoba: s. 15(3)(b) and 16(2)(c) are federal and name no province, and no figure expected depends on one, so the request leaves the province to its default; its 2025 sales aren't given (none taken). Its election is taken as in effect since 2024's first day, 2024 being 366 days."
+}

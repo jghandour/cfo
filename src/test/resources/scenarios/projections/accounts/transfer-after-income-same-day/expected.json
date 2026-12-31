@@ -1,0 +1,6 @@
+{
+  "years[year=2026].household.accounts.chequing.nominal.deposits": 5000,
+  "years[year=2026].household.accounts.chequing.nominal.withdrawals": 5000,
+  "years[year=2026].household.accounts.savings.nominal.closing": 5000,
+  "years[year=2026].nominal.netWorth.household": 5000
+}

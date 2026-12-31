@@ -1,0 +1,7 @@
+{
+  "years[year=2027].household.governmentPensions.p1.nominal.gis.base": 5708.04,
+  "years[year=2027].household.governmentPensions.p1.nominal.gis.topUp": 1062.72,
+  "years[year=2028].household.governmentPensions.p1.nominal.gis.base": 11416.08,
+  "years[year=2028].household.governmentPensions.p1.nominal.gis.topUp": 2125.44,
+  "summary.estates[nominal.personId=p1].nominal.probate.provincial.returnDue.paymentDate": "2030-07-02"
+}

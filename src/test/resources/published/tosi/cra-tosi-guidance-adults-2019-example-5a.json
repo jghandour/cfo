@@ -1,0 +1,86 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Guidance on the application of the split income rules for adults",
+    "edition": "page modified 2019-07-10",
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults.html",
+    "read": "2026-11-11",
+    "section": "Examples, Example 5A: Dividends paid to an adult under age 25"
+  },
+  "notes": [
+    "The guidance gives no year and no amounts: each case is of 2026, a year the calculator offers (s. 120.4 has read the same for these rules since 2018 and reads no yearly figure for them), and each dividend is a fictional $10,000, grossed up.",
+    "The guidance wrote of the December 2017 proposals before Royal Assent; enacted, s. 120.4(1) says 'attained the age of 24 years before the year' for its 'age 25 or over' and 'attained the age of 17 years but not 24' for its 'between the age of 18 and 24', and (1.1)(c)(i) 'attained the age of 64 years before the year' for 'over 65'. Each age is typed as the person's age at the end of 2026 (born June 15).",
+    "Its general assumption, that each amount 'would otherwise be split income from a Related Business', is typed as each corporation carrying on a business (carriesOnBusiness) with a source individual owning 10% or more of its value or actively engaged in it; a shareholder's part the guidance doesn't give is typed and said so.",
+    "A trust's distribution of a corporation's dividend, designated under s. 104(19), is a taxable dividend on the trust's shares: typed as the corporation's dividend to a beneficiary with no shares of their own (votes and value nil), as the projection asks it (docs/model/trusts.md)."
+  ],
+  "cases": [
+    {
+      "name": "child",
+      "quote": "The following examples are intended to provide general guidance on how the Agency intends to administer the different Excluded Amounts. The examples assume that all of the taxpayers are residents of Canada at all relevant times and that the amounts received by the individual would otherwise be split income from a Related Business unless the payment is of an Excluded Amount. It is also assumed in the examples that, unless otherwise stated, shares of a corporation were not acquired as a consequence of the death of a person, and individuals between the age of 18 and 24 did not otherwise make a capital contribution to the Related Business with Arm’s Length Capital. Where relevant, the examples indicate where the payment could be considered more than one kind of Excluded Amounts but such additional comments are generally for illustrative purposes only and may depend on a review of the facts and circumstances of the particular case. Example 5A: Dividends paid to an adult under age 25 Facts - Child is age 20 and is a full-time student. - Child works in the family business’ warehouse operated by Opco as a summer job (on a full-time basis in May, June, July and August) while attending university. Child works 600 hours during the taxation year. - The shareholders of Opco are Parent and Family Trust, a discretionary trust for the benefit of Child and his family. Parent controls Opco. Family Trust owns a separate class of Opco shares. - Opco pays a dividend to Family Trust which is then distributed to Child. Child includes the amount of the distribution in computing his income. - The amount of the distribution received by Child is similar to the salary paid to another Opco employee doing comparable work prorated for the time worked by Child. Conclusion The Proposals will apply to the distribution received by Child from the Family Trust. The distribution received by Child will be subject to the higher tax on split income. Explanation The distribution received by Child from Family Trust will be split income unless it is an Excluded Amount. In the circumstances, the distribution will not be an Excluded Amount. Child is between the ages of 18 to 24. The distribution will not be received from an Excluded Business in respect of Child as Child is not Actively Engaged in the activities of the business. This is because Child works in the business less than an average of 20 hours per week during the taxation year; and the part-time work is not sufficiently regular, continuous or substantial based on the facts and circumstances. As well, because Child has never contributed property in support of Opco’s business, the distribution will not be a Safe harbour Capital Return, or a Reasonable Return on contributions of Arm’s Length Capital of Child.",
+      "notes": [
+        "The shareholders of Opco are Parent and the Family Trust: Parent's part isn't given, typed at half. Grandchild 1 is Parent's grandchild (related, s. 251(6)(a): a descendant); Child in Example 5A is Parent's child. Each gets the trust's distribution of Opco's dividend, the same as prorated pay for the work.",
+        "Parent controls Opco; the Family Trust owns a separate class.",
+        "Child works 600 hours in the year (full-time in May to August), the business operating throughout: 600 / (365 / 7) = 11.51 hours a week on average.",
+        "Child is 20, a full-time student, and never contributed property."
+      ],
+      "request": {
+        "year": 2026,
+        "individual": {
+          "id": "child",
+          "birthDate": "2006-06-15",
+          "sourceIndividuals": [
+            "parent"
+          ],
+          "holdings": [
+            {
+              "corporationId": "opco",
+              "averageWeeklyHours": 11.51,
+              "votes": 0,
+              "value": 0
+            }
+          ],
+          "fullTimeStudent": true
+        },
+        "corporations": [
+          {
+            "id": "opco",
+            "servicesIncome": false,
+            "professionalCorporation": false,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": true,
+            "shareholders": [
+              {
+                "personId": "parent",
+                "value": 0.5
+              }
+            ]
+          }
+        ],
+        "dividends": [
+          {
+            "corporationId": "opco",
+            "taxableAmount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/dividends/0/excluded",
+          "quoted": "The distribution received by Child will be subject to the higher tax on split income.",
+          "value": false
+        },
+        {
+          "path": "/dividends/0/exclusion",
+          "quoted": "The distribution received by Child will be subject to the higher tax on split income.",
+          "value": null
+        },
+        {
+          "path": "/splitIncome",
+          "quoted": "The distribution received by Child will be subject to the higher tax on split income.",
+          "value": 10000,
+          "reads": "the whole dividend typed: the source gives no amount"
+        }
+      ]
+    }
+  ]
+}

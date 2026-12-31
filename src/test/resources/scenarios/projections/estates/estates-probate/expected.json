@@ -1,0 +1,7 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.primaryWill": 400000,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 5250,
+  "years[year=2027].household.accounts.rrsp-sam.nominal.closing": 50000,
+  "summary.estates[nominal.personId=p2].nominal.outsideEstate": 80000,
+  "summary.estates[nominal.personId=p2].nominal.probate.tax": 13350
+}

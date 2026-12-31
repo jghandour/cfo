@@ -1,0 +1,45 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "The capital cost limits for passenger vehicles: the amount prescribed for ITA s. 13(7)(g) (Income Tax Regulations s. 7307(1)(b), A) and, for a zero-emission passenger vehicle, s. 13(7)(i) (s. 7307(1.1), A), each before the federal and provincial sales taxes, which the prescribed amount adds (B: the tax on A). Each applies to a vehicle acquired from its date; the HST calculator takes each vehicle's by the year it was acquired (the zero-emission limit from March 19, 2019 that year's: a zero-emission vehicle is one acquired after March 18, 2019, ITA s. 248(1)).",
+      "ETA s. 201 deems the tax on a passenger vehicle, for its input tax credit, the lesser of the tax payable and the tax on the limit before tax (the regular and quick methods); the Streamlined Accounting (GST/HST) Regulations s. 21.3(4) leaves out of the simplified method's credit its deemed tax over the factor on the prescribed amount with tax, the same credit. A cost before tax over A is a cost with tax over A + B at the same rate."
+    ],
+    "capitalCostLimits": "s. 7307(1)(a): $24,000 after August 1989 and before 1991; (b) A: $24,000 before 1997, $25,000 in 1997, $26,000 in 1998 and 1999, $27,000 in 2000, then as listed.",
+    "zeroEmissionVehicleLastYear": "ITA s. 248(1) \"zero-emission vehicle\" (b): acquired after March 18, 2019 and before 2034 (last acquisition year 2033)."
+  },
+  "capitalCostLimits": [
+    {"from": "1989-09-01", "amount": 24000},
+    {"from": "1997-01-01", "amount": 25000},
+    {"from": "1998-01-01", "amount": 26000},
+    {"from": "2000-01-01", "amount": 27000},
+    {"from": "2001-01-01", "amount": 30000},
+    {"from": "2022-01-01", "amount": 34000},
+    {"from": "2023-01-01", "amount": 36000},
+    {"from": "2024-01-01", "amount": 37000},
+    {"from": "2025-01-01", "amount": 38000}
+  ],
+  "zeroEmissionCapitalCostLimits": [
+    {"from": "2019-03-19", "amount": 55000},
+    {"from": "2022-01-01", "amount": 59000},
+    {"from": "2023-01-01", "amount": 61000}
+  ],
+  "zeroEmissionVehicleLastYear": 2033,
+  "sources": [
+    {
+      "name": "Income Tax Regulations, s. 7307 (the prescribed amounts)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7307.html",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Income Tax Act, s. 13(7)(g) to (i) and 248(1) \"zero-emission vehicle\"",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-13.html",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Excise Tax Act, s. 201 (value of passenger vehicle)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/E-15/section-201.html",
+      "retrieved": "2026-10-29"
+    }
+  ]
+}

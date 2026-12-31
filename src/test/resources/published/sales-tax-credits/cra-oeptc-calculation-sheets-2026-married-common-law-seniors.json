@@ -1,0 +1,68 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "2026 Ontario Energy and Property Tax Credit (OEPTC) calculation sheets",
+    "edition": "2026 benefit year (July 2026 to June 2027), page details 2026-07-30",
+    "section": "Calculation sheet for married or common law seniors who have or do not have children",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-energy-property-tax-credit-oeptc-calculation-sheets/2026-ontario-energy-property-tax-credit-calculation-sheets/2026-ontario-energy-property-tax-credit-married-common-law-seniors-no-children.html",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "A couple married throughout, $8,000 of property tax for 2025, $50,000 of income, all the individual's.",
+    "The second case's individual is 45 and the spouse 70: the spouse applies for the household, the response the individual's with the spouse's credit in it (paid to the spouse).",
+    "The request's residence (rent, propertyTax, heldAtYearEnd, and Ontario's part, provincial: studentResidence, longTermCare, reserveEnergyCosts, northern, leftNorth, seniorHomeownersGrantForBaseYear, seniorHomeownersGrant; each the base year's) and the response's provincialBenefit (its energyAndPropertyTaxCredit, northernEnergyCredit and paid) are the engine's names for what the reference model's spec named first: a change of names, not of the source's figures.",
+    "The quote is the page's lines as read, joined; a figure's words are each in it."
+  ],
+  "cases": [
+    {
+      "quote": "If one of you was 64 years of age or older on December 31, 2025, that spouse or common-law partner has to apply for the credit for your household. Step 1 - Occupancy cost: Multiply your rent paid in Ontario for 2025 by 20%. Add your property tax paid in Ontario for 2025. Add $25.00 if you lived in a student residence. Step 2 - Energy component: Multiply the amount paid for a public or non-profit long-term care home in Ontario for 2025 by 20%. Add the amount paid for home energy costs on a reserve in Ontario for 2025. Add the result of Step 1. Subtract $25.00 if you lived in a student residence. Your energy component is D or $290.00, whichever is less. Step 3 - Property tax component: Multiply the result of Step 1 by 10%. Use A or $581.00, whichever is less. Add $617.00 to B. Your property tax component is C or the result of Step 1, whichever is less. Step 4 - Energy and property tax credit: Add the results of Step 2 and Step 3. Subtract $43,571.00 from your adjusted family net income for 2025 (if negative, the result is zero). Multiply B by 2%. Subtract C from A. This is your annual energy and property tax credit, unless Step 5 applies.",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1955-01-15",
+          "netIncome": 50000,
+          "residence": {
+            "propertyTax": 8000
+          }
+        },
+        "spouse": {
+          "birthDate": "1957-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 1359.42,
+          "quoted": "Subtract $43,571.00 from your adjusted family net income",
+          "reads": "$290 + ($581 + $617) = $1,488 less 2% of $6,429"
+        }
+      ]
+    },
+    {
+      "quote": "If one of you was 64 years of age or older on December 31, 2025, that spouse or common-law partner has to apply for the credit for your household. Step 1 - Occupancy cost: Multiply your rent paid in Ontario for 2025 by 20%. Add your property tax paid in Ontario for 2025. Add $25.00 if you lived in a student residence. Step 2 - Energy component: Multiply the amount paid for a public or non-profit long-term care home in Ontario for 2025 by 20%. Add the amount paid for home energy costs on a reserve in Ontario for 2025. Add the result of Step 1. Subtract $25.00 if you lived in a student residence. Your energy component is D or $290.00, whichever is less. Step 3 - Property tax component: Multiply the result of Step 1 by 10%. Use A or $581.00, whichever is less. Add $617.00 to B. Your property tax component is C or the result of Step 1, whichever is less. Step 4 - Energy and property tax credit: Add the results of Step 2 and Step 3. Subtract $43,571.00 from your adjusted family net income for 2025 (if negative, the result is zero). Multiply B by 2%. Subtract C from A. This is your annual energy and property tax credit, unless Step 5 applies.",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 50000,
+          "residence": {
+            "propertyTax": 8000
+          }
+        },
+        "spouse": {
+          "birthDate": "1955-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 1359.42,
+          "quoted": "that spouse or common-law partner has to apply for the credit for your household",
+          "reads": "the senior's credit for the household: $1,488 less 2% of $6,429"
+        }
+      ]
+    }
+  ]
+}

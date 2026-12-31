@@ -1,0 +1,76 @@
+{
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PAYROLL_REMITTANCES"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PAYROLL_TAX"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "payrollTax": {
+    "_type": "ON",
+    "balanceDue": 3900,
+    "due": {
+      "dueDate": "2027-03-15",
+      "paymentDate": "2027-03-15"
+    },
+    "exemption": 400000,
+    "exemptionThreshold": 2000000,
+    "instalmentsPaid": 0,
+    "rate": 0.0195,
+    "remuneration": 600000,
+    "tax": 3900,
+    "taxableRemuneration": 200000,
+    "groups": [
+      {
+        "totalAvailableExemptionAmount": 1000000
+      }
+    ]
+  },
+  "remitting": {
+    "type": "REGULAR"
+  },
+  "t4Summary": {
+    "cpp": 0,
+    "eiPremiums": 0,
+    "employerCpp": 0,
+    "employerEi": 0,
+    "employerSecondAdditionalCpp": 0,
+    "employmentIncome": 0,
+    "incomeTaxDeducted": 0,
+    "secondAdditionalCpp": 0,
+    "slips": 0,
+    "totalDeductions": 0,
+    "rppContributions": 0
+  },
+  "year": 2026
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.netAssets": 60000,
+  "years[year=2026].nominal.netWorth.total": 60000,
+  "years[year=2027].trusts.alter-ego-trust.nominal.balanceDueDay.dueDate": "2028-03-30",
+  "years[year=2027].trusts.alter-ego-trust.nominal.balanceDueDay.paymentDate": "2028-03-30",
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.federalTax": 9883.5,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.provincial.tax": 6148.74,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.taxableCapitalGains": 29950,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.taxableIncome": 29950,
+  "years[year=2027].trusts.alter-ego-trust.nominal.tax.totalTax": 16032.24,
+  "summary.milestones[type=END_OF_PLAN].nominal.familyShares": 43967.76
+}

@@ -1,0 +1,43 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Small business deduction rules (Budget 2018: Equality + Growth, passive investment income)",
+    "edition": "page details 2021-06-26",
+    "section": "Question 4, How will a CCPC's passive income business limit reduction be calculated?, Example 1",
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/budget-2018-equality-growth-strong-middle-class/passive-investment-income/small-business-deduction-rules.html",
+    "read": "2026-11-07",
+    "stored": "cra-budget-2018-small-business-deduction-rules-2021-06.txt"
+  },
+  "quote": "Example 1 ABC Company is a CCPC having a December 31, 2020, taxation year end, and is not associated with any other corporations in the year. ABC Company’s adjusted aggregate investment income for its December 31, 2019, taxation year was $75,000. ABC Company’s passive income business limit reduction for its 2020 taxation year is determined as follows: = $500,000/$500,000 x 5($75,000 - $50,000) = 1 x 5($25,000) =$125,000 Consequently, ABC Company’s business limit for its December 31, 2020, taxation year will be reduced from $500,000 to $375,000 (i.e., $500,000 - $125,000).",
+  "notes": "The example's years are 2019 (the adjusted aggregate investment income) and 2020 (the limit it grinds). Every figure it uses is the Act's own, not indexed and unchanged since: s. 125(2)'s $500,000 and s. 125(5.1)(b)'s \"D/$500,000 × 5(E − $50,000)\" (the stored Act). The calculator's tables begin with 2026, so the case is its 2026 year, the 2019 year's $75,000 the opening's last year's adjusted aggregate investment income (T2 line 417's note 7). It gives no business income: the limit and its reduction (T2 lines 410 to 426) don't read it.",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "abc",
+        "name": "ABC Company",
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 75000
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$75,000",
+      "path": "corporations.abc.smallBusinessDeduction.businessLimit.adjustedAggregateInvestmentIncome"
+    },
+    {
+      "as": "$125,000",
+      "path": "corporations.abc.smallBusinessDeduction.businessLimit.reduction"
+    },
+    {
+      "as": "$500,000",
+      "path": "corporations.abc.smallBusinessDeduction.businessLimit.businessLimit"
+    },
+    {
+      "as": "$375,000",
+      "path": "corporations.abc.smallBusinessDeduction.businessLimit.reducedBusinessLimit"
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4032-ON Payroll Deductions Tables, Ontario",
+    "edition": "effective January 1, 2026 (Section A, t4032-on-1-26e.pdf)",
+    "url": "https://www.canada.ca/content/dam/cra-arc/migration/cra-arc/tx/bsnss/tpcs/pyrll/t4032/2026/t4032-on-1-26e.pdf",
+    "read": "2026-11-01",
+    "section": "Section A, \"Step-by-step calculation of tax deductions\", Example \"Annual Pensionable Income Below YMPE\", pages A-12 and A-13"
+  },
+  "notes": [
+    "T4127's July 2026 edition (123rd) changes only British Columbia, Newfoundland and Labrador and Prince Edward Island, so the example holds for all of 2026.",
+    "No age given: 40 contributes. The RRSP is deducted at source (T4127's F)."
+  ],
+  "quote": "Example Annual Pensionable Income Below YMPE This example applies to a person who earns $1,300 weekly and contributes $80 to a registered retirement savings plan (RRSP). This person claims the basic personal amount. The CPP contribution is $73.35 and the EI premium is $21.19 for this pay period. ... (6) Annual taxable income (line 4 minus line 5) $ 62,798.84 ... (10) Minus the federal tax credits: the total of personal tax credit amounts reported on the federal Form TD1 $ 16,452.00 ... (13) Total federal tax payable for the year (line 9 minus line 12) $ 5,957.85 ... (17) Minus the provincial tax credits: the total of personal tax credit amounts reported on Form TD1ON $ 12,989.00 ... (20) Basic provincial tax (line 16 minus line 19) $ 2,664.26 ... (23) Add Ontario health premium ... + 600.00 ... (26) Total provincial tax payable for the year (line 24 minus line 25) $ 3,264.26 ... (28) Tax deduction for the pay period: Divide the amount on line 27 by the number of pay periods in the year (52) $ 177.35",
+  "request": {
+    "employees": [
+      {
+        "pays": [
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "WEEKLY",
+            "grossPay": 1300,
+            "registeredPlanContributions": 80,
+            "age": 40
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/employees/0/pays/0/cpp",
+      "value": 73.35,
+      "quoted": "The CPP contribution is $73.35"
+    },
+    {
+      "path": "/employees/0/pays/0/eiPremiums",
+      "value": 21.19,
+      "quoted": "the EI premium is $21.19"
+    },
+    {
+      "path": "/employees/0/pays/0/tax/annualTaxableIncome",
+      "value": 62798.84,
+      "quoted": "$ 62,798.84"
+    },
+    {
+      "path": "/employees/0/pays/0/tax/federalClaim",
+      "value": 16452,
+      "quoted": "$ 16,452.00",
+      "sourceMethod": {
+        "engine": 15537,
+        "method": "T4127 takes the federal claim as the TD1's, the basic personal amount ($16,452) without one. s. 102(1)(d) takes the mid-point of Schedule I s. 2's range it falls in: $16,452 is in (e), $14,593.01 to $16,481, mid-point $15,537.",
+        "provision": "Income Tax Regulations s. 102(1), which ITA s. 153(1) prescribes (\"such amount as is determined in accordance with prescribed rules\"); T4127 has no federal legal status. (c): the notional remuneration is \"A × B where A is the amount that is deemed ... to be the mid-point of the applicable range of remuneration for the pay period, as provided in Schedule I\" and B \"the maximum number of such pay periods in that year\"; (d): \"the employee's personal credits for the year are deemed to be the mid-point of the range of amounts of personal credits ... as provided for in section 2 of Schedule I\"; (e): the notional tax deducts the personal credits, EI premiums and CPP contributions on the notional remuneration at the appropriate percentage, and nothing else; (i): \"rounding the amount ... to the nearest multiple of five cents\"."
+      }
+    },
+    {
+      "path": "/employees/0/pays/0/tax/notionalTax",
+      "value": 5957.85,
+      "quoted": "$ 5,957.85",
+      "sourceMethod": {
+        "engine": 6302.98,
+        "method": "T4127's T1 is the tax on the annualized pay, A = 52 × ($1,300 − $80 − $12.33) = $62,798.84, less 14% of the $16,452 claim, the CPP and EI credits and the Canada employment amount. s. 102(1)(e)'s notional tax is on the range's mid-point × 52: the payment $1,207.67 is in Schedule I s. 1(b)(iv)'s $12 ranges from $970, the $1,198 to $1,209.99 range, mid-point $1,204, notional remuneration $62,608; $8,193.22 + 20.5% × $4,085 = $9,030.645, less 14% × ($15,537 + EI $1,020.5104 + base CPP 4.95% × $59,108 = $2,925.846) = $2,727.6699: $6,302.9751.",
+        "provision": "Income Tax Regulations s. 102(1), which ITA s. 153(1) prescribes (\"such amount as is determined in accordance with prescribed rules\"); T4127 has no federal legal status. (c): the notional remuneration is \"A × B where A is the amount that is deemed ... to be the mid-point of the applicable range of remuneration for the pay period, as provided in Schedule I\" and B \"the maximum number of such pay periods in that year\"; (d): \"the employee's personal credits for the year are deemed to be the mid-point of the range of amounts of personal credits ... as provided for in section 2 of Schedule I\"; (e): the notional tax deducts the personal credits, EI premiums and CPP contributions on the notional remuneration at the appropriate percentage, and nothing else; (i): \"rounding the amount ... to the nearest multiple of five cents\"."
+      }
+    },
+    {
+      "path": "/employees/0/pays/0/tax/provincialClaim",
+      "value": 12989,
+      "quoted": "$ 12,989.00"
+    },
+    {
+      "path": "/employees/0/pays/0/tax/basicProvincialTax",
+      "value": 2664.26,
+      "quoted": "$ 2,664.26",
+      "sourceRounds": {
+        "engine": 2664.27,
+        "rounds": "The example rounds each line to the cent: line 14, 0.0915 × $62,798.84 = $5,746.09386, shown $5,746.09, and line 19, 0.0505 × $17,263.92 = $871.82796, shown $871.83; unrounded, line 20 is $2,664.2659, $2,664.27 to the cent.",
+        "provision": "O. Reg. 138/17 s. 2 takes Ontario's withholding from T4127, whose rounding procedures round only \"an employee's income tax deduction for a certain pay period\", a CPP or EI contribution for the pay period and the basic exemption: \"For all mathematical calculations in this guide, use the following rounding rules except when we specify otherwise.\" The year's T4 isn't a deduction for the pay period, so isn't rounded."
+      }
+    },
+    {
+      "path": "/employees/0/pays/0/tax/provincialAdditionalTax",
+      "value": 600,
+      "quoted": "+ 600.00"
+    },
+    {
+      "path": "/employees/0/pays/0/tax/provincialTax",
+      "value": 3264.26,
+      "quoted": "$ 3,264.26",
+      "sourceRounds": {
+        "engine": 3264.27,
+        "rounds": "Line 20's rounding carried: $2,664.26 + $600 where the unrounded T4 gives $3,264.2659.",
+        "provision": "As line 20: T4127's rounding procedures round the pay period's deduction, not T2."
+      }
+    },
+    {
+      "path": "/employees/0/pays/0/incomeTax",
+      "value": 177.35,
+      "quoted": "$ 177.35",
+      "sourceMethod": {
+        "engine": 183.97,
+        "method": "Ontario's part is T2 ÷ 52 to the cent under O. Reg. 138/17 s. 2; the federal part is s. 102(1)(i)'s $6,302.9751 ÷ 52 = $121.2111, $121.20 to the five cents, and Ontario's $3,264.2659 ÷ 52 = $62.77 to the cent: $183.97.",
+        "provision": "Income Tax Regulations s. 102(1), which ITA s. 153(1) prescribes (\"such amount as is determined in accordance with prescribed rules\"); T4127 has no federal legal status. (c): the notional remuneration is \"A × B where A is the amount that is deemed ... to be the mid-point of the applicable range of remuneration for the pay period, as provided in Schedule I\" and B \"the maximum number of such pay periods in that year\"; (d): \"the employee's personal credits for the year are deemed to be the mid-point of the range of amounts of personal credits ... as provided for in section 2 of Schedule I\"; (e): the notional tax deducts the personal credits, EI premiums and CPP contributions on the notional remuneration at the appropriate percentage, and nothing else; (i): \"rounding the amount ... to the nearest multiple of five cents\". O. Reg. 138/17 s. 2 takes Ontario's withholding from T4127, whose T2 is Ontario's tax for the year, so Ontario's part of the pay is T2 ÷ 52."
+      }
+    }
+  ]
+}

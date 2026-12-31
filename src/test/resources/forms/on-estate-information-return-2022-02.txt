@@ -1,0 +1,374 @@
+Source: https://forms.mgcs.gov.on.ca/dataset/0b2647cd-52c1-4d3b-a7f0-7e2d3b3f01ca/resource/b2b96804-c174-4896-a6e0-826086be0397/download/9955e_seq10.pdf
+Form: ON_ESTATE_INFORMATION_RETURN
+Version: 9955E (2022/02), Estate Information Return (Mail-in), after January 1, 2020
+Downloaded: 2026-11-04
+Note: This is not the official version. It is a plain-text copy of the text in the Ontario Ministry of Finance's PDF (© King's Printer for Ontario), extracted for checking this project's form lines; for the official form, see the Central Forms Repository (forms.mgcs.gov.on.ca), which is authoritative.
+Contents: the form's printed text, in its template's order (an XFA form: labels, instructions and line numbers, each on its own line); its scripts left out.
+----------------------------------------------------------------------
+
+9955E (2022/02) © Queen's Printer for Ontario, 2022
+Disponible en français
+9955E (2022/02)
+Estate Information Return
+Ministry of Finance33 King St WPO Box 625Oshawa ON L1H 8H9
+Estate Information ReturnEstate Administration Tax Act, 1998
+Page 1 of 7
+Text Field
+F:\GASDB\FMS\_Library\Documentations\Standards\_FMS Templates\Logos and Tips\B&W_LowRes.gif
+Enquiries: 1-866-ONT-TAXS (1-866-668-8297)1-800-263-7776 Teletypewriter (TTY)1-866-888-3850 (Fax)
+Ministry Use Only - Date Received
+If you received a certificate of appointment of estate trustee from the Ontario Superior Court of Justice, this return must be completed and received by the Ministry of Finance within 180 calendar days after the certificate of appointment of estate trustee is issued. It will be used by the Ministry of Finance to administer the Estate Administration Tax Act, 1998.
+If after submitting this return, you discover information was incorrect or incomplete, an amended return must be received by the Ministry of Finance within 60 calendar days from when the error or additional information about the property of the estate is known. See guide for additional information.
+Is this an Amended Return? If you have previously submitted an Estate Information Return to the Ministry of Finance, please check yes in the box.(if yes, check ✔ box)
+Please explain below why this return is being amended ▼
+Reason: (Note: If the return is amended due to a fulfillment of an undertaking, include particulars and amounts of additional tax paid.)
+A
+Information about the Certificate of Appointment of Estate Trustee
+Indicate which type of certificate of appointment of estate trustee was granted by the Court (please choose one)
+Form No.
+74C Certificate of Appointment of Estate Trustee
+3
+74.1C / 74.1F Small Estate Certificate
+4
+Other Certificate
+5
+Enter the date above Certificate/Confirmation was issued
+Date (yyyy/mm/dd)
+Enter the Court File No. assigned
+Which Superior Court of Justice in Ontario was used to file your application? (please specify location)
+Was the deposit amount submitted based on an estimated value of the estate?If yes, please attach a copy of the undertaking submitted to the court
+Yes
+No
+Date of Undertaking (yyyy/mm/dd)
+Was the certificate of appointment of estate trustee issued without paymentof deposit equal to tax?
+Yes
+No
+(subsections 4(1) and (2) of the Estate Administration Tax Act, 1998)
+If yes, please attach a copy of the court order and details about the security provided to the court.
+Page 2 of 7
+Court File No.
+B
+Deceased Person Information
+First Name
+Middle Name (s)
+Last Name
+If the deceased was known by any other name(s), please enter
+Date of Birth (yyyy/mm/dd)
+Date of Death (yyyy/mm/dd)
+Address - Last Place of Residence (do NOT use post office box)
+Unit/Apt/Suite
+Street Number and Name (Postal Stn/Rural Route)
+City/Town
+Province/State ▼
+Postal/Zip Code
+Country
+C
+Estate Representative Information (For additional representatives, attach a separate list.)
+First Name
+Middle Name
+Last Name
+Business Name (if applicable)
+Title
+Telephone Number
+Extension
+Fax Number
+Email Address
+Mailing Address
+Unit/Apt/Suite
+Street Number and Name (Postal Stn/Rural Route)
+City/Town
+Province/State ▼
+Postal/Zip Code
+Country
+Page 3 of 7
+Court File No.
+Details of Estate Assets
+List the fair market value of all assets and the balance of all bank accounts of the deceased at the date of death. If the court issued a Certificate of Appointment of Estate Trustee with a Will Limited to the Assets Referred to in the Will, only those assets included in such will are to be listed. If the court issued a Confirmation by Resealing of Appointment of Estate Trustee, a Certificate of Ancillary Appointment of an Estate Trustee with a Will, or a Certificate of Appointment of Foreign Estate Trustee’s Nominee as Estate Trustee without a Will, only those assets located in Ontario are to be included. Only the value of encumbrances that are registered against real estate should be subtracted.
+D
+Real Estate in Ontario
+Please also include assets/properties in which the deceased had an equitable interest, even though legal title was held by a person other than the deceased. (refer to guide)
+Property 1 - Assessment Roll No.
+Property Identifier No. (PIN)
+Address - Unit/Apt/Suite, Street Number and Name, Postal Stn/Rural Route
+City/Town
+Province
+ON
+Postal Code
+Enter postal code in format: A#A #A#.
+$ Fair Market Value (at date of death)
+Percentage of Ownership
+X
+%
+Value of Percentage Owned
+Subtract: Encumbrances (see guide)
+$ Net Value
+Property 2 - Assessment Roll No.
+Property Identifier No. (PIN)
+Address - Unit/Apt/Suite, Street Number and Name, Postal Stn/Rural Route
+City/Town
+Province
+ON
+Postal Code
+Enter postal code in format: A#A #A#.
+$ Fair Market Value (at date of death)
+Percentage of Ownership
+X
+%
+Value of Percentage Owned
+Subtract: Encumbrances (see guide)
+$ Net Value
+Property 3 - Assessment Roll No.
+Property Identifier No. (PIN)
+Address - Unit/Apt/Suite, Street Number and Name, Postal Stn/Rural Route
+City/Town
+Province
+ON
+Postal Code
+Enter postal code in format: A#A #A#.
+$ Fair Market Value (at date of death)
+Percentage of Ownership
+X
+%
+Value of Percentage Owned
+Subtract: Encumbrances (see guide)
+$ Net Value
+Attach separate list(s) if required.
+Total Net Value of all Ontario Real Estate- for percentage owned by the deceased at date of deathInclude amounts from separate list(s).
+►
+1
+$
+Details of Estate Assets continued
+Page 4 of 7
+Court File No.
+E
+Bank Accounts (list details from all financial institutions in Canadian Funds - include credit unions and caisses populaires)
+Bank Account 1 - Name of Financial Institution
+Address - Unit/Apt/Suite, Street Number and Name, Postal Stn/Rural Route
+City/Town
+Province/State
+Postal/Zip Code
+Enter postal code in format: A#A #A#.
+Country
+Account Number
+$ Balance (at date of death)
+Percentage of Ownership
+X
+%
+$ Value of Percentage Owned
+Bank Account 2 - Name of Financial Institution
+Address - Unit/Apt/Suite, Street Number and Name, Postal Stn/Rural Route
+City/Town
+Province/State
+Postal/Zip Code
+Enter postal code in format: A#A #A#.
+Country
+Account Number
+$ Balance (at date of death)
+Percentage of Ownership
+X
+%
+$ Value of Percentage Owned
+Bank Account 3 - Name of Financial Institution
+Address - Unit/Apt/Suite, Street Number and Name, Postal Stn/Rural Route
+City/Town
+Province/State
+Postal/Zip Code
+Enter postal code in format: A#A #A#.
+Country
+Account Number
+$ Balance (at date of death)
+Percentage of Ownership
+X
+%
+$ Value of Percentage Owned
+Bank Account 4 - Name of Financial Institution
+Address - Unit/Apt/Suite, Street Number and Name, Postal Stn/Rural Route
+City/Town
+Province/State
+Postal/Zip Code
+Enter postal code in format: A#A #A#.
+Country
+Account Number
+$ Balance (at date of death)
+Percentage of Ownership
+X
+%
+$ Value of Percentage Owned
+Attach separate list(s) if required.
+Total Value of all Bank Accounts- for percentage owned by the deceased at date of deathInclude amounts from separate list(s).
+►
+2
+$
+Details of Estate Assets continued
+Page 5 of 7
+Court File No.
+F
+Investments (list type and details of all shares, stocks, bonds, other investments, etc.)
+Investment 1 - Name of Issuer
+Number of Units
+Type and Details of Instrument or Account No.
+Name of Broker/Agent
+Telephone No.
+Address of Broker/Agent - Unit/Apt/Suite, Street Number and Name, Postal Stn/Rural Route
+City/Town
+Province/State
+Postal/Zip Code
+Enter postal code in format: A#A #A#.
+Country
+$ Fair Market Value (at date of death)
+Percentage of Ownership
+X
+%
+$ Value of Percentage Owned
+Investment 2 - Name of Issuer
+Number of Units
+Type and Details of Instrument or Account No.
+Name of Broker/Agent
+Telephone No.
+Address of Broker/Agent - Unit/Apt/Suite, Street Number and Name, Postal Stn/Rural Route
+City/Town
+Province/State
+Postal/Zip Code
+Enter postal code in format: A#A #A#.
+Country
+$ Fair Market Value (at date of death)
+Percentage of Ownership
+X
+%
+$ Value of Percentage Owned
+Investment 3 - Name of Issuer
+Number of Units
+Type and Details of Instrument or Account No.
+Name of Broker/Agent
+Telephone No.
+Address of Broker/Agent - Unit/Apt/Suite, Street Number and Name, Postal Stn/Rural Route
+City/Town
+Province/State
+Postal/Zip Code
+Enter postal code in format: A#A #A#.
+Country
+$ Fair Market Value (at date of death)
+Percentage of Ownership
+X
+%
+$ Value of Percentage Owned
+Attach separate list(s) if required.
+Total Value of all Investments- for percentage owned by the deceased at date of deathInclude amounts from separate list(s).
+►
+3
+$
+Details of Estate Assets continued
+Page 6 of 7
+Court File No.
+G
+Vehicles and Vessels (include motorcycles, boats, all-terrain vehicles, bicycles, snowmobiles, etc.)
+Vehicle/Vessel 1 - Vehicle Identification No. (VIN) or Hull Serial No. (HIN)
+Make
+Model
+Year
+$ Fair Market Value (at date of death)
+Percentage of Ownership
+X
+%
+$ Value of Percentage Owned
+Vehicle/Vessel 2 - Vehicle Identification No. (VIN) or Hull Serial No. (HIN)
+Make
+Model
+Year
+$ Fair Market Value (at date of death)
+Percentage of Ownership
+X
+%
+$ Value of Percentage Owned
+Vehicle/Vessel 3 - Vehicle Identification No. (VIN) or Hull Serial No. (HIN)
+Make
+Model
+Year
+$ Fair Market Value (at date of death)
+Percentage of Ownership
+X
+%
+$ Value of Percentage Owned
+Attach separate list(s) if required.
+Total Value of all Vehicles and Vessels- for percentage owned by the deceased at date of deathInclude amounts from separate list(s).
+►
+4
+$
+H
+Other Assets (include all other assets not listed in previous sections, e.g., business interests, copyrights, patents,trademarks, household contents, art, jewelry, loans receivable, etc.)
+Item 1 - Description
+$ Fair Market Value (at date of death)
+Percentage of Ownership
+X
+%
+$ Value of Percentage Owned
+Item 2 - Description
+$ Fair Market Value (at date of death)
+Percentage of Ownership
+X
+%
+$ Value of Percentage Owned
+Attach separate list(s) if required.
+Total Value of all Other Assets- for percentage owned by the deceased at date of deathInclude amounts from separate list(s).
+►
+5
+$
+Page 7 of 7
+Court File No.
+I
+Summary of All Estate Assets (includes any amounts shown on separate lists)
+Enter Dollars only
+Total Net Value of all Real Estate in Ontario
+1
+Total Value of all: Bank Accounts +
+2
+Investments +
+3
+Vehicles and Vessels +
+4
+Other Assets +
+5
+Total Value of all Estate Assets- owned by the deceased at date of death (sum of Lines
+1
+to
+5
+) =
+6
+Total Amount of Estate Administration Tax Payable
+Enter Total Estate Assets from Line
+6
+(round up this amount to the nearest $1,000)
+►
+7
+The calculation should be:
+a) $0 up to $50,000 of estate assets, plus
+8
+b) $15 for each $1,000 of estate assetsover $50,000 +
+9
+►
+=
+10
+Subtract: Total Amount of Deposit Paidwith the Application for Estate Certificate –
+11
+Net Amount of Tax Owing (or Refund) =
+12
+Make your cheque or money order in Canadian funds payable to the Minister of Finance.Submit your payment to the Courthouse where the certificate for appointment of estate trustee was issued together with an affidavit attesting to the new total value of the estate.
+J
+Certification
+I certify that the information I have given in this return, and in the documents I have provided, is true, correct and complete. Attach additional page(s) to include the signature of any other estate representative(s).
+First Name
+Middle Name
+Last Name
+Business Name (if applicable)
+Title
+Signature of Estate Representative
+X
+Date (yyyy/mm/dd)
+It is an offence to make a false or misleading statement in a return as required under the Estate Administration Tax Act, 1998and its Regulation.
+The personal information on the Estate Information Return is collected under the authority of the Estate Administration Tax Act, 1998 and will be used to determine the value of estates and the amount of estate administration tax payable. This information may be used to develop and/ or evaluate tax or benefit policy. It may also be used in the administration or enforcement of an Act that imposes a tax or confers a benefit. Questions about the collection of this information should be directed to the Senior Manager-Audit, Compliance Branch, 33 King Street West, PO Box 625, Oshawa ON L1H 8H9,1-866-668-8297
+Save Form
+Print Form
+Clear Form
+8.0.1291.1.339988.308172
+Estate Information Return Estate Administration Tax Act, 1998
+Estate Information Return , Estate Administration Tax Act, 1998

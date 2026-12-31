@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.opening": -10000,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.roomRemaining": -10000,
+  "years[year=2027].household.contributionRoom.p1.nominal.rrsp.opening": -10000,
+  "years[year=2027].household.contributionRoom.p1.nominal.rrsp.newRoom": 3000,
+  "years[year=2027].household.contributionRoom.p1.nominal.rrsp.roomRemaining": -7000
+}

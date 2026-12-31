@@ -1,0 +1,84 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Repayments to your Registered Retirement Savings Plan under the Lifelong Learning Plan",
+    "edition": "page modified 2025-12-19",
+    "section": "If you repay less than the amount required: \"Example\" (Josée)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/repayments-your-rrsp-under.html",
+    "read": "2026-11-14",
+    "stored": "cra-llp-repayments-2025-12.txt"
+  },
+  "quote": "Josée makes a $10,000 LLP withdrawal in 2023 for a four-month qualifying education program that finishes in the same year. For 2025, Josée’s repayment is $1,000 ($10,000 ÷ 10). Josée contributes $700 to her RRSPs in 2025, and she files Schedule 7 with her income tax and benefit return to designate the $700 as a repayment under the LLP. Josée has to include $300 in her income on line 12900 of her 2025 income tax and benefit return. She determined this as follows: Amount she has to repay for 2025 $1,000 Minus: Amount she designates as a repayment on Schedule 7 – $ 700 Amount included on line 12900 = $ 300 She cannot claim a deduction for the $700 contributed to her RRSPs because she designated those contributions as a repayment under the LLP. In 2026, she will have to repay $1,000 ($9,000 ÷ 9).",
+  "notes": "A qualifying student in 2023 only, so the repayment period begins in 2025 (s. 146.02(1) \"repayment period\" (a)(i)). 2026's request carries 2025's $700 designated and $300 included (s. 146.02(4) B, C): ($10,000 − $700 − $300) / (10 − 1). Her room is not in the source: $10,000 of it, so the $700 isn't excess for want of it. The birth date and the days are not in the source.",
+  "cases": [
+    {
+      "name": "2025",
+      "request": {
+        "year": 2025,
+        "birthDate": "1990-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 10000,
+          "repaymentsDesignated": 0,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2023,
+          "qualifyingStudentYears": [
+            2023
+          ]
+        },
+        "contributions": [
+          {
+            "date": "2025-06-01",
+            "amount": 700,
+            "lifelongLearningPlanRepayment": 700
+          }
+        ],
+        "unusedRoom": 10000
+      },
+      "expected": [
+        {
+          "as": "$1,000",
+          "path": "lifelongLearningPlan.minimumRepayment"
+        },
+        {
+          "as": "$700",
+          "path": "lifelongLearningPlan.designatedRepayment"
+        },
+        {
+          "as": "$300",
+          "path": "lifelongLearningPlan.shortfall"
+        },
+        {
+          "as": "$9,000",
+          "path": "lifelongLearningPlan.balanceAtYearEnd"
+        },
+        {
+          "as": "She cannot claim a deduction for the $700",
+          "path": "deduction.contributionsAvailable",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "2026",
+      "request": {
+        "year": 2026,
+        "birthDate": "1990-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 10000,
+          "repaymentsDesignated": 700,
+          "amountsIncluded": 300,
+          "participationPeriodStart": 2023,
+          "qualifyingStudentYears": [
+            2023
+          ]
+        }
+      },
+      "expected": [
+        {
+          "as": "$1,000",
+          "path": "lifelongLearningPlan.minimumRepayment"
+        }
+      ]
+    }
+  ]
+}

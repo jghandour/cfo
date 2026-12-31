@@ -1,0 +1,42 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1956-01-01",
+      "retirementDate": "2020-12-31",
+      "lifeExpectancy": 71,
+      "cpp": {
+        "_type": "ESTIMATE",
+        "starts": {
+          "_type": "AGE",
+          "personId": "p1",
+          "age": 65
+        },
+        "annualAt65": 6000,
+        "postRetirementBenefitsInPay": 1200
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0.02,
+    "wageGrowthRate": 0.02,
+    "shelterRate": 0.02,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 1000,
+      "annualReturnRate": 0
+    }
+  ]
+}

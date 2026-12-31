@@ -1,0 +1,84 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 67
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0.02,
+    "wageGrowthRate": 0.02,
+    "shelterRate": 0.02
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 50000,
+      "annualReturnRate": 0
+    }
+  ],
+  "properties": [
+    {
+      "id": "home-s45-2",
+      "name": "Home with s. 45(2)",
+      "type": "HOME",
+      "ownerId": "p1",
+      "value": 800000,
+      "growth": {
+        "_type": "RATE",
+        "rate": 0.03
+      },
+      "adjustedCostBase": 500000,
+      "principalResidence": true,
+      "rental": {
+        "grossRents": 24000,
+        "propertyTaxes": 4000,
+        "rentedFrom": {
+          "_type": "DATE",
+          "date": "2027-01-01"
+        },
+        "changeOfUseElection": true
+      },
+      "sold": {
+        "_type": "DATE",
+        "date": "2032-06-30"
+      }
+    },
+    {
+      "id": "cottage-unelected",
+      "name": "Cottage unelected rental",
+      "type": "COTTAGE",
+      "ownerId": "p1",
+      "value": 600000,
+      "growth": {
+        "_type": "RATE",
+        "rate": 0.03
+      },
+      "adjustedCostBase": 400000,
+      "rental": {
+        "grossRents": 18000,
+        "propertyTaxes": 3000,
+        "rentedFrom": {
+          "_type": "DATE",
+          "date": "2027-07-01"
+        },
+        "changeOfUseElection": false
+      },
+      "sold": {
+        "_type": "DATE",
+        "date": "2030-06-30"
+      }
+    }
+  ]
+}

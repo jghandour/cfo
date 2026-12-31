@@ -1,0 +1,12 @@
+{
+  "year": 2028,
+  "inflationRate": 0.0215,
+  "people": [
+    {
+      "id": "p1",
+      "name": "Alex",
+      "age": 40,
+      "otherIncome": 70000
+    }
+  ]
+}

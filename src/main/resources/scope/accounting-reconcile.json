@@ -1,0 +1,19 @@
+{
+  "slug": "accounting-reconcile",
+  "entries": [
+    {
+      "id": "corporate-tax-scope-inherited",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "191.1" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Reconciliation delegates tax computation to the corporate-tax calculator and compares the sixteen core T2, Schedule 4, Schedule 53, and Schedule 89 lines; non-CCPC and specialty corporate schedules have no input field.",
+      "reason": "Only the household's own CCPCs and their core T2 reconciliation lines are in scope (see corporate-tax scope)."
+    }
+  ]
+}

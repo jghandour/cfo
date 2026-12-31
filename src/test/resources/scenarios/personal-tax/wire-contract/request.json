@@ -1,0 +1,18 @@
+{
+  "year": 2026,
+  "people": [
+    {
+      "id": "p1",
+      "name": "Alex",
+      "age": 40,
+      "employmentIncome": 70000,
+      "employmentExpenses": 4000,
+      "adoptions": [
+        {
+          "eligibleAdoptionExpenses": 22000,
+          "reimbursements": 1000
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1954-06-01",
+      "retirementDate": "2015-06-30",
+      "lifeExpectancy": 72
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 10000
+    },
+    {
+      "id": "rrif",
+      "name": "RRIF",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 190000
+      }
+    }
+  ],
+  "drawdown": {
+    "conversions": [
+      {
+        "_type": "RRIF",
+        "accountId": "rrif",
+        "converts": {
+          "_type": "DATE",
+          "date": "1990-01-01"
+        },
+        "qualifyingFund": true
+      }
+    ]
+  }
+}

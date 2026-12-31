@@ -1,0 +1,87 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2027-01-01",
+      "lifeExpectancy": 51
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0
+        }
+      ]
+    },
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "holdco"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 100000
+        }
+      ]
+    }
+  ],
+  "interCorporateLoans": [
+    {
+      "id": "upstream-1",
+      "name": "Upstream loan from OpCo to parent HoldCo",
+      "lenderId": "opco",
+      "borrowerId": "holdco",
+      "advances": [
+        {
+          "date": "2026-01-02",
+          "amount": 50000
+        }
+      ],
+      "interestRate": 0,
+      "interestDeductible": false
+    }
+  ]
+}

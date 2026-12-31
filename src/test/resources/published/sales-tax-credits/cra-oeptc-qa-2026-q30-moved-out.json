@@ -1,0 +1,45 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Ontario Energy and Property Tax Credit Questions and Answers",
+    "edition": "2026 benefit year, page details 2026-05-11",
+    "section": "Question 30",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-energy-property-tax-credit-questions-answers.html",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Alex (1980), $12,000 of rent in Ontario for 2025, leaves Ontario (for outside Canada, the move the request has) on August 15, 2026.",
+    "The request's residence (rent, propertyTax, heldAtYearEnd, and Ontario's part, provincial: studentResidence, longTermCare, reserveEnergyCosts, northern, leftNorth, seniorHomeownersGrantForBaseYear, seniorHomeownersGrant; each the base year's) and the response's provincialBenefit (its energyAndPropertyTaxCredit, northernEnergyCredit and paid) are the engine's names for what the reference model's spec named first: a change of names, not of the source's figures.",
+    "The quote is the page's lines as read, joined; a figure's words are each in it."
+  ],
+  "cases": [
+    {
+      "quote": "you will only be eligible for the July and August 2026 payments. ... you must be a resident of Ontario on December 31, 2025, and on the first day of that month",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0,
+          "residence": {
+            "rent": 12000
+          },
+          "leftCanada": "2026-08-15"
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/1/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 603,
+          "quoted": "eligible for the July and August 2026 payments",
+          "reads": "August's month, a year's worth"
+        },
+        {
+          "path": "/months/2/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 0,
+          "quoted": "only be eligible for the July and August 2026 payments",
+          "reads": "nothing from September"
+        }
+      ]
+    }
+  ]
+}

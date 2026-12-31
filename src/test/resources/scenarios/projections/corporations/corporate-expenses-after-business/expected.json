@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.accounts.opco-chequing.deposits": 59506.85,
+  "years[year=2026].corporations.opco.nominal.businessIncome": 59506.85,
+  "years[year=2026].corporations.opco.nominal.householdExpenses.deductible": 2000,
+  "years[year=2026].corporations.opco.nominal.householdExpenses.mealsAndEntertainment": 1000,
+  "years[year=2026].corporations.opco.nominal.householdExpenses.total": 3000,
+  "years[year=2026].corporations.opco.nominal.runningCosts": 1200,
+  "years[year=2026].corporations.opco.nominal.tax.partIIITax": 0,
+  "years[year=2026].household.spending.nominal.accounting": 2000,
+  "years[year=2026].household.spending.nominal.dinner": 1000,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0
+}

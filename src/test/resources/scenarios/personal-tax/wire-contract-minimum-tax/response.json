@@ -1,0 +1,320 @@
+{
+  "afterTaxIncome": 1214217.44,
+  "averageRate": 0.036335,
+  "carriedForward": {
+    "donations": {
+      "2026": 5000
+    },
+    "donationsExpired": 0,
+    "minimumTax": {
+      "p1": {
+        "2026": 30182.92
+      }
+    },
+    "minimumTaxExpired": {
+      "p1": 0
+    }
+  },
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      }
+    ]
+  },
+  "grossIncome": 1260000,
+  "people": {
+    "p1": {
+      "afterTaxIncome": 1214217.44,
+      "balanceDueDay": {
+        "dueDate": "2027-04-30",
+        "paymentDate": "2027-04-30"
+      },
+      "grossIncome": 1260000,
+      "instalmentReminder": {
+        "instalments": [
+          {
+            "dueDate": "2027-03-15",
+            "paymentDate": "2027-03-15",
+            "priorYear": 11445.64,
+            "reminders": 0
+          },
+          {
+            "dueDate": "2027-06-15",
+            "paymentDate": "2027-06-15",
+            "priorYear": 11445.64,
+            "reminders": 0
+          },
+          {
+            "dueDate": "2027-09-15",
+            "paymentDate": "2027-09-15",
+            "priorYear": 11445.64,
+            "reminders": 22891.28
+          },
+          {
+            "dueDate": "2027-12-15",
+            "paymentDate": "2027-12-15",
+            "priorYear": 11445.64,
+            "reminders": 22891.28
+          }
+        ],
+        "netTaxOwing": 45782.56,
+        "sent": true,
+        "year": 2027
+      },
+      "instalments": {
+        "instalments": [
+          {
+            "currentYear": 11445.64,
+            "dueDate": "2026-03-15",
+            "noCalculation": 0,
+            "paymentDate": "2026-03-16",
+            "priorYear": 0,
+            "reminders": 0,
+            "contributions": {
+              "currentYear": 0,
+              "noCalculation": 0,
+              "priorYear": 0,
+              "reminders": 0
+            }
+          },
+          {
+            "currentYear": 11445.64,
+            "dueDate": "2026-06-15",
+            "noCalculation": 0,
+            "paymentDate": "2026-06-15",
+            "priorYear": 0,
+            "reminders": 0,
+            "contributions": {
+              "currentYear": 0,
+              "noCalculation": 0,
+              "priorYear": 0,
+              "reminders": 0
+            }
+          },
+          {
+            "currentYear": 11445.64,
+            "dueDate": "2026-09-15",
+            "noCalculation": 0,
+            "paymentDate": "2026-09-15",
+            "priorYear": 0,
+            "reminders": 0,
+            "contributions": {
+              "currentYear": 0,
+              "noCalculation": 0,
+              "priorYear": 0,
+              "reminders": 0
+            }
+          },
+          {
+            "currentYear": 11445.64,
+            "dueDate": "2026-12-15",
+            "noCalculation": 0,
+            "paymentDate": "2026-12-15",
+            "priorYear": 0,
+            "reminders": 0,
+            "contributions": {
+              "currentYear": 0,
+              "noCalculation": 0,
+              "priorYear": 0,
+              "reminders": 0
+            }
+          }
+        ],
+        "precedingYearsOverThreshold": false,
+        "required": false,
+        "selfEmployedContributionsByInstalments": false
+      },
+      "name": "Alex",
+      "step6": {
+        "balanceOwing": 45782.56,
+        "cppOverpayment": 0,
+        "eiOverpayment": 0,
+        "incomeTaxDeducted": 0,
+        "instalmentsPaid": 0,
+        "provincialCredits": 0,
+        "refund": 0,
+        "totalCredits": 0,
+        "totalPayable": 45782.56,
+        "workersBenefit": 0,
+        "medicalExpenseSupplement": 0
+      },
+      "tax": {
+        "allowableDonations": 195000,
+        "averageRate": 0.176087,
+        "basicFederalTax": 1119.27,
+        "carryingCharges": 0,
+        "cppDeduction": 0,
+        "federalCredits": {
+          "adoptionExpenses": 0,
+          "age": 0,
+          "basicPersonal": 14829,
+          "canadaEmployment": 0,
+          "caregiverAdults": 0,
+          "caregiverChildren": 0,
+          "caregiverEligibleDependant": 0,
+          "cppContributions": 0,
+          "dependantDisability": 0,
+          "disability": 0,
+          "eiPremiums": 0,
+          "eligibleDependant": 0,
+          "homeBuyers": 0,
+          "medicalExpenses": 0,
+          "pension": 0,
+          "spouse": 0,
+          "total": 14829,
+          "transferFromSpouse": 0,
+          "tuition": 0,
+          "tuitionFromChildren": 0,
+          "selfEmployedCppContributions": 0
+        },
+        "federalCreditsAtRate": 2076.06,
+        "federalDividendTaxCredit": 0,
+        "federalDonationCredit": 56580.72,
+        "federalForeignTaxCredit": 0,
+        "federalNonRefundableCredits": 58656.78,
+        "federalSplitIncomeTax": 0,
+        "federalTaxOnTaxableIncome": 59776.05,
+        "federalTopUpCredit": 0,
+        "income": {
+          "bondsGainOrLoss": 0,
+          "cppBenefits": 0,
+          "electedSplitPensionAmount": 0,
+          "eligibleDividends": 0,
+          "employmentIncome": 0,
+          "foreignNonBusinessIncome": 0,
+          "foreignNonBusinessTaxPaid": 0,
+          "interestAndInvestmentIncome": 260000,
+          "netFederalSupplements": 0,
+          "nonEligibleDividends": 0,
+          "oasPension": 0,
+          "otherIncome": 0,
+          "pensionIncome": 0,
+          "personalUseGain": 0,
+          "realEstateGainOrLoss": 0,
+          "rentalIncome": 0,
+          "rrspIncome": 0,
+          "sharesGainOrLoss": 0,
+          "slipCapitalGains": 0,
+          "trustCapitalGains": 0,
+          "businessIncome": 0,
+          "commissionIncome": 0,
+          "grossBusinessIncome": 0,
+          "grossCommissionIncome": 0,
+          "grossProfessionalIncome": 0,
+          "netSelfEmploymentIncome": 0,
+          "professionalIncome": 0
+        },
+        "marginalRate": 0.0455,
+        "medicalExpensesClaimed": 0,
+        "minimumTax": 30182.92,
+        "minimumTaxCarryoverApplied": 0,
+        "netFederalTax": 31302.19,
+        "netIncome": 260000,
+        "nonEligibleTaxableDividends": 0,
+        "northernResidentsDeduction": 0,
+        "oasRecovery": 0,
+        "pensionSplit": 0,
+        "provincial": {
+          "_type": "ON",
+          "careCredit": 0,
+          "credits": {
+            "adoptionExpenses": 0,
+            "age": 0,
+            "basicPersonal": 12989,
+            "caregiverAdults": 0,
+            "cppContributions": 0,
+            "dependantDisability": 0,
+            "disability": 0,
+            "eiPremiums": 0,
+            "eligibleDependant": 0,
+            "medicalExpenses": 0,
+            "pension": 0,
+            "spouse": 0,
+            "total": 12989,
+            "transferFromSpouse": 0,
+            "tuition": 0,
+            "selfEmployedCppContributions": 0
+          },
+          "creditsAtRate": 655.94,
+          "dividendTaxCredit": 0,
+          "donationCredit": 21749.78,
+          "foreignTaxCredit": 0,
+          "healthPremium": 900,
+          "liftCredit": 0,
+          "minimumTax": 9846.1,
+          "minimumTaxCredit": 0,
+          "nonRefundableCredits": 22405.72,
+          "refundableCredits": 0,
+          "splitIncomeTax": 0,
+          "surtax": 0,
+          "tax": 13580.37,
+          "taxOnTaxableIncome": 26139.99,
+          "taxReduction": 0,
+          "total": 14480.37
+        },
+        "rrspDeduction": 0,
+        "schedule9": {
+          "aboveFirstTier": 194800,
+          "aboveFirstTierCredit": 56051.78,
+          "atAboveFirstTierRate": 193282,
+          "atTopRate": 1518,
+          "firstTier": 200,
+          "firstTierCredit": 28,
+          "taxableIncomeAboveThreshold": 1518,
+          "topRateCredit": 500.94
+        },
+        "splitEligibleDividends": 0,
+        "splitIncome": 0,
+        "splitNonEligibleDividends": 0,
+        "splitOtherIncome": 0,
+        "splitPensionDeduction": 0,
+        "spouseAmountClaimed": false,
+        "t691": {
+          "additionalTaxes": 30182.92,
+          "adjustedTaxableIncome": 560000,
+          "disallowedDeductions": 0,
+          "disallowedDeductionsAdded": 0,
+          "grossMinimumAmount": 77604.8,
+          "minimumAmount": 31302.19,
+          "minimumTaxCreditsAllowed": 1038.03,
+          "minimumTaxDonationCreditAllowed": 45264.58,
+          "netAdjustedTaxableIncome": 378560,
+          "specialForeignTaxCredit": 0
+        },
+        "taxableCapitalGains": 0,
+        "taxableDividends": 0,
+        "taxableIncome": 260000,
+        "totalIncome": 260000,
+        "totalTax": 45782.56,
+        "unusedDividendTaxCredit": 0,
+        "federalTax": 1119.27,
+        "federalTaxAfterCredits": 31302.19,
+        "federalTaxWithSplitIncome": 59776.05,
+        "netIncomeBeforeAdjustments": 260000,
+        "netIncomeDeductions": 0,
+        "taxableIncomeDeductions": 0,
+        "selfEmployedCppDeduction": 0,
+        "selfEmployedCppPayable": 0
+      },
+      "elections": [
+        {
+          "amount": 195000,
+          "election": "Schedule 9 line 34000",
+          "policy": "LEAST_TAX"
+        }
+      ]
+    }
+  },
+  "totalTax": 45782.56,
+  "year": 2026
+}

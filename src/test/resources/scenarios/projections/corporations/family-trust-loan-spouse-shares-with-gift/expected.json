@@ -1,0 +1,12 @@
+{
+  "years[year=2026].trusts.family-trust.nominal.tax.federalTax": 102.5,
+  "years[year=2026].trusts.family-trust.nominal.tax.provincial.tax": 39.39,
+  "years[year=2026].trusts.family-trust.nominal.tax.netIncome": 150,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalDividendTaxCredit": 103.85,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.excess": 0,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalTaxOnTaxableIncome": 49.5,
+  "years[year=2026].trusts.family-trust.nominal.tax.provincial.taxOnTaxableIncome": 30.8,
+  "years[year=2026].nominal.income": 120000,
+  "years[year=2027].nominal.income": 1000,
+  "years[year=2027].trusts.family-trust.nominal.tax.minimumTax.carryoverByYear.2026-12-31": 102.5
+}

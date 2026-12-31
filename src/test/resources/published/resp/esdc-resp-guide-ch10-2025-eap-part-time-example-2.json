@@ -1,0 +1,52 @@
+{
+  "source": {
+    "publisher": "Employment and Social Development Canada",
+    "document": "Registered Education Savings Plan provider user guide, Chapter 10: Post-secondary education and education assistance payment",
+    "edition": "version 4.0 (page modified 2025-09-18)",
+    "section": "10.4.2.2. Example 2",
+    "url": "https://www.canada.ca/en/employment-social-development/services/student-financial-aid/education-savings/resp/resp-promoters/user-guide/chapter-10.html",
+    "read": "2026-12-11",
+    "stored": "esdc-resp-guide-ch10-eap-2025-09.txt"
+  },
+  "quote": "An eligible beneficiary is enrolled in a 26-week program of part‑time studies costing $7,000. The subscriber requests an EAP payment of $2,000 in week 1 and is paid this amount because it does not exceed $4,000. In week 15 the beneficiary is eligible for another EAP payment of $4,000. However, the subscriber would like to request the balance of the tuition which is $5,000. As this would exceed the $4,000 limit for part‑time studies, the subscriber could request an EAP amount of $4,000 and if there are contributions in the RESP, ask for the remaining $1,000 in a PSE contribution withdrawal. An alternative would be to make a request to the Minister to receive an EAP for the full amount of $5,000. For more information, refer to 10.5.1. Special requests for EAPs in excess of the $8,000 or $4,000 limits.",
+  "notes": "Week 1 ($2,000 EAP) on January 6, 2025 is outside the 13 weeks ending on week 15 (April 14, 2025), so the $4,000 EAP and $1,000 PSE contribution withdrawal (with no grant repayment while the beneficiary is eligible for an EAP) are both permitted. Birth date (at least 16) and calendar year (2025) are not named in the source.",
+  "request": {
+    "year": 2025,
+    "birthDate": "2006-01-01",
+    "beneficiaryEligibleForEap": true,
+    "accumulatedIncomeBalance": 10000,
+    "assistedContributionsBalance": 5000,
+    "grantAccountBalance": 1000,
+    "otherEaps": [
+      {
+        "date": "2025-01-06",
+        "amount": 2000
+      }
+    ],
+    "withdrawals": [
+      {
+        "date": "2025-04-14",
+        "amount": 4000,
+        "type": "EAP",
+        "program": "SPECIFIED"
+      },
+      {
+        "date": "2025-04-14",
+        "amount": 1000,
+        "type": "PSE"
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "EAP amount of $4,000",
+      "path": "eapApportionment.totalEap",
+      "value": 4000
+    },
+    {
+      "as": "remaining $1,000 in a PSE contribution withdrawal",
+      "path": "eapApportionment.grantRepayment",
+      "value": 0
+    }
+  ]
+}

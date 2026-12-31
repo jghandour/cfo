@@ -1,0 +1,9 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 52035,
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 2500,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 6749.56,
+  "years[year=2026].nominal.personalTax": 6250.06,
+  "years[year=2026].nominal.payrollDeductions": 3581.75,
+  "years[year=2027].nominal.reassessedTax": 499.5,
+  "years[year=2027].household.accounts.tfsa.nominal.closing": 10000
+}

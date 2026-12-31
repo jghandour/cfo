@@ -1,0 +1,129 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 63
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kid",
+      "name": "Kid",
+      "birthDate": "2015-01-01"
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "living",
+        "name": "Living",
+        "amount": {
+          "_type": "FIXED",
+          "value": 60000
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-01"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "tfsa",
+      "name": "TFSA",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 200000
+      }
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON",
+          "paidUpCapital": 100
+        }
+      ],
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100,
+              "adjustedCostBase": 100
+            }
+          ],
+          "tosiExcluded": true
+        }
+      ],
+      "freeze": {
+        "freezes": {
+          "_type": "DATE",
+          "date": "2027-01-01"
+        },
+        "value": 2000000,
+        "shareholders": [
+          {
+            "holderId": "kid",
+            "shares": 100,
+            "adjustedCostBase": 100
+          }
+        ]
+      },
+      "freezePayouts": {
+        "_type": "CLASSIC",
+        "dividendRate": 0.02
+      },
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 2000000,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ],
+  "drawdown": {
+    "sources": [
+      {
+        "_type": "DIVIDENDS",
+        "corporationId": "holdco",
+        "pool": "NON_ELIGIBLE"
+      },
+      {
+        "_type": "ACCOUNT",
+        "accountId": "tfsa"
+      }
+    ]
+  }
+}

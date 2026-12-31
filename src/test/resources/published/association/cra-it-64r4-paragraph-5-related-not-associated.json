@@ -1,0 +1,103 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "IT-64R4 (Consolidated), Corporations: Association and Control (archived)",
+    "edition": "IT-64R4 (Consolidated), latest revision October 13, 2004",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it64r4-consolid/archived-corporations-association-control.html",
+    "read": "2026-11-11",
+    "section": "¶ 5, Corporations Can Be Related but Not Associated"
+  },
+  "quote": "As an example, if 65 per cent of the voting shares of Corporation A are owned by Mr. A and 60 per cent of the voting shares of Corporation B are owned by his brother, Mr. B, the corporations are “related persons” pursuant to subparagraph 251(2)(c)(ii); however, the two corporations would not be associated with each other unless the cross-ownership test in paragraph 256(1)(c), as discussed in ¶ 27, were met.",
+  "notes": "One class each, voting common; the rest at arm's length, so the cross-ownership test isn't met.",
+  "request": {
+    "year": 2026,
+    "individuals": [
+      {
+        "id": "mr-a"
+      },
+      {
+        "id": "mr-b"
+      }
+    ],
+    "corporations": [
+      {
+        "id": "a",
+        "name": "Corporation A"
+      },
+      {
+        "id": "b",
+        "name": "Corporation B"
+      }
+    ],
+    "periods": [
+      {
+        "startDate": "2026-01-01",
+        "relatedIndividuals": [
+          {
+            "personIds": [
+              "mr-a",
+              "mr-b"
+            ]
+          }
+        ],
+        "corporations": [
+          {
+            "corporationId": "a",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "mr-a",
+                "shareClassId": "common",
+                "shares": 65
+              }
+            ]
+          },
+          {
+            "corporationId": "b",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "mr-b",
+                "shareClassId": "common",
+                "shares": 60
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "not be associated",
+      "path": "associatedGroups",
+      "value": null
+    },
+    {
+      "as": "Corporation B",
+      "path": "corporations.a.schedule9[0].corporationId",
+      "value": "b"
+    },
+    {
+      "as": "“related persons”",
+      "path": "corporations.a.schedule9[0].relationship",
+      "value": "RELATED"
+    }
+  ]
+}

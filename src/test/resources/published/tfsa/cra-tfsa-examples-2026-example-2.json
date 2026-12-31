@@ -1,0 +1,24 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Examples - Tax payable on excess TFSA amount",
+    "edition": "page modified 2026-05-20",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/tax-payable-on-tfsas/examples-tax-payable-on-excess-tfsa-amount.html",
+    "read": "2026-11-06",
+    "section": "Example 2 (Jamal), the room at the beginning of 2026"
+  },
+  "quote": "Jamal is 43 years of age and a Canadian resident. He opened his TFSA in 2009 and made the maximum contributions in each year. In 2025, Jamal made the following transactions during the year: contribution on January 6      $5,000 contribution on March 10      $1,500 contribution on June 3           $2,700 withdrawal on October 2          $800 Jamal’s contribution room for 2025 was $7,000. The first contribution that created the excess TFSA amount was the $2,700 contribution on June 3rd. As of that date, his total contributions in 2025 were $9,200 ($5,000 + $1,500 + $2,700). This means that as of June 3rd, he had an excess amount in his TFSA of $2,200 ($9,200 of total contributions minus $7,000 of contribution room). Jamal had to pay a tax on his excess contributions. This tax was 1% of the highest excess TFSA amount in each month and applies until Jamal either withdraws the entire excess amount or until he becomes entitled to enough unused TFSA contribution room to absorb the excess. In this example, Jamal's tax was $138 for 2025, calculated as follows: The highest excess TFSA amount per month for January to May was $0. No tax is payable for those months. The highest excess TFSA amount per month for June to October was $2,200. Tax of 1% per month on the highest excess amount was $110 ($2,200 × 1% × 5 months). The highest excess TFSA amount per month for November and December was $1,400. Tax of 1% per month on the excess amount was $28 ($1,400 × 1% × 2 months). Although Jamal withdrew $800 in October, the tax was calculated based on the highest excess TFSA amount in each month. The highest excess TFSA amount in October was still $2,200. For the months of November and December, Jamal still had an excess TFSA amount, but because of the withdrawal he made, his remaining excess TFSA amount for those last two months was $1,400 (the prior excess amount of $2,200 less the withdrawal of $800). Therefore, in total for 2025, his tax was $138 ($110 for June to October + $28 for November to December). At the beginning of 2026, Jamal's TFSA contribution room was $5,600 which is calculated as follows: Jamal's 2025 and 2026 TFSA limits ($7,000 + $7,000) less Jamal's contributions in 2025 ($9,200) plus Jamal's withdrawals from the TFSA in 2025 ($800). The tax of 1% per month will continue to apply for each month that the excess TFSA amount stays in the TFSA. It will continue to apply until whichever of the following happens first: the entire excess amount is withdrawn for eligible individuals the entire excess TFSA amount is absorbed by additions to their unused TFSA contribution room in the following years",
+  "notes": "2025 left Jamal's unused room at $7,000 − $9,200 = −$2,200 and his $800 withdrawal room again in 2026.",
+  "request": {
+    "year": 2026,
+    "birthDate": "1982-03-01",
+    "unusedRoom": -2200,
+    "distributionsLastYear": 800
+  },
+  "expected": [
+    {
+      "as": "$5,600",
+      "path": "roomAtStartOfYear"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "The reporting period goes by the threshold amount (ETA s. 249(1)): last fiscal year's taxable supplies made in Canada (without financial services, sales of real property that is capital property and exports under Part V of Schedule VI, before tax), with associated persons'. Without an election it is quarterly up to $6,000,000 (s. 245(2)(c)) and monthly over it (s. 245(2)(b)(i)); up to $6,000,000 monthly may be elected (s. 246), and up to $1,500,000 annual (s. 248(1)). An annual period last year carries over while an election would be allowed (s. 245(2)(a)(ii)), a monthly one always (s. 245(2)(b)(ii)), unless another period is elected; CRA gives annual to most registrants at or under $1,500,000 when they register (RC4022), an administrative practice.",
+      "Monthly and quarterly returns and payments are due one month after the end of the period; annual returns and payments three months after the end of the fiscal year. An individual with business income and a December 31 year end pays by April 30 and files by June 15 (not modelled: the calculator is for corporations).",
+      "Annual filers whose net tax is $3,000 or more for the previous and current fiscal years pay quarterly instalments, due one month after each fiscal quarter, a quarter of either year's net tax (the calculator uses the lesser; this year's when last year's isn't given).",
+      "A person is a small supplier throughout a calendar quarter and the month after it when its taxable supplies, with its associates', in the four calendar quarters before it are $30,000 or less (ETA s. 148(1)), and not from the supply in a calendar quarter that takes that quarter's over $30,000 (s. 148(2)); $50,000 for a public service body, out of scope. Financial services, sales of capital property and goodwill aren't counted. Not a small supplier, it must be registered (s. 240(1)), applying before the 30th day after its first taxable supply otherwise than as a small supplier (s. 240(2.1)(b)); registered, it charges the tax on every supply (s. 166 spares only a small supplier that is not a registrant) and stays registered a year at least (s. 242(2)), whatever its later quarters."
+    ]
+  },
+  "smallSupplierLimit": 30000,
+  "reportingPeriods": [
+    {
+      "upTo": 1500000,
+      "period": "QUARTERLY",
+      "elections": [
+        "ANNUAL",
+        "MONTHLY"
+      ]
+    },
+    {
+      "upTo": 6000000,
+      "period": "QUARTERLY",
+      "elections": [
+        "MONTHLY"
+      ]
+    },
+    {
+      "upTo": null,
+      "period": "MONTHLY",
+      "elections": []
+    }
+  ],
+  "returnDueMonthsAfterPeriod": {
+    "MONTHLY": 1,
+    "QUARTERLY": 1,
+    "ANNUAL": 3
+  },
+  "annualFilerInstalments": {
+    "threshold": 3000,
+    "dueMonthsAfterQuarter": 1,
+    "share": 0.25
+  },
+  "sources": [
+    {
+      "name": "CRA RC4022 General Information for GST/HST Registrants",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+      "retrieved": "2026-10-11"
+    },
+    {
+      "name": "CRA - Find out if you need to pay GST/HST by instalments",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/pay-instalment/need-to-pay-by-instalments.html",
+      "retrieved": "2026-10-11"
+    },
+    {
+      "name": "Excise Tax Act, ss. 123, 148, 166, 168, 227, 237, 238, 240, 242, 243 and 245 to 251 (registrants, small suppliers, the quick method’s election, instalments, returns, registration, fiscal quarters and months, reporting periods, elections and threshold amounts)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/E-15/index.html",
+      "retrieved": "2026-11-01"
+    }
+  ]
+}

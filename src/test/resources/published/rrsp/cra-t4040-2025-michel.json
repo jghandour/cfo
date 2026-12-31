@@ -1,0 +1,42 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4040, RRSPs and Other Registered Plans for Retirement",
+    "edition": "T4040(E) Rev. 25 (2025 tax year)",
+    "section": "Chapter 2, Contributing to your spouse's or common-law partner's RRSP or SPP, or both: \"Example\" (Michel)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html",
+    "read": "2026-10-31"
+  },
+  "quote": "He may be able to deduct the remaining $500 ($10,000 − $9,500) on a future year's income tax and benefit return.",
+  "notes": "The guide's facts around the quote: Michel's 2025 RRSP deduction limit, $10,000; $4,000 to his own RRSP and $6,000 to his common-law partner's; $9,500 deducted. The guide gives the 2025 deduction limit, not its parts: the request carries it in as last year's unused room with no new room. The birth date and the contributions' day are not in the source (any day of 2025; 18 long before). Michel's claim, $9,500, is the request's deduction; the $500 left is what carries forward.",
+  "request": {
+    "year": 2025,
+    "birthDate": "1980-01-01",
+    "unusedRoom": 10000,
+    "contributions": [
+      {
+        "date": "2025-06-01",
+        "amount": 4000
+      },
+      {
+        "date": "2025-06-01",
+        "amount": 6000
+      }
+    ],
+    "deduction": 9500
+  },
+  "expected": [
+    {
+      "as": "$10,000",
+      "path": "deductionLimit.limit"
+    },
+    {
+      "as": "$9,500",
+      "path": "deduction.deduction"
+    },
+    {
+      "as": "$500",
+      "path": "deduction.carriedForward"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1950-03-01",
+      "retirementDate": "2015-03-01",
+      "lifeExpectancy": 77,
+      "cpp": {
+        "_type": "ESTIMATE",
+        "annualAt65": 12000,
+        "starts": {
+          "_type": "AGE",
+          "personId": "p1",
+          "age": 70
+        }
+      }
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1956-03-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 73,
+      "cpp": {
+        "_type": "ESTIMATE",
+        "annualAt65": 10000,
+        "starts": {
+          "_type": "AGE",
+          "personId": "p2",
+          "age": 70
+        }
+      }
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kid",
+      "name": "Kid",
+      "birthDate": "2010-06-15"
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "kid-costs",
+        "name": "Kid's costs",
+        "amount": {
+          "_type": "FIXED",
+          "value": 100,
+          "growth": {
+            "_type": "NONE"
+          }
+        },
+        "frequency": "MONTHLY",
+        "ends": {
+          "_type": "AGE",
+          "personId": "kid",
+          "age": 18
+        }
+      },
+      {
+        "id": "college",
+        "name": "College",
+        "amount": {
+          "_type": "FIXED",
+          "value": 500,
+          "growth": {
+            "_type": "NONE"
+          }
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "AGE",
+          "personId": "kid",
+          "age": 18
+        }
+      },
+      {
+        "id": "couple",
+        "name": "Couple",
+        "amount": {
+          "_type": "FIXED",
+          "value": 200,
+          "growth": {
+            "_type": "NONE"
+          }
+        },
+        "frequency": "MONTHLY",
+        "ends": {
+          "_type": "FIRST_DEATH"
+        }
+      },
+      {
+        "id": "survivor",
+        "name": "Survivor",
+        "amount": {
+          "_type": "FIXED",
+          "value": 50,
+          "growth": {
+            "_type": "NONE"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "FIRST_DEATH"
+        }
+      },
+      {
+        "id": "household",
+        "name": "Household",
+        "amount": {
+          "_type": "FIXED",
+          "value": 20,
+          "growth": {
+            "_type": "NONE"
+          }
+        },
+        "frequency": "MONTHLY",
+        "ends": {
+          "_type": "LAST_DEATH"
+        }
+      },
+      {
+        "id": "estate",
+        "name": "Estate",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000,
+          "growth": {
+            "_type": "NONE"
+          }
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "LAST_DEATH"
+        }
+      },
+      {
+        "id": "until-cpp",
+        "name": "Until CPP",
+        "amount": {
+          "_type": "FIXED",
+          "value": 300,
+          "growth": {
+            "_type": "NONE"
+          }
+        },
+        "frequency": "MONTHLY",
+        "ends": {
+          "_type": "PENSION_START",
+          "personId": "p2",
+          "pension": "CPP"
+        }
+      },
+      {
+        "id": "rrif-fees",
+        "name": "RRIF fees",
+        "amount": {
+          "_type": "FIXED",
+          "value": 40,
+          "growth": {
+            "_type": "NONE"
+          }
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "CONVERSION",
+          "accountId": "rrsp"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "rrsp",
+      "name": "RRSP",
+      "_type": "RRSP",
+      "ownerId": "p2",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 10000
+      }
+    },
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 100000,
+      "annualReturnRate": 0
+    }
+  ]
+}

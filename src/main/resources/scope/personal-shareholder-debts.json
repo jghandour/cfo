@@ -1,0 +1,50 @@
+{
+  "slug": "personal-shareholder-debts",
+  "entries": [
+    {
+      "id": "shareholder-debts-partnerships-and-non-resident-corporations",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "15(2)(c)" },
+        { "act": "INCOME_TAX_ACT", "section": "80.4(2)(c)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Debtor.Type accepts INDIVIDUAL or TRUST alone (any other value is refused on deserialization); partnerships, arm's-length beneficiaries of a shareholder trust, non-connected partnership members, resident corporations, foreign affiliates, and non-resident corporations are not modelled.",
+      "reason": "Household plans model loans from CCPCs to individuals and personal trusts, not partnerships or foreign affiliates."
+    },
+    {
+      "id": "shareholder-debts-statutory-exceptions",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "15(2.3)" },
+        { "act": "INCOME_TAX_ACT", "section": "15(2.4)" },
+        { "act": "INCOME_TAX_ACT", "section": "15(2.11)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses ordinary-course moneylender loans (s. 15(2.3)), employee housing/share/vehicle exceptions (s. 15(2.4)), or pertinent loan or indebtedness elections (s. 15(2.11)); every advance to a subject debtor is tested under s. 15(2.6).",
+      "reason": "Household CCPC shareholder loans do not invoke moneylender, employee, or PLOI exceptions."
+    },
+    {
+      "id": "shareholder-debts-commercial-rate-and-year-end-change",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "80.4(3)(a)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The request takes one lenderTaxYearEnd across the run (no mid-run change of fiscal year-end), reads published quarterly prescribed rates from reference data, and does not model s. 80.4(3)(a) arm's-length commercial-rate exemptions.",
+      "reason": "Household CCPC plans hold a constant fiscal year-end and use published quarterly prescribed rates."
+    }
+  ]
+}

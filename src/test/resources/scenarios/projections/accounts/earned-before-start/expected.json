@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.income.interestAndInvestmentIncome": 29200,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 29200,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 1784.72,
+  "years[year=2026].household.taxes.p1.nominal.provincial.tax": 818.66,
+  "years[year=2026].household.taxes.p1.nominal.provincial.healthPremium": 300,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 2903.38
+}

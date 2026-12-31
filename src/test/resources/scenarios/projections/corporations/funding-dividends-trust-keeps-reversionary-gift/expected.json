@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.provincial.tax": 1539.33,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 80500,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.spouse": 16452,
+  "years[year=2026].household.taxes.p1.nominal.provincial.credits.spouse": 11029,
+  "years[year=2026].nominal.sharesFinalReturnTax": 0,
+  "years[year=2027].nominal.sharesFinalReturnTax": 0,
+  "years[year=2026].trusts.family-trust.nominal.cash": 40000,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 70000,
+  "years[year=2026].household.taxes.p1.nominal.t3Slips[payerId=family-trust].nonEligibleDividends": 35000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule89.capitalDividendsPayable[date=2026-01-01].capitalDividends": 10000
+}

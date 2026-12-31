@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.properties.nominal.land": 660000,
+  "years[year=2026].household.properties.nominal.rental": 400000,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 15150,
+  "years[year=2027].household.properties.nominal.land": 726000,
+  "years[year=2027].nominal.probate": 15150
+}

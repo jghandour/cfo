@@ -1,0 +1,12 @@
+{
+  "years[year=2027].corporations.holdco.nominal.freeze.remaining": 1969400,
+  "years[year=2027].household.taxes.p1.nominal.income.nonEligibleDividends": 61198.47,
+  "years[year=2029].nominal.spending": 63672.48,
+  "years[year=2027].corporations.holdco.nominal.paidUpCapitalReturned": 1.53,
+  "years[year=2028].corporations.holdco.nominal.paidUpCapitalReturned": 0.97,
+  "years[year=2028].corporations.holdco.nominal.freeze.remaining": 1950000,
+  "years[year=2029].corporations.holdco.nominal.freeze.remaining": 1950000,
+  "years[year=2027].nominal.spending": 61200,
+  "years[year=2027].nominal.withdrawals": 61200,
+  "years[year=2027].corporations.holdco.nominal.freeze.redeemed": 30600
+}

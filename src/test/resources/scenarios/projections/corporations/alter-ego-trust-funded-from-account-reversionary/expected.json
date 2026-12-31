@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 907.03,
+  "years[year=2026].nominal.income": 5000,
+  "years[year=2026].nominal.sources.income": 5000,
+  "years[year=2026].trusts.alter-ego-trust.nominal.tax.federalTax": 6300.68,
+  "years[year=2026].trusts.alter-ego-trust.nominal.tax.netIncome": 19092.97,
+  "years[year=2026].trusts.alter-ego-trust.nominal.tax.provincial.tax": 3919.79,
+  "years[year=2026].trusts.alter-ego-trust.nominal.tax.taxableCapitalGains": 20000,
+  "years[year=2026].trusts.alter-ego-trust.nominal.tax.taxableIncome": 19092.97,
+  "years[year=2026].trusts.alter-ego-trust.nominal.tax.totalTax": 10220.47,
+  "summary.milestones[type=END_OF_PLAN].nominal.familyShares": 89779.53
+}

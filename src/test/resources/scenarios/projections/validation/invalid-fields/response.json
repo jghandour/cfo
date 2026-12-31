@@ -1,0 +1,43 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "assumptions.inflationRate",
+      "message": "must be less than or equal to 0.2"
+    },
+    {
+      "field": "people[0].birthDate",
+      "message": "must not be null"
+    },
+    {
+      "field": "people[0].oas.starts.age",
+      "message": "must start from 65 to 70"
+    },
+    {
+      "field": "people[0].cpp.starts.age",
+      "message": "must start from 60 to 70"
+    },
+    {
+      "field": "people[0].oas.residencyYears",
+      "message": "must be less than or equal to 47"
+    },
+    {
+      "field": "people[1].lifeExpectancy",
+      "message": "must be less than or equal to 150"
+    },
+    {
+      "field": "people",
+      "message": "must include one or two taxpayers"
+    },
+    {
+      "field": "people[0].cpp.annualAt65",
+      "message": "must be greater than or equal to 0"
+    },
+    {
+      "field": "accounts[1].holdings.investments",
+      "message": "must not be empty"
+    }
+  ]
+}

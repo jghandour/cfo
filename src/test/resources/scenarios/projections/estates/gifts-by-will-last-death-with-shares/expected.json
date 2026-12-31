@@ -1,0 +1,10 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.charitableGiftsByWill": 100000,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.actualDividends": 30000,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.taxableIncome": 34500,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.federalDividendTaxCredit": 3115.38,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.provincial.dividendTaxCredit": 685.27,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.provincial.donationCredit": 1056.98,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.totalTax": 0,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 5040
+}

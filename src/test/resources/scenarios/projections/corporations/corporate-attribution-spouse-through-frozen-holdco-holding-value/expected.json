@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.freeze.value": 200000,
+  "years[year=2026].corporations.holdco.nominal.netAssets": 100,
+  "years[year=2026].corporations.opco.nominal.netAssets": 210000,
+  "years[year=2027].corporations.holdco.nominal.freeze.value": 200000,
+  "years[year=2027].corporations.holdco.nominal.netAssets": 100,
+  "years[year=2027].corporations.opco.nominal.netAssets": 210000,
+  "years[year=2027].household.taxes.p2.nominal.income.sharesGainOrLoss": 9990,
+  "years[year=2027].household.taxes.p2.nominal.t691.adjustedTaxableIncome": 9990,
+  "summary.startDate": "2026-01-01",
+  "summary.totals.firstShortfallYear": 2026
+}

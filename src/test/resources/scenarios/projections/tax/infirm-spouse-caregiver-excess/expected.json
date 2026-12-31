@@ -1,0 +1,11 @@
+{
+  "years[year=2026].household.taxes.p2.nominal.federalCredits.spouse": 0,
+  "years[year=2026].household.taxes.p2.nominal.federalCredits.caregiverEligibleDependant": 7374,
+  "years[year=2026].household.taxes.p2.nominal.spouseAmountClaimed": false,
+  "years[year=2026].household.taxes.p2.nominal.netFederalTax": 2964.36,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 5030.92,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 776.72,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 1206.84,
+  "years[year=2026].nominal.cashBalance": 60762.24,
+  "summary.milestones[type=END_OF_PLAN].nominal.afterTaxEstate": 60762.24
+}

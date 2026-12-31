@@ -1,0 +1,70 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Rates are for a permanent establishment in Ontario making supplies taxed at 13% HST.",
+      "Quick method: remit the rate x revenue including HST, less 1% of the first $30,000 of that revenue each fiscal year; input tax credits only on capital property (real property and capital assets such as computers and vehicles).",
+      "Eligible if annual worldwide taxable supplies (including HST, and those of associated persons) are not more than $400,000. The goods-for-resale rate needs goods bought for resale (including HST) of at least 40% of revenue from taxable supplies in the previous year.",
+      "The amount kept under the quick method (HST collected less remitted) is income to the business."
+    ],
+    "quickMethod.eligibilityPeriod": "Revenue including HST from annual worldwide taxable supplies (with associates; excluding financial services and sales of real property, capital assets and goodwill) of no more than the maximum in either the first or the last four consecutive fiscal quarters of the last five (RC4058).",
+    "quickMethod.excludedBusinesses": [
+      "bookkeeping",
+      "financial consulting",
+      "tax consulting",
+      "legal",
+      "accounting",
+      "actuarial services",
+      "tax return preparation services",
+      "listed financial institutions",
+      "charities",
+      "qualifying non-profit organizations with at least 40% government funding",
+      "municipalities and other local authorities",
+      "universities, colleges, school authorities and hospital authorities",
+      "facility operators and external suppliers"
+    ],
+    "simplifiedMethod.note": "Simplified method for input tax credits: annual worldwide taxable supplies (with associates) of $1,000,000 or less in the last fiscal year (and in the current year's earlier quarters), and $4,000,000 or less of taxable purchases in Canada and imports in the last fiscal year (s. 21.1(3)). ITCs = personal property and services bought, capital personal property and meals included, with HST (and tips, non-refundable taxes) × 13/113 for 13% HST (s. 21.3(2)); real property's are claimed on the actual tax, and so are an individual's or a partnership's passenger vehicles and aircraft not used only commercially (s. 21.3(3)). Meals' 50% add-back (ETA s. 236(1)) is of the credits the method gives. With the quick method too, for the purchases whose ITCs it still claims (capital property).",
+    "mealsAndEntertainmentRecaptureShare": "Input tax credits on food, beverages and entertainment are claimed in full, and the registrant adds 50% of them to net tax (ETA s. 236(1), A: amounts ITA s. 67.1(1) applies to), 20% for long-haul truck drivers' food and beverages (D: ITA s. 67.1(1.1)); GST34 line 104, in the reporting period after the fiscal year (or the year, for an annual filer: s. 236(1.1)). Not for a charity or public institution (s. 236(2)). Under the quick method no credits are claimed on them, so none is added."
+  },
+  "rate": 0.13,
+  "quickMethod": {
+    "maximumAnnualSupplies": 400000,
+    "creditRate": 0.01,
+    "creditOnFirst": 30000,
+    "goodsForResaleMinimumShare": 0.4,
+    "rates": {
+      "GOODS_FOR_RESALE": 0.044,
+      "SERVICES": 0.088
+    }
+  },
+  "simplifiedMethod": {
+    "maximumAnnualSupplies": 1000000,
+    "maximumAnnualPurchases": 4000000,
+    "factorNumerator": 13,
+    "factorDenominator": 113
+  },
+  "mealsAndEntertainmentRecaptureShare": 0.5,
+  "longHaulTruckDriverMealsRecaptureShare": 0.2,
+  "sources": [
+    {
+      "name": "CRA RC4058 - Quick Method of Accounting for GST/HST",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4058/quick-method-accounting-gst-hst.html",
+      "retrieved": "2026-10-11"
+    },
+    {
+      "name": "CRA - Calculate input tax credits: methods to calculate the ITCs (simplified method)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/complete-file-input-tax-credit/calculate-methods.html",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "name": "Excise Tax Act, s. 236 (food, beverages and entertainment)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/E-15/section-236.html",
+      "retrieved": "2026-10-27"
+    },
+    {
+      "name": "Streamlined Accounting (GST/HST) Regulations, ss. 2, 15 to 17 and 21.1 to 21.3 (the quick and simplified methods’ thresholds, rates and credits)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-91-51/index.html",
+      "retrieved": "2026-11-01"
+    }
+  ]
+}

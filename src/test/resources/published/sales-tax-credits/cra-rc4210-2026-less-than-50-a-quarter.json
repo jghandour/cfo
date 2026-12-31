@@ -1,0 +1,43 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4210 Canada Groceries and Essentials Benefit",
+    "edition": "For the 2026-2027 payment period (page details 2026-07-02)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+    "read": "2026-11-01",
+    "section": "When your CGEB is paid"
+  },
+  "notes": [
+    "Illustrative: the source gives the rule, so the household is typed here: single, no children, $57,000 of income: $445 + $234 − 5% × ($57,000 − $46,432) = $150.60 a year, $37.65 a quarter, under $50: all of it in July 2026 (s. 122.5(3.1), (3.2)), nothing in October, January or April."
+  ],
+  "quote": "However, if your CGEB calculated in July 2026 is less than $50 per quarter, the CRA will pay you the entire benefit in July 2026.",
+  "request": {
+    "benefitYear": 2026,
+    "individual": {
+      "birthDate": "1980-01-15",
+      "netIncome": 57000
+    }
+  },
+  "expected": [
+    {
+      "path": "/months/0/groceriesAndEssentials/paid",
+      "equals": "/months/0/groceriesAndEssentials/annual",
+      "quoted": "the CRA will pay you the entire benefit in July 2026"
+    },
+    {
+      "path": "/months/3/groceriesAndEssentials/paid",
+      "value": 0,
+      "quoted": "the entire benefit in July 2026"
+    },
+    {
+      "path": "/months/6/groceriesAndEssentials/paid",
+      "value": 0,
+      "quoted": "the entire benefit in July 2026"
+    },
+    {
+      "path": "/months/9/groceriesAndEssentials/paid",
+      "value": 0,
+      "quoted": "the entire benefit in July 2026"
+    }
+  ]
+}

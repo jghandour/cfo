@@ -1,0 +1,13 @@
+{
+  "year": 2026,
+  "birthDate": "2003-04-15",
+  "planOpenedYear": 2020,
+  "accumulatedIncomeBalance": 5000,
+  "withdrawals": [
+    {
+      "date": "2026-06-01",
+      "amount": 1000,
+      "type": "AIP"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "years[year=2026].nominal.income": 120000,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 69000,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 60000,
+  "years[year=2026].corporations.opco.nominal.tax.netTax": 0,
+  "years[year=2026].corporations.opco.nominal.netAssets": 30000,
+  "summary.totals.nominal.income": 120000
+}

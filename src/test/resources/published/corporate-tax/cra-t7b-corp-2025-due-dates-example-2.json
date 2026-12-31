@@ -1,0 +1,81 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T7B-CORP, Corporation Instalment Guide 2025",
+    "edition": "T7B Corp.(E) Rev. 24, web edition",
+    "section": "Due dates, Instalment due dates, Example 2",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t7b-corp/corporation-instalment-guide.html",
+    "read": "2026-11-11",
+    "stored": "t7b-corp-2025.txt"
+  },
+  "quote": "Example 2 First day of tax year: October 10, 2024 End of tax year: October 9, 2025 The first monthly instalment payment is due by November 9, 2024. The last payment is due by October 9, 2025. If the corporation is allowed to make quarterly instalment payments, the payments are due on January 9, April 9, July 9, and October 9, 2025.",
+  "notes": "The guide's year from October 10, 2024 to October 9, 2025, run a year later (the calculator's first year): from October 10, 2025 to October 9, 2026, the 9th of each month (s. 157(1)(a), months counted from the year's start). The first monthly day, November 9, 2025, is a Sunday (in the guide's 2024 a Saturday): its dueDate stays November 9, and it may be paid on November 10, its paymentDate (Interpretation Act s. 26). The example gives no tax: each corporation takes $120,000 of last year's federal tax and $200,000 of business income. Last year's taxable income (the opening's, T2 line 360) is an input the example implies, not states: the small-CCPC test (ITA s. 157(1.2)(a)) reads it where instalments are due and paid quarterly or their frequency is left out; taken as this year's, the case's own figure, so the test reads it as it reads this year's.",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "monthly",
+        "name": "Monthly",
+        "taxYearStart": "2025-10-10",
+        "taxYearEnd": "2026-10-09",
+        "activeBusinessIncome": 200000,
+        "instalments": "MONTHLY",
+        "opening": {
+          "federalTax": 120000,
+          "provincialTax": 0
+        }
+      },
+      {
+        "id": "quarterly",
+        "name": "Quarterly",
+        "taxYearStart": "2025-10-10",
+        "taxYearEnd": "2026-10-09",
+        "activeBusinessIncome": 200000,
+        "instalments": "QUARTERLY",
+        "opening": {
+          "taxableIncome": 200000,
+          "federalTax": 120000,
+          "provincialTax": 0
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "The first monthly instalment payment is due by November 9",
+      "value": "2025-11-09",
+      "path": "corporations.monthly.payments.instalments[0].dueDate"
+    },
+    {
+      "as": "November 9",
+      "value": "2025-11-10",
+      "path": "corporations.monthly.payments.instalments[0].paymentDate",
+      "reads": "November 9, 2025 is a Sunday. Interpretation Act s. 35(1) \"holiday\" names \"Sunday\", and s. 26: \"Where the time limited for the doing of a thing expires or falls on a holiday, the thing may be done on the day next following that is not a holiday.\" The guide (Paying on time) agrees: \"When the due date falls on a Saturday, Sunday, or public holiday recognized by the CRA, your payment is considered on time for calculating instalment interest and penalty if the CRA receives it on or before the next business day.\" So the November 9 instalment may be paid on November 10, 2025, its paymentDate; its dueDate stays November 9."
+    },
+    {
+      "as": "The last payment is due by October 9, 2025",
+      "value": "2026-10-09",
+      "path": "corporations.monthly.payments.instalments[11].dueDate"
+    },
+    {
+      "as": "January 9",
+      "value": "2026-01-09",
+      "path": "corporations.quarterly.payments.instalments[0].dueDate"
+    },
+    {
+      "as": "April 9",
+      "value": "2026-04-09",
+      "path": "corporations.quarterly.payments.instalments[1].dueDate"
+    },
+    {
+      "as": "July 9",
+      "value": "2026-07-09",
+      "path": "corporations.quarterly.payments.instalments[2].dueDate"
+    },
+    {
+      "as": "October 9, 2025.",
+      "value": "2026-10-09",
+      "path": "corporations.quarterly.payments.instalments[3].dueDate"
+    }
+  ]
+}

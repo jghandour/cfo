@@ -1,0 +1,131 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 62
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 10000
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "holdco",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        }
+      ],
+      "dividends": [
+        {
+          "id": "to-holdco",
+          "name": "To HoldCo",
+          "shareClassId": "common",
+          "amount": {
+            "_type": "FIXED",
+            "value": 100000
+          },
+          "type": "NON_ELIGIBLE",
+          "frequency": "SINGLE",
+          "starts": {
+            "_type": "DATE",
+            "date": "2027-07-01"
+          }
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 1000000,
+          "annualReturnRate": 0.05
+        }
+      ],
+      "runningCosts": [
+        {
+          "name": "Investment counsel",
+          "amount": {
+            "_type": "FIXED",
+            "value": 250000
+          },
+          "starts": {
+            "_type": "DATE",
+            "date": "2028-01-01"
+          },
+          "deductibleFrom": "INVESTMENT_INCOME",
+          "ends": {
+            "_type": "DATE",
+            "date": "2028-12-31"
+          }
+        }
+      ],
+      "associatedGroup": "family",
+      "opening": {
+        "taxableCapital": 1000000
+      }
+    },
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ],
+      "associatedGroup": "family",
+      "opening": {
+        "taxableCapital": 9100000
+      },
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        }
+      }
+    }
+  ]
+}

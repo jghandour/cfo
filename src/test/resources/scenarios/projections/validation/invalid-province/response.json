@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "people[0].residences[0].province",
+      "message": "must be one of ON: no other province's rules are modelled"
+    }
+  ]
+}

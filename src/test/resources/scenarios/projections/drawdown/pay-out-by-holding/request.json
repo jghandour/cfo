@@ -1,0 +1,79 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 61
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "living",
+        "name": "Living",
+        "amount": {
+          "_type": "FIXED",
+          "value": 20000
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-01-01"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "investments",
+      "name": "Investments",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "distributions": "PAY_OUT",
+      "holdings": {
+        "_type": "LISTED",
+        "trading": {
+          "_type": "LEAST_GAIN_FIRST"
+        },
+        "investments": [
+          {
+            "id": "bonds",
+            "name": "Bonds",
+            "balance": 50000,
+            "adjustedCostBase": 50000,
+            "annualReturnRate": 0.04,
+            "yields": {
+              "interestRate": 0.04
+            }
+          },
+          {
+            "id": "stocks",
+            "name": "Stocks",
+            "balance": 50000,
+            "adjustedCostBase": 10000,
+            "annualReturnRate": 0
+          }
+        ]
+      }
+    }
+  ]
+}

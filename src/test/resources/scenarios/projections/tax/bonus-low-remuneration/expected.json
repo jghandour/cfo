@@ -1,0 +1,7 @@
+{
+  "years[year=2026].nominal.income": 4600,
+  "years[year=2026].nominal.taxWithheld": 149,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2026].household.taxes.p1.nominal.schedule8.overpayment": 0.05,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.eiPremiums": 74.98
+}

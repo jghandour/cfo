@@ -1,0 +1,107 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 50
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "phone",
+        "name": "Cell phone",
+        "amount": {
+          "_type": "FIXED",
+          "value": 100
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-01-15"
+        },
+        "paidBy": {
+          "corporationId": "opco",
+          "share": 0.6
+        }
+      },
+      {
+        "id": "insurance",
+        "name": "Corporate-owned term life",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1200
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "paidBy": {
+          "corporationId": "opco",
+          "category": "LIFE_INSURANCE_PREMIUM"
+        }
+      },
+      {
+        "id": "groceries",
+        "name": "Groceries",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-06-01"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 50000,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 100000
+        }
+      },
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ]
+}

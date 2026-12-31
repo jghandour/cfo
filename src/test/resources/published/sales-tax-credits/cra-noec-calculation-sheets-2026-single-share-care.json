@@ -1,0 +1,80 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "2026 Northern Ontario Energy Credit (NOEC) calculation sheets",
+    "edition": "2026 benefit year (July 2026 to June 2027), page details 2026-07-30",
+    "section": "Calculation sheet for single individuals who share the care of all their children",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/2026-northern-ontario-energy-credit-noec-calculation-sheet-single-individuals-who-share-care-their-children.html",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Alex (1980), single, sharing the care of a child born 2015, in Northern Ontario, $12,000 of rent for 2025 there.",
+    "At $75,000.50 the first half is negative, ($189 − $241.675) ÷ 2, and the sheet adds it as it stands (its lines A and E only are floored at zero), as s. 103.12(3) para. 3's total of X and Y does.",
+    "The request's residence (rent, propertyTax, heldAtYearEnd, and Ontario's part, provincial: studentResidence, longTermCare, reserveEnergyCosts, northern, leftNorth, seniorHomeownersGrantForBaseYear, seniorHomeownersGrant; each the base year's) and the response's provincialBenefit (its energyAndPropertyTaxCredit, northernEnergyCredit and paid) are the engine's names for what the reference model's spec named first: a change of names, not of the source's figures.",
+    "The child's sharedCustody is the engine's months of it, here from the benefit year's first (2026-11-06: a change of the request's shape, not of the source's figures).",
+    "The quote is the page's lines as read, joined; a figure's words are each in it."
+  ],
+  "cases": [
+    {
+      "quote": "If your adjusted family net income is: $50,833.00 or less, your annual entitlement is $239.50; Subtract $50,833.00 from your adjusted family net income for 2025 (if negative, the result is zero). Multiply A by 1%. Subtract B from $189.00. Divide C by 2. Subtract $65,356.00 from your adjusted family net income for 2025 (if negative, the result is zero). Multiply E by 1%. Subtract F from $290.00. Divide G by 2. Add D and H. Divide I by 12.",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 50000,
+          "residence": {
+            "rent": 12000,
+            "provincial": {
+              "_type": "ON",
+              "northern": true
+            }
+          },
+          "children": [
+            {
+              "birthDate": "2015-01-15",
+              "sharedCustody": [{"from": "2026-07"}]
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/northernEnergyCredit/annual",
+          "value": 239.5,
+          "quoted": "your annual entitlement is $239.50"
+        }
+      ]
+    },
+    {
+      "quote": "If your adjusted family net income is: $50,833.00 or less, your annual entitlement is $239.50; Subtract $50,833.00 from your adjusted family net income for 2025 (if negative, the result is zero). Multiply A by 1%. Subtract B from $189.00. Divide C by 2. Subtract $65,356.00 from your adjusted family net income for 2025 (if negative, the result is zero). Multiply E by 1%. Subtract F from $290.00. Divide G by 2. Add D and H. Divide I by 12.",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 75000.5,
+          "residence": {
+            "rent": 12000,
+            "provincial": {
+              "_type": "ON",
+              "northern": true
+            }
+          },
+          "children": [
+            {
+              "birthDate": "2015-01-15",
+              "sharedCustody": [{"from": "2026-07"}]
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/northernEnergyCredit/annual",
+          "value": 70.44,
+          "quoted": "Add D and H.",
+          "reads": "($189 − $241.675) ÷ 2 + ($290 − $96.445) ÷ 2"
+        }
+      ]
+    }
+  ]
+}

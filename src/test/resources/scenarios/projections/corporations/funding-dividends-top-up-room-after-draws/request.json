@@ -1,0 +1,122 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 61
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "roof",
+        "name": "Roof",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-06-15"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "rrsp",
+      "name": "RRSP",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 20000
+      }
+    }
+  ],
+  "drawdown": {
+    "sources": [
+      {
+        "_type": "DIVIDENDS",
+        "corporationId": "holdco",
+        "pool": "GENERAL_RATE_INCOME_POOL"
+      },
+      {
+        "_type": "DIVIDENDS",
+        "corporationId": "holdco",
+        "pool": "NON_ELIGIBLE"
+      }
+    ],
+    "incomeTargets": [
+      {
+        "id": "alex-floor",
+        "personId": "p1",
+        "floor": {
+          "_type": "FIXED",
+          "value": 33800
+        },
+        "sources": [
+          {
+            "_type": "DIVIDENDS",
+            "corporationId": "holdco",
+            "pool": "GENERAL_RATE_INCOME_POOL"
+          },
+          {
+            "_type": "ACCOUNT",
+            "accountId": "rrsp"
+          },
+          {
+            "_type": "DIVIDENDS",
+            "corporationId": "holdco",
+            "pool": "NON_ELIGIBLE"
+          }
+        ]
+      }
+    ]
+  },
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 500000,
+          "annualReturnRate": 0
+        }
+      ],
+      "opening": {
+        "notional": {
+          "grip": 10000
+        }
+      }
+    }
+  ]
+}

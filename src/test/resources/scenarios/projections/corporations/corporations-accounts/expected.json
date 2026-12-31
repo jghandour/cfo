@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-a.adjustedCostBase": 87500,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-a.closing": 87500,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-a.withdrawals": 12500,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-b.adjustedCostBase": 262500,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-b.closing": 262500,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-b.withdrawals": 37500,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.withdrawals": 200000,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-savings.withdrawals": 50000,
+  "years[year=2026].corporations.holdco.nominal.runningCosts": 200000,
+  "years[year=2026].corporations.holdco.nominal.sales": 50000
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.income": 42478.26,
+  "years[year=2027].nominal.income": 43478.26,
+  "years[year=2026].nominal.netWorth.corporations": 415043.48,
+  "years[year=2027].nominal.netWorth.corporations": 328086.96,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 84956.52,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 37478.26,
+  "years[year=2026].household.taxes.p1.nominal.t3Slips[payerId=family-trust].nonEligibleDividends": 18739.13,
+  "years[year=2027].household.taxes.p1.nominal.t3Slips[payerId=family-trust].nonEligibleDividends": 21739.13,
+  "years[year=2026].household.accounts.chequing.nominal.deposits": 84956.52,
+  "years[year=2027].household.accounts.chequing.nominal.deposits": 86956.52
+}

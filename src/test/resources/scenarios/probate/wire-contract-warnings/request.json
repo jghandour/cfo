@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "_type": "BANK_ACCOUNT",
+      "name": "Savings",
+      "balance": 60000.4
+    }
+  ],
+  "deposit": 150.4
+}

@@ -1,0 +1,38 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Ontario's holidays for its Acts and regulations (Legislation Act, 2006 s. 46, 87 \"holiday\", 88), past which a time limit in them runs to the next day that isn't one (s. 89(1)): the Employer Health Tax's instalments and annual payment among them.",
+      "Family Day is the third Monday in February (Employment Standards Act, 2000 s. 1(1) \"public holiday\"; the Legislation Act names it without a date); Thanksgiving Day the second Monday in October (the federal proclamation of January 31, 1957: holidays/federal.json); Victoria Day and Canada Day by the Holidays Act (s. 88(4)); Boxing Day December 26. The Civic Holiday in August isn't one.",
+      "New Year's Day on a Sunday makes the Monday a holiday too (s. 88(3)); Christmas Day on a Saturday or a Sunday makes December 27 one (s. 88(5): the following Monday, or Tuesday).",
+      "Federal time limits aren't extended by these: the Interpretation Act's holiday (s. 35(1)) takes a province's days its lieutenant governor proclaims as public holidays and its non-juridical days by an Act of its legislature, and no Ontario Act read (the Legislation Act, 2006, the Courts of Justice Act, the Retail Business Holidays Act) makes a day non-juridical."
+    ]
+  },
+  "weekly": ["SUNDAY"],
+  "days": [
+    {"name": "New Year's Day", "rule": {"_type": "FIXED", "day": "--01-01", "sundayMovesToMonday": true}},
+    {"name": "Family Day", "rule": {"_type": "NTH_WEEKDAY", "month": 2, "weekday": "MONDAY", "nth": 3}},
+    {"name": "Good Friday", "rule": {"_type": "FROM_EASTER", "days": -2}},
+    {"name": "Easter Monday", "rule": {"_type": "FROM_EASTER", "days": 1}},
+    {"name": "Victoria Day", "rule": {"_type": "WEEKDAY_BEFORE", "day": "--05-25", "weekday": "MONDAY"}},
+    {"name": "Canada Day", "rule": {"_type": "FIXED", "day": "--07-01", "sundayMovesToMonday": true}},
+    {"name": "Labour Day", "rule": {"_type": "NTH_WEEKDAY", "month": 9, "weekday": "MONDAY", "nth": 1}},
+    {"name": "Thanksgiving Day", "rule": {"_type": "NTH_WEEKDAY", "month": 10, "weekday": "MONDAY", "nth": 2}},
+    {"name": "Remembrance Day", "rule": {"_type": "FIXED", "day": "--11-11", "sundayMovesToMonday": false}},
+    {"name": "Christmas Day", "rule": {"_type": "FIXED", "day": "--12-25", "sundayMovesToMonday": false}},
+    {"name": "Boxing Day", "rule": {"_type": "FIXED", "day": "--12-26", "sundayMovesToMonday": false}},
+    {"name": "December 27 after a weekend Christmas", "rule": {"_type": "AFTER_WEEKEND", "day": "--12-25", "days": 2}}
+  ],
+  "sources": [
+    {
+      "name": "Legislation Act, 2006, S.O. 2006, c. 21, Sched. F, s. 46, 87 \"holiday\", 88 and 89(1)",
+      "url": "https://www.ontario.ca/laws/statute/06l21",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "Employment Standards Act, 2000, S.O. 2000, c. 41, s. 1(1) \"public holiday\" (Family Day, the third Monday in February)",
+      "url": "https://www.ontario.ca/laws/statute/00e41",
+      "retrieved": "2026-10-30"
+    }
+  ]
+}

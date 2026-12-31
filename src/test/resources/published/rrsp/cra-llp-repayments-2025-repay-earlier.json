@@ -1,0 +1,40 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Repayments to your Registered Retirement Savings Plan under the Lifelong Learning Plan",
+    "edition": "page modified 2025-12-19",
+    "section": "If you want to repay earlier",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/repayments-your-rrsp-under.html",
+    "read": "2026-11-14",
+    "stored": "cra-llp-repayments-2025-12.txt"
+  },
+  "quote": "Any payments you make before the first repayment year reduce your first required repayment. For example, if your first repayment year is 2026 and $1,000 is your required repayment and you make an early repayment of $600 in 2025, your required repayment for 2026 is $400.",
+  "notes": "The page gives neither the amount received nor the participation period: $10,000 received in a period begun in 2024, the designated person a qualifying student that year only, so the repayment period begins in its third year, 2026 (s. 146.02(1) \"repayment period\" (a)(i)), and 2026's instalment is $10,000 / 10 (s. 146.02(4): B nil in the repayment period's first year, D nil). The $600 paid in 2025 is designated for 2025 (s. 146.02(3): for any year, up to the balance at its end), and in the first year of the repayment period E is that year's designation with every earlier one of the period ((4) E(a)): $1,000 − $600 is included for 2026 with nothing designated for it. The page's $1,000 is the quotient (A − B − C) / (10 − D), which the response doesn't write; its $400, the required repayment after what was paid early, is the response's minimumRepayment (the formula with E's earlier designations, before the year's own) and, nothing designated for 2026, its shortfall. The birth date is not in the source.",
+  "request": {
+    "year": 2026,
+    "birthDate": "1990-01-01",
+    "lifelongLearningPlan": {
+      "eligibleAmountsReceived": 10000,
+      "repaymentsDesignated": 600,
+      "amountsIncluded": 0,
+      "participationPeriodStart": 2024,
+      "qualifyingStudentYears": [
+        2024
+      ]
+    }
+  },
+  "expected": [
+    {
+      "as": "$400",
+      "path": "lifelongLearningPlan.minimumRepayment"
+    },
+    {
+      "as": "$400",
+      "path": "lifelongLearningPlan.shortfall"
+    },
+    {
+      "as": "2026",
+      "path": "lifelongLearningPlan.repaymentPeriodStart"
+    }
+  ]
+}

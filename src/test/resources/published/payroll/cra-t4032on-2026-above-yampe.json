@@ -1,0 +1,77 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4032-ON Payroll Deductions Tables, Ontario",
+    "edition": "effective January 1, 2026 (Section A, t4032-on-1-26e.pdf)",
+    "url": "https://www.canada.ca/content/dam/cra-arc/migration/cra-arc/tx/bsnss/tpcs/pyrll/t4032/2026/t4032-on-1-26e.pdf",
+    "read": "2026-11-01",
+    "section": "Section A, \"Canada Pension Plan tables\", \"Example of an employee earning more than the YAMPE\", page A-10"
+  },
+  "notes": [
+    "Pay 22 of the example's year: it gives the pay subject to CPP2 ($2,400) and the year's maximums, not the year to date, typed here from its 21 pays before: PIYTD 21 × $3,500 = $73,500 (the example's), D 21 × 0.0595 × ($3,500 – $134.61) = 21 × $200.24 = $4,205.04, no CPP2 yet. The year: pays 22 to 26 of the example's 26, after the year to date of the 21 before them; the T4 is the year's, its box 16A the maximum $416 the example's pays reach. No age given: 40 contributes."
+  ],
+  "quote": "Step 3. Use Section B(ii) to determine the remaining CPP2 contributions, until the maximum CPP2 contribution is reached. The maximum CPP2 contribution for 2026 is $416.00. ... Example of an employee earning more than the YAMPE An employee is earning $3,500.00 per pay period. There are 26 pay periods in the year since this employee is getting paid biweekly. ... Pay period Section B(i) Pay subject to CPP contributions Section B(ii) Pay subject to CPP2 contributions 1-21 $3,500.00 - 22 Until maximum is reached $2,400.00* 23 - $3,500.00 24-25 - Until maximum is reached * = PIYTD + PI (YMPE x (PM/12)) = $73,500.00 + $3,500.00 $74,600.00 = $2,400.00",
+  "request": {
+    "employees": [
+      {
+        "yearToDate": {
+          "pensionableEarnings": 73500,
+          "cpp": 4205.04,
+          "eiPremiums": 1123.07
+        },
+        "pays": [
+          {
+            "year": 2026,
+            "frequency": "BIWEEKLY",
+            "grossPay": 3500,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "BIWEEKLY",
+            "grossPay": 3500,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "BIWEEKLY",
+            "grossPay": 3500,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "BIWEEKLY",
+            "grossPay": 3500,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "BIWEEKLY",
+            "grossPay": 3500,
+            "age": 40
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/employees/0/pays/0/cpp",
+      "value": 25.41,
+      "quoted": "Until maximum is reached",
+      "reads": "the year's maximum less D: $4,230.45 – $4,205.04"
+    },
+    {
+      "path": "/employees/0/pays/0/secondAdditionalCpp",
+      "value": 96.0,
+      "quoted": "$2,400.00*",
+      "reads": "4% of the pay subject to CPP2"
+    },
+    {
+      "path": "/employees/0/t4/secondAdditionalCpp",
+      "value": 416.0,
+      "quoted": "The maximum CPP2 contribution for 2026 is $416.00",
+      "reads": "the year's maximum CPP2, reached"
+    }
+  ]
+}

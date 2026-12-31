@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.opening": 100000,
+  "years[year=2026].corporations.holdco.nominal.openingCash": 100000,
+  "years[year=2026].corporations.holdco.nominal.tax.netIncome": 20000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule1.netIncome": 20000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.totalTax": 0,
+  "years[year=2026].corporations.midco.nominal.tax.netIncome": 10000,
+  "years[year=2026].corporations.midco.nominal.tax.schedule1.netIncome": 10000,
+  "summary.milestones[type=RETIREMENT].date": "2026-12-31",
+  "summary.retirementStartDate": "2026-12-31"
+}

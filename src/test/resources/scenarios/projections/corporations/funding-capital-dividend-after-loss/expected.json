@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 2300,
+  "years[year=2026].nominal.netWorth.corporations": 20000,
+  "years[year=2026].corporations.holdco.nominal.tax.netTax": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.additions.cda.capitalGains": -2000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule4.capital.closing": 4000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule89.capitalDividendsPayable[date=2026-09-01].capitalDividends": 8000,
+  "years[year=2026].household.spending.nominal.bills": 10000,
+  "years[year=2026].corporations.holdco.nominal.tax.capitalDividendElections[payable=2026-09-01].dividend": 8000,
+  "years[year=2026].corporations.holdco.nominal.tax.cda.additions": -2000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule1.additions": 4000
+}

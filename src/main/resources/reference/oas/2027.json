@@ -1,0 +1,131 @@
+{
+  "year": 2027,
+  "quarter": "2027-01",
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Ages 65-74 maximum and the GIS amounts for January-March 2027 (quarter); earlierQuarters, the maximum paid in the earlier quarters a payment period of the year's months reaches, from July of the year before (ESDC's quarterly reports, Table 5). Later quarters of 2027 are adjusted from it quarter by quarter, never below the quarter before (OAS Act s. 7(2)-(4), 12(2)-(4), 12.1(3)-(5), 22(4.2)-(4.4), 22.1(4)-(6)), each amount as pensionIndexing says (OAS Regulations s. 8 names them all).",
+      "pensionIndexing: January-March 2027's ratio is 1.004 (+0.4%, announced on Canada.ca 'Old Age Security payment amounts', date modified 2026-11-23): August to October 2026's CPI average 170.1 (169.8, 170.0, 170.4) over May to July 2026's 169.5 (169.6, 169.0, 169.9), 170.1 / 169.5 = 1.00354 -> 1.004. Full pension: $762.50 × 1.004 = $765.55 (75+: $842.11). GIS parts each × 1.004 rounded to the cent (Regulations s. 8(1)(a)(ii)-(v)): single base $962.49 to $966.34 and top-up $176.41 to $177.12 ($1,143.46 total); spouse on OAS base $635.57 to $638.11 and top-up $49.99 to $50.19 ($688.30 total); survivor's supplement equivalent $787.27 to $790.42. Confirm against ESDC's January-March 2027 Table of Benefit Amounts when published (docs/roadmap.md), and update quarter as Q2-Q4 2027 are announced.",
+      "consumerPriceIndex holds Statistics Canada's published months (v41690973) from the second adjustment quarter of 2027's first payment quarter (May 2026) through November 2026 (released 2026-12-14); later months grow from the last with the plan's inflation.",
+      "Deferral: +0.6% per month after 65, up to 36% at 70, for no month before deferralIncreaseFrom, July 2013 (OAS Act s. 7.1(4)(a)). No early start.",
+      "The 10% increase (olderIncreaseRate) applies from the month after the 75th birthday (olderAge).",
+      "Partial pension: years in Canada after 18 / 40, with at least 10 years (OAS Act s. 3(2)(b)); under minimumResidencyYearsAbroad (20), only to one resident in Canada the day before the application is approved, and payment stops suspensionMonthsAfterLeaving (6) after the end of the month they cease to reside in Canada (s. 9(3), (4)), until they return.",
+      "Recovery tax thresholds are in tax/personal/<year>/federal.json under oasRecovery."
+    ],
+    "maximumMonthly75Plus": 842.11,
+    "gis.notes": [
+      "January-March 2027 maximums and income thresholds derived from October-December 2026's published parts × ESDC's announced 1.004 ratio (OAS Act s. 12(2), 12.1(3), 22(4.2); Regulations s. 8): single $1,143.46 ($966.34 + $177.12, cut-off $23,208), spouse on OAS $688.30 ($638.11 + $50.19, cut-off $30,672), spouse without OAS $1,143.46 (cut-off $55,632), survivor's supplement equivalent $790.42 (Allowance $1,453.85, Allowance for the Survivor $1,733.09). Confirm against ESDC's Q1 2027 Table of Benefit Amounts once published.",
+      "gis.earlierQuarters: July-September and October-December 2026 from oas/2026.json, which a payment period of January to June 2027 reaches."
+    ]
+  },
+  "maximumMonthly": 765.55,
+  "earlierQuarters": [
+    {"quarter": "2026-07", "maximumMonthly": 751.97},
+    {"quarter": "2026-10", "maximumMonthly": 762.5}
+  ],
+  "pensionIndexing": {
+    "ratioDecimals": 3,
+    "roundTo": 0.01,
+    "rounding": "HALF_UP"
+  },
+  "consumerPriceIndex": [
+    {"month": "2026-05", "indexFactor": 169.6},
+    {"month": "2026-06", "indexFactor": 169.0},
+    {"month": "2026-07", "indexFactor": 169.9},
+    {"month": "2026-08", "indexFactor": 169.8},
+    {"month": "2026-09", "indexFactor": 170.0},
+    {"month": "2026-10", "indexFactor": 170.4},
+    {"month": "2026-11", "indexFactor": 169.3}
+  ],
+  "firstAdjustmentQuarterMonthsBefore": 5,
+  "cpiAverageDecimals": 1,
+  "cpiPublishedDecimals": 1,
+  "adultAge": 18,
+  "earliestAge": 65,
+  "latestAge": 70,
+  "allowanceAge": 60,
+  "deferralIncreasePerMonthRate": 0.006,
+  "deferralIncreaseFrom": "2013-07",
+  "olderAge": 75,
+  "olderIncreaseRate": 0.1,
+  "fullResidencyYears": 40,
+  "minimumResidencyYears": 10,
+  "minimumResidencyYearsAbroad": 20,
+  "suspensionMonthsAfterLeaving": 6,
+  "july1977": {
+    "date": "1977-07-01",
+    "age": 25,
+    "residedYearsBeforeApproval": 10,
+    "presenceTimesAbsences": 3,
+    "residedYearsIfPresent": 1
+  },
+  "sources": [
+    {
+      "name": "Canada.ca - Old Age Security payment amounts (date modified 2026-11-23: January to March 2027 adjustment +0.4%)",
+      "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Statistics Canada, Table 18-10-0004-01, Consumer Price Index, monthly, not seasonally adjusted: Canada, all-items (2002=100), vector v41690973, May 2026 to November 2026 (November released 2026-12-14)",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Old Age Security Act, s. 2 (income, base calendar year, payment period), s. 7 (quarterly adjustment), s. 12 and 12.1 (GIS and top-up), s. 19, 21, 22, 22.1 (Allowances)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/O-9/",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Old Age Security Regulations, ss. 6, 7, 8 and 9: rounding to the cent, CPI ratio to three decimals, average CPI to one decimal",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._1246/page-1.html",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "ESDC - Old Age Security (OAS) - Table of Benefit Amounts by marital status and income level, October to December 2026 (base for Q1 2027 adjustment)",
+      "url": "https://open.canada.ca/data/en/dataset/dfa4daf1-669e-4514-82cd-982f27707ed0",
+      "retrieved": "2026-10-29"
+    }
+  ],
+  "gis": {
+    "single": {
+      "maximumMonthly": 1143.46,
+      "topUpMaximumMonthly": 177.12,
+      "incomeThreshold": 23208
+    },
+    "spouseReceivesOas": {
+      "maximumMonthly": 688.3,
+      "topUpMaximumMonthly": 50.19,
+      "incomeThreshold": 30672
+    },
+    "spouseWithoutOas": {
+      "maximumMonthly": 1143.46,
+      "topUpMaximumMonthly": 177.12,
+      "incomeThreshold": 55632
+    },
+    "topUpExemptionSingle": 2000,
+    "topUpExemptionCouple": 4000,
+    "topUpReductionRate": 0.25,
+    "employmentExemption": 5000,
+    "employmentPartialExemption": 10000,
+    "employmentPartialExemptionRate": 0.5,
+    "unusedDividendTaxCreditFactor": 3,
+    "survivorAllowanceSupplementMonthly": 790.42,
+    "minimumAllowanceMonthly": 2,
+    "earlierQuarters": [
+      {
+        "quarter": "2026-07",
+        "single": {"maximumMonthly": 1123.17, "topUpMaximumMonthly": 173.97, "incomeThreshold": 22800},
+        "spouseReceivesOas": {"maximumMonthly": 676.09, "topUpMaximumMonthly": 49.3, "incomeThreshold": 30096},
+        "spouseWithoutOas": {"maximumMonthly": 1123.17, "topUpMaximumMonthly": 173.97, "incomeThreshold": 54624},
+        "survivorAllowanceSupplementMonthly": 776.4
+      },
+      {
+        "quarter": "2026-10",
+        "single": {"maximumMonthly": 1138.9, "topUpMaximumMonthly": 176.41, "incomeThreshold": 23112},
+        "spouseReceivesOas": {"maximumMonthly": 685.56, "topUpMaximumMonthly": 49.99, "incomeThreshold": 30528},
+        "spouseWithoutOas": {"maximumMonthly": 1138.9, "topUpMaximumMonthly": 176.41, "incomeThreshold": 55392},
+        "survivorAllowanceSupplementMonthly": 787.27
+      }
+    ]
+  }
+}

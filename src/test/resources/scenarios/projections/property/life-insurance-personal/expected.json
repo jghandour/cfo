@@ -1,0 +1,7 @@
+{
+  "years[year=2026].nominal.sources.deathBenefits": 200000,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 246400,
+  "years[year=2028].nominal.sources.deathBenefits": 100000,
+  "summary.estates[nominal.personId=p1].nominal.outsideEstate": 23200,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 0
+}

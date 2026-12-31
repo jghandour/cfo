@@ -1,0 +1,43 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "How much you can get - Canada child benefit (CCB)",
+    "edition": "page details 2026-10-22",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+    "read": "2026-11-01",
+    "section": "Payments are based on your adjusted family net income (AFNI): \"You have one child in your care\", Martha's example (first)"
+  },
+  "notes": [
+    "The page gives each child as under 6 or over 6 for the period; each is typed with a birth date that keeps it in that age group from July 2026 to June 2027.",
+    "Its monthly figure is \"about\" the annual ÷ 12: the twelfth cut to the cent ($7,683.59 ÷ 12 = $640.2991..., shown as $640.29), where the API writes it to the nearest cent; a figure marked cut is the engine's or a cent less."
+  ],
+  "quote": "Martha has: one child under 6 an adjusted family net income of $45,000 Martha's total reduction: $45,000 (AFNI) − $38,237 = $6,763 (income over threshold) × 7 % = $473.41 (total reduction) Martha's annual payment: $8,157 (maximum amount = $8,157 x 1) − $473.41 (total reduction) = $7,683.59 (annual payment) Martha would receive $7,683.59 (about $640.29 per month) for the July 2026 to June 2027 period.",
+  "request": {
+    "benefitYear": 2026,
+    "netIncome": 45000,
+    "children": [
+      {
+        "birthDate": "2022-01-15"
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/annual/canadaChildBenefit",
+      "value": 7683.59,
+      "quoted": "$7,683.59 (annual payment)"
+    },
+    {
+      "path": "/months/0/monthly/canadaChildBenefit",
+      "value": 640.29,
+      "quoted": "about $640.29 per month",
+      "cut": true
+    },
+    {
+      "path": "/months/11/monthly/canadaChildBenefit",
+      "value": 640.29,
+      "quoted": "about $640.29 per month",
+      "cut": true
+    }
+  ]
+}

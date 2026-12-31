@@ -1,0 +1,91 @@
+{
+  "slug": "personal-registered-tfsa",
+  "entries": [
+    {
+      "id": "tfsa-non-resident-contributions-tax",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "207.03" }
+      ],
+      "formLines": [
+        { "form": "RC243", "line": "Part B line 1" },
+        { "form": "RC243", "line": "Part B line 3" },
+        { "form": "RC243", "line": "Section 2 line B" }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No non-resident contribution tax is computed; Part B and Section 2 line B are omitted. Non-residence only zeroes the year's dollar limit when residentInCanada is false.",
+      "reason": "Canadian-resident household plans do not make TFSA contributions while non-resident."
+    },
+    {
+      "id": "tfsa-prohibited-and-non-qualified-investments",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "207.04" }
+      ],
+      "formLines": [
+        { "form": "RC243", "line": "Part C line 1" },
+        { "form": "RC243", "line": "Part C line 3" },
+        { "form": "RC243", "line": "Part D line 1" },
+        { "form": "RC243", "line": "Part D line 3" },
+        { "form": "RC243", "line": "Section 2 line C" },
+        { "form": "RC243", "line": "Section 2 line D" },
+        { "form": "RC243", "line": "Section 2 allowable refund" }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses non-qualified or prohibited investments or their refund; a withdrawal of such income is typed SPECIFIED so it does not restore room.",
+      "reason": "Household plans hold only qualified, non-prohibited investments inside TFSAs."
+    },
+    {
+      "id": "tfsa-advantages-tax",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "207.05" }
+      ],
+      "formLines": [
+        { "form": "RC243", "line": "Part E line 1" },
+        { "form": "RC243", "line": "Part E line 5" },
+        { "form": "RC243", "line": "Section 2 line E" }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses advantages; Part E and Section 2 line E are omitted and a withdrawal of an advantage is typed SPECIFIED.",
+      "reason": "Household plans do not enter into swap transactions or deliberate over-contribution advantage schemes."
+    },
+    {
+      "id": "tfsa-minister-waiver",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "207.06" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses discretionary Ministerial waiver or room adjustment under paragraph (a.1); statutory excess tax applies in full.",
+      "reason": "Discretionary CRA relief cannot be predicted in a deterministic calculator or plan."
+    },
+    {
+      "id": "tfsa-successor-holder-deemed-contribution",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "207.01(3)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses a deceased holder's excess TFSA amount deemed contributed by a successor holder; the calculator stops the deceased holder's excess tax after the month of death.",
+      "reason": "Household plans do not carry an excess TFSA into death for a successor holder."
+    }
+  ]
+}

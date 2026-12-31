@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.netAssets": 90000,
+  "years[year=2026].corporations.opco.nominal.tax.netIncome": -10000,
+  "years[year=2027].corporations.opco.nominal.activeBusinessIncome": 30000,
+  "years[year=2027].corporations.opco.nominal.tax.federal.smallBusinessDeduction": 2850,
+  "years[year=2027].corporations.opco.nominal.tax.netIncome": 30000,
+  "years[year=2027].corporations.opco.nominal.tax.netTax": 1680,
+  "years[year=2027].corporations.opco.nominal.tax.provincial.smallBusinessDeduction": 1395,
+  "years[year=2027].corporations.opco.nominal.tax.provincial.taxableIncome": 15000,
+  "years[year=2027].corporations.opco.nominal.tax.taxableIncome": 15000,
+  "years[year=2027].corporations.opco.nominal.tax.totalTax": 1680
+}

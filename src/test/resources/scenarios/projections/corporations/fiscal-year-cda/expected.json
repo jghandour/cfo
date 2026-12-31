@@ -1,0 +1,12 @@
+{
+  "years[year=2027].corporations.holdco.nominal.realizedGain": 7104.15,
+  "years[year=2026].corporations.holdco.nominal.tax.cda.closing": 12397.26,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 5412.67,
+  "years[year=2027].corporations.holdco.nominal.tax.cda.closing": 1362.01,
+  "years[year=2027].corporations.holdco.nominal.tax.cdaBeforeDividends[date=2026-08-15].balance": 14587.33,
+  "years[year=2027].corporations.holdco.nominal.tax.additions.cda.capitalGains": 3552.08,
+  "years[year=2026].nominal.dividends.capital": 14587.33,
+  "years[year=2026].household.corporateFunding.holdco.nominal.capital": 4587.33,
+  "years[year=2026].corporations.holdco.nominal.tax.payments.balanceDue.dueDate": "2026-08-30",
+  "years[year=2026].corporations.holdco.nominal.tax.payments.balanceDue.paymentDate": "2026-08-31"
+}

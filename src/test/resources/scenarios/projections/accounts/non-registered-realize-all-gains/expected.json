@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.accounts.investments.nominal.harvestedGain": 50000,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 50000,
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 25000,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 2103.28,
+  "years[year=2026].household.accounts.investments.nominal.closing": 97896.72,
+  "years[year=2026].household.accounts.investments.nominal.adjustedCostBase": 97896.72
+}

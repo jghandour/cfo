@@ -1,0 +1,189 @@
+{
+  "slug": "estate-shares-at-death",
+  "entries": [
+    {
+      "id": "post-mortem-pipeline-frame",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "84.1(1)" },
+        { "act": "INCOME_TAX_ACT", "section": "88(1)" },
+        { "act": "INCOME_TAX_ACT", "section": "84(2)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.estate.ValidPipeline$Validator",
+      "roadmap": null,
+      "behavior": "The post-mortem pipeline is modelled through the estate's sale to NewCo, s. 88(1) wind-up into NewCo, and full non-interest-bearing note repayment on the single closing day within the estate's first three taxation years; note past hard cost or FMV, partial-holder pipelines, and missing pipeline facts are refused by ValidPipeline.",
+      "reason": "The plan ends at the last death; multi-year post-closing note schedules, interest-bearing notes, amalgamations in place of s. 88(1), and partial-corporation pipelines are out of scope."
+    },
+    {
+      "id": "earlier-estate-redemptions",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "84(3)" },
+        { "act": "INCOME_TAX_ACT", "section": "40(3.6)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.estate.ValidRedemptions$Validator",
+      "roadmap": null,
+      "behavior": "Earlier-estate share redemptions are modelled on the day after the corporation's taxation year ends for the shares' FMV with whole-dividend s. 83(2) elections; 50%-solution redemptions, multi-deceased/same-corp wind-up conflicts, non-qualifying dates, and prices violating corporate solvency rules are refused by ValidRedemptions.",
+      "reason": "Non-FMV redemptions, partial-CDA redemption elections, and share sales to third parties in place of redemption are out of scope."
+    },
+    {
+      "id": "wind-up-past-three-estate-years",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "164(6)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.estate.WindsUpInTheFirstThreeYears$Validator",
+      "roadmap": null,
+      "behavior": "Wind-ups and redemptions past the estate's first three taxation years (the s. 164(6) carry-back window for deaths on or after August 12, 2024) are refused.",
+      "reason": "Post-GRE wind-ups beyond the three-year s. 164(6) window are out of scope."
+    },
+    {
+      "id": "farm-and-child-share-rollovers",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "70(9)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.estate.SharesToTheSpouse$Validator",
+      "roadmap": null,
+      "behavior": "Shares passing to a successor holder or child/grandchild under s. 70(9) are refused by SharesToTheSpouse (only ESTATE, SPOUSE, and SPOUSE_TRUST are accepted; a spouse trust's post-vesting residence under s. 70(6)(b) is taken as in Canada).",
+      "reason": "Intergenerational farm/fishing rollovers under s. 70(9) are out of scope."
+    },
+    {
+      "id": "related-party-winding-up-section-55",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "55(2)" },
+        { "act": "INCOME_TAX_ACT", "section": "55(3)(a)" },
+        { "act": "INCOME_TAX_ACT", "section": "55(5)(e)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Winding-up dividends between corporations in a household group are treated as exempt from s. 55(2) under s. 55(3)(a); s. 55(2)(b) redemption-proceeds recharacterization and unrelated-party / sibling (s. 55(5)(e)) series disqualifications have no input field.",
+      "reason": "Only the household's own related Canadian-controlled private corporations are in scope."
+    },
+    {
+      "id": "pooled-investments-bump-limit",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "88(1)(c)" },
+        { "act": "INCOME_TAX_ACT", "section": "88(1)(d)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "WindingUp.bumpLimit treats a subsidiary's investments pool as a single non-depreciable capital property owned uninterruptedly since control was last acquired (deducting s. 88(1)(d)(i.1) dividends paid to the parent), rather than tracking per-security uninterrupted ownership.",
+      "reason": "Corporate investment portfolios are modelled as pooled cost base and fair market value without per-lot acquisition-of-control provenance."
+    },
+    {
+      "id": "estate-allocations-and-class-cda-elections",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "104(6)" },
+        { "act": "INCOME_TAX_ACT", "section": "104(13)" },
+        { "act": "INCOME_TAX_ACT", "section": "104(19)" },
+        { "act": "INCOME_TAX_ACT", "section": "88(2)(b)(ii)" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The wind-up year's GRE T3 retains all wind-up dividends (no s. 104(6)/(13)/(19) beneficiary allocations), every share class takes its pro-rata share of any s. 83(2) capital dividend election, and pre-1972 capital surplus on hand (s. 88(2)(b)(ii)) is taken as nil.",
+      "reason": "Heir personal returns are outside the plan, and class-selective CDA elections and pre-1972 CSOH are out of scope."
+    },
+    {
+      "id": "estate-to-corporate-tax-unwired-fields",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.corporate.tax.CorporateLifeInsurance.id",
+        "com.jagsits.financial.corporate.tax.OutsideAssociates.businessLimitLastYear",
+        "com.jagsits.financial.corporate.tax.OutsideAssociates.taxableCapitalThisYear",
+        "com.jagsits.financial.corporate.tax.OutsideAssociates.taxableIncomeLastYear",
+        "com.jagsits.financial.corporate.tax.OutsideAssociates.taxableIncomeThisYear",
+        "com.jagsits.financial.corporate.tax.Subsidiary.dividendsReceived",
+        "com.jagsits.financial.corporate.tax.Subsidiary.holdings",
+        "com.jagsits.financial.corporate.tax.Subsidiary.shareholdings",
+        "com.jagsits.financial.corporate.tax.Subsidiary.sharesAdjustedCostBase",
+        "com.jagsits.financial.corporate.tax.Subsidiary.sharesPaidUpCapital",
+        "com.jagsits.financial.corporate.tax.WindUpYear$ClassOfShares.redemptionValue",
+        "com.jagsits.financial.corporate.tax.WindUpYear$ClassOfShares.statedCapital",
+        "com.jagsits.financial.corporate.tax.WindUpYear$Holding.dividends",
+        "com.jagsits.financial.corporate.tax.WindUpYear$Holding.dividendsReceived",
+        "com.jagsits.financial.corporate.tax.WindUpYear$Holding.ownedSince",
+        "com.jagsits.financial.corporate.tax.WindUpYear$Shareholder.notAtArmsLengthPersons",
+        "com.jagsits.financial.corporate.tax.WindUpYear$Shareholder.notAtArmsLengthPersonsAtTheDistribution"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "When SharesAtDeath constructs corporate tax wind-up requests for NewCo / valuation-at-death groups, it forwards existing CorporateTaxYear objects unchanged for OpCo and subsidiaries and builds minimal synthetic NewCo / outside-associate shells without re-populating instalment-only or OpCo-owned class/shareholder/dividend-history fields.",
+      "reason": "Synthetic NewCo wind-up shells and outside-associate SBD-grind headers have no prior-year instalments, subsidiary dividend histories, or multi-class freeze structures."
+    },
+    {
+      "id": "planning-to-shares-at-death-unwired-fields",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Estate.donationsClaimed",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Estate.eligibleDividends",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Estate.lossCarriedBack",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Estate.nonEligibleDividends",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$FixedClaim.redemptionValue",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$FixedClaimShare.capitalDividendsReceivedByTheEstate",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$FixedClaimShare.taxableDividendsReceivedByTheEstate",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Holding$Pipeline.capitalGainsDeductionClaimed",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Holding$Pipeline.note",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Holding$Pipeline.paidUpCapital",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Holding$Pipeline.propertyDistributed",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Holding$Pipeline.valuationDayExcess",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Holding.capitalDividendsReceivedByTheEstate",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Holding.distributions",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Holding.electedSharesCapitalDividendsReceived",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Holding.electedSharesTaxableDividendsReceived",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Holding.fiftyPercentSolutionCapitalDividend",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Holding.sharesFairMarketValue",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Holding.taxableDividendsReceivedByTheEstate",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Holding.vestedIndefeasibly",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$Holding.way",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$LifeInsurancePolicy.atDeaths",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$OtherHolding.sharesPaidUpCapital",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$SharesAtDeathRequest.finalReturnElections",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$SharesAtDeathRequest.windUpElections",
+        "com.jagsits.financial.estate.SharesAtDeathCalculator$SubsidiaryWoundUp.propertyDistributed",
+        "com.jagsits.financial.estate.SharesAtDeathPolicy.fiftyPercentSolutionCapitalDividend",
+        "com.jagsits.financial.estate.SharesAtDeathPolicy.finalReturns",
+        "com.jagsits.financial.estate.SharesAtDeathPolicy.lossCarriedBack",
+        "com.jagsits.financial.estate.SharesAtDeathPolicy.pipelineNote",
+        "com.jagsits.financial.estate.SharesAtDeathPolicy.redemptionCapitalDividend",
+        "com.jagsits.financial.estate.SharesAtDeathPolicy.redemptionEligibleDividend",
+        "com.jagsits.financial.estate.SharesAtDeathPolicy.subsection70_5ElectedShares",
+        "com.jagsits.financial.estate.SharesAtDeathPolicy.windUps"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "In the projection, SharesAtDeath uses default SharesAtDeathPolicy optimization (letting the calculator choose pipeline notes, subsidiary routes, 50%-solution CDA limits, redemption/way/lossCarriedBack/donationsClaimed elections, and final-return/wind-up elections), uses share-class redemptionValue/paidUpCapital rather than scalar FixedClaim.redemptionValue/OtherHolding.sharesPaidUpCapital, derives share FMV from corporate wind-up values rather than scalar sharesFairMarketValue, assumes indefeasible vesting and nil pre-1972 V-day excess/LCGE/post-death estate-received dividends on shares, and values life insurance policies via corporate years at death.",
+      "reason": "Standalone manual election overrides, scalar single-class shorthands, pre-1972 V-day excess, and LCGE (out of scope) are intentionally left to defaults in the projection."
+    }
+  ]
+}

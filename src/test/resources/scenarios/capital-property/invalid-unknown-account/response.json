@@ -1,0 +1,15 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "trades[0].accountId",
+      "message": "must name one of the request's own"
+    },
+    {
+      "field": "accounts[0].ownerId",
+      "message": "must name one of the request's own"
+    }
+  ]
+}

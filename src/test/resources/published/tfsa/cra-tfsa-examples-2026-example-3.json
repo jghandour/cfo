@@ -1,0 +1,23 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Examples - Tax payable on excess TFSA amount",
+    "edition": "page modified 2026-05-20",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/tax-payable-on-tfsas/examples-tax-payable-on-excess-tfsa-amount.html",
+    "read": "2026-11-06",
+    "section": "Example 3 (Francine), 2026"
+  },
+  "quote": "Francine is 39 years of age and a Canadian resident. She opened a TFSA in 2009 and contributed the maximum amount allowable for years 2009 to 2023. At the beginning of January 2024, she contributed $6,500. On June 18, 2024, she received a $7,500 bonus from work and decided to contribute the entire amount on June 25, 2024. Assuming Francine makes no further contributions or withdrawals, she has an excess TFSA amount of $7,500 in 2024 and $1,500 in 2025. At the beginning of 2026, there will no longer be an excess contribution in her TFSA. The amount of tax payable for each of those years was calculated as follows: 2024 After making $7,500 contribution on June 25, 2024, Francine had an excess TFSA amount of $7,500. The highest excess TFSA amount that remained in her account was $7,500 for every month from June to December. At a rate of 1%, this means she had to pay $525 in tax on her excess for the seven months the excess remains ($7,500 × 1% × 7 months). 2025 Francine’s unused TFSA contribution room at the end of 2024 was negative (-) $7,500. On January 1, 2025, she became entitled to her 2025 TFSA dollar limit of $7,000. Although this helped to reduce the excess TFSA amount from $7,500 to $500, it did not completely absorb it. Francine continued to have an excess TFSA amount of $500 in her account through all of 2025. She had to pay a tax of $60 for the year 2025 ($500 × 1% × 12 months). 2026 Francine’s unused TFSA contribution room at the end of 2025 was negative (–) $500. As of January 1, 2026, she was entitled to a new TFSA dollar limit of $7,000. This fully removed the excess TFSA amount in her account. Francine had available contribution room of $6,500 and, as long as she does not contribute more than this amount to her TFSA through the remainder of 2026, she would not have to pay any tax on an excess TFSA amount for 2026.",
+  "notes": "From the example's own unused room at the end of 2025, −$500.",
+  "request": {
+    "year": 2026,
+    "birthDate": "1985-03-01",
+    "unusedRoom": -500
+  },
+  "expected": [
+    {
+      "as": "$6,500",
+      "path": "roomAtStartOfYear"
+    }
+  ]
+}

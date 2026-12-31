@@ -1,0 +1,181 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Guidance on the application of the split income rules for adults",
+    "edition": "page modified 2019-07-10",
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults.html",
+    "read": "2026-11-11",
+    "section": "Examples, Example 12: Retired Shareholders"
+  },
+  "notes": [
+    "The guidance gives no year and no amounts: each case is of 2026, a year the calculator offers (s. 120.4 has read the same for these rules since 2018 and reads no yearly figure for them), and each dividend is a fictional $10,000, grossed up.",
+    "The guidance wrote of the December 2017 proposals before Royal Assent; enacted, s. 120.4(1) says 'attained the age of 24 years before the year' for its 'age 25 or over' and 'attained the age of 17 years but not 24' for its 'between the age of 18 and 24', and (1.1)(c)(i) 'attained the age of 64 years before the year' for 'over 65'. Each age is typed as the person's age at the end of 2026 (born June 15).",
+    "Its general assumption, that each amount 'would otherwise be split income from a Related Business', is typed as each corporation carrying on a business (carriesOnBusiness) with a source individual owning 10% or more of its value or actively engaged in it; a shareholder's part the guidance doesn't give is typed and said so.",
+    "A trust's distribution of a corporation's dividend, designated under s. 104(19), is a taxable dividend on the trust's shares: typed as the corporation's dividend to a beneficiary with no shares of their own (votes and value nil), as the projection asks it (docs/model/trusts.md)."
+  ],
+  "cases": [
+    {
+      "name": "spouse-a",
+      "quote": "The following examples are intended to provide general guidance on how the Agency intends to administer the different Excluded Amounts. The examples assume that all of the taxpayers are residents of Canada at all relevant times and that the amounts received by the individual would otherwise be split income from a Related Business unless the payment is of an Excluded Amount. It is also assumed in the examples that, unless otherwise stated, shares of a corporation were not acquired as a consequence of the death of a person, and individuals between the age of 18 and 24 did not otherwise make a capital contribution to the Related Business with Arm’s Length Capital. Where relevant, the examples indicate where the payment could be considered more than one kind of Excluded Amounts but such additional comments are generally for illustrative purposes only and may depend on a review of the facts and circumstances of the particular case. Example 12: Retired Shareholders Facts - Spouse A and Spouse B own respectively 95 % and 5% of all the issued and outstanding shares of Investco. - Spouse A is over age of 65 and Spouse B is age 60. - Investco carried on an active business for over 25 years. Investco wound down that business many years ago and now owns a portfolio of passive investment assets that require sporadic management decisions and investment activity. - During the period when Investco was carrying on its active business, Spouse A was involved full-time in different aspects of the management and operation of the business. - Spouse B was never involved in Investco’s business. - Spouse A is now retired. - Investco pays substantially all of its net investment income each year as dividends to Spouse A and Spouse B to augment their retirement income. Conclusion - The Proposals will not apply to the dividends paid to Spouse A and Spouse B. Explanation: In the case of Spouse A, the dividend will be split income unless it is an Excluded Amount. In the circumstances, the dividend will be an Excluded Amount as Spouse A holds shares that qualify as Excluded Shares. In the case of Spouse B, the dividend will be split income unless it is an Excluded Amount. In the circumstances, the dividend will be deemed to be an Excluded Amount because, on the one hand, it would be an Excluded Amount in respect of Spouse A if it had been included in the income of Spouse A and, on the other hand, Spouse A is over age 65. Indeed, if the amount had been included in the income of Spouse A, it would have been an Excluded Amount because, as discussed above, Spouse A owns shares that qualify as Excluded Shares.",
+      "notes": [
+        "Spouse A owns 95% and Spouse B 5% of Investco's shares, typed as votes and value. Spouse A is typed 67 ('over age of 65': attained 64 before the year), Spouse B 60. Investco now holds passive investments; by the guidance's general assumption it is typed as carrying on a business. Spouse A's full-time years were in the business Investco wound down (none typed).",
+        "The guidance's reason is Spouse A's excluded shares; on the request's facts the dividend isn't from a related business of Spouse A's at all (Spouse B, the only source individual, owns 5%, under the 10% of 'related business' (c), and isn't actively engaged), so the response names (e)(i), the first exclusion that applies. Only that it is excluded is asserted."
+      ],
+      "request": {
+        "year": 2026,
+        "individual": {
+          "id": "spouse-a",
+          "birthDate": "1959-06-15",
+          "sourceIndividuals": [
+            "spouse-b"
+          ],
+          "holdings": [
+            {
+              "corporationId": "investco",
+              "averageWeeklyHours": 0,
+              "votes": 0.95,
+              "value": 0.95
+            }
+          ]
+        },
+        "spouse": {
+          "id": "spouse-b",
+          "birthDate": "1966-06-15",
+          "sourceIndividuals": [
+            "spouse-a"
+          ],
+          "holdings": [
+            {
+              "corporationId": "investco",
+              "averageWeeklyHours": 0,
+              "votes": 0.05,
+              "value": 0.05
+            }
+          ]
+        },
+        "corporations": [
+          {
+            "id": "investco",
+            "servicesIncome": false,
+            "professionalCorporation": false,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": true,
+            "shareholders": [
+              {
+                "personId": "spouse-a",
+                "value": 0.95
+              },
+              {
+                "personId": "spouse-b",
+                "value": 0.05
+              }
+            ]
+          }
+        ],
+        "dividends": [
+          {
+            "corporationId": "investco",
+            "taxableAmount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/dividends/0/excluded",
+          "quoted": "the dividend will be an Excluded Amount as Spouse A holds shares that qualify as Excluded Shares",
+          "value": true
+        },
+        {
+          "path": "/splitIncome",
+          "quoted": "the dividend will be an Excluded Amount as Spouse A holds shares that qualify as Excluded Shares",
+          "value": 0,
+          "reads": "none of it: the source gives no amount"
+        }
+      ]
+    },
+    {
+      "name": "spouse-b",
+      "quote": "The following examples are intended to provide general guidance on how the Agency intends to administer the different Excluded Amounts. The examples assume that all of the taxpayers are residents of Canada at all relevant times and that the amounts received by the individual would otherwise be split income from a Related Business unless the payment is of an Excluded Amount. It is also assumed in the examples that, unless otherwise stated, shares of a corporation were not acquired as a consequence of the death of a person, and individuals between the age of 18 and 24 did not otherwise make a capital contribution to the Related Business with Arm’s Length Capital. Where relevant, the examples indicate where the payment could be considered more than one kind of Excluded Amounts but such additional comments are generally for illustrative purposes only and may depend on a review of the facts and circumstances of the particular case. Example 12: Retired Shareholders Facts - Spouse A and Spouse B own respectively 95 % and 5% of all the issued and outstanding shares of Investco. - Spouse A is over age of 65 and Spouse B is age 60. - Investco carried on an active business for over 25 years. Investco wound down that business many years ago and now owns a portfolio of passive investment assets that require sporadic management decisions and investment activity. - During the period when Investco was carrying on its active business, Spouse A was involved full-time in different aspects of the management and operation of the business. - Spouse B was never involved in Investco’s business. - Spouse A is now retired. - Investco pays substantially all of its net investment income each year as dividends to Spouse A and Spouse B to augment their retirement income. Conclusion - The Proposals will not apply to the dividends paid to Spouse A and Spouse B. Explanation: In the case of Spouse A, the dividend will be split income unless it is an Excluded Amount. In the circumstances, the dividend will be an Excluded Amount as Spouse A holds shares that qualify as Excluded Shares. In the case of Spouse B, the dividend will be split income unless it is an Excluded Amount. In the circumstances, the dividend will be deemed to be an Excluded Amount because, on the one hand, it would be an Excluded Amount in respect of Spouse A if it had been included in the income of Spouse A and, on the other hand, Spouse A is over age 65. Indeed, if the amount had been included in the income of Spouse A, it would have been an Excluded Amount because, as discussed above, Spouse A owns shares that qualify as Excluded Shares.",
+      "notes": [
+        "Spouse A owns 95% and Spouse B 5% of Investco's shares, typed as votes and value. Spouse A is typed 67 ('over age of 65': attained 64 before the year), Spouse B 60. Investco now holds passive investments; by the guidance's general assumption it is typed as carrying on a business. Spouse A's full-time years were in the business Investco wound down (none typed).",
+        "Spouse B's 5% isn't excluded shares; it would be excluded for Spouse A, who attained 64 before the year (s. 120.4(1.1)(c)(i))."
+      ],
+      "request": {
+        "year": 2026,
+        "individual": {
+          "id": "spouse-b",
+          "birthDate": "1966-06-15",
+          "sourceIndividuals": [
+            "spouse-a"
+          ],
+          "holdings": [
+            {
+              "corporationId": "investco",
+              "averageWeeklyHours": 0,
+              "votes": 0.05,
+              "value": 0.05
+            }
+          ]
+        },
+        "spouse": {
+          "id": "spouse-a",
+          "birthDate": "1959-06-15",
+          "sourceIndividuals": [
+            "spouse-b"
+          ],
+          "holdings": [
+            {
+              "corporationId": "investco",
+              "averageWeeklyHours": 0,
+              "votes": 0.95,
+              "value": 0.95
+            }
+          ]
+        },
+        "corporations": [
+          {
+            "id": "investco",
+            "servicesIncome": false,
+            "professionalCorporation": false,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": true,
+            "shareholders": [
+              {
+                "personId": "spouse-a",
+                "value": 0.95
+              },
+              {
+                "personId": "spouse-b",
+                "value": 0.05
+              }
+            ]
+          }
+        ],
+        "dividends": [
+          {
+            "corporationId": "investco",
+            "taxableAmount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/dividends/0/excluded",
+          "quoted": "the dividend will be deemed to be an Excluded Amount because, on the one hand, it would be an Excluded Amount in respect of Spouse A if it had been included in the income of Spouse A and, on the other hand, Spouse A is over age 65",
+          "value": true
+        },
+        {
+          "path": "/dividends/0/exclusion",
+          "quoted": "the dividend will be deemed to be an Excluded Amount because, on the one hand, it would be an Excluded Amount in respect of Spouse A if it had been included in the income of Spouse A and, on the other hand, Spouse A is over age 65",
+          "value": "SPOUSE_AGED_64"
+        },
+        {
+          "path": "/splitIncome",
+          "quoted": "the dividend will be deemed to be an Excluded Amount because, on the one hand, it would be an Excluded Amount in respect of Spouse A if it had been included in the income of Spouse A and, on the other hand, Spouse A is over age 65",
+          "value": 0,
+          "reads": "none of it: the source gives no amount"
+        }
+      ]
+    }
+  ]
+}

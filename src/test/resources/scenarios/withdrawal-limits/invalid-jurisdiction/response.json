@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "jurisdiction",
+      "message": "must be one of ON, FED: no other jurisdiction's locked-in rules are modelled"
+    }
+  ]
+}

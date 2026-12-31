@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-loan.closing": 12000,
+  "years[year=2026].corporations.holdco.nominal.tax.netIncome": -12000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule1.netIncome": -12000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.totalTax": 0,
+  "years[year=2026].household.accounts.chequing.nominal.withdrawals": 12000,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 300.82,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 300.82,
+  "years[year=2027].household.taxes.p1.nominal.netIncome": 178.52,
+  "years[year=2027].household.taxes.p1.nominal.taxableIncome": 178.52
+}

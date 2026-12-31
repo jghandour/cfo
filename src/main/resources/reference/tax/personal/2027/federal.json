@@ -1,0 +1,444 @@
+{
+  "taxYear": 2027,
+  "status": "verified",
+  "notes": {
+    "unrounded": "unrounded: each indexed amount before s. 117.1(3)'s rounding, which the next year is indexed from (s. 117.1(1)(a): \"the amount that would, but for subsection (3), be the amount to be used ... for the preceding taxation year\"): the enacted amount from its base year (s. 117(2)'s 2025 brackets; s. 118(1.1)'s $15,000 of 2023 and $12,298 of 2020; the age amount's $6,408 of 2009 over $25,921 of 1999; the caregiver amounts' $6,883, $16,163 and $2,150 of 2017; the Canada employment amount's $1,000 of 2007; the disability amount's $6,000, $3,500 supplement, and $2,050 care expense threshold of 2001; the adoption maximum's $15,000 of 2014; s. 118.2(1)'s $1,813 of 2004 for the medical expense threshold; s. 122.7's 2021 amounts; s. 122.51's $1,000 of 2006, $21,663 of 2005, and $2,500 of 1999 for the medical expense supplement) × each later year's factor from the stored CPI (docs/model/personal-tax.md, Indexing and years), to ten decimals. Each rounds to the amount above (checked at start). The OAS recovery threshold (oasRecovery) chains from s. 180.2's $50,000 of 1989 (S.C. 1990, c. 39), by each year's factor less the three points s. 117.1(1) took off until 2000 (S.C. 2000, c. 14, s. 37; none where the rise was under 3%), 1992's 2.8% from the index as then published (the stored series, since rebased, rounds that year to 2.9%): docs/model/personal-tax.md, Indexing and years.",
+    "indexing": "Each year's indexed amounts are last year's before rounding × (1 + the CPI ratio's change, rounded to three decimals, half up), then rounded to the dollar, half up (ITA s. 117.1(1) para. (a) \"but for subsection (3)\", and s. 117.1(3)). A projected year applies it to the plan's inflation, from the amounts before rounding (unrounded).",
+    "general": [
+      "The lowest rate is 14% for 2027, as for 2026 (15% before July 1, 2025; 14.5% for 2025 as a whole).",
+      "Pension income amount ($2,000) is not indexed. Age amount reduction rate (15%) is statutory (ITA s.118(2)).",
+      "Dividend gross-ups and credit rates: ITA s.82(1)(b) and s.121, the credit a share of the gross-up as the Act writes it (9/13 and 6/11, to the rate's 16 decimals), not the T1 worksheet's rounded 9.0301% and 15.0198% of the taxable amount. Capital gains inclusion stays 1/2 (the 2024 proposal to raise it was cancelled).",
+      "OAS recovery tax: 15% of net income over the threshold (ITA s.180.2).",
+      "Medical expense threshold: lesser of 3% of net income or $2,966 for 2027 (CRA's indexation page; s. 118.2(1)'s $1,813 of 2004 by each year's factor gives $2,965.64 before rounding).",
+      "Donations (Schedule 9): the first $200 at the lowest rate (creditRate, 14% for 2027), the rest at 29%, except 33% on the part up to taxable income above the 33% bracket threshold; claims up to 75% of net income, or all of it in the year of death and the year before (ITA s. 118.1(1) \"total gifts\" (a)(iii) and (a)(ii)). The $200 isn't indexed. Unused donations carry forward 5 years (the projection claims what federal tax can use and carries the rest); gifts of publicly listed securities carry nil regular taxable capital gain (s. 38(a.1), Form T1170) and no 25% s. 118.1(1) B addition to the donation limit; gifts of other capital property aren't modelled.",
+      "Canada caregiver amount (line 30450): $9,001 for each infirm dependant 18+ (not a spouse), reduced by their net income over $21,136; $2,812 for an infirm child under 18 (line 30500). An infirm eligible dependant 18+ adds infirmAddition to line 30400 (ITA s. 118(1)(b) D, the same $2,150 indexed as line 30500's), and line 30425 is what line 30450's amount for them would exceed line 30400's by (s. 118(1)(e)); an infirm spouse adds it to line 30300 (s. 118(1)(a) C), and line 30425 is what the caregiver amount for them (s. 118(1)(d)(ii)(A), infirmSpouse) would exceed line 30300's by. Transfers from a spouse (Schedule 2, ITA s. 118.8): the unused part of their age, pension and disability amounts and an infirm child's caregiver amount = those amounts less (their taxable income less their basic personal, Canada employment, CPP and EI amounts and a dependant's disability amount, s. 118.8 C(a)), not below 0."
+    ],
+    "quebecAbatement": 0.165,
+    "indexation": {
+      "factor": 1.026,
+      "policy": "CPI"
+    },
+    "credits.tuitionTransferMax": "Tuition transferred to a spouse (Schedule 2, ITA s. 118.8 A) or to a parent or grandparent (line 32400, s. 118.9): the tuition tax credit transferred, s. 118.81, the lesser of the amount the student designates and the credit on the year's fees up to $5,000 less the student's tax after the credits under ss. 118 to 118.07, 118.3, 118.61 and 118.7. The $5,000 is the statute's, not indexed (s. 117.1(1) doesn't list s. 118.81).",
+    "credits.homeBuyersAmount": "Home buyers' amount (line 31270, ITA s. 118.05(3)): $10,000 in the year a qualifying home is acquired (s. 118.05(1): the first home in the year and the four calendar years before for the individual and their spouse, or one bought for a related person entitled to the disability amount), the statute's figure, not indexed (s. 117.1(2) doesn't list it). Two entitled for one home divide it (s. 118.05(4)). Deducted before a transfer to the spouse (s. 118.8 C(a)).",
+    "credits.adoptionExpensesMax": "Adoption expenses (line 31300, ITA s. 118.01(2)): for each eligible child whose adoption period ends in the year, the eligible adoption expenses less the reimbursements and other assistance, up to B(a)'s $15,000 indexed (s. 117.1(2)(j)): $20,491 for 2027 (CRA's indexation page). Not transferable to a spouse, and deducted before the transfer (s. 118.8 C(a)).",
+    "credits.spouse.note": "The spouse amount (line 30300, ITA s. 118(1)(a)) and the amount for an eligible dependant (line 30400, s. 118(1)(b)): the claimant's basic personal amount, phased out on their income, reduced dollar-for-dollar by the spouse's or dependant's income (each with split income, s. 118(4)(a.2)).",
+    "foreignTaxCredit.note": "Foreign tax credit on non-business income (ITA s.126(1)): the foreign tax paid, up to the tax otherwise payable × foreign non-business income ÷ net income. For an individual's income from property, foreign tax above 15% of that income isn't creditable: it's deducted from income instead (s.20(11)). The provincial credit takes the foreign tax the federal credit didn't use, up to provincial tax × the same ratio (Ontario: Form T2036).",
+    "topUpCredit": "Top-up tax credit (ITA s. 118(11), enacted by S.C. 2026, c. 3, s. 125, in force from 2025), taxation years 2025 to 2030: (A − B × C) × D, A the non-refundable credits deducted (s. 118(1), (2), (3), (10), 118.01 to 118.9 as listed) plus the donation credit up to $200 × the appropriate percentage, B × C that percentage on the first bracket's threshold, D 7.14% (3.45% for 2025). From 2026 that's 14% × 7.14% = 0.9996% of the credit amounts past the threshold, keeping them near the 15% they had. It isn't allowed against minimum tax (s. 127.531's list doesn't include it). T1 line 34990.",
+    "northernResidentsIncomeRate": "The residency deduction for living in a prescribed northern or intermediate zone is at most this share of the year's income (ITA s. 110.7(1)(b)(i)): the payroll calculator's return takes the TD1's deduction (T4127's HD) up to it.",
+    "usSocialSecurity": "A U.S. social security benefit paid to a resident of Canada is taxable as though it were a CPP benefit, but 15% of it is exempt (Canada–United States Tax Convention Art. XVIII(5)(a)): reported in full on line 11500, the exempt 15% deducted on line 25600 (ITA s. 110(1)(f)(i)); a resident receiving them continuously since before 1996, or their surviving spouse, deducts 35% more (s. 110(1)(h)), 50% in all, as CRA's line 25600 page has it. Minimum tax allows the 15% (s. 127.52(1)(h)(iii)), not the 35%.",
+    "mealsAndEntertainmentDeductibleShare": "Food, beverages and entertainment a business carried on alone paid: deemed 50% of the lesser of the amount paid and a reasonable amount (ITA s. 67.1(1)), T2125 line 8523.",
+    "longHaulTruckDriverMealsDeductibleShare": "A long-haul truck driver's food and beverages during an eligible travel period: the specified percentage, 80% for amounts paid after 2010 (s. 67.1(1.1), (5)).",
+    "pensionSplitMaximumShare": "Pension income splitting (ITA s. 60.03): a spouse can elect to move up to half of their eligible pension income to the other.",
+    "minimumTax": [
+      "Alternative minimum tax (Form T691, 2024 rules): adjusted taxable income is taxable income plus the non-taxable part of capital gains (Part 1 lines 15-23), 30% of capital gains on gifts of publicly listed securities (s. 127.52(1)(d.1), Part 1 lines 24-26, netted with any current-year regular net capital loss under s. 3(b)), and 50% of deductions such as the enhanced CPP deduction, carrying charges and non-capital losses of other years (lines 58, 78-80; T1 line 25200), less the dividend gross-ups (lines 84-86: 13.0435% of non-eligible and 27.5362% of eligible taxable dividends); the basic exemption (line 94) is the start of the fourth bracket, $177,882 for 2025, $181,440 for 2026 and $186,157 for 2027 (neither year's form is published yet), indexed with the brackets.",
+      "Minimum amount (line 103): 20.5% of adjusted taxable income over the exemption, less 50% of the non-refundable credits (line 33800) and 80% of the donation credit (line 34900). The special foreign tax credit (Part 4) is the greater of the regular one and the lesser of 20.5% of foreign non-business income and 2/3 of the foreign non-business-income tax (s. 127.54(1) foreign taxes, to the rate's 16 decimals, where T691 Part 4 writes 66.6666%). Federal tax is at least the minimum amount less it (Part 5 line 11 is the excess); the additional tax (s. 120.2(3), Part 7 line 14: the minimum amount less the basic federal tax and 2/3 of the special credit's excess over the regular one) carries forward 7 years and reduces later basic federal tax down to that year's minimum amount (Part 8, line 40427).",
+      "AMT doesn't apply in the year of death (s. 127.55(c)), though a carryover claimed there still stops at the minimum amount (s. 120.2(1)(b)(ii)). Not modelled: net capital losses of other years are allowed as claimed (line 42: under the 2024 rules a loss carried forward applies at 50% against gains included at 100%, the same deduction); split income (T1206) is taxed as usual beside it; film, rental, resource and tax-shelter adjustments, security options and the lifetime capital gains exemption, which the engine doesn't model."
+    ],
+    "childCare": "Child care expenses (T778, T1 line 21400, ITA s. 63(3)): an eligible child is under 16 at any time in the year (year-end age at most eligibleThroughAge = 16) or infirm; the annual child care expense amount is $11,000 (disabledAmount, where eligible for s. 118.3), $8,000 under 7 at year end (youngChildUnderAge, youngChildAmount) and $5,000 otherwise (otherChildAmount); earned-income limit is 2/3 of earned income (earnedIncomeLimitShare); the higher-income supporting person's periodic amount is 1/periodicWeeksDivisor (1/40) per week. None are indexed (s. 117.1 doesn't list s. 63).",
+    "workersBenefit": "Canada workers benefit (T1 line 45300, ITA s. 122.7(2)): A − B, A the lesser of the maximum (singleMax; familyMax with an eligible spouse or dependant) and phaseInRate (27%) of working income over workingIncomeThreshold ($3,000; a couple's combined), B phaseOutRate (15%) of adjusted net income over singleThreshold (familyThreshold on a couple's combined). An eligible individual is 19+ at year end (eligibleFromAge) unless married/common-law or with an eligible dependant (under 19 at year end, dependantUnderAge; s. 122.7(1)). The lower working income of a couple has its adjusted net income less the lesser of its working income and secondaryEarnerExemption (s. 122.7(1.3)). The statute's $1,395, $2,403, $22,944, $26,177 and $14,000 indexed under s. 117.1 (s. 117.1(2)(p), (q)): $1,709, $2,943, $28,104, $32,064 and $17,148 for 2027 (CRA's indexation page); the $3,000 and the rates are the statute's, not indexed. The disability supplement (s. 122.7(3)): disabilityMax (the $720 indexed, s. 117.1(2)(r)), 27% of working income over disabilityWorkingIncomeThreshold ($1,150, not indexed), less 15% of adjusted net income over disabilitySingleThreshold (disabilityFamilyThreshold for a family; 7.5% where both spouses may deduct the disability amount). Budget 2026 proposes a Build Canada Workers Benefit for 2027 on ($500 in place of the $3,000, maximums of $1,859 and $3,143, thresholds of $27,104 and $30,731, the supplement's $200 in place of $1,150), in force on Royal Assent (CRA's indexation page, footnote 8): not enacted in the stored Act, so these are s. 122.7's as it reads (docs/roadmap.md, Annual upkeep).",
+    "medicalExpenseSupplement": "ITA s. 122.51: the refundable medical expense supplement (T1 line 45200; the Federal Worksheet's line 45200). maximum is s. 122.51(2) A(a)'s $1,000, enacted by S.C. 2006, c. 4, s. 70(1) for the 2006 and subsequent taxation years (s. 70(3)): the amount for 2006, indexed from 2007. incomeThreshold is B(b)'s $21,663, enacted by S.C. 2006, c. 4, s. 70(2) for the 2005 and subsequent taxation years (s. 70(4)): the amount for 2005, indexed from 2006. incomeFloor is s. 122.51(1) \"eligible individual\" (c)'s $2,500, enacted by S.C. 1998, c. 19, s. 32 for 1997 on and brought into s. 117.1 from 1998 (s. 21); s. 117.1(1)'s formula was then \"(A/B) – 1.03\", the CPI's rise past 3% only, until S.C. 2000, c. 14, s. 37 made it \"(A/B) – 1\" for 2000 on (the bill's first-reading note to clause 37 gives the formula replaced). The rises for 1998 and 1999 were 1.9% and 1.0%, under 3%, so the amount for 1999 is the $2,500 enacted, indexed from 2000: the chain rounds to every figure CRA's indexation page prints for 2023 to 2027 and to the 2025 worksheet's $4,390. Each indexed by s. 117.1(2)(n), (o); rate (25%), reductionRate (5%) and fromAge (18) are the Act's, unindexed."
+  },
+  "brackets": [
+    {
+      "from": 0,
+      "rate": 0.14,
+      "indexed": true
+    },
+    {
+      "from": 60044,
+      "rate": 0.205,
+      "indexed": true
+    },
+    {
+      "from": 120088,
+      "rate": 0.26,
+      "indexed": true
+    },
+    {
+      "from": 186157,
+      "rate": 0.29,
+      "indexed": true
+    },
+    {
+      "from": 265203,
+      "rate": 0.33,
+      "indexed": true
+    }
+  ],
+  "indexing": {
+    "ratioDecimals": 3,
+    "roundTo": 1,
+    "rounding": "HALF_UP"
+  },
+  "creditRate": 0.14,
+  "credits": {
+    "basicPersonal": {
+      "_type": "PHASED_OUT",
+      "max": 16879,
+      "min": 15214,
+      "phasedOutOverBracket": 4
+    },
+    "spouse": {
+      "base": {
+        "_type": "PHASED_OUT",
+        "max": 16879,
+        "min": 15214,
+        "phasedOutOverBracket": 4
+      },
+      "reducedWhenDependantIncomeExceeds": 0,
+      "infirmAddition": 2812
+    },
+    "age": {
+      "fromAge": 65,
+      "amount": 9448,
+      "incomeThreshold": 47639,
+      "reductionRate": 0.15
+    },
+    "pensionIncomeFromAge": 65,
+    "pensionIncomeMax": 2000,
+    "disability": 10610,
+    "disabilitySupplement": {
+      "amount": 6189,
+      "careExpenseThreshold": 3625,
+      "underAge": 18
+    },
+    "homeBuyersAmount": 10000,
+    "tuitionTransferMax": 5000,
+    "adoptionExpensesMax": 20491,
+    "canadaEmployment": 1540,
+    "pensionIncomeMaxIndexed": false,
+    "medicalExpenseThreshold": 2966,
+    "medicalExpenseIncomeRate": 0.03,
+    "medicalAttendantCareCap": 10000,
+    "medicalAttendantCareDeathCap": 20000,
+    "medicalAttendantCareCapIndexed": false,
+    "medicalDependantCap": null,
+    "donations": {
+      "firstTier": 200,
+      "aboveFirstTierRate": 0.29,
+      "highIncomeRate": 0.33,
+      "trustAboveFirstTierRate": null,
+      "netIncomeLimitShare": 0.75,
+      "atDeathNetIncomeLimitShare": 1,
+      "firstTierIndexed": false
+    },
+    "caregiver": {
+      "adultFromAge": 18,
+      "infirmSpouse": true,
+      "infirmAdult": {
+        "amount": 9001,
+        "base": null,
+        "reducedWhenIncomeExceeds": 21136
+      },
+      "infirmChildUnder18": 2812
+    }
+  },
+  "dividendTaxCredit": {
+    "eligible": {
+      "grossUpCreditRate": 0.5454545454545455,
+      "changes": []
+    },
+    "nonEligible": {
+      "grossUpCreditRate": 0.6923076923076923,
+      "changes": []
+    }
+  },
+  "dividendGrossUp": {
+    "eligibleRate": 0.38,
+    "nonEligibleRate": 0.15
+  },
+  "capitalGainsInclusionRate": 0.5,
+  "pensionSplitMaximumShare": 0.5,
+  "northernResidentsIncomeRate": 0.2,
+  "usSocialSecurityExemptRate": 0.15,
+  "mealsAndEntertainmentDeductibleShare": 0.5,
+  "longHaulTruckDriverMealsDeductibleShare": 0.8,
+  "usSocialSecurityDeductionRate": 0.35,
+  "topUpCredit": {
+    "rate": 0.0714,
+    "donationsUpTo": 200,
+    "lastYear": 2030
+  },
+  "foreignTaxCredit": {
+    "propertyIncomeLimitRate": 0.15
+  },
+  "oasRecovery": {
+    "threshold": 97801,
+    "rate": 0.15
+  },
+  "minimumTax": {
+    "taxRate": 0.205,
+    "basicExemptionBracket": 4,
+    "giftedSecuritiesInclusionRate": 0.3,
+    "deductionsDisallowedShare": 0.5,
+    "creditsAllowedShare": 0.5,
+    "donationCreditAllowedShare": 0.8,
+    "foreignTaxAllowedShare": 0.6666666666666667,
+    "carryForwardYears": 7
+  },
+  "donationCarryForwardYears": 5,
+  "pre1986CapitalLossLimit": 2000,
+  "childCare": {
+    "eligibleThroughAge": 16,
+    "youngChildUnderAge": 7,
+    "disabledAmount": 11000,
+    "youngChildAmount": 8000,
+    "otherChildAmount": 5000,
+    "earnedIncomeLimitShare": {
+      "numerator": 2,
+      "denominator": 3
+    },
+    "periodicWeeksDivisor": 40
+  },
+  "workersBenefit": {
+    "phaseInRate": 0.27,
+    "workingIncomeThreshold": 3000,
+    "singleMax": 1709,
+    "familyMax": 2943,
+    "phaseOutRate": 0.15,
+    "singleThreshold": 28104,
+    "familyThreshold": 32064,
+    "secondaryEarnerExemption": 17148,
+    "disabilityMax": 882,
+    "disabilityWorkingIncomeThreshold": 1150,
+    "disabilitySingleThreshold": 39495,
+    "disabilityFamilyThreshold": 51687,
+    "disabilityBothPhaseOutRate": 0.075,
+    "advanceSinglePaymentBelow": 33,
+    "eligibleFromAge": 19,
+    "dependantUnderAge": 19
+  },
+  "medicalExpenseSupplement": {
+    "maximum": 1574,
+    "incomeFloor": 4595,
+    "incomeThreshold": 34843,
+    "rate": 0.25,
+    "reductionRate": 0.05,
+    "fromAge": 18
+  },
+  "sources": [
+    {
+      "name": "Income Tax Act s. 63(3): child care expense deduction annual limits ($11,000, $8,000, $5,000), eligible child age limit (under 16 at any time in the year), young child age limit (under 7 at year end), 2/3 of earned income, and periodic amount (1/40); s. 122.7(1): Canada workers benefit eligible individual (19 or older) and eligible dependant (under 19)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "name": "Income Tax Act s. 122.51: the refundable medical expense supplement, A the lesser of $1,000 and 25% of the s. 118.2(1) and s. 64 amounts, less B, 5% of adjusted income over $21,663; an eligible individual's employment and business income at least $2,500; its amounts indexed under s. 117.1(2)(n), (o)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.51.html",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "S.C. 2006, c. 4, s. 70: s. 122.51(2)'s $1,000 (for 2006 on) and $21,663 (for 2005 on)",
+      "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2006_4/FullText.html",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "S.C. 1998, c. 19, ss. 21 and 32: s. 122.51 enacted for 1997 on, its $2,500 income floor, and its amounts indexed by s. 117.1 from 1998",
+      "url": "https://www.parl.ca/Content/Bills/361/Government/C-28/C-28_4/C-28_4.pdf",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "CRA Federal Worksheet 5000-D1 (2025), line 45200: $1,504, $4,390 and $33,294",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-d1/5000-d1-25e.pdf",
+      "retrieved": "2026-11-16"
+    },
+    {
+      "name": "Income Tax Act s. 111(1.1)(b): a pre-1986 capital loss balance's deduction off other income, at most $2,000",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-111.html",
+      "retrieved": "2026-11-28"
+    },
+    {
+      "name": "Income Tax Act s. 118.1(3): the gift credit, its D (a): a trust other than a graduated rate estate or qualified disability trust takes the highest individual percentage on all its gifts past $200",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.1.html",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "name": "CRA - Indexation adjustment for personal income tax and benefit amounts, date modified 2026-11-26 (stored: forms/cra-indexation-2027-2026-11.txt): 2027's 2.6% and every indexed amount here, the bracket thresholds $60,044, $120,088, $186,157 and $265,203, the OAS repayment threshold $97,801",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "CRA T4127 Payroll Deductions Formulas, 124th edition (Jan 1, 2027), Tables 8.1-8.2 (stored: forms/t4127-edition-124-2027-01.txt)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "TaxTips.ca - Eligible dividend tax credit rates (cross-check)",
+      "url": "https://www.taxtips.ca/dtc/eligible-dividends/eligible-dividend-tax-credit-rates.htm",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "TaxTips.ca - Non-eligible dividend tax credit rates (cross-check)",
+      "url": "https://www.taxtips.ca/dtc/non-eligible-dividend-tax-credit.htm",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "CRA RC4065 Medical Expenses 2025 (2025 threshold $2,834)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4065/medical-expenses.html",
+      "retrieved": "2026-10-11"
+    },
+    {
+      "name": "CRA - Line 34900 Donations and gifts; Schedule 9 (5000-S9)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-34900-donations-gifts.html",
+      "retrieved": "2026-10-11"
+    },
+    {
+      "name": "Income Tax Act s.126(1): foreign tax deduction on non-business income",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-126.html",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "name": "Income Tax Act s.20(11): foreign taxes on income from property exceeding 15% (deductible)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-20.html",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "name": "Income Tax Act s.117.1: annual adjustment (ratio to the nearest one-thousandth; amounts to the nearest dollar, from the preceding year's before rounding)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-117.1.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "CRA Form T691 Alternative Minimum Tax (2025)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t691/t691-25e.pdf",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Income Tax Act s. 117(2): the rates (14%, 20.5%, 26%, 29% and 33%) and the bracket amounts, adjusted each year after 2025",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-117.html",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Income Tax Act s. 248(1), \"appropriate percentage\": the credits' rate, the lowest of s. 117(2)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-248.html",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Income Tax Act s. 118: the personal credits (the age amount reduced by 15% of income over its threshold, the $2,000 pension amount, the Canada employment amount, the top-up credit's 7.14% after 2025 and before 2031)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.html",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Income Tax Act s. 82(1)(b): the dividend gross-up (15% non-eligible, 38% eligible)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-82.html",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Income Tax Act s. 121: the dividend tax credit (9/13 and 6/11 of the gross-up)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-121.html",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Income Tax Act s. 110.7(1)(b): the residency deduction, at most 20% of the taxpayer's income for the year",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.7.html",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "Income Tax Act s. 110(1)(h): 35% of U.S. social security benefits deducted by a resident of Canada receiving them since before 1996, or their surviving spouse",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-110.html",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Canada–United States Tax Convention Art. XVIII(5)(a) (1995 Protocol): 15% of a U.S. social security benefit paid to a resident of Canada exempt from Canadian tax, deducted under ITA s. 110(1)(f)(i)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-10.7/FullText.html",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Income Tax Act s. 118.05(3): the home buyers' amount, $10,000, not indexed",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-118.05.html",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "name": "Income Tax Act s. 180.2(2): the OAS recovery tax, 15% of adjusted income over the adjusted $50,000",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-180.2.html",
+      "retrieved": "2026-10-29"
+    },
+    {"name": "S.C. 1990, c. 39, ss. 24 and 48: Part I.2 enacted for 1989 on with s. 180.2(1)(b)(ii)'s $50,000, indexed by s. 117.1 from 1990", "url": "https://archive.org/details/actsofparl1990v01cana", "retrieved": "2026-12-16"},
+    {"name": "S.C. 1996, c. 21, ss. 22 and 46: Part I.2 replaced for 1996 on, s. 180.2(2)'s $50,000 still indexed by s. 117.1 from the amount used for the year before", "url": "https://www.parl.ca/Content/Bills/352/Government/C-36/C-36_4/C-36_4.pdf", "retrieved": "2026-12-16"},
+    {"name": "S.C. 2000, c. 14, s. 37: s. 117.1(1)'s formula (A/B) – 1 for 2000 on, in place of (A/B) – 1.03 (Bill C-32's first-reading note to clause 37)", "url": "https://www.parl.ca/Content/Bills/362/Government/C-32/C-32_4/C-32_4.pdf", "retrieved": "2026-12-16"},
+    {
+      "name": "Income Tax Act s. 122.7: the Canada workers benefit (27% of working income over $3,000, 15% of adjusted net income over the threshold; the disability supplement over $1,150), its amounts indexed under s. 117.1(2)(p) to (r)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-122.7.html",
+      "retrieved": "2026-11-09"
+    },
+    {
+      "name": "Income Tax Act s. 127.52(1)(d.1): 3/10 inclusion of capital gains on gifts of publicly listed securities for alternative minimum tax",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-127.52.html",
+      "retrieved": "2026-12-03"
+    },
+    {
+      "name": "Budget 2025 Implementation Act, No. 1 (S.C. 2026, c. 3), s. 125: top-up tax credit (ITA s. 118(11), 3.45% for 2025 and 7.14% for 2026–2030, in force January 1, 2025)",
+      "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/FullText.html",
+      "retrieved": "2026-12-29"
+    }
+  ],
+  "unrounded": {
+    "oasRecovery": {
+      "threshold": 97801.3466805582
+    },
+    "brackets": [
+      {
+        "from": 0
+      },
+      {
+        "from": 60044.085
+      },
+      {
+        "from": 120088.17
+      },
+      {
+        "from": 186157.07064
+      },
+      {
+        "from": 265202.81928
+      }
+    ],
+    "credits": {
+      "basicPersonal": {
+        "max": 16879.3577082,
+        "min": 15214.3618642125
+      },
+      "spouse": {
+        "base": {
+          "max": 16879.3577082,
+          "min": 15214.3618642125
+        },
+        "reducedWhenDependantIncomeExceeds": 0,
+        "infirmAddition": 2811.5695731578
+      },
+      "age": {
+        "amount": 9447.6026551976,
+        "incomeThreshold": 47639.2304072485
+      },
+      "disability": 10609.6831675606,
+      "disabilitySupplement": {
+        "amount": 6188.9818477436,
+        "careExpenseThreshold": 3624.9750822499
+      },
+      "adoptionExpensesMax": 20491.3224381592,
+      "canadaEmployment": 1539.9164767927,
+      "medicalExpenseThreshold": 2965.6351089189,
+      "caregiver": {
+        "infirmAdult": {
+          "amount": 9000.9457544399,
+          "reducedWhenIncomeExceeds": 21136.4646562562
+        },
+        "infirmChildUnder18": 2811.5695731578
+      }
+    },
+    "workersBenefit": {
+      "singleMax": 1708.7246578432,
+      "familyMax": 2943.4160235104,
+      "singleThreshold": 28103.9272756653,
+      "familyThreshold": 32064.0038482867,
+      "secondaryEarnerExemption": 17148.4911898236,
+      "disabilityMax": 881.922404048,
+      "disabilitySingleThreshold": 39495.4249946195,
+      "disabilityFamilyThreshold": 51686.7773383564
+    },
+    "medicalExpenseSupplement": {
+      "maximum": 1573.7946392821,
+      "incomeFloor": 4594.6559167517,
+      "incomeThreshold": 34843.1617627254
+    }
+  }
+}

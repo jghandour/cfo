@@ -1,0 +1,29 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Tax rates on withdrawals (RRSPs and related plans)",
+    "edition": "page details 2026-01-29",
+    "section": "Withholding rates for residents of Canada",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/making-withdrawals/tax-rates-on-withdrawals.html",
+    "read": "2026-10-31"
+  },
+  "quote": "10% (5% in Quebec) on amounts up to $5,000; 20% (10% in Quebec) on amounts exceeding $5,000, up to and including $15,000; 30% (15% in Quebec) on amounts over $15,000",
+  "notes": "Each withdrawal's withholding as a share of it (withheld per amount), for an annuitant in Ontario: one at each of the first two tiers' tops and one inside each tier above them. The birth date and the days are not in the source.",
+  "request": {
+    "year": 2026,
+    "province": "ON",
+    "birthDate": "1970-01-01",
+    "withdrawals": [
+      {"_type": "ORDINARY", "date": "2026-02-01", "amount": 5000},
+      {"_type": "ORDINARY", "date": "2026-03-01", "amount": 10000},
+      {"_type": "ORDINARY", "date": "2026-04-01", "amount": 15000},
+      {"_type": "ORDINARY", "date": "2026-05-01", "amount": 20000}
+    ]
+  },
+  "expected": [
+    {"as": "10%", "path": "withdrawals[0].withheld", "per": "withdrawals[0].amount"},
+    {"as": "20%", "path": "withdrawals[1].withheld", "per": "withdrawals[1].amount"},
+    {"as": "20%", "path": "withdrawals[2].withheld", "per": "withdrawals[2].amount"},
+    {"as": "30%", "path": "withdrawals[3].withheld", "per": "withdrawals[3].amount"}
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "_type": "ONE_START",
+  "asOfYear": 2027,
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "OAS",
+        "year": 2026
+      },
+      {
+        "estimatedFrom": 2028,
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "OAS",
+        "year": 2027
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "pension": {
+    "deferredMonths": 0,
+    "firstFullYear": 2027,
+    "firstPayment": "2026-06",
+    "nominal": {
+      "annual": {
+        "gross": 3157.88,
+        "net": 3157.88,
+        "recovery": 0
+      },
+      "monthly": 278.64,
+      "monthlyFrom75": 0
+    },
+    "payable": true,
+    "periodsAbroad": [
+      {
+        "from": "2026-08-20",
+        "to": "2027-04-10",
+        "type": "CEASED_TO_RESIDE"
+      },
+      {
+        "from": "2027-09-05",
+        "to": "2028-06-01",
+        "type": "ABSENT"
+      },
+      {
+        "from": "2029-01-15",
+        "type": "CEASED_TO_RESIDE"
+      }
+    ],
+    "real": {
+      "annual": {
+        "gross": 3157.88,
+        "net": 3157.88,
+        "recovery": 0
+      },
+      "monthly": 287.08,
+      "monthlyFrom75": 0
+    },
+    "residencyYears": 15,
+    "startAge": 65,
+    "suspensions": [
+      {
+        "from": "2027-03",
+        "until": "2027-03"
+      },
+      {
+        "from": "2028-04",
+        "until": "2028-05"
+      },
+      {
+        "from": "2029-08"
+      }
+    ],
+    "deferralIncreaseRate": 0
+  },
+  "recoveryThreshold": 97801,
+  "schedule": [
+    {
+      "fullPension": 743.05,
+      "month": "2026-06",
+      "paid": 278.64
+    },
+    {
+      "fullPension": 751.97,
+      "month": "2026-07",
+      "paid": 281.99
+    },
+    {
+      "fullPension": 751.97,
+      "month": "2026-08",
+      "paid": 281.99
+    },
+    {
+      "fullPension": 751.97,
+      "month": "2026-09",
+      "paid": 281.99
+    },
+    {
+      "fullPension": 762.5,
+      "month": "2026-10",
+      "paid": 285.94
+    },
+    {
+      "fullPension": 762.5,
+      "month": "2026-11",
+      "paid": 285.94
+    },
+    {
+      "fullPension": 762.5,
+      "month": "2026-12",
+      "paid": 285.94
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2027-01",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2027-02",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2027-03",
+      "paid": 0
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2027-04",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2027-05",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2027-06",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2027-07",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2027-08",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2027-09",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2027-10",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2027-11",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2027-12",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2028-01",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2028-02",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2028-03",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2028-04",
+      "paid": 0
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2028-05",
+      "paid": 0
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2028-06",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2028-07",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2028-08",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2028-09",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2028-10",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2028-11",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2028-12",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2029-01",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2029-02",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2029-03",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2029-04",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2029-05",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2029-06",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2029-07",
+      "paid": 287.08
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2029-08",
+      "paid": 0
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2029-09",
+      "paid": 0
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2029-10",
+      "paid": 0
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2029-11",
+      "paid": 0
+    },
+    {
+      "fullPension": 765.55,
+      "month": "2029-12",
+      "paid": 0
+    }
+  ]
+}

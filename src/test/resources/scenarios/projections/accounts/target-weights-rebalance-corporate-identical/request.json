@@ -1,0 +1,125 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1961-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 66
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "living",
+        "name": "Living",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-01-01"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 10000,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 10000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "trading": {
+              "_type": "TARGET_WEIGHTS",
+              "rebalance": "YEARLY",
+              "weights": [
+                {
+                  "investmentId": "stocks",
+                  "share": 0.5
+                },
+                {
+                  "investmentId": "bonds",
+                  "share": 0.5
+                }
+              ]
+            },
+            "investments": [
+              {
+                "id": "stocks",
+                "name": "Stocks",
+                "balance": 60000,
+                "adjustedCostBase": 30000,
+                "annualReturnRate": 0,
+                "security": "XEQT"
+              },
+              {
+                "id": "bonds",
+                "name": "Bonds",
+                "balance": 40000,
+                "adjustedCostBase": 40000,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        },
+        {
+          "id": "holdco-other",
+          "name": "Other investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "other-stocks",
+                "name": "Stocks",
+                "security": "XEQT",
+                "balance": 60000,
+                "adjustedCostBase": 60000,
+                "annualReturnRate": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

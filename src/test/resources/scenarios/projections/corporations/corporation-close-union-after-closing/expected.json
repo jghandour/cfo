@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].corporations.opco.nominal.accounts.opco-chequing.closing": 50000,
+  "years[year=2026].corporations.opco.nominal.netAssets": 50000,
+  "years[year=2027].corporations.holdco.nominal.accounts.holdco-chequing.closing": 47500,
+  "years[year=2027].corporations.holdco.nominal.netAssets": 47500,
+  "years[year=2027].corporations.samco.nominal.accounts.samco-chequing.closing": 2500,
+  "years[year=2027].corporations.samco.nominal.sharesGainOrLoss": -5000,
+  "years[year=2027].corporations.samco.nominal.tax.schedule4.capital.closing": 5000,
+  "years[year=2027].corporations.samco.nominal.tax.schedule6.shares": -5000,
+  "years[year=2027].corporations.samco.nominal.tax.schedule7.allowableCapitalLosses": 2500
+}

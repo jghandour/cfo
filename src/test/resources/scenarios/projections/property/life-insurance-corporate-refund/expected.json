@@ -1,0 +1,9 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.nonEligibleRdtoh.closing": 10000,
+  "years[year=2027].corporations.holdco.nominal.tax.nonEligibleRdtoh.closing": 10000,
+  "years[year=2027].corporations.holdco.nominal.tax.dividendsToRecoverRdtoh.nonEligible": 26086.96,
+  "years[year=2027].corporations.holdco.nominal.tax.cda.closing": 490000,
+  "years[year=2027].corporations.holdco.nominal.netAssets": 597600,
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 107600,
+  "summary.estates[nominal.personId=p1].nominal.shares": 607600
+}

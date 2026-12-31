@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.alexco.nominal.payrollRemittancesOwing": 21309.86,
+  "years[year=2026].corporations.samco.nominal.payrollRemittancesOwing": 21309.86,
+  "years[year=2026].nominal.taxWithheld": 42619.72,
+  "years[year=2028].nominal.netWorth.corporations": 100000,
+  "years[year=2029].nominal.netWorth.corporations": 100000,
+  "years[year=2028].corporations.alexco.nominal.cash": 50000,
+  "years[year=2029].corporations.alexco.nominal.cash": 50000,
+  "years[year=2026].corporations.alexco.nominal.tax.netIncome": -100000,
+  "years[year=2027].corporations.alexco.nominal.tax.netIncome": -100000,
+  "years[year=2028].corporations.alexco.nominal.tax.netIncome": -100000
+}

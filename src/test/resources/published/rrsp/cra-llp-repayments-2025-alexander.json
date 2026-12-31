@@ -1,0 +1,180 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Repayments to your Registered Retirement Savings Plan under the Lifelong Learning Plan",
+    "edition": "page modified 2025-12-19",
+    "section": "If you repay more than the amount required for a year: \"Example\" (Alexander)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/lifelong-learning-plan/repayments-your-rrsp-under.html",
+    "read": "2026-11-14",
+    "stored": "cra-llp-repayments-2025-12.txt"
+  },
+  "quote": "Alexander’s repayment period began in 2021. His LLP balance was $8,500. Alexander’s repayment for 2021 was $850 ($8,500 ÷ 10). He made the repayment for 2021, 2022 and 2023. In 2024, he received an inheritance and decided to contribute $4,000 to his RRSPs and designated that amount as a repayment under the LLP for 2024. He calculates the amount he must repay for 2025 using the following chart: Calculating the annual amount Alexander has to repay Year | LLP balance at the beginning of the year | Amount Alexander has to repay for the year | Amount Alexander designates as a repayment for the year | LLP balance for the following year 2021 | $8,500 | $850 ($8,500 ÷ 10) | $850 | $7,650 2022 | $7,650 | $850 ($7,650 ÷ 9) | $850 | $6,800 2023 | $6,800 | $850 ($6,800 ÷ 8) | $850 | $5,950 2024 | $5,950 | $850 ($5,950 ÷ 7) | $4,000 | $1,950 2025 | $1,950 | $325 ($1,950 ÷ 6) | $325 | $1,625",
+  "notes": "Each case a row of the chart, the year's request from the LLP statement of account at its start. The page gives the repayment period's start, 2021, not the participation period's: taken as begun in 2019 with him a qualifying student that year only (s. 146.02(1) \"repayment period\" (a)(i)). The birth date and the days are not in the source.",
+  "cases": [
+    {
+      "name": "2021",
+      "request": {
+        "year": 2021,
+        "birthDate": "1990-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 8500,
+          "repaymentsDesignated": 0,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2019,
+          "qualifyingStudentYears": [
+            2019
+          ]
+        },
+        "contributions": [
+          {
+            "date": "2021-06-01",
+            "amount": 850,
+            "lifelongLearningPlanRepayment": 850
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$850",
+          "path": "lifelongLearningPlan.minimumRepayment"
+        },
+        {
+          "as": "$7,650",
+          "path": "lifelongLearningPlan.balanceAtYearEnd"
+        }
+      ]
+    },
+    {
+      "name": "2022",
+      "request": {
+        "year": 2022,
+        "birthDate": "1990-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 8500,
+          "repaymentsDesignated": 850,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2019,
+          "qualifyingStudentYears": [
+            2019
+          ]
+        },
+        "contributions": [
+          {
+            "date": "2022-06-01",
+            "amount": 850,
+            "lifelongLearningPlanRepayment": 850
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$850",
+          "path": "lifelongLearningPlan.minimumRepayment"
+        },
+        {
+          "as": "$6,800",
+          "path": "lifelongLearningPlan.balanceAtYearEnd"
+        }
+      ]
+    },
+    {
+      "name": "2023",
+      "request": {
+        "year": 2023,
+        "birthDate": "1990-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 8500,
+          "repaymentsDesignated": 1700,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2019,
+          "qualifyingStudentYears": [
+            2019
+          ]
+        },
+        "contributions": [
+          {
+            "date": "2023-06-01",
+            "amount": 850,
+            "lifelongLearningPlanRepayment": 850
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$850",
+          "path": "lifelongLearningPlan.minimumRepayment"
+        },
+        {
+          "as": "$5,950",
+          "path": "lifelongLearningPlan.balanceAtYearEnd"
+        }
+      ]
+    },
+    {
+      "name": "2024",
+      "request": {
+        "year": 2024,
+        "birthDate": "1990-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 8500,
+          "repaymentsDesignated": 2550,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2019,
+          "qualifyingStudentYears": [
+            2019
+          ]
+        },
+        "contributions": [
+          {
+            "date": "2024-06-01",
+            "amount": 4000,
+            "lifelongLearningPlanRepayment": 4000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$850",
+          "path": "lifelongLearningPlan.minimumRepayment"
+        },
+        {
+          "as": "$1,950",
+          "path": "lifelongLearningPlan.balanceAtYearEnd"
+        }
+      ]
+    },
+    {
+      "name": "2025",
+      "request": {
+        "year": 2025,
+        "birthDate": "1990-01-01",
+        "lifelongLearningPlan": {
+          "eligibleAmountsReceived": 8500,
+          "repaymentsDesignated": 6550,
+          "amountsIncluded": 0,
+          "participationPeriodStart": 2019,
+          "qualifyingStudentYears": [
+            2019
+          ]
+        },
+        "contributions": [
+          {
+            "date": "2025-06-01",
+            "amount": 325,
+            "lifelongLearningPlanRepayment": 325
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$325",
+          "path": "lifelongLearningPlan.minimumRepayment"
+        },
+        {
+          "as": "$1,625",
+          "path": "lifelongLearningPlan.balanceAtYearEnd"
+        }
+      ]
+    }
+  ]
+}

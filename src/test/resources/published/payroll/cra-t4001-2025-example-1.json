@@ -1,0 +1,226 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4001 Employers' Guide - Payroll Deductions and Remittances",
+    "edition": "2025 (the web edition read 2026-11-01)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4001/employers-guide-payroll-deductions-remittances.html",
+    "read": "2026-11-01",
+    "section": "Chapter 2, \"Checking the amount of CPP you deducted\", Example 1"
+  },
+  "notes": [
+    "Brent turns 18 in June: PM 6, his first pay in July on July 3 and every two weeks after (13 pays). The prorated maximum is 2025's, which he doesn't reach (not compared)."
+  ],
+  "quote": "Brent turned 18 on June 15, 2025. He receives $1,000 every two weeks ($26,000 a year). ... Brent’s first pay in July is July 3, for the period June 20 to July 3 ... CPP contribution per pay period = $51.49 You will have to start deducting $51.49 from each of Brent’s pays, beginning with the one dated July 3 (the month after Brent turns 18). His actual contributions for the year will be $51.49 × 13 (biweekly pay periods) = $669.37. ... When you fill out Brent’s T4 slip at the end of the year, report $26,000 in box 14, $669.37 in box 16, and $13,000 in box 26.",
+  "request": {
+    "employees": [
+      {
+        "pays": [
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-01-02"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-01-16"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-01-30"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-02-13"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-02-27"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-03-13"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-03-27"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-04-10"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-04-24"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-05-08"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-05-22"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-06-05"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-06-19"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-07-03"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-07-17"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-07-31"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-08-14"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-08-28"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-09-11"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-09-25"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-10-09"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-10-23"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-11-06"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-11-20"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-12-04"
+          },
+          {
+            "year": 2025,
+            "frequency": "BIWEEKLY",
+            "grossPay": 1000,
+            "birthDate": "2007-06-15",
+            "payDate": "2025-12-18"
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/employees/0/pays/13/cpp",
+      "value": 51.49,
+      "quoted": "CPP contribution per pay period = $51.49"
+    },
+    {
+      "path": "/employees/0/t4/employmentIncome",
+      "value": 26000,
+      "quoted": "$26,000 in box 14"
+    },
+    {
+      "path": "/employees/0/t4/cpp",
+      "value": 669.37,
+      "quoted": "$669.37 in box 16"
+    },
+    {
+      "path": "/employees/0/t4/pensionableEarnings",
+      "value": 13000,
+      "quoted": "$13,000 in box 26"
+    }
+  ]
+}

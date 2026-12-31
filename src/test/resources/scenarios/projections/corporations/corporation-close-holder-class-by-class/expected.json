@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holda.nominal.netAssets": 80000,
+  "years[year=2026].corporations.holda.nominal.sharesGainOrLoss": -30000,
+  "years[year=2026].corporations.holda.nominal.tax.schedule6.shares": -30000,
+  "years[year=2026].corporations.holda.nominal.tax.schedule7.allowableCapitalLosses": 15000,
+  "years[year=2026].corporations.holda.nominal.tax.totalTax": 10000,
+  "years[year=2026].corporations.holdb.nominal.tax.totalTax": 10000,
+  "years[year=2026].corporations.opco.nominal.paidUpCapitalReturned": 60000,
+  "years[year=2026].corporations.opco.nominal.tax.netTax": -20000,
+  "years[year=2026].corporations.opco.nominal.tax.payments.dividendRefund": 20000,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 120000
+}

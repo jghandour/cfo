@@ -1,0 +1,10 @@
+{
+  "years[year=2026].nominal.dividends.eligible": 10000,
+  "years[year=2027].nominal.dividends.eligible": 10000,
+  "years[year=2026].household.taxes.p1.nominal.taxableDividends": 13800,
+  "years[year=2026].household.taxes.p1.nominal.federalDividendTaxCredit": 2072.73,
+  "years[year=2026].household.taxes.p1.nominal.provincial.dividendTaxCredit": 1380,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2027].household.taxes.p1.nominal.totalTax": 0,
+  "warnings[nominal.code=INCOME_NEVER_PAID].nominal.year": 2026
+}

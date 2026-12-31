@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.income.nominal.salary": 100000,
+  "years[year=2027].household.income.nominal.salary": 103000,
+  "years[year=2026].household.spending.nominal.rent": 1000,
+  "years[year=2027].household.spending.nominal.rent": 1030,
+  "years[year=2026].household.properties.nominal.home": 515000,
+  "years[year=2027].household.properties.nominal.home": 530450
+}

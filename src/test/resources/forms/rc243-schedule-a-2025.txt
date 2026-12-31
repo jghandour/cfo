@@ -1,0 +1,571 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/rc243-sch-a/rc243-sch-a-25e.pdf
+Form: RC243_SCHEDULE_A
+Version: RC243-SCH-A E (25)
+Downloaded: 2026-11-05
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+RC243-SCH-A E (25) Page 1 of 7
+Schedule A – Excess TFSA Amounts
+If you have an excess Tax-Free Savings Account (TFSA) amount at any time in the calendar year, use this schedule to determine the total excess TFSA amounts 
+that are subject to the 1% tax on excess TFSA contributions. 
+Attach a completed Schedule A to Form RC243, Tax-Free Savings Account (TFSA) Return. 
+Excess TFSA amount
+You (the individual) have an excess TFSA amount at any time in a calendar year as soon as the total of all TFSA contributions you made in the year (other than a 
+qualifying transfer or an exempt contribution) exceeds your TFSA contribution room at the beginning of the year plus any qualifying portion of a 
+withdrawal made in the year up to that time. If, at any time in a month, you have an excess TFSA amount, you are subject to a 1% tax on your highest excess 
+TFSA amount in that month. 
+If, at any time during the year, your TFSA contains contributions (other than a qualifying transfer or an exempt contribution) you have made while a 
+non-resident of Canada, you may also be subject to a separate 1% tax per month on these contributions ending when these contributions are withdrawn in 
+full from the account and designated as a withdrawal of non-resident contributions or when you become a resident of Canada, whichever is earlier. Fill out 
+Form RC243-SCH-B, Schedule B – Non-Resident Contributions to a Tax-Free Savings Account (TFSA), to determine the amount of taxes you owe. 
+If, at the time of death, the holder had an excess TFSA amount, the successor holder is deemed to have made, at the beginning of the month following the date 
+of the holder's death, a contribution to their TFSA equal to the amount, if any, by which the excess TFSA amount exceeds the total fair market value (FMV), at the 
+date of the holder's death, of all property under any arrangements that ceased to be a TFSA because of the holder's death. To the extent that the successor 
+holder does not have sufficient TFSA contribution room to absorb the deemed contribution, the successor holder will be subject to the 1% tax on excess TFSA 
+contributions. 
+Any income that is attributed to deliberate over-contributions will be subject to the tax on advantages. 
+You can view your TFSA contribution room by using the MyCRA mobile app at canada.ca/cra-mobile-apps or for a list of all contributions and withdrawals made 
+to your TFSA go to My Account at canada.ca/my-cra-account. For more information on TFSAs, go to canada.ca/tfsa, see Guide RC4466, Tax-Free Savings 
+Account (TFSA), Guide for Individuals or call 1-800-959-8281. To get our forms or publications, go to canada.ca/cra-forms-publications or call 1-800-959-8281.
+Definitions
+Deliberate over-contribution – a contribution that an individual makes to a TFSA that results in, or increases, an excess TFSA amount, unless it is reasonable to 
+conclude that the individual neither knew nor ought to have known that the contribution could result in liability for a penalty or a tax. Income that is reasonably 
+attributable, directly or indirectly, to a deliberate over-contribution is an advantage subject to the special tax on advantages. 
+Exempt contribution – a contribution made during the rollover period and designated as exempt by the survivor on prescribed Form RC240, Designation of an 
+Exempt Contribution Tax-Free Savings Account (TFSA) in connection with a payment received from the deceased holder's TFSA.  
+Holder – the individual who entered into the TFSA arrangement and, after the death of the holder, the individual's spouse or common-law partner (the survivor) if 
+designated as the successor holder of the TFSA. The surviving spouse or common law partner can designate a subsequent survivor as their successor holder. 
+Qualifying transfer – a direct transfer between a holder's TFSAs, or a direct transfer between a holder's TFSA and the TFSA of their current 
+or former spouse or common-law partner if the transfer relates to payments under a decree, order, or judgement of a competent tribunal, or under a written 
+agreement relating to a division of property in settlement of rights arising from the breakdown of their relationship and they are living separate and apart at the 
+time of the transfer. 
+Qualifying portion of a withdrawal – that portion of a withdrawal from a TFSA (excluding a qualifying transfer or a specified distribution), made in the year, that 
+was required to reduce or eliminate a previously determined excess amount. 
+Rollover period – the period that begins when the TFSA holder dies and ends at the end of the calendar year that follows the year of death.
+Specified distribution – a distribution from a TFSA to the extent that it is, or is reasonably attributable to, an amount that is any of the following:
+    an advantage
+    specified non-qualified investment income
+    income that is taxable in a TFSA trust
+    income earned on excess contributions or non-resident contributions
+A specified distribution does not create or increase unused TFSA contribution room in the following year, nor does it reduce or eliminate an excess TFSA amount. 
+Successor holder – in provinces or territories that permit a TFSA beneficiary designation, a successor holder is a spouse or common-law partner of the holder at 
+the time of death, named by the deceased as the successor holder of the TFSA, who acquires all of the rights of the holder under the arrangement including the 
+right to revoke any beneficiary designation. This spouse or common-law partner becomes the new account holder. 
+Survivor – an individual who is, immediately before the TFSA holder's death, a spouse or common-law partner of the holder. 
+Note 
+A survivor may designate a successor holder (for example, a new spouse or common-law partner of the survivor in case of remarriage of the survivor). A 
+successor holder designation is effective only if it is recognized under applicable provincial or territorial law and the successor holder acquired all of the 
+survivor's rights as holder, including the right to revoke any previous beneficiary designation made by the survivor in relation to the TFSA.
+TFSA contribution room – TFSA contribution room is made up of:
+   your TFSA dollar limit ($5,000 for years 2009 to 2012, $5,500 for years 2013 and 2014, $10,000 for year 2015, $5,500 for years 2016 to 2018, $6,000 for 
+years 2019 to 2022, $6,500 for 2023, and $7,000 for 2024 and 2025)
+    any unused TFSA contribution room from the preceding calendar year
+    any withdrawals made from the TFSA in the previous year, excluding qualifying transfers or specified distributions
+For a more complete definition, see the section "TFSA contribution room" in Guide RC4466, Tax-Free Savings Account (TFSA), Guide for Individuals.
+(Ce formulaire est disponible en français.)
+
+=== page 2
+RC243-SCH-A E (25) Page 2 of 7
+Protected B when completed
+Example
+    $2,000 on January 12;
+    $2,500 on January 20;
+    $300 on January 26; and
+    $3,500 on February 13.
+On February 18, Kayla realizes that she has an excess TFSA amount. That same day, she withdraws $1,000. On February 23, she makes another contribution 
+of $900. 
+On March 5, she realizes that she has an excess TFSA amount and withdraws $400. 
+Since Kayla has excess TFSA amounts in 2025, she must fill out Form RC243-SCH-A, Schedule A – Excess TFSA Amounts, and enter the total in 
+Section 1 – Part A of Form RC243, Tax-Free Savings Account (TFSA) Return. The following example shows how Kayla would fill out the schedule. 
+Note that, assuming no further contributions are made in the year, the remaining excess TFSA amount of $800 from March will carry forward as the highest 
+excess TFSA amount for April, and an excess TFSA amount will continue to be carried forward until the entire amount is withdrawn, or until the end of the 
+calendar year (the $800 excess TFSA amount would be eliminated for the following year by the new TFSA contribution room for that year).
+Enter the  
+date of each  
+transaction in 
+the boxes below 
+for each month.
+A
+Contribution
+B
+Withdrawal
+C
+Add the amount 
+of the new 
+contribution from 
+Column A to the 
+last amount  
+reported below.
+D
+TFSA contribution 
+room at the 
+beginning of the 
+year. Enter this 
+amount on each 
+line for each  
+month in which a 
+transaction has 
+occurred. This 
+amount can be 
+negative or 
+positive.
+E
+Excess TFSA 
+amount, without 
+considering 
+withdrawals  
+(C – D). If the 
+result is negative,  
+enter "0". 
+F
+Total of previous 
+qualifying portions 
+of withdrawals.  
+Add the last 
+amount in 
+Column G to the 
+last amount in 
+Column F.
+G
+Qualifying portion 
+of withdrawal. 
+Enter the lesser 
+of (E – F) and B.
+H
+Excess amounts 
+in your TFSA. 
+Enter the result 
+of (E – F – G).
+JANUARY
+Enter the 
+information from 
+the beginning 
+of the year.
+$7,000.00 $0.00 $0.00
+12 $2,000.00 $2,000.00 $7,000.00 $0.00 $0.00 $0.00 $0.00
+20 $2,500.00 $4,500.00 $7,000.00 $0.00 $0.00 $0.00 $0.00
+26 $300.00 $4,800.00 $7,000.00 $0.00 $0.00 $0.00 $0.00
+Line 1. Enter the highest amount from Column H for the month of January on line 1 of Section 2. $0.00
+Kayla became a Canadian resident in 2024. In the same year, she opened a TFSA and contributed her maximum of $7,000. In 2025, she makes the following 
+contributions:
+FEBRUARY
+Enter the last 
+amount from 
+each column 
+for January.
+$4,800.00 $7,000.00 $0.00 $0.00 $0.00 $0.00
+13 $3,500.00 $8,300.00 $7,000.00 $1,300.00 $0.00 $0.00 $1,300.00
+18 $1,000.00 $8,300.00 $7,000.00 $1,300.00 $0.00 $1,000.00 $300.00
+23 $900.00 $9,200.00 $7,000.00 $2,200.00 $1,000.00 $0.00 $1,200.00
+Line 2. Enter the highest amount from Column H for the month of February on line 2 of Section 2. $1,300.00
+MARCH
+Enter the last 
+amount from 
+each column 
+for February.
+$9,200.00 $7,000.00 $2,200.00 $1000.00 $0.00 $1,200.00
+5 $400.00 $9,200.00 $7,000.00 $2,200.00 $1000.00 $400.00 $800.00
+Line 3. Enter the highest amount from Column H for the month of March on line 3 of Section 2. $1,200.00
+=== page 3
+RC243-SCH-A E (25) Page 3 of 7
+Protected B when completed
+Section 1 – Chart to calculate your excess TFSA amounts
+You must fill out this chart to calculate the highest excess TFSA amount for each month. You must fill out each month even if you don't have 
+any transactions in that month. Attach a separate sheet if you need more space.
+Instructions
+1.  Enter your TFSA contribution room at the beginning of the year in Column D of the chart below. Report all amounts in Canadian dollars.
+2.  List all your contributions from the first of the month to the end of the month in Column A. List all your withdrawals from the first of the month 
+to the end of the month in Column B. Do not include qualifying transfers or exempt contributions and specified distributions.
+3.  If you made a contribution and a withdrawal on the same day, fill out a separate line for each transaction in the chronological order.
+4.  If, at the time of death, a TFSA holder had an excess TFSA amount and you are the successor holder of one of the accounts, you must 
+enter, as a contribution, on the first day of the month following the holder's date of death, an amount by which the excess exceeds the FMV, 
+at the time of death, of the deceased's TFSA arrangements that ceased to be a TFSA upon the TFSA holder's death.
+5.  Fill out all columns for each transaction.
+Enter the  
+date of each  
+transaction in 
+the boxes below 
+for each month.
+A
+Contribution
+B
+Withdrawal
+C
+Add the amount 
+of the new 
+contribution from 
+Column A to the 
+last amount  
+reported below.
+D
+TFSA contribution 
+room at the 
+beginning of the 
+year. Enter this 
+amount on each 
+line for each  
+month in which a 
+transaction has 
+occurred. This 
+amount can be 
+negative or 
+positive.
+E
+Excess TFSA 
+amount, without 
+considering 
+withdrawals  
+(C – D). If the 
+result is negative,  
+enter "0". 
+F
+Total of previous 
+qualifying portions 
+of withdrawals.  
+Add the last 
+amount in 
+Column G to the 
+last amount in 
+Column F.
+G
+Qualifying portion 
+of withdrawal. 
+Enter the lesser 
+of (E – F) and B.
+H
+Excess amounts 
+in your TFSA. 
+Enter the result 
+of (E – F – G).
+JANUARY
+Enter the 
+information from 
+the beginning 
+of the year.
+Line 1. Enter the highest amount from Column H for the month of January on line 1 of Section 2.
+FEBRUARY
+Enter the last 
+amount from 
+each column 
+for January.
+Line 2. Enter the highest amount from Column H for the month of February on line 2 of Section 2.
+=== page 4
+Protected B when completed
+RC243-SCH-A E (25) Page 4 of 7
+Enter the  
+date of each  
+transaction in 
+the boxes below 
+for each month.
+A
+Contribution
+B
+Withdrawal
+C
+Add the amount 
+of the new 
+contribution from 
+Column A to the 
+last amount  
+reported below.
+D
+TFSA contribution 
+room at the 
+beginning of the 
+year. Enter this 
+amount on each 
+line for each  
+month in which a 
+transaction has 
+occurred. This 
+amount can be 
+negative or 
+positive.
+E
+Excess TFSA 
+amount, without 
+considering 
+withdrawals  
+(C – D). If the 
+result is negative,  
+enter "0". 
+F
+Total of previous 
+qualifying portions 
+of withdrawals.  
+Add the last 
+amount in 
+Column G to the 
+last amount in 
+Column F.
+G
+Qualifying portion 
+of withdrawal. 
+Enter the lesser 
+of (E – F) and B.
+H
+Excess amounts 
+in your TFSA. 
+Enter the result 
+of (E – F – G).
+MARCH
+Enter the last 
+amount from 
+each column 
+for February.
+Line 3. Enter the highest amount from Column H for the month of March on line 3 of Section 2.
+APRIL
+Enter the last 
+amount from 
+each column 
+for March.
+Line 4. Enter the highest amount from Column H for the month of April on line 4 of Section 2.
+MAY
+Enter the last 
+amount from 
+each column 
+for April.
+Line 5. Enter the highest amount from Column H for the month of May on line 5 of Section 2.
+=== page 5
+Protected B when completed
+RC243-SCH-A E (25) Page 5 of 7
+Enter the  
+date of each  
+transaction in 
+the boxes below 
+for each month.
+A
+Contribution
+B
+Withdrawal
+C
+Add the amount 
+of the new 
+contribution from 
+Column A to the 
+last amount  
+reported below.
+D
+TFSA contribution 
+room at the 
+beginning of the 
+year. Enter this 
+amount on each 
+line for each  
+month in which a 
+transaction has 
+occurred. This 
+amount can be 
+negative or 
+positive.
+E
+Excess TFSA 
+amount, without 
+considering 
+withdrawals  
+(C – D). If the 
+result is negative,  
+enter "0". 
+F
+Total of previous 
+qualifying portions 
+of withdrawals.  
+Add the last 
+amount in 
+Column G to the 
+last amount in 
+Column F.
+G
+Qualifying portion 
+of withdrawal. 
+Enter the lesser 
+of (E – F) and B.
+H
+Excess amounts 
+in your TFSA. 
+Enter the result 
+of (E – F – G).
+JUNE
+Enter the last 
+amount from 
+each column 
+for May.
+Line 6. Enter the highest amount from Column H for the month of June on line 6 of Section 2.
+JULY
+Enter the last 
+amount from 
+each column 
+for June.
+Line 7. Enter the highest amount from Column H for the month of July on line 7 of Section 2.
+AUGUST
+Enter the last 
+amount from 
+each column 
+for July.
+Line 8. Enter the highest amount from Column H for the month of August on line 8 of Section 2.
+=== page 6
+Protected B when completed
+RC243-SCH-A E (25) Page 6 of 7
+Enter the  
+date of each  
+transaction in 
+the boxes below 
+for each month.
+A
+Contribution
+B
+Withdrawal
+C
+Add the amount 
+of the new 
+contribution from 
+Column A to the 
+last amount  
+reported below.
+D
+TFSA contribution 
+room at the 
+beginning of the 
+year. Enter this 
+amount on each 
+line for each  
+month in which a 
+transaction has 
+occurred. This 
+amount can be 
+negative or 
+positive.
+E
+Excess TFSA 
+amount, without 
+considering 
+withdrawals  
+(C – D). If the 
+result is negative,  
+enter "0". 
+F
+Total of previous 
+qualifying portions 
+of withdrawals.  
+Add the last 
+amount in 
+Column G to the 
+last amount in 
+Column F.
+G
+Qualifying portion 
+of withdrawal. 
+Enter the lesser 
+of (E – F) and B.
+H
+Excess amounts 
+in your TFSA. 
+Enter the result 
+of (E – F – G).
+SEPTEMBER
+Enter the last 
+amount from 
+each column 
+for August.
+Line 9. Enter the highest amount from Column H for the month of September on line 9 of Section 2.
+OCTOBER
+Enter the last 
+amount from 
+each column 
+for September.
+Line 10. Enter the highest amount from Column H for the month of October on line 10 of Section 2.
+NOVEMBER
+Enter the last 
+amount from 
+each column 
+for October.
+Line 11. Enter the highest amount from Column H for the month of November on line 11 of Section 2.
+=== page 7
+Protected B when completed
+RC243-SCH-A E (25) Page 7 of 7
+Enter the  
+date of each  
+transaction in 
+the boxes below 
+for each month.
+A
+Contribution
+B
+Withdrawal
+C
+Add the amount 
+of the new 
+contribution from 
+Column A to the 
+last amount  
+reported below.
+D
+TFSA contribution 
+room at the 
+beginning of the 
+year. Enter this 
+amount on each 
+line for each  
+month in which a 
+transaction has 
+occurred. This 
+amount can be 
+negative or 
+positive.
+E
+Excess TFSA 
+amount, without 
+considering 
+withdrawals  
+(C – D). If the 
+result is negative,  
+enter "0". 
+F
+Total of previous 
+qualifying portions 
+of withdrawals.  
+Add the last 
+amount in 
+Column G to the 
+last amount in 
+Column F.
+G
+Qualifying portion 
+of withdrawal. 
+Enter the lesser 
+of (E – F) and B.
+H
+Excess amounts 
+in your TFSA. 
+Enter the result 
+of (E – F – G).
+DECEMBER
+Enter the last 
+amount from 
+each column 
+for November.
+Line 12. Enter the highest amount from Column H for the month of December on line 12 of Section 2.
+Section 2 – Calculation of excess TFSA amounts
+Enter the highest excess TFSA amount for each month from column H of the corresponding month below.
+1Line 1.   Enter the amount from Column H for the month of January from line 1 of Section 1..........................
+2Line 2.   Enter the amount from Column H for the month of February from line 2 of Section 1 ........................ +
+3Line 3.   Enter the amount from Column H for the month of March from line 3 of Section 1 ............................ +
+4Line 4.   Enter the amount from Column H for the month of April from line 4 of Section 1 .............................. +
+5Line 5.   Enter the amount from Column H for the month of May from line 5 of Section 1............................... +
+6Line 6.   Enter the amount from Column H for the month of June from line 6 of Section 1.............................. +
+7Line 7.   Enter the amount from Column H for the month of July from line 7 of Section 1 ............................... +
+8Line 8.   Enter the amount from Column H for the month of August from line 8 of Section 1 ........................... +
+9Line 9.   Enter the amount from Column H for the month of September from line 9 of Section 1...................... +
+10Line 10. Enter the amount from Column H for the month of October from line 10 of Section 1 ........................ +
+11Line 11. Enter the amount from Column H for the month of November from line 11 of Section 1..................... +
+12Line 12. Enter the amount from Column H for the month of December from line 12 of Section 1..................... +
+13Add lines 1 through 12 (this is the total of the excess TFSA amounts) ...................................................... =
+Enter this amount on Line 1 of Section 1 – Part A of Form RC243, Tax-Free Savings Account (TFSA) Return.
+Personal information (including the SIN) is collected and used to administer or enforce the Income Tax Act and related programs and activities including administering tax, benefits, 
+audit, compliance, and collection. The information collected may be disclosed to other federal, provincial, territorial, aboriginal or foreign government institutions to the extent authorized 
+by law. Failure to provide this information may result in paying interest or penalties, or in other actions. Under the Privacy Act, individuals have a right of protection, access to and 
+correction of their personal information, or and to file a complaint with the Privacy Commissioner of Canada regarding the handling of their personal information. Refer to Personal 
+Information Bank CRA PPU 054 on Info Source at canada.ca/cra-info-source.

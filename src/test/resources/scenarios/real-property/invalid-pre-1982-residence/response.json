@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "errors": [
+    {
+      "field": "properties[0].acquisitionDate",
+      "message": "principal residences acquired before 1982 are not supported (ITA s. 40(6))"
+    }
+  ],
+  "status": 400,
+  "title": "Bad Request"
+}

@@ -1,0 +1,141 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Ontario sales tax credit for the benefit year July 2027 to June 2028, on 2026 adjusted family net income: the amount for each adult and each child under 19 in the family, less 4% of income over the threshold (single: no spouse and no child; else the family's). Paid with the Ontario trillium benefit on the 10th of each month; a year's trillium benefit of $500 or less (smallAnnualAmount) in one payment (Taxation Act, 2007 s. 103.3(3.0.1) para. 3), in the first payment month (usually July, CRA's Ontario programs page), one over $2 (nilAnnualAmount) and under $10 being $10 (minimumSinglePayment, O. Reg. 468/11 s. 3 para. 1), one of $2 or less nil (s. 103.3(2)). The trillium benefit is this credit, the energy and property tax credit and the Northern Ontario energy credit together (s. 103.2(2)); the payment rules read their total for each recipient's 12 months (s. 103.2(2.1)).",
+      "Amounts and thresholds are indexed each July (Taxation Act, 2007 s. 23(3.3)), each from the year before's unrounded (G: \"the amount that would, but for subsection (4), be the amount used ... for the month that is one year before\"), and rounded to the dollar for use (s. 23(4)). unrounded holds s. 103.8(3)'s $260, $20,000 and $25,000 through each July's ratio from 2011 to 2027 (the Ontario CPI, s. 23(5): 1.8, 3.3, 1.8, 1.0, 2.0, 1.5, 1.6, 1.8, 2.2, 1.9, 0.9, 2.4, 6.5, 4.5, 2.8, 1.9 and 2.1%, 2027's the 12 months to September 2026 over the 12 before, 168.2 over 164.775, the ratio T4127's January 2027 edition has for Ontario's 2027 amounts): $385.54, $29,657.20 and $37,071.50, so $386, $29,657 and $37,071 from July 2027 (CRA's amounts for July 2027 aren't published; its $378, $29,047 and $36,309 for July 2026 are the chain through 2026).",
+      "Seniors' income threshold (Taxation Act, 2007 s. 103.8(5)): a recipient who is a senior (s. 103.4(1): at least seniorAge, 64) at the end of the base year, with a spouse or a child, has the family threshold replaced by the seniors' income threshold where that is higher. s. 103.4(1)-(2) define it as the most paid in the base year to a couple both pensioners of the OAS pension, the GIS and Ontario's GAINS, rounded up to the dollar. seniorsIncomeThreshold is that sum for the 2026 base year, of ESDC's and Ontario's published 2026 maximums (reference/oas/2026.json, benefits/gis-supplement): 2 × ($9,899.46 OAS from 75 + $8,091.42 GIS + $1,092 GAINS) = $38,165.76, so $38,166 (CRA's figure for 2026 isn't published; its $37,273 for the 2025 base year, its OSTC seniors' income threshold Q&A, question 5, is the same sum of 2025's maximums, $37,272.42). A projected benefit year's is worked out from reference/oas and benefits/gis-supplement, the OAS pension at its 75+ maximum.",
+      "Energy and property tax credit (ss. 103.9 to 103.11) and Northern Ontario energy credit (s. 103.12), residenceAmounts: the dollar amounts s. 23(3.3) indexes in ss. 103.9(3), (4), 103.10(3), (4) and 103.12(3), as enacted (2011, c. 9, Sched. 40) $200 (F), $700 and $50 (G), $20,000 and $25,000 (H, J), $22,500 ((4)), $825 and $425 (M), $25,000 and $30,000 (N, P), $27,500 ((4)), $130 over $35,000 and $200 over $45,000 (s. 103.12(3)), each chained from July 2011 by the same ratios as the sales tax credit's and kept unrounded (unrounded.residenceAmounts), the July's rounded to the dollar: $297, $1,038 and $74, $29,657 and $37,071, $33,364, $1,223 and $630, $37,071 and $44,486, $40,779, $193 over $51,900 and $297 over $66,729. CRA's 2026 calculation sheets show July 2026's ($290, $1,017 and $73, $29,047 and $36,309, $1,198 and $617, $43,571, $189 over $50,833 and $290 over $65,356) so: 'D or $290.00', 'A or $944.00' and 'Add $73.00' ($944 + $73 = $1,017: G's least of (a), (b) and (c) written as the sheet's steps), $29,047 and $36,309, a senior's $581 + $617, $43,571; its NOEC sheets $189 over $50,833 and $290 over $65,356. (4)'s K, L, Q and R are (3)'s H, J, N and P; the $22,500 and $27,500 are indexed apart, so a projected July's may differ by a dollar from the average of the other two (docs/model/sales-tax-credits.md).",
+      "Rates and fixed amounts: 2% of adjusted family income over the threshold (energyAndPropertyRate, ss. 103.9(3), 103.10(3)); 1% for the northern credit (northernRate, s. 103.12(3)); G's and M's 10% of the occupancy cost (propertyTaxShare); occupancy cost is 20% of rent (rentShare, s. 98(2) para. 3) plus property tax and the $25 prescribed for a student residence (studentResidenceCost, s. 98(2) para. 5, O. Reg. 37/09 s. 2(4): for a taxation year, so once a year, not indexed); F counts 20% of a long-term care home's accommodation (longTermCareShare, s. 103.9(3) F (b)(iii)); the credits read 18 where the sales tax credit reads 19 (residenceCreditAge, s. 103.5(2), 103.9(2) para. 2)."
+    ]
+  },
+  "year": 2027,
+  "perPerson": 386,
+  "singleThreshold": 29657,
+  "familyThreshold": 37071,
+  "reductionRate": 0.04,
+  "smallAnnualAmount": 500,
+  "nilAnnualAmount": 2,
+  "minimumSinglePayment": 10,
+  "repaymentThreshold": 2,
+  "seniorsIncomeThreshold": 38166,
+  "seniorAge": 64,
+  "residenceAmounts": {
+    "energy": 297,
+    "propertyTax": 1038,
+    "propertyTaxBase": 74,
+    "singleThreshold": 29657,
+    "familyThreshold": 37071,
+    "sharedThreshold": 33364,
+    "seniorPropertyTax": 1223,
+    "seniorPropertyTaxBase": 630,
+    "seniorSingleThreshold": 37071,
+    "seniorFamilyThreshold": 44486,
+    "seniorSharedThreshold": 40779,
+    "northernSingle": 193,
+    "northernSingleThreshold": 51900,
+    "northernFamily": 297,
+    "northernFamilyThreshold": 66729
+  },
+  "energyAndPropertyRate": 0.02,
+  "northernRate": 0.01,
+  "propertyTaxShare": 0.1,
+  "rentShare": 0.2,
+  "longTermCareShare": 0.2,
+  "studentResidenceCost": 25,
+  "residenceCreditAge": 18,
+  "indexing": {
+    "ratioDecimals": 3,
+    "roundTo": 1,
+    "rounding": "HALF_UP"
+  },
+  "unrounded": {
+    "perPerson": 385.5435490713,
+    "singleThreshold": 29657.196082408,
+    "familyThreshold": 37071.49510301,
+    "residenceAmounts": {
+      "energy": 296.5719608241,
+      "propertyTax": 1038.0018628843,
+      "propertyTaxBase": 74.1429902061,
+      "singleThreshold": 29657.196082408,
+      "familyThreshold": 37071.49510301,
+      "sharedThreshold": 33364.345592709,
+      "seniorPropertyTax": 1223.3593383993,
+      "seniorPropertyTaxBase": 630.2154167512,
+      "seniorSingleThreshold": 37071.49510301,
+      "seniorFamilyThreshold": 44485.7941236121,
+      "seniorSharedThreshold": 40778.6446133111,
+      "northernSingle": 192.7717745356,
+      "northernSingleThreshold": 51900.093144214,
+      "northernFamily": 296.5719608241,
+      "northernFamilyThreshold": 66728.6911854181
+    }
+  },
+  "sources": [
+    {
+      "name": "CRA - Ontario programs (Ontario trillium benefit, Ontario sales tax credit)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Taxation Act, 2007, S.O. 2007, c. 11, Sch. A, ss. 103.4 (senior, seniors' income threshold), 103.8 (the credit, (5) the seniors' income threshold)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "CRA - Ontario Sales Tax Credit - Seniors' Income Threshold Questions and Answers (question 5: $37,273 for the 2025 tax year, the sum of that year's maximums)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario/ostc-seniors-income-threshold-qa.html",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "Taxation Act, 2007, s. 103.3(2), (3.0.1) (the trillium benefit's payment: nil at $2 or less; at once at $500 or less)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "O. Reg. 468/11 (Ontario Trillium Benefit), s. 3: a year over $2 and under $10 is $10, paid in a single payment; over $2 and at most $500, a single payment",
+      "url": "https://www.ontario.ca/laws/regulation/110468",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "Taxation Act, 2007, s. 103.15(2) (nothing repayable for a year of $2 or less, repaymentThreshold)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "name": "Taxation Act, 2007, ss. 103.2, 103.5 to 103.7, 103.14 and 103.15 (the benefit for a month and for its 12 months, qualified dependants and relations, the federal designation applied, a death, repayment)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "Taxation Act, 2007, s. 23(3.3), (4) and (5) (the credit's amounts adjusted each July from the year before's unrounded, by the Ontario CPI, to the dollar)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "Statistics Canada - Consumer Price Index, monthly, not seasonally adjusted, table 18-10-0004-01 (Ontario, all-items: the ratio of each July from 2011; the months from October 2023: benefits/gis-supplement/on-consumer-price-index.json)",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "Taxation Act, 2007, ss. 98 (occupancy cost), 103.9 to 103.13 (the energy and property tax credit, a senior's, its recipient, the Northern Ontario energy credit, the senior homeowners' grant's recipient) and 104.1 (the senior homeowners' property tax grant)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "CRA - 2026 Ontario energy and property tax credit calculation sheets, and the Northern Ontario energy credit calculation sheets (page details 2026-07-30)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-energy-property-tax-credit-oeptc-calculation-sheets.html",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "O. Reg. 37/09 (General, Taxation Act, 2007), s. 2(4): the $25 prescribed for a taxation year for a designated principal residence in a student residence (s. 98(2), (3) para. 5)",
+      "url": "https://www.ontario.ca/laws/regulation/090037",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "CRA T4127 Payroll Deductions Formulas, 124th edition (Jan 1, 2027), Table 8.2 (stored: forms/t4127-edition-124-2027-01.txt): Ontario's index rate for 2027, 0.021",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}

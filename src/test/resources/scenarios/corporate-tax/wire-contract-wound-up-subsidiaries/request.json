@@ -1,0 +1,56 @@
+{
+  "year": 2028,
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "dividendsReceived": [
+        {
+          "fromCorporationId": "portfolio",
+          "dividends": {
+            "eligible": 30000
+          }
+        }
+      ],
+      "claims": {
+        "nonCapitalLosses": 0,
+        "nonCapitalLossesForPartIV": 5000
+      },
+      "subsidiaryDistributions": [
+        {
+          "corporationId": "opco",
+          "distributionDate": "2028-03-31",
+          "windingUpCommenced": "2027-12-01",
+          "lossesToPrecedingYear": false
+        }
+      ]
+    },
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "taxYearEnd": "2028-03-31",
+      "activeBusinessIncome": -5000,
+      "windUp": {
+        "distributedOnWindingUp": true,
+        "shareClasses": [
+          {
+            "id": "common",
+            "paidUpCapital": 100
+          }
+        ],
+        "shareholders": [
+          {
+            "corporationId": "holdco",
+            "holdings": [
+              {
+                "shareClassId": "common",
+                "shares": 100,
+                "adjustedCostBase": 100
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

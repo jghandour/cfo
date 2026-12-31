@@ -1,0 +1,143 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-06-30",
+      "lifeExpectancy": 52
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "associatedGroup": "family",
+      "shareClasses": [
+        {
+          "id": "a",
+          "_type": "COMMON",
+          "paidUpCapital": 90000
+        },
+        {
+          "id": "b",
+          "_type": "COMMON",
+          "paidUpCapital": 0
+        }
+      ],
+      "shareholders": [
+        {
+          "holderId": "holda",
+          "holdings": [
+            {
+              "shareClassId": "a",
+              "shares": 100,
+              "adjustedCostBase": 90000,
+              "dividendsReceivedBefore": 4000
+            }
+          ]
+        },
+        {
+          "holderId": "holdb",
+          "holdings": [
+            {
+              "shareClassId": "b",
+              "shares": 100,
+              "adjustedCostBase": 0
+            }
+          ]
+        }
+      ],
+      "closes": {
+        "_type": "DATE",
+        "date": "2027-06-30"
+      },
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 100000,
+          "annualReturnRate": 0
+        }
+      ],
+      "dividends": [
+        {
+          "id": "class-a-2026",
+          "name": "Class A, 2026",
+          "shareClassId": "a",
+          "amount": {
+            "_type": "FIXED",
+            "value": 6000
+          },
+          "type": "NON_ELIGIBLE",
+          "frequency": "SINGLE",
+          "starts": {
+            "_type": "DATE",
+            "date": "2026-12-01"
+          }
+        }
+      ]
+    },
+    {
+      "id": "holda",
+      "name": "HoldA",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holda-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    },
+    {
+      "id": "holdb",
+      "name": "HoldB",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdb-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ]
+}

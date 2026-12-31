@@ -1,0 +1,41 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4040, RRSPs and Other Registered Plans for Retirement",
+    "edition": "T4040(E) Rev. 25 (2025 tax year)",
+    "section": "Chapter 4, Withdrawing from a spousal or common-law partner RRSP: \"Example\" (Marc and Stéphanie)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html",
+    "read": "2026-10-31"
+  },
+  "quote": "In May 2023, Marc started contributing to his spouse Stéphanie's RRSPs. ... amounts he contributed to all spousal or common‑law partner RRSPs in 2023, 2024, and 2025 ($5,000) ... amount his spouse withdrew from her spousal or common‑law partner RRSPs in 2025 ($4,000) ... Stéphanie determines that Marc has to include $4,000 in his income on line 12900 of his 2025 income tax and benefit return ... Stéphanie does not include any amount in her income for this withdrawal.",
+  "notes": "The guide's facts around the quote: Marc's premiums $2,000 in 2023, $2,000 in 2024 and $1,000 in 2025; Stéphanie's $4,000 withdrawal in 2025, her first. Stéphanie's year: her withdrawal, $4,000 in 2025 from her spousal RRSPs (no earlier withdrawals), and Marc's premiums by year. Her birth date and the withdrawal's day are not in the source.",
+  "request": {
+    "year": 2025,
+    "birthDate": "1975-01-01",
+    "withdrawals": [
+      {
+        "_type": "ORDINARY",
+        "date": "2025-09-01",
+        "amount": 4000,
+        "spousal": true
+      }
+    ],
+    "spousalPlans": {
+      "premiums": {
+        "2023": 2000,
+        "2024": 2000,
+        "2025": 1000
+      }
+    }
+  },
+  "expected": [
+    {
+      "as": "$4,000",
+      "path": "attributedToSpouse"
+    },
+    {
+      "as": "$4,000",
+      "path": "withdrawals[0].attributedToSpouse"
+    }
+  ]
+}

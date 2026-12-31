@@ -1,0 +1,10 @@
+{
+  "years[year=2026].nominal.income": 20000,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 23000,
+  "years[year=2026].corporations.opco.nominal.cash": 0,
+  "years[year=2027].household.contributionRoom.p1.nominal.tfsa.newRoom": 7500,
+  "years[year=2026].trusts.family-trust.nominal.tax.slips[0].nonEligibleDividends": 15000,
+  "years[year=2026].trusts.family-trust.nominal.tax.slips[1].nonEligibleDividends": 5000,
+  "summary.totals.nominal.income": 20000,
+  "years[year=2027].corporations.opco.nominal.tax.schedule33.deductions": 20000
+}

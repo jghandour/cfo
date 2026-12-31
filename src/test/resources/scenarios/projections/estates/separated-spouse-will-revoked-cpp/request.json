@@ -1,0 +1,110 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1972-01-15",
+      "retirementDate": "2018-12-31",
+      "lifeExpectancy": 54,
+      "cpp": {
+        "_type": "EARNINGS",
+        "earnings": {
+          "1990": 200000,
+          "1991": 200000,
+          "1992": 200000,
+          "1993": 200000,
+          "1994": 200000,
+          "1995": 200000,
+          "1996": 200000,
+          "1997": 200000,
+          "1998": 200000,
+          "1999": 200000,
+          "2000": 200000,
+          "2001": 200000,
+          "2002": 200000,
+          "2003": 200000,
+          "2004": 200000,
+          "2005": 200000,
+          "2006": 200000,
+          "2007": 200000,
+          "2008": 200000,
+          "2009": 200000,
+          "2010": 200000,
+          "2011": 200000,
+          "2012": 200000,
+          "2013": 200000,
+          "2014": 200000,
+          "2015": 200000,
+          "2016": 200000,
+          "2017": 200000,
+          "2018": 200000
+        }
+      }
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1972-06-15",
+      "retirementDate": "2018-12-31",
+      "lifeExpectancy": 55
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ],
+      "startDate": "2000-01-01",
+      "endDate": "2022-06-30"
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p2",
+      "balance": 0
+    }
+  ],
+  "properties": [
+    {
+      "id": "land",
+      "name": "Land",
+      "type": "LAND",
+      "ownerId": "p1",
+      "value": 600000,
+      "adjustedCostBase": 200000,
+      "growth": {
+        "_type": "RATE",
+        "rate": 0.1
+      }
+    },
+    {
+      "id": "rental",
+      "name": "Rental",
+      "type": "RENTAL",
+      "ownerId": "p1",
+      "value": 400000,
+      "adjustedCostBase": 500000,
+      "growth": {
+        "_type": "RATE",
+        "rate": 0
+      }
+    }
+  ]
+}

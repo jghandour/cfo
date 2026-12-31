@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.withdrawals": 60000,
+  "years[year=2026].corporations.holdco.nominal.dividendsPaid.toPeople.total": 60000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule89.capitalDividendsPayable[date=2026-07-01].capitalDividends": 20000,
+  "years[year=2026].trusts.family-trust.nominal.balanceDueDay.dueDate": "2027-03-31",
+  "years[year=2026].trusts.family-trust.nominal.balanceDueDay.paymentDate": "2027-03-31",
+  "years[year=2026].trusts.family-trust.nominal.tax.netIncome": 46000,
+  "years[year=2026].trusts.family-trust.nominal.tax.provincial.tax": 8070.1,
+  "years[year=2026].trusts.family-trust.nominal.tax.taxableIncome": 46000,
+  "years[year=2026].trusts.family-trust.nominal.tax.totalTax": 19096.25,
+  "summary.milestones[type=END_OF_PLAN].nominal.familyShares": 40903.75
+}

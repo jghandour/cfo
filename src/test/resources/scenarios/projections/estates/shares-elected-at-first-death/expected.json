@@ -1,0 +1,7 @@
+{
+  "years[year=2027].corporations.holdco.nominal.netAssets": 160000,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 64000,
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 64000,
+  "summary.estates[nominal.personId=p2].nominal.shares": 120000,
+  "summary.estates[nominal.personId=p2].nominal.sharesGain": 56000
+}

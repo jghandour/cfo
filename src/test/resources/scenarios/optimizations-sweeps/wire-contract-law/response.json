@@ -1,0 +1,689 @@
+{
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX_PAYMENTS"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "BENEFIT_PAYMENT_DATES"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "BENEFIT_PAYMENT_DATES"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "TFSA"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "RRSP"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "LUMP_SUM_WITHHOLDING"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "SALES_TAX_CREDITS",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "SALES_TAX_CREDITS",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PROBATE"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "STRESS_CASES"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "points": [
+    {
+      "asGiven": true,
+      "best": {
+        "amount": 750290.82,
+        "belowMinimumEstate": false,
+        "belowMinimumReserve": false,
+        "change": 29610.48,
+        "changeRate": 0.041087,
+        "choices": [
+          {
+            "_type": "GAINS_REALIZED",
+            "accountId": "investments",
+            "realizings": [
+              {
+                "_type": "EACH",
+                "gains": {
+                  "amount": {
+                    "_type": "UNREALIZED_GAINS"
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "feasible": true,
+        "outcome": {
+          "daysToRetirement": 0,
+          "end": {
+            "nominal": {
+              "afterTaxEstate": 750290.82,
+              "combined": 760955.82,
+              "corporations": 0,
+              "familyShares": 0,
+              "household": 760955.82,
+              "property": 0,
+              "toHeirs": 750290.82,
+              "total": 760955.82,
+              "hasFamilyShares": false
+            },
+            "real": {
+              "afterTaxEstate": 750290.82,
+              "combined": 760955.82,
+              "corporations": 0,
+              "familyShares": 0,
+              "household": 760955.82,
+              "property": 0,
+              "toHeirs": 750290.82,
+              "total": 760955.82,
+              "hasFamilyShares": false
+            }
+          },
+          "lastYear": 2027,
+          "retired": "2026-01-01",
+          "startYear": 2026,
+          "totals": {
+            "nominal": {
+              "childBenefits": 0,
+              "corporateReassessedTax": 0,
+              "corporateTax": 0,
+              "governmentPensions": {
+                "allowance": 0,
+                "cpp": {
+                  "children": 0,
+                  "deathBenefit": 0,
+                  "disability": 0,
+                  "postRetirement": 0,
+                  "retirement": 0,
+                  "survivor": 0,
+                  "total": 0
+                },
+                "gis": {
+                  "base": 0,
+                  "topUp": 0,
+                  "total": 0
+                },
+                "oas": {
+                  "gross": 0,
+                  "net": 0,
+                  "recovery": 0
+                },
+                "provincialGisSupplement": 0,
+                "recovery": 0,
+                "supplementsRecovery": 0,
+                "total": 0
+              },
+              "income": 0,
+              "payrollDeductions": 0,
+              "personalTax": 139044.18,
+              "probate": 0,
+              "realEstateFinalReturnTax": 0,
+              "reassessedTax": 0,
+              "salesTaxCredits": 0,
+              "sharesEstateTax": 0,
+              "sharesFinalReturnTax": 0,
+              "shortfall": 0,
+              "spending": 0,
+              "transfers": 0,
+              "trustTax": 0,
+              "withdrawals": 300236.92
+            },
+            "real": {
+              "childBenefits": 0,
+              "corporateReassessedTax": 0,
+              "corporateTax": 0,
+              "governmentPensions": {
+                "allowance": 0,
+                "cpp": {
+                  "children": 0,
+                  "deathBenefit": 0,
+                  "disability": 0,
+                  "postRetirement": 0,
+                  "retirement": 0,
+                  "survivor": 0,
+                  "total": 0
+                },
+                "gis": {
+                  "base": 0,
+                  "topUp": 0,
+                  "total": 0
+                },
+                "oas": {
+                  "gross": 0,
+                  "net": 0,
+                  "recovery": 0
+                },
+                "provincialGisSupplement": 0,
+                "recovery": 0,
+                "supplementsRecovery": 0,
+                "total": 0
+              },
+              "income": 0,
+              "payrollDeductions": 0,
+              "personalTax": 139044.18,
+              "probate": 0,
+              "realEstateFinalReturnTax": 0,
+              "reassessedTax": 0,
+              "salesTaxCredits": 0,
+              "sharesEstateTax": 0,
+              "sharesFinalReturnTax": 0,
+              "shortfall": 0,
+              "spending": 0,
+              "transfers": 0,
+              "trustTax": 0,
+              "withdrawals": 300236.92
+            }
+          }
+        },
+        "score": 750290.82,
+        "stressSkipped": false
+      },
+      "plan": {
+        "amount": 720680.34,
+        "belowMinimumEstate": false,
+        "belowMinimumReserve": false,
+        "change": 0,
+        "changeRate": 0,
+        "choices": [
+          {
+            "_type": "GAINS_REALIZED",
+            "accountId": "investments"
+          }
+        ],
+        "feasible": true,
+        "outcome": {
+          "daysToRetirement": 0,
+          "end": {
+            "nominal": {
+              "afterTaxEstate": 720680.34,
+              "combined": 731945.34,
+              "corporations": 0,
+              "familyShares": 0,
+              "household": 731945.34,
+              "property": 0,
+              "toHeirs": 720680.34,
+              "total": 731945.34,
+              "hasFamilyShares": false
+            },
+            "real": {
+              "afterTaxEstate": 720680.34,
+              "combined": 731945.34,
+              "corporations": 0,
+              "familyShares": 0,
+              "household": 731945.34,
+              "property": 0,
+              "toHeirs": 720680.34,
+              "total": 731945.34,
+              "hasFamilyShares": false
+            }
+          },
+          "lastYear": 2027,
+          "retired": "2026-01-01",
+          "startYear": 2026,
+          "totals": {
+            "nominal": {
+              "childBenefits": 0,
+              "corporateReassessedTax": 0,
+              "corporateTax": 0,
+              "governmentPensions": {
+                "allowance": 0,
+                "cpp": {
+                  "children": 0,
+                  "deathBenefit": 0,
+                  "disability": 0,
+                  "postRetirement": 0,
+                  "retirement": 0,
+                  "survivor": 0,
+                  "total": 0
+                },
+                "gis": {
+                  "base": 0,
+                  "topUp": 0,
+                  "total": 0
+                },
+                "oas": {
+                  "gross": 0,
+                  "net": 0,
+                  "recovery": 0
+                },
+                "provincialGisSupplement": 0,
+                "recovery": 0,
+                "supplementsRecovery": 0,
+                "total": 0
+              },
+              "income": 0,
+              "payrollDeductions": 0,
+              "personalTax": 168476.16,
+              "probate": 0,
+              "realEstateFinalReturnTax": 0,
+              "reassessedTax": 0,
+              "salesTaxCredits": 421.5,
+              "sharesEstateTax": 0,
+              "sharesFinalReturnTax": 0,
+              "shortfall": 0,
+              "spending": 0,
+              "transfers": 0,
+              "trustTax": 0,
+              "withdrawals": 68054.66
+            },
+            "real": {
+              "childBenefits": 0,
+              "corporateReassessedTax": 0,
+              "corporateTax": 0,
+              "governmentPensions": {
+                "allowance": 0,
+                "cpp": {
+                  "children": 0,
+                  "deathBenefit": 0,
+                  "disability": 0,
+                  "postRetirement": 0,
+                  "retirement": 0,
+                  "survivor": 0,
+                  "total": 0
+                },
+                "gis": {
+                  "base": 0,
+                  "topUp": 0,
+                  "total": 0
+                },
+                "oas": {
+                  "gross": 0,
+                  "net": 0,
+                  "recovery": 0
+                },
+                "provincialGisSupplement": 0,
+                "recovery": 0,
+                "supplementsRecovery": 0,
+                "total": 0
+              },
+              "income": 0,
+              "payrollDeductions": 0,
+              "personalTax": 168476.16,
+              "probate": 0,
+              "realEstateFinalReturnTax": 0,
+              "reassessedTax": 0,
+              "salesTaxCredits": 421.5,
+              "sharesEstateTax": 0,
+              "sharesFinalReturnTax": 0,
+              "shortfall": 0,
+              "spending": 0,
+              "transfers": 0,
+              "trustTax": 0,
+              "withdrawals": 68054.66
+            }
+          }
+        },
+        "score": 720680.34,
+        "stressSkipped": false
+      },
+      "runs": 2
+    },
+    {
+      "asGiven": false,
+      "best": {
+        "amount": 750290.82,
+        "belowMinimumEstate": false,
+        "belowMinimumReserve": false,
+        "change": 60836.08,
+        "changeRate": 0.088238,
+        "choices": [
+          {
+            "_type": "GAINS_REALIZED",
+            "accountId": "investments",
+            "realizings": [
+              {
+                "_type": "EACH",
+                "gains": {
+                  "amount": {
+                    "_type": "UNREALIZED_GAINS"
+                  }
+                }
+              }
+            ]
+          }
+        ],
+        "feasible": true,
+        "outcome": {
+          "daysToRetirement": 0,
+          "end": {
+            "nominal": {
+              "afterTaxEstate": 750290.82,
+              "combined": 760955.82,
+              "corporations": 0,
+              "familyShares": 0,
+              "household": 760955.82,
+              "property": 0,
+              "toHeirs": 750290.82,
+              "total": 760955.82,
+              "hasFamilyShares": false
+            },
+            "real": {
+              "afterTaxEstate": 750290.82,
+              "combined": 760955.82,
+              "corporations": 0,
+              "familyShares": 0,
+              "household": 760955.82,
+              "property": 0,
+              "toHeirs": 750290.82,
+              "total": 760955.82,
+              "hasFamilyShares": false
+            }
+          },
+          "lastYear": 2027,
+          "retired": "2026-01-01",
+          "startYear": 2026,
+          "totals": {
+            "nominal": {
+              "childBenefits": 0,
+              "corporateReassessedTax": 0,
+              "corporateTax": 0,
+              "governmentPensions": {
+                "allowance": 0,
+                "cpp": {
+                  "children": 0,
+                  "deathBenefit": 0,
+                  "disability": 0,
+                  "postRetirement": 0,
+                  "retirement": 0,
+                  "survivor": 0,
+                  "total": 0
+                },
+                "gis": {
+                  "base": 0,
+                  "topUp": 0,
+                  "total": 0
+                },
+                "oas": {
+                  "gross": 0,
+                  "net": 0,
+                  "recovery": 0
+                },
+                "provincialGisSupplement": 0,
+                "recovery": 0,
+                "supplementsRecovery": 0,
+                "total": 0
+              },
+              "income": 0,
+              "payrollDeductions": 0,
+              "personalTax": 139044.18,
+              "probate": 0,
+              "realEstateFinalReturnTax": 0,
+              "reassessedTax": 0,
+              "salesTaxCredits": 0,
+              "sharesEstateTax": 0,
+              "sharesFinalReturnTax": 0,
+              "shortfall": 0,
+              "spending": 0,
+              "transfers": 0,
+              "trustTax": 0,
+              "withdrawals": 300236.92
+            },
+            "real": {
+              "childBenefits": 0,
+              "corporateReassessedTax": 0,
+              "corporateTax": 0,
+              "governmentPensions": {
+                "allowance": 0,
+                "cpp": {
+                  "children": 0,
+                  "deathBenefit": 0,
+                  "disability": 0,
+                  "postRetirement": 0,
+                  "retirement": 0,
+                  "survivor": 0,
+                  "total": 0
+                },
+                "gis": {
+                  "base": 0,
+                  "topUp": 0,
+                  "total": 0
+                },
+                "oas": {
+                  "gross": 0,
+                  "net": 0,
+                  "recovery": 0
+                },
+                "provincialGisSupplement": 0,
+                "recovery": 0,
+                "supplementsRecovery": 0,
+                "total": 0
+              },
+              "income": 0,
+              "payrollDeductions": 0,
+              "personalTax": 139044.18,
+              "probate": 0,
+              "realEstateFinalReturnTax": 0,
+              "reassessedTax": 0,
+              "salesTaxCredits": 0,
+              "sharesEstateTax": 0,
+              "sharesFinalReturnTax": 0,
+              "shortfall": 0,
+              "spending": 0,
+              "transfers": 0,
+              "trustTax": 0,
+              "withdrawals": 300236.92
+            }
+          }
+        },
+        "score": 750290.82,
+        "stressSkipped": false
+      },
+      "lawChange": {
+        "_type": "PRESET",
+        "preset": "CAPITAL_GAINS_TWO_THIRDS"
+      },
+      "plan": {
+        "amount": 689454.74,
+        "belowMinimumEstate": false,
+        "belowMinimumReserve": false,
+        "change": 0,
+        "changeRate": 0,
+        "choices": [
+          {
+            "_type": "GAINS_REALIZED",
+            "accountId": "investments"
+          }
+        ],
+        "feasible": true,
+        "outcome": {
+          "daysToRetirement": 0,
+          "end": {
+            "nominal": {
+              "afterTaxEstate": 689454.74,
+              "combined": 700719.74,
+              "corporations": 0,
+              "familyShares": 0,
+              "household": 700719.74,
+              "property": 0,
+              "toHeirs": 689454.74,
+              "total": 700719.74,
+              "hasFamilyShares": false
+            },
+            "real": {
+              "afterTaxEstate": 689454.74,
+              "combined": 700719.74,
+              "corporations": 0,
+              "familyShares": 0,
+              "household": 700719.74,
+              "property": 0,
+              "toHeirs": 689454.74,
+              "total": 700719.74,
+              "hasFamilyShares": false
+            }
+          },
+          "lastYear": 2027,
+          "retired": "2026-01-01",
+          "startYear": 2026,
+          "totals": {
+            "nominal": {
+              "childBenefits": 0,
+              "corporateReassessedTax": 0,
+              "corporateTax": 0,
+              "governmentPensions": {
+                "allowance": 0,
+                "cpp": {
+                  "children": 0,
+                  "deathBenefit": 0,
+                  "disability": 0,
+                  "postRetirement": 0,
+                  "retirement": 0,
+                  "survivor": 0,
+                  "total": 0
+                },
+                "gis": {
+                  "base": 0,
+                  "topUp": 0,
+                  "total": 0
+                },
+                "oas": {
+                  "gross": 0,
+                  "net": 0,
+                  "recovery": 0
+                },
+                "provincialGisSupplement": 0,
+                "recovery": 0,
+                "supplementsRecovery": 0,
+                "total": 0
+              },
+              "income": 0,
+              "payrollDeductions": 0,
+              "personalTax": 199701.76,
+              "probate": 0,
+              "realEstateFinalReturnTax": 0,
+              "reassessedTax": 0,
+              "salesTaxCredits": 421.5,
+              "sharesEstateTax": 0,
+              "sharesFinalReturnTax": 0,
+              "shortfall": 0,
+              "spending": 0,
+              "transfers": 0,
+              "trustTax": 0,
+              "withdrawals": 99280.26
+            },
+            "real": {
+              "childBenefits": 0,
+              "corporateReassessedTax": 0,
+              "corporateTax": 0,
+              "governmentPensions": {
+                "allowance": 0,
+                "cpp": {
+                  "children": 0,
+                  "deathBenefit": 0,
+                  "disability": 0,
+                  "postRetirement": 0,
+                  "retirement": 0,
+                  "survivor": 0,
+                  "total": 0
+                },
+                "gis": {
+                  "base": 0,
+                  "topUp": 0,
+                  "total": 0
+                },
+                "oas": {
+                  "gross": 0,
+                  "net": 0,
+                  "recovery": 0
+                },
+                "provincialGisSupplement": 0,
+                "recovery": 0,
+                "supplementsRecovery": 0,
+                "total": 0
+              },
+              "income": 0,
+              "payrollDeductions": 0,
+              "personalTax": 199701.76,
+              "probate": 0,
+              "realEstateFinalReturnTax": 0,
+              "reassessedTax": 0,
+              "salesTaxCredits": 421.5,
+              "sharesEstateTax": 0,
+              "sharesFinalReturnTax": 0,
+              "shortfall": 0,
+              "spending": 0,
+              "transfers": 0,
+              "trustTax": 0,
+              "withdrawals": 99280.26
+            }
+          }
+        },
+        "score": 689454.74,
+        "stressSkipped": false
+      },
+      "runs": 2
+    }
+  ],
+  "stopped": false,
+  "sweep": {
+    "_type": "LAW",
+    "cases": [
+      {
+        "_type": "PRESET",
+        "preset": "CAPITAL_GAINS_TWO_THIRDS"
+      }
+    ]
+  }
+}

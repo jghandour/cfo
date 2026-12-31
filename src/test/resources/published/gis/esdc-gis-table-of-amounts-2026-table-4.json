@@ -1,0 +1,977 @@
+{
+  "source": {
+    "publisher": "ESDC",
+    "document": "Old Age Security (OAS) - Table of Benefit Amounts by marital status and income level",
+    "edition": "October to December 2026, table4.xlsx (dataset modified 2026-09-29), cells to the cent",
+    "section": "Table 4 - GIS and Allowance for couple",
+    "url": "https://open.canada.ca/data/en/dataset/dfa4daf1-669e-4514-82cd-982f27707ed0",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Each case is a row: income_from (the base calendar year 2025's income, without the OAS pension and the GIS, as the data dictionary says; a couple's combined) is the request's income, in October 2026.",
+    "Rows are picked: the first and last three, about every sixteenth, and either side of where the top-up ends or the amount steps up.",
+    "gis, topup and gistotal are the pensioner's GIS; alw, topup_alw and alwtotal the spouse's Allowance (OAS Act s. 22(3), 22.1(2)). The couple's combined income is the pensioner's here, the spouse's none: the Allowance reads only the total."
+  ],
+  "cases": [
+    {
+      "quote": "income_from 0.00, income_to 47.99, gis 635.57, topup 49.99, gistotal 685.56, alw 1398.07, topup_alw 49.99, alwtotal 1448.06",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 635.57",
+          "value": 635.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 49.99",
+          "value": 49.99
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 685.56",
+          "value": 685.56
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 1398.07",
+          "value": 1398.07
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 49.99",
+          "value": 49.99
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 1448.06",
+          "value": 1448.06
+        }
+      ]
+    },
+    {
+      "quote": "income_from 48.00, income_to 95.99, gis 635.57, topup 49.99, gistotal 685.56, alw 1395.07, topup_alw 49.99, alwtotal 1445.06",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 48
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 635.57",
+          "value": 635.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 49.99",
+          "value": 49.99
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 685.56",
+          "value": 685.56
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 1395.07",
+          "value": 1395.07
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 49.99",
+          "value": 49.99
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 1445.06",
+          "value": 1445.06
+        }
+      ]
+    },
+    {
+      "quote": "income_from 96.00, income_to 143.99, gis 635.57, topup 49.99, gistotal 685.56, alw 1392.07, topup_alw 49.99, alwtotal 1442.06",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 96
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 635.57",
+          "value": 635.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 49.99",
+          "value": 49.99
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 685.56",
+          "value": 685.56
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 1392.07",
+          "value": 1392.07
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 49.99",
+          "value": 49.99
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 1442.06",
+          "value": 1442.06
+        }
+      ]
+    },
+    {
+      "quote": "income_from 2784.00, income_to 2831.99, gis 635.57, topup 49.99, gistotal 685.56, alw 1224.07, topup_alw 49.99, alwtotal 1274.06",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 2784
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 635.57",
+          "value": 635.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 49.99",
+          "value": 49.99
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 685.56",
+          "value": 685.56
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 1224.07",
+          "value": 1224.07
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 49.99",
+          "value": 49.99
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 1274.06",
+          "value": 1274.06
+        }
+      ]
+    },
+    {
+      "quote": "income_from 5056.00, income_to 5087.99, gis 635.57, topup 38.99, gistotal 674.56, alw 1083.07, topup_alw 38.99, alwtotal 1122.06",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 5056
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 635.57",
+          "value": 635.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 38.99",
+          "value": 38.99
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 674.56",
+          "value": 674.56
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 1083.07",
+          "value": 1083.07
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 38.99",
+          "value": 38.99
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 1122.06",
+          "value": 1122.06
+        }
+      ]
+    },
+    {
+      "quote": "income_from 6912.00, income_to 6959.99, gis 635.57, topup 19.99, gistotal 655.56, alw 966.07, topup_alw 19.99, alwtotal 986.06",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 6912
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 635.57",
+          "value": 635.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 19.99",
+          "value": 19.99
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 655.56",
+          "value": 655.56
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 966.07",
+          "value": 966.07
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 19.99",
+          "value": 19.99
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 986.06",
+          "value": 986.06
+        }
+      ]
+    },
+    {
+      "quote": "income_from 8784.00, income_to 8799.99, gis 635.57, topup 0.99, gistotal 636.56, alw 849.07, topup_alw 0.99, alwtotal 850.06",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 8784
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 635.57",
+          "value": 635.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.99",
+          "value": 0.99
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 636.56",
+          "value": 636.56
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 849.07",
+          "value": 849.07
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.99",
+          "value": 0.99
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 850.06",
+          "value": 850.06
+        }
+      ]
+    },
+    {
+      "quote": "income_from 8800.00, income_to 8831.99, gis 635.57, topup 0.00, gistotal 635.57, alw 849.07, topup_alw 0.00, alwtotal 849.07",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 8800
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 635.57",
+          "value": 635.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 635.57",
+          "value": 635.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 849.07",
+          "value": 849.07
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.00",
+          "value": 0
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 849.07",
+          "value": 849.07
+        }
+      ]
+    },
+    {
+      "quote": "income_from 11520.00, income_to 11567.99, gis 635.57, topup 0.00, gistotal 635.57, alw 678.07, topup_alw 0.00, alwtotal 678.07",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 11520
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 635.57",
+          "value": 635.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 635.57",
+          "value": 635.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 678.07",
+          "value": 678.07
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.00",
+          "value": 0
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 678.07",
+          "value": 678.07
+        }
+      ]
+    },
+    {
+      "quote": "income_from 14304.00, income_to 14351.99, gis 592.57, topup 0.00, gistotal 592.57, alw 592.57, topup_alw 0.00, alwtotal 592.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 14304
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 592.57",
+          "value": 592.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 592.57",
+          "value": 592.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 592.57",
+          "value": 592.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.00",
+          "value": 0
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 592.57",
+          "value": 592.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 17088.00, income_to 17135.99, gis 534.57, topup 0.00, gistotal 534.57, alw 534.57, topup_alw 0.00, alwtotal 534.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 17088
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 534.57",
+          "value": 534.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 534.57",
+          "value": 534.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 534.57",
+          "value": 534.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.00",
+          "value": 0
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 534.57",
+          "value": 534.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 19872.00, income_to 19919.99, gis 476.57, topup 0.00, gistotal 476.57, alw 476.57, topup_alw 0.00, alwtotal 476.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 19872
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 476.57",
+          "value": 476.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 476.57",
+          "value": 476.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 476.57",
+          "value": 476.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.00",
+          "value": 0
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 476.57",
+          "value": 476.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 22656.00, income_to 22703.99, gis 418.57, topup 0.00, gistotal 418.57, alw 418.57, topup_alw 0.00, alwtotal 418.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 22656
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 418.57",
+          "value": 418.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 418.57",
+          "value": 418.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 418.57",
+          "value": 418.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.00",
+          "value": 0
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 418.57",
+          "value": 418.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 25440.00, income_to 25487.99, gis 360.57, topup 0.00, gistotal 360.57, alw 360.57, topup_alw 0.00, alwtotal 360.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 25440
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 360.57",
+          "value": 360.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 360.57",
+          "value": 360.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 360.57",
+          "value": 360.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.00",
+          "value": 0
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 360.57",
+          "value": 360.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 28224.00, income_to 28271.99, gis 302.57, topup 0.00, gistotal 302.57, alw 302.57, topup_alw 0.00, alwtotal 302.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 28224
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 302.57",
+          "value": 302.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 302.57",
+          "value": 302.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 302.57",
+          "value": 302.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.00",
+          "value": 0
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 302.57",
+          "value": 302.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 31008.00, income_to 31055.99, gis 262.92, topup 0.00, gistotal 262.92, alw 244.57, topup_alw 0.00, alwtotal 244.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 31008
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 262.92",
+          "value": 262.92
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 262.92",
+          "value": 262.92
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 244.57",
+          "value": 244.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.00",
+          "value": 0
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 244.57",
+          "value": 244.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 33792.00, income_to 33839.99, gis 262.92, topup 0.00, gistotal 262.92, alw 186.57, topup_alw 0.00, alwtotal 186.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 33792
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 262.92",
+          "value": 262.92
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 262.92",
+          "value": 262.92
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 186.57",
+          "value": 186.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.00",
+          "value": 0
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 186.57",
+          "value": 186.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 36576.00, income_to 36623.99, gis 262.92, topup 0.00, gistotal 262.92, alw 128.57, topup_alw 0.00, alwtotal 128.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 36576
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 262.92",
+          "value": 262.92
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 262.92",
+          "value": 262.92
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 128.57",
+          "value": 128.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.00",
+          "value": 0
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 128.57",
+          "value": 128.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 39360.00, income_to 39407.99, gis 262.92, topup 0.00, gistotal 262.92, alw 70.57, topup_alw 0.00, alwtotal 70.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 39360
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 262.92",
+          "value": 262.92
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 262.92",
+          "value": 262.92
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 70.57",
+          "value": 70.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.00",
+          "value": 0
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 70.57",
+          "value": 70.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 42144.00, income_to 42191.99, gis 262.92, topup 0.00, gistotal 262.92, alw 12.57, topup_alw 0.00, alwtotal 12.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 42144
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 262.92",
+          "value": 262.92
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 262.92",
+          "value": 262.92
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 12.57",
+          "value": 12.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.00",
+          "value": 0
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 12.57",
+          "value": 12.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 42624.00, income_to 42671.99, gis 262.92, topup 0.00, gistotal 262.92, alw 2.57, topup_alw 0.00, alwtotal 2.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 42624
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 262.92",
+          "value": 262.92
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 262.92",
+          "value": 262.92
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 2.57",
+          "value": 2.57
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.00",
+          "value": 0
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 2.57",
+          "value": 2.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 42672.00, income_to 42719.99, gis 262.92, topup 0.00, gistotal 262.92, alw 1.57, topup_alw 0.00, alwtotal 1.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 42672
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 262.92",
+          "value": 262.92,
+          "law": {
+            "provision": "Old Age Security Regulations, C.R.C., c. 1246, s. 6",
+            "words": "Where a spouse, common-law partner or survivor is entitled under Part III of the Act to an allowance in an amount that does not exceed $2 monthly, an allowance of $2 is payable monthly to that spouse, common-law partner or survivor.",
+            "value": 262.49
+          }
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 262.92",
+          "value": 262.92,
+          "law": {
+            "provision": "Old Age Security Regulations, C.R.C., c. 1246, s. 6",
+            "words": "Where a spouse, common-law partner or survivor is entitled under Part III of the Act to an allowance in an amount that does not exceed $2 monthly, an allowance of $2 is payable monthly to that spouse, common-law partner or survivor.",
+            "value": 262.49
+          }
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 1.57",
+          "value": 1.57,
+          "law": {
+            "provision": "Old Age Security Regulations, C.R.C., c. 1246, s. 6",
+            "words": "Where a spouse, common-law partner or survivor is entitled under Part III of the Act to an allowance in an amount that does not exceed $2 monthly, an allowance of $2 is payable monthly to that spouse, common-law partner or survivor.",
+            "value": 2
+          }
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.00",
+          "value": 0
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 1.57",
+          "value": 1.57,
+          "law": {
+            "provision": "Old Age Security Regulations, C.R.C., c. 1246, s. 6",
+            "words": "Where a spouse, common-law partner or survivor is entitled under Part III of the Act to an allowance in an amount that does not exceed $2 monthly, an allowance of $2 is payable monthly to that spouse, common-law partner or survivor.",
+            "value": 2
+          }
+        }
+      ]
+    },
+    {
+      "quote": "income_from 42720.00, income_to 42767.99, gis 262.92, topup 0.00, gistotal 262.92, alw 0.57, topup_alw 0.00, alwtotal 0.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_ALLOWANCE",
+        "income": 42720
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 262.92",
+          "value": 262.92,
+          "law": {
+            "provision": "Old Age Security Regulations, C.R.C., c. 1246, s. 6",
+            "words": "Where a spouse, common-law partner or survivor is entitled under Part III of the Act to an allowance in an amount that does not exceed $2 monthly, an allowance of $2 is payable monthly to that spouse, common-law partner or survivor.",
+            "value": 261.49
+          }
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 262.92",
+          "value": 262.92,
+          "law": {
+            "provision": "Old Age Security Regulations, C.R.C., c. 1246, s. 6",
+            "words": "Where a spouse, common-law partner or survivor is entitled under Part III of the Act to an allowance in an amount that does not exceed $2 monthly, an allowance of $2 is payable monthly to that spouse, common-law partner or survivor.",
+            "value": 261.49
+          }
+        },
+        {
+          "path": "/spouseAllowance/monthly/base",
+          "quoted": "alw 0.57",
+          "value": 0.57,
+          "law": {
+            "provision": "Old Age Security Regulations, C.R.C., c. 1246, s. 6",
+            "words": "Where a spouse, common-law partner or survivor is entitled under Part III of the Act to an allowance in an amount that does not exceed $2 monthly, an allowance of $2 is payable monthly to that spouse, common-law partner or survivor.",
+            "value": 2
+          }
+        },
+        {
+          "path": "/spouseAllowance/monthly/topUp",
+          "quoted": "topup_alw 0.00",
+          "value": 0
+        },
+        {
+          "path": "/spouseAllowance/monthly/total",
+          "quoted": "alwtotal 0.57",
+          "value": 0.57,
+          "law": {
+            "provision": "Old Age Security Regulations, C.R.C., c. 1246, s. 6",
+            "words": "Where a spouse, common-law partner or survivor is entitled under Part III of the Act to an allowance in an amount that does not exceed $2 monthly, an allowance of $2 is payable monthly to that spouse, common-law partner or survivor.",
+            "value": 2
+          }
+        }
+      ]
+    }
+  ]
+}

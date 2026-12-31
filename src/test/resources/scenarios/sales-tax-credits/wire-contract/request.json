@@ -1,0 +1,22 @@
+{
+  "benefitYear": 2026,
+  "individual": {
+    "birthDate": "1985-04-12",
+    "netIncome": 0,
+    "residence": {
+      "rent": 9000,
+      "provincial": {
+        "_type": "ON",
+        "northern": true,
+        "leftNorth": "2026-12-15"
+      }
+    }
+  },
+  "spouse": {
+    "birthDate": "1986-08-30",
+    "netIncome": 0,
+    "residence": {
+      "rent": 3000
+    }
+  }
+}

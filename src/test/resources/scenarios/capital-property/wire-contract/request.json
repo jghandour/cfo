@@ -1,0 +1,93 @@
+{
+  "people": [
+    {
+      "id": "alex"
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco"
+    }
+  ],
+  "accounts": [
+    {
+      "id": "holdco-cash",
+      "ownerId": "holdco"
+    },
+    {
+      "id": "alex-cash",
+      "ownerId": "alex"
+    }
+  ],
+  "holdings": [
+    {
+      "accountId": "holdco-cash",
+      "security": "XEQT",
+      "date": "2026-02-27",
+      "units": 100
+    }
+  ],
+  "trades": [
+    {
+      "_type": "DISPOSITION",
+      "date": "2026-03-01",
+      "accountId": "holdco-cash",
+      "security": "XEQT",
+      "units": 100,
+      "proceeds": 500,
+      "adjustedCostBase": 1000
+    },
+    {
+      "_type": "ACQUISITION",
+      "date": "2026-03-10",
+      "accountId": "alex-cash",
+      "security": "XEQT",
+      "units": 100
+    },
+    {
+      "_type": "DISPOSITION",
+      "date": "2026-09-01",
+      "accountId": "alex-cash",
+      "security": "XEQT",
+      "units": 40,
+      "proceeds": 260,
+      "adjustedCostBase": 208
+    },
+    {
+      "_type": "DISPOSITION",
+      "date": "2026-10-15",
+      "accountId": "alex-cash",
+      "security": "XEQT",
+      "units": 60,
+      "proceeds": 400,
+      "adjustedCostBase": 312
+    }
+  ],
+  "affiliations": [
+    {
+      "year": 2026,
+      "spouses": [],
+      "corporations": [
+        {
+          "corporationId": "holdco",
+          "shareClasses": [
+            {
+              "id": "common",
+              "voting": true,
+              "issuedShares": 100
+            }
+          ],
+          "shareholders": [
+            {
+              "holderId": "alex",
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "windingUps": [],
+  "suspendedLosses": []
+}

@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.accounts.spousal.nominal.withdrawals": 28571.43,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2026].household.taxes.p2.nominal.income.rrspIncome": 28571.43,
+  "years[year=2026].household.taxes.p2.nominal.provincial.healthPremium": 300,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 300
+}

@@ -1,0 +1,92 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Tax on split income – Excluded shares",
+    "edition": "page modified 2019-07-10",
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults/excluded-shares.html",
+    "read": "2026-11-11",
+    "section": "Examples of scenarios where the gross business income test is applied, Example 4: Incidental goods used or consumed in providing services"
+  },
+  "notes": [
+    "CRA's general assumptions are typed in each case: the individual, 45 (born 1973-06-15, attained 24 before every year), owns 50% of the votes and value directly; the corporation isn't a professional corporation and earns its income from its own business (ownBusinessIncome); its year ends December 31 and the dividend is paid in the year asked, so the last taxation year ended before it is the year before's, or with none the year's own. The finding servicesIncome isn't read where the taxation years are given.",
+    "So that the exclusion turns on the excluded shares, the dividend is typed as from a related business, as the guidance presumes for split income: the individual's spouse (a source individual, s. 251(2)(a), (6)(b)) owns the other 50% of the value, and the individual works none of the business's hours (no excluded business). Each dividend is a fictional $10,000, grossed up.",
+    "The gross business income test's classification (services against goods, incidental goods, a contract's materials and labour) is the guidance's: each taxation year is typed with the business income and the part from services the example gives."
+  ],
+  "cases": [
+    {
+      "name": "2018",
+      "quote": "In each example, the corporation has a December 31 year-end and a dividend has been paid by the corporation to the individual in 2018. It is assumed that the following conditions are also met: - the individual directly owns at least 10% of the fair market value of the issued and outstanding shares, which represents 10% or more of the voting rights of the corporation; - the corporation is not a professional corporation; and, - the income earned by the corporation is not derived directly or indirectly from another related business, other than a business of the corporation. If the gross business income test is met in the examples, the individual’s shares would qualify as excluded shares. Example 4: Incidental goods used or consumed in providing services Facts - A corporation operates a cleaning business that provides cleaning services - The corporation does not sell cleaning products, but uses them in providing services to its customers - Gross business income of the corporation (2017): $1,000,000 - Sales of services (2017): $1,000,000 - The cost of cleaning products used for the services was $150,000 - Gross business income test: $1,000,000 ∕ $1,000,000 = 100% Conclusion Since more than 90% of the business income of the corporation in the previous tax year was for services, the condition in subparagraph 120.4(1)(a)(i) of the definition of excluded shares was not met. So the shares of the corporation would not qualify as excluded shares for 2018. In this example, the cleaning products are incidental to the services, since they were used in providing the services. So the incidental goods amount ($150,000 cost of the cleaning products) would not be subtracted from the service part of the gross business income. This would still be the case if an amount for the goods was listed separately on the invoice for services or on a separate invoice.",
+      "notes": [
+        "The $150,000 of cleaning products used in the services stays in the part from services (typed $1,000,000)."
+      ],
+      "request": {
+        "year": 2018,
+        "individual": {
+          "id": "individual",
+          "birthDate": "1973-06-15",
+          "sourceIndividuals": [
+            "spouse"
+          ],
+          "holdings": [
+            {
+              "corporationId": "corporation",
+              "averageWeeklyHours": 0,
+              "votes": 0.5,
+              "value": 0.5
+            }
+          ]
+        },
+        "corporations": [
+          {
+            "id": "corporation",
+            "servicesIncome": false,
+            "professionalCorporation": false,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": true,
+            "shareholders": [
+              {
+                "personId": "individual",
+                "value": 0.5
+              },
+              {
+                "personId": "spouse",
+                "value": 0.5
+              }
+            ],
+            "taxationYears": [
+              {
+                "end": "2017-12-31",
+                "businessIncome": 1000000,
+                "fromServices": 1000000
+              }
+            ]
+          }
+        ],
+        "dividends": [
+          {
+            "corporationId": "corporation",
+            "taxableAmount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/dividends/0/excluded",
+          "quoted": "So the shares of the corporation would not qualify as excluded shares for 2018",
+          "value": false
+        },
+        {
+          "path": "/dividends/0/exclusion",
+          "quoted": "So the shares of the corporation would not qualify as excluded shares for 2018",
+          "value": null
+        },
+        {
+          "path": "/splitIncome",
+          "quoted": "So the shares of the corporation would not qualify as excluded shares for 2018",
+          "value": 10000,
+          "reads": "the source gives no dividend: of the fictional $10,000, all"
+        }
+      ]
+    }
+  ]
+}

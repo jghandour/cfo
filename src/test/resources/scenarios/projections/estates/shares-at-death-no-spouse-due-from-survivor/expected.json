@@ -1,0 +1,8 @@
+{
+  "years[year=2026].corporations.holdco.nominal.lentToShareholders": 20000,
+  "years[year=2026].corporations.holdco.nominal.repaidByShareholders": 20000,
+  "years[year=2026].corporations.holdco.nominal.netAssets": 100000,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 50000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 100000,
+  "summary.estates[nominal.personId=p2].nominal.probate.tax": 15
+}

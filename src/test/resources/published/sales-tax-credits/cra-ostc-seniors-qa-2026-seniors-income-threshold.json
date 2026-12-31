@@ -1,0 +1,60 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Ontario Sales Tax Credit - Seniors' Income Threshold Questions and Answers",
+    "edition": "page details 2026-01-20",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario/ostc-seniors-income-threshold-qa.html",
+    "read": "2026-11-01",
+    "section": "5. How is the OSTC calculated using the seniors' income threshold?"
+  },
+  "notes": [
+    "A couple, the individual born in 1955 (70 at the end of 2025, a senior: Taxation Act, 2007 s. 103.4(1)), the spouse in 1957, with $45,000 of adjusted family net income: $756 − 4% × ($45,000 − $37,273) = $446.92.",
+    "At the threshold itself ($37,273) nothing is taken off the $756."
+  ],
+  "cases": [
+    {
+      "quote": "For payments based on your 2025 income tax and benefit return (payments from July 2026 to June 2027), the program provides a maximum annual credit of $378 for each adult and each child in a family. The credit is reduced by 4% of your adjusted family net income (AFNI) over $37,273 (i.e. the seniors’ income threshold amount for the 2025 tax year).",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1955-01-15",
+          "netIncome": 45000
+        },
+        "spouse": {
+          "birthDate": "1957-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialSalesTaxCredit/annual",
+          "value": 446.92,
+          "quoted": "The credit is reduced by 4% of your adjusted family net income (AFNI) over $37,273",
+          "reads": "$756 less 4% of $7,727"
+        }
+      ]
+    },
+    {
+      "quote": "For payments based on your 2025 income tax and benefit return (payments from July 2026 to June 2027), the program provides a maximum annual credit of $378 for each adult and each child in a family. The credit is reduced by 4% of your adjusted family net income (AFNI) over $37,273 (i.e. the seniors’ income threshold amount for the 2025 tax year).",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1955-01-15",
+          "netIncome": 37273
+        },
+        "spouse": {
+          "birthDate": "1957-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialSalesTaxCredit/annual",
+          "value": 756,
+          "quoted": "a maximum annual credit of $378 for each adult and each child in a family",
+          "reads": "$378 for each of two adults, nothing over $37,273 to take off"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].trusts.family-trust.nominal.tax.provincial.tax": 236.34,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 27600,
+  "years[year=2026].trusts.family-trust.nominal.tax.federalTax": 615,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.excess": 0,
+  "years[year=2026].trusts.family-trust.nominal.cash": -2000,
+  "years[year=2026].household.taxes.p2.nominal.netIncome": 10000,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 24000,
+  "years[year=2026].household.taxes.p1.nominal.t3Slips[payerId=family-trust].nonEligibleDividends": 8000,
+  "years[year=2026].household.taxes.p1.nominal.t5Slips[payerId=holdco].nonEligibleDividends": 16000,
+  "years[year=2026].trusts.family-trust.nominal.tax.dividendGrossUp": 1200
+}

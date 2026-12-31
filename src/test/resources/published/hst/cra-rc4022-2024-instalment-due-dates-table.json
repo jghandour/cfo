@@ -1,0 +1,50 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4022, General Information for GST/HST Registrants",
+    "edition": "RC4022(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+    "read": "2026-11-07",
+    "section": "Instalment payments, Instalment due dates: \"Example\", its table"
+  },
+  "quote": "You are an annual filer and you have a December 31 fiscal year‑end. Your net tax on your 2023 GST/HST return was $3,500 and you expect it will be at least that much for 2024. This means you have to make instalment payments throughout your 2024 fiscal year. Your instalment due dates are as follows: ... | January 1 – March 31 | April 30 | April 1 – June 30 | July 31 | July 1 – September 30 | October 31 | October 1 – December 31 | January 31",
+  "notes": "The same business as cra-rc4022-2024-instalment-due-dates.json, its 2024 fiscal year from January 1. CRA's table dates the second and third instalments the quarter's month-end a month on; the law's limit is the same day number a month after the quarter's last day.",
+  "request": {
+    "sales": 26923.08,
+    "priorNetTax": 3500,
+    "excludedBusiness": true,
+    "fiscalYearStart": "2024-01-01"
+  },
+  "expected": [
+    {
+      "as": "April 30",
+      "path": "reporting.annual.instalments[0].dueDate",
+      "value": "2024-04-30"
+    },
+    {
+      "as": "July 31",
+      "path": "reporting.annual.instalments[1].dueDate",
+      "value": "2024-07-31",
+      "sourceMethod": {
+        "engine": "2024-07-30",
+        "method": "CRA's table takes the month-end after a quarter ending June 30; one month after June 30 is July 30, a Tuesday and no holiday.",
+        "provision": "Interpretation Act s. 28: \"the period is calculated by (a) counting forward or backward from the specified day the number of months, without including the month in which that day falls; (b) excluding the specified day; and (c) including in the last month counted under paragraph (a) the day that has the same calendar number as the specified day or, if that month has no day with that number, the last day of that month\"; ETA s. 237(1): \"within one month after the end of each fiscal quarter\"; s. 26 moves a limit only past a holiday."
+      }
+    },
+    {
+      "as": "October 31",
+      "path": "reporting.annual.instalments[2].dueDate",
+      "value": "2024-10-31",
+      "sourceMethod": {
+        "engine": "2024-10-30",
+        "method": "CRA's table takes the month-end after a quarter ending September 30; one month after September 30 is October 30, a Wednesday and no holiday.",
+        "provision": "Interpretation Act s. 28: \"the period is calculated by (a) counting forward or backward from the specified day the number of months, without including the month in which that day falls; (b) excluding the specified day; and (c) including in the last month counted under paragraph (a) the day that has the same calendar number as the specified day or, if that month has no day with that number, the last day of that month\"; ETA s. 237(1): \"within one month after the end of each fiscal quarter\"; s. 26 moves a limit only past a holiday."
+      }
+    },
+    {
+      "as": "January 31",
+      "path": "reporting.annual.instalments[3].dueDate",
+      "value": "2025-01-31"
+    }
+  ]
+}

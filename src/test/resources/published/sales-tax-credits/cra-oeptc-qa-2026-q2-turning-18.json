@@ -1,0 +1,50 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Ontario Energy and Property Tax Credit Questions and Answers",
+    "edition": "2026 benefit year, page details 2026-05-11",
+    "section": "Question 2",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-energy-property-tax-credit-questions-answers.html",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Jessie, born May 15, 2009, paid $6,000 of rent in Ontario for 2025 and had no income: 18 on May 15, 2027, eligible from June 2027 only. Energy $290, property tax $120 + $73: $483 a year, $40.25 for June; no sales tax credit until 19, so the trillium benefit is $40.25, paid at once in the first month with a credit.",
+    "The request's residence (rent, propertyTax, heldAtYearEnd, and Ontario's part, provincial: studentResidence, longTermCare, reserveEnergyCosts, northern, leftNorth, seniorHomeownersGrantForBaseYear, seniorHomeownersGrant; each the base year's) and the response's provincialBenefit (its energyAndPropertyTaxCredit, northernEnergyCredit and paid) are the engine's names for what the reference model's spec named first: a change of names, not of the source's figures.",
+    "The quote is the page's lines as read, joined; a figure's words are each in it."
+  ],
+  "cases": [
+    {
+      "quote": "if you turn 18 years of age on May 15, 2027, you will only be eligible for the 2026 OEPTC payment",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "2009-05-15",
+          "netIncome": 0,
+          "residence": {
+            "rent": 6000
+          }
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/11/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 483,
+          "quoted": "you will only be eligible for the 2026 OEPTC payment",
+          "reads": "June 2027's month, a year's worth"
+        },
+        {
+          "path": "/months/10/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 0,
+          "quoted": "you will only be eligible",
+          "reads": "not May 2027's"
+        },
+        {
+          "path": "/months/11/provincialBenefit/paid",
+          "value": 40.25,
+          "quoted": "you will only be eligible for the 2026 OEPTC payment",
+          "reads": "$483 ÷ 12, June's alone"
+        }
+      ]
+    }
+  ]
+}

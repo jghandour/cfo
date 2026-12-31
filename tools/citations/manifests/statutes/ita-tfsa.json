@@ -1,0 +1,16 @@
+{
+  "act": "INCOME_TAX_ACT",
+  "area": "personal-registered-tfsa",
+  "provisions": [
+    "207.01(1) \"TFSA dollar limit\"",
+    "207.01(1) \"unused TFSA contribution room\"",
+    "207.01(1) \"excess TFSA amount\"",
+    "207.01(3)",
+    "207.02",
+    "207.03",
+    "207.04",
+    "207.05",
+    "207.06"
+  ],
+  "pending": []
+}

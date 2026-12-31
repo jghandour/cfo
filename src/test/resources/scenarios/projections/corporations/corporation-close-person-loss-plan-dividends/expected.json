@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.accounts.opco-chequing.closing": 20100,
+  "years[year=2026].corporations.opco.nominal.netAssets": 20100,
+  "years[year=2026].corporations.opco.nominal.tax.cda.closing": 20000,
+  "years[year=2026].corporations.opco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 15000,
+  "years[year=2026].nominal.income": 15000,
+  "years[year=2026].nominal.netWorth.total": 35100,
+  "years[year=2027].corporations.opco.nominal.paidUpCapitalReturned": 100,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": -15000,
+  "years[year=2027].nominal.income": 20000
+}

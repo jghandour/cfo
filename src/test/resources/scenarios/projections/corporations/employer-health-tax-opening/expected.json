@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.payrollTax": 8580,
+  "years[year=2026].corporations.opco.nominal.payrollTaxOwing": 2134,
+  "years[year=2026].corporations.opco.nominal.payrollTaxOwingDue": "2027-03-15",
+  "years[year=2026].corporations.opco.nominal.tax.partIIITax": 0,
+  "years[year=2026].nominal.income": 1440000,
+  "years[year=2026].nominal.sources.income": 1440000,
+  "years[year=2027].corporations.opco.nominal.activeBusinessIncome": 2000000,
+  "years[year=2027].corporations.opco.nominal.tax.taxableIncome": 2000000,
+  "years[year=2027].household.taxes.p1.nominal.totalTax": 0,
+  "summary.startDate": "2026-01-01"
+}

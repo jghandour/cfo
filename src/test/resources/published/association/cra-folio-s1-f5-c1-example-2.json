@@ -1,0 +1,169 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Income Tax Folio S1-F5-C1, Related Persons and Dealing at Arm's Length",
+    "edition": "S1-F5-C1 (2015-11-24)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-5-transfer-income-property-rights-third-parties/income-tax-folio-s1-f5-c1-related-persons-dealing-arms-length.html",
+    "read": "2026-11-11",
+    "section": "¶1.20, Example 2"
+  },
+  "quote": "A has two adult children, C and D. C has two children, X and Y, and D has one child, Z. A owns all of the issued and outstanding shares of ACo. This means A controls ACo. Each of Y and Z owns 50% of the common shares of OpCo. Since Y and Z are cousins, they will, for purposes of the Act, be an unrelated group that controls OpCo. As A is related to each of Y and Z (that is, A is their grandparent), ACo and OpCo will be related pursuant to subparagraph 251(2)(c)(iv).",
+  "notes": "One class each, voting common. The family's relationships as s. 251(2)(a), (6)(a) make them (cousins, and an aunt or uncle with a niece or nephew, aren't related: ¶1.13).",
+  "request": {
+    "year": 2026,
+    "individuals": [
+      {
+        "id": "a"
+      },
+      {
+        "id": "c"
+      },
+      {
+        "id": "d"
+      },
+      {
+        "id": "x"
+      },
+      {
+        "id": "y"
+      },
+      {
+        "id": "z"
+      }
+    ],
+    "corporations": [
+      {
+        "id": "aco",
+        "name": "ACo"
+      },
+      {
+        "id": "opco",
+        "name": "OpCo"
+      }
+    ],
+    "periods": [
+      {
+        "startDate": "2026-01-01",
+        "relatedIndividuals": [
+          {
+            "personIds": [
+              "a",
+              "c"
+            ]
+          },
+          {
+            "personIds": [
+              "a",
+              "d"
+            ]
+          },
+          {
+            "personIds": [
+              "a",
+              "x"
+            ]
+          },
+          {
+            "personIds": [
+              "a",
+              "y"
+            ]
+          },
+          {
+            "personIds": [
+              "a",
+              "z"
+            ]
+          },
+          {
+            "personIds": [
+              "c",
+              "d"
+            ]
+          },
+          {
+            "personIds": [
+              "c",
+              "x"
+            ]
+          },
+          {
+            "personIds": [
+              "c",
+              "y"
+            ]
+          },
+          {
+            "personIds": [
+              "x",
+              "y"
+            ]
+          },
+          {
+            "personIds": [
+              "d",
+              "z"
+            ]
+          }
+        ],
+        "corporations": [
+          {
+            "corporationId": "aco",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "a",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          },
+          {
+            "corporationId": "opco",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "y",
+                "shareClassId": "common",
+                "shares": 50
+              },
+              {
+                "holderId": "z",
+                "shareClassId": "common",
+                "shares": 50
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "OpCo",
+      "path": "corporations.aco.schedule9[0].corporationId",
+      "value": "opco"
+    },
+    {
+      "as": "related",
+      "path": "corporations.aco.schedule9[0].relationship",
+      "value": "RELATED"
+    }
+  ]
+}

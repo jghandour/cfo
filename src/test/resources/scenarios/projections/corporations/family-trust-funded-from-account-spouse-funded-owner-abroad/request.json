@@ -1,0 +1,135 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1970-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 57,
+      "oas": {
+        "residencyYears": 40,
+        "periodsAbroad": [
+          {
+            "type": "CEASED_TO_RESIDE",
+            "from": "2027-07-01"
+          }
+        ]
+      }
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1970-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 57
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kid",
+      "name": "Casey",
+      "birthDate": "2015-01-01"
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ],
+      "startDate": "2000-01-01"
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "gift",
+        "name": "Sam funds Alex's investments",
+        "amount": {
+          "_type": "FIXED",
+          "value": 50000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-01-01"
+        },
+        "fromAccountId": "sam-chequing",
+        "toAccountId": "investments"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "sam-chequing",
+      "name": "Sam's chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p2",
+      "balance": 50000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "investments",
+      "name": "Alex's investments",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 50000,
+        "adjustedCostBase": 50000,
+        "annualReturnRate": 0.05,
+        "yields": {
+          "interestRate": 0.05
+        }
+      }
+    }
+  ],
+  "trusts": [
+    {
+      "id": "family-trust",
+      "name": "Family trust",
+      "created": "2027-01-01",
+      "transfers": [
+        {
+          "fromAccountId": "investments"
+        }
+      ],
+      "allocation": {
+        "_type": "SHARES",
+        "shares": [
+          {
+            "beneficiaryId": "kid",
+            "share": 1
+          }
+        ]
+      },
+      "beneficiaries": [
+        {
+          "beneficiaryId": "kid"
+        }
+      ]
+    }
+  ]
+}

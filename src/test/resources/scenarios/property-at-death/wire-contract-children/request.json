@@ -1,0 +1,31 @@
+{
+  "dateOfDeath": "2026-06-15",
+  "childrenOrGrandchildren": [
+    {
+      "id": "robin",
+      "birthDate": "1991-08-20",
+      "infirm": true,
+      "previousYearIncome": 20000
+    }
+  ],
+  "properties": [
+    {
+      "id": "alex-rrsp",
+      "type": "RRSP",
+      "fairMarketValue": 80000,
+      "passesTo": "CHILD_OR_GRANDCHILD",
+      "childOrGrandchildId": "robin",
+      "childOrGrandchildTransfersTo": "RRSP"
+    },
+    {
+      "id": "alex-rrif",
+      "type": "RRIF",
+      "fairMarketValue": 120000,
+      "passesTo": "CHILD_OR_GRANDCHILD",
+      "childOrGrandchildId": "robin",
+      "childOrGrandchildTransfersTo": "RRIF",
+      "minimumAmount": 5000,
+      "receivedInTheYear": 1000
+    }
+  ]
+}

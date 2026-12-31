@@ -1,0 +1,11 @@
+{
+  "years[year=2027].corporations.holdco.nominal.accounts.holdco-chequing.deposits": 100,
+  "years[year=2026].nominal.taxOwing": 0,
+  "years[year=2027].nominal.taxOwing": 0,
+  "years[year=2026].corporations.holdco.nominal.cash": 200000,
+  "years[year=2027].corporations.holdco.nominal.freeze.value": 1290250,
+  "years[year=2026].corporations.holdco.nominal.adjustedCostBase": 1000000,
+  "years[year=2027].corporations.holdco.nominal.adjustedCostBase": 1000000,
+  "summary.milestones[type=END_OF_PLAN].nominal.familyShares": 99375.01,
+  "summary.freezes[nominal.corporationId=holdco].nominal.value": 1290250
+}

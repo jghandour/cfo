@@ -1,0 +1,103 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "T4012 T2 Corporation – Income Tax Guide",
+    "edition": "T4012(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-2-page-2-t2-return.html",
+    "read": "2026-11-11",
+    "section": "Chapter 2, Schedule 9, Related and Associated Corporations: When is a corporation associated? Condition 2"
+  },
+  "quote": "The corporations are associated if both corporations are controlled by the same person or group of persons. Bob owns 40% of the voting shares of Corp ABC and 30% of the voting shares of Corp XYZ. Ike owns 20% of the voting shares of Corp ABC and 40% of the voting shares of Corp XYZ. As a group, Bob and Ike control both companies. Corps ABC and XYZ are associated.",
+  "notes": "One class each, voting common; the rest held at arm's length. Bob and Ike aren't related. s. 256(1)(b), (1.2)(a).",
+  "request": {
+    "year": 2026,
+    "individuals": [
+      {
+        "id": "bob"
+      },
+      {
+        "id": "ike"
+      }
+    ],
+    "corporations": [
+      {
+        "id": "abc",
+        "name": "Corp ABC"
+      },
+      {
+        "id": "xyz",
+        "name": "Corp XYZ"
+      }
+    ],
+    "periods": [
+      {
+        "startDate": "2026-01-01",
+        "relatedIndividuals": [],
+        "corporations": [
+          {
+            "corporationId": "abc",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "bob",
+                "shareClassId": "common",
+                "shares": 40
+              },
+              {
+                "holderId": "ike",
+                "shareClassId": "common",
+                "shares": 20
+              }
+            ]
+          },
+          {
+            "corporationId": "xyz",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "bob",
+                "shareClassId": "common",
+                "shares": 30
+              },
+              {
+                "holderId": "ike",
+                "shareClassId": "common",
+                "shares": 40
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "Corps ABC and XYZ are associated",
+      "path": "associatedGroups",
+      "value": [
+        {
+          "corporationIds": [
+            "abc",
+            "xyz"
+          ]
+        }
+      ]
+    }
+  ]
+}

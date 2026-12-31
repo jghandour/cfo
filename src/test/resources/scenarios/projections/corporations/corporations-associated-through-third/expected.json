@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.aco.nominal.activeBusinessIncome": 350000,
+  "years[year=2026].corporations.aco.nominal.tax.federal.total": 31500,
+  "years[year=2026].corporations.aco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].corporations.aco.nominal.tax.taxableIncome": 350000,
+  "years[year=2026].corporations.bco.nominal.activeBusinessIncome": 250000,
+  "years[year=2026].corporations.bco.nominal.tax.federal.smallBusinessDeduction": 28500,
+  "years[year=2026].corporations.bco.nominal.tax.federal.total": 28500,
+  "years[year=2026].corporations.bco.nominal.tax.provincial.businessLimit": 150000,
+  "years[year=2026].corporations.bco.nominal.tax.smallBusinessDeduction.businessLimit.businessLimit": 150000,
+  "years[year=2026].corporations.bco.nominal.tax.taxableIncome": 250000
+}

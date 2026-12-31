@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.governmentPensions.p1.nominal.cpp.retirement": 12000,
+  "years[year=2027].household.governmentPensions.p1.nominal.cpp.retirement": 12324,
+  "years[year=2028].household.governmentPensions.p1.nominal.cpp.retirement": 12324,
+  "years[year=2027].household.governmentPensions.p1.real.cpp.retirement": 12448.48,
+  "years[year=2028].household.governmentPensions.p1.real.cpp.retirement": 12574.23
+}

@@ -1,0 +1,106 @@
+{
+  "source": {
+    "publisher": "Ontario Ministry of Finance",
+    "document": "Employer Health Tax (EHT): Associated employers",
+    "edition": "ontario.ca guide, read 2026-11-01",
+    "section": "\"Tax exemption examples\", Example one: charity associated with employer",
+    "url": "https://www.ontario.ca/document/employer-health-tax-eht/associated-employers",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Boss Co's $3 million as one employee's year, $250,000 a month; its associate's payroll doesn't count (a registered charity), so the request is Boss Co's alone."
+  ],
+  "quote": "Boss Co and Daycare are associated with each other. Boss Co is an eligible employer for the full year with annual payroll of $3 million. ... Boss Co is not required to include Daycare's payroll for the purpose of determining exemption eligibility. Boss Co is eligible for a $1,000,000 exemption since its payroll of $3 million is below the $5 million threshold.",
+  "request": {
+    "employees": [
+      {
+        "pays": [
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 250000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 250000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 250000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 250000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 250000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 250000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 250000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 250000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 250000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 250000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 250000,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "grossPay": 250000,
+            "age": 40
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/payrollTax/remuneration",
+      "value": 3000000,
+      "quoted": "annual payroll of $3 million"
+    },
+    {
+      "path": "/payrollTax/exemption",
+      "value": 1000000,
+      "quoted": "Boss Co is eligible for a $1,000,000 exemption"
+    }
+  ]
+}

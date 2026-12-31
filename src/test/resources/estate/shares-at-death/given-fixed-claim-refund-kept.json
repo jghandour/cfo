@@ -1,0 +1,60 @@
+{
+  "year": 2026,
+  "finalReturns": {
+    "people": [
+      {
+        "dateOfDeath": "2026-06-15",
+        "id": "p1",
+        "name": "Alex",
+        "age": 80,
+        "rrifPayments": 300000
+      }
+    ]
+  },
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "windUp": {
+        "cash": 100000,
+        "paidUpCapital": 0
+      },
+      "opening": {
+        "notional": {
+          "cda": 200000,
+          "grip": 1000000,
+          "eligibleRdtoh": 100000
+        }
+      }
+    }
+  ],
+  "fixedClaims": [
+    {
+      "id": "freeze",
+      "corporationId": "holdco",
+      "redemptionValue": 115000
+    }
+  ],
+  "holdings": [
+    {
+      "holderId": "p1",
+      "corporationId": "holdco",
+      "fixedClaimShares": [
+        {
+          "claimId": "freeze",
+          "share": 1
+        }
+      ],
+      "sharesAdjustedCostBase": 0,
+      "way": "FIFTY_PERCENT_SOLUTION",
+      "distributions": {
+        "fiftyPercentSolution": {
+          "paidUpCapital": 0,
+          "capital": 131081.08,
+          "eligible": 0,
+          "nonEligible": 0
+        }
+      }
+    }
+  ]
+}

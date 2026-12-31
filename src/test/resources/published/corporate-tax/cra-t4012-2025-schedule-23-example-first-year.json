@@ -1,0 +1,40 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4012, T2 Corporation – Income Tax Guide",
+    "edition": "2025",
+    "section": "Chapter 2, Schedule 23, Agreement Among Associated Canadian-Controlled Private Corporations to Allocate the Business Limit: Example",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012.html",
+    "read": "2026-12-10",
+    "stored": "t4012-2025.txt"
+  },
+  "quote": "Corp A and Corp B are associated in 2025. Corp A's tax year runs from January 1, 2025, to June 30, 2025. The business limit allocated to Corp A for its June 30, 2025, tax year is $100,000. On November 1, 2025, Corp C becomes associated with Corp A and Corp B. The tax year-end for Corp C is December 31, 2025. Corp A and Corp B change their year-ends to match Corp C's year-end. The corporations decide to allocate a $300,000 business limit to Corp C for the December 31, 2025, year-end. Because the total of their business limits cannot be more than $500,000, the corporations allocate $90,000 to Corp A and $110,000 to Corp B. Question What is Corp A's business limit for each of the two tax years ending in the 2025 calendar year? Answer Tax year ending June 30, 2025: Because the tax year is shorter than 51 weeks, Corp A prorates the business limit for the number of days in the tax year as follows: $100,000 × (181 days ÷ 365 days) = $49,589",
+  "notes": "Corp A's taxation year from January 1 to June 30, 2025, the first of its two ending in 2025, run as January 1 to June 30, 2026 (the calculator's tables begin with 2026, a year of the same days as 2025; s. 125(2)'s $500,000 is the Act's own, unchanged): its agreement's $100,000 is 20% of the $500,000 (Schedule 23 column 5), the other 80% the outside associates' (Corp B's; the example gives no other figure of it). No business income is given: line 410 doesn't read it.",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "corp-a",
+        "name": "Corp A",
+        "associatedGroup": "group",
+        "taxYearStart": "2026-01-01",
+        "taxYearEnd": "2026-06-30",
+        "businessLimitShare": 0.2,
+        "outsideAssociates": {
+          "businessLimitShare": 0.8
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "The business limit allocated to Corp A for its June 30, 2025, tax year is $100,000",
+      "value": 100000,
+      "path": "corporations.corp-a.smallBusinessDeduction.businessLimit.schedule23.allocated"
+    },
+    {
+      "as": "$49,589",
+      "path": "corporations.corp-a.smallBusinessDeduction.businessLimit.businessLimit"
+    }
+  ]
+}

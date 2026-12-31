@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "contributions[0].amount",
+      "message": "must be greater than or equal to 0"
+    }
+  ]
+}

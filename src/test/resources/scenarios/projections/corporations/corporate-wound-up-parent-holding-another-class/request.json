@@ -1,0 +1,143 @@
+{
+  "startDate": "2026-01-01",
+  "harvestLosses": false,
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 52
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    },
+    {
+      "id": "midco",
+      "name": "MidCo",
+      "shareholders": [
+        {
+          "holderId": "holdco"
+        }
+      ],
+      "closes": {
+        "_type": "DATE",
+        "date": "2026-06-30"
+      },
+      "accounts": [
+        {
+          "id": "midco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    },
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        },
+        {
+          "id": "preferred",
+          "_type": "PREFERRED",
+          "redemptionValue": 10000,
+          "paidUpCapital": 10000,
+          "nonVoting": true
+        }
+      ],
+      "shareholders": [
+        {
+          "holderId": "holdco",
+          "holdings": [
+            {
+              "shareClassId": "preferred",
+              "shares": 100,
+              "adjustedCostBase": 10000
+            }
+          ]
+        },
+        {
+          "holderId": "midco",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 100
+            }
+          ]
+        }
+      ],
+      "dividends": [
+        {
+          "id": "preferred-dividend",
+          "name": "Preferred dividend",
+          "shareClassId": "preferred",
+          "amount": {
+            "_type": "FIXED",
+            "value": 1000
+          },
+          "type": "NON_ELIGIBLE",
+          "frequency": "SINGLE",
+          "starts": {
+            "_type": "DATE",
+            "date": "2026-03-01"
+          }
+        }
+      ],
+      "closes": {
+        "_type": "DATE",
+        "date": "2027-12-31"
+      },
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 50000,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ]
+}

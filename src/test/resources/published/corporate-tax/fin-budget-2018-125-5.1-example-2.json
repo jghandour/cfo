@@ -1,0 +1,63 @@
+{
+  "source": {
+    "publisher": "Department of Finance Canada",
+    "document": "Explanatory Notes Relating to the Income Tax Act, the Excise Act, 2001 and Other Related Texts (Budget 2018)",
+    "edition": "page modified 2018-03-22",
+    "section": "Subsection 125(5.1), Business limit reduction – passive investment income, Example 2",
+    "url": "https://fin.canada.ca/drleg-apl/2018/bia-leb-0318-n1-eng.html",
+    "read": "2026-11-12",
+    "stored": "fin-budget-2018-explanatory-notes-2018-03.txt"
+  },
+  "quote": "Example 2 ACo has a July 1 to June 30 taxation year and BCo has a January 1 to December 31 taxation year. ACo and BCo are associated throughout the period from January 1, 2021 to December 31, 2021. At all relevant times, the taxable capital employed in Canada of ACo and BCo totals less than $10 million. For its taxation year ending June 30, 2020, ACo has adjusted aggregate investment income of $80,000. For its taxation year ending December 31, 2020, BCo has adjusted aggregate investment income of $60,000. ACo and BCo are each assigned $250,000 of the $500,000 business limit for all relevant taxation years. ACo's business limit for its taxation year ending June 30, 2021 will be reduced under subsection 125(5.1) by $250,000/$500,000 × 5 × ($140,000 – $50,000) = $225,000, leaving it with an adjusted business limit of $25,000. BCo's business limit for its taxation year ending December 31, 2021 will also be reduced by $225,000, leaving it with an adjusted business limit of $25,000.",
+  "notes": "The example's years: ACo's ending June 30, 2021 and BCo's ending December 31, 2021, each ground by the group's adjusted aggregate investment income for the years ending in 2020 (ACo's June 30, 2020, BCo's December 31, 2020; s. 125(5.1)(b), each associated corporation's \"for all taxation years of the corporation that ended in the preceding calendar year\"). The Act's figures are unchanged since, so the case is 2026 with the same dates: ACo's year from July 1, 2025 to June 30, 2026, BCo's the calendar year, each opening's adjusted aggregate investment income its year ending in 2025. Associated, the two are one group, each assigned half the $500,000 (Schedule 23's percentage, 50%). Taxable capital under $10 million: none given.",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "aco",
+        "name": "ACo",
+        "taxYearStart": "2025-07-01",
+        "taxYearEnd": "2026-06-30",
+        "associatedGroup": "aco-bco",
+        "businessLimitShare": 0.5,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 80000
+        }
+      },
+      {
+        "id": "bco",
+        "name": "BCo",
+        "associatedGroup": "aco-bco",
+        "businessLimitShare": 0.5,
+        "opening": {
+          "adjustedAggregateInvestmentIncome": 60000
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$140,000",
+      "path": "corporations.aco.smallBusinessDeduction.businessLimit.adjustedAggregateInvestmentIncome"
+    },
+    {
+      "as": "$225,000",
+      "path": "corporations.aco.smallBusinessDeduction.businessLimit.reduction"
+    },
+    {
+      "as": "leaving it with an adjusted business limit of $25,000",
+      "value": 25000,
+      "path": "corporations.aco.smallBusinessDeduction.businessLimit.reducedBusinessLimit"
+    },
+    {
+      "as": "will also be reduced by $225,000",
+      "value": 225000,
+      "path": "corporations.bco.smallBusinessDeduction.businessLimit.reduction"
+    },
+    {
+      "as": "leaving it with an adjusted business limit of $25,000",
+      "value": 25000,
+      "path": "corporations.bco.smallBusinessDeduction.businessLimit.reducedBusinessLimit"
+    }
+  ]
+}

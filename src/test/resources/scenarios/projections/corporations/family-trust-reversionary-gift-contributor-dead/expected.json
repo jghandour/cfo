@@ -1,0 +1,10 @@
+{
+  "years[year=2026].nominal.income": 120000,
+  "years[year=2027].nominal.income": 120000,
+  "years[year=2026].nominal.sharesFinalReturnTax": 0,
+  "years[year=2027].nominal.sharesFinalReturnTax": 0,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 138000,
+  "years[year=2027].household.taxes.p2.nominal.netIncome": 138000,
+  "summary.estates[nominal.personId=p1].nominal.probate.provincial.returnDue.dueDate": "2027-06-30",
+  "summary.estates[nominal.personId=p1].nominal.primaryWill": 120000
+}

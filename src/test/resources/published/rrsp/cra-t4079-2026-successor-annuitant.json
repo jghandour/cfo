@@ -1,0 +1,41 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4079, T4RSP and T4RIF Guide",
+    "edition": "T4079(E) Rev. 26",
+    "section": "Chapter 6, Deceased RRIF annuitant, Spouse or common-law partner as successor annuitant: \"Example\"",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4079/t4rsp-t4rif-guide.html",
+    "read": "2026-10-31"
+  },
+  "quote": "At the time of death, only $4,000 of the minimum payment required for the year was paid to the original annuitant. The successor annuitant (surviving spouse or common-law partner) received the rest of the minimum payment ($3,000) and an excess amount of $1,500. T4RIF slip for original annuitant: Box 16 = $4,000 Box 24 is blank T4RIF slip for surviving spouse or common-law partner: Box 16 = $4,500 Box 24 = $1,500 Box 28 = $ 150",
+  "request": {
+    "year": 2026,
+    "birthDate": "1950-01-01",
+    "rrifs": [
+      {
+        "minimumAmount": 7000,
+        "paidToEarlierAnnuitant": 4000,
+        "payments": [
+          {
+            "date": "2026-11-01",
+            "amount": 4500
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$4,500",
+      "path": "rrifs[0].payments[0].amount"
+    },
+    {
+      "as": "$1,500",
+      "path": "rrifs[0].payments[0].excessAmount"
+    },
+    {
+      "as": "$ 150",
+      "path": "rrifs[0].payments[0].withheld"
+    }
+  ]
+}

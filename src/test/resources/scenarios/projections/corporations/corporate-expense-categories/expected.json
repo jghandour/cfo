@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.income": 4919.88,
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.withdrawals": 3200,
+  "years[year=2026].corporations.holdco.nominal.householdExpenses.mealsAndEntertainment": 1000,
+  "years[year=2026].corporations.holdco.nominal.householdExpenses.total": 3200,
+  "years[year=2026].corporations.holdco.nominal.tax.partIIITax": 0,
+  "years[year=2026].household.spending.nominal.accounting": 1200,
+  "years[year=2026].household.spending.nominal.dinner": 1000,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 600,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 600,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0
+}

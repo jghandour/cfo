@@ -1,0 +1,43 @@
+{
+  "dualWillSaving": 0,
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PROBATE"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "outsideEstateValue": 0,
+  "province": "ON",
+  "provincial": {
+    "_type": "ON",
+    "bankAccounts": 60000,
+    "deposit": 150,
+    "investments": 0,
+    "netTaxOwing": 15,
+    "otherAssets": 0,
+    "realEstate": 0,
+    "roundedEstateAssets": 61000,
+    "taxOverExemption": 165,
+    "taxPayable": 165,
+    "totalEstateAssets": 60000,
+    "vehiclesAndVessels": 0
+  },
+  "realEstateOutsideProvince": 0,
+  "secondaryWillValue": 0,
+  "singleWillTax": 165,
+  "tax": 165,
+  "valueOfEstate": 60000.4,
+  "warnings": [
+    {
+      "code": "AMOUNT_TAKEN_AT_FORM_PRECISION",
+      "message": "The amount was typed with more precision than its form's line has; it was taken as the form has it written: to the nearest cent or dollar, half up.",
+      "path": "deposit",
+      "taken": 150,
+      "typed": 150.4
+    }
+  ]
+}

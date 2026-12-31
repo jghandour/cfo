@@ -1,0 +1,32 @@
+{
+  "source": {
+    "publisher": "Employment and Social Development Canada",
+    "document": "Old Age Security payment amounts",
+    "edition": "page modified 2026-09-29",
+    "section": "Maximum payments and income thresholds - October to December 2026: Old Age Security pension (65+ years old)",
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html",
+    "read": "2026-10-31"
+  },
+  "quote": "Old Age Security pension (65+ years old) Your situation Your annual net world income in 2025 must be Maximum monthly payment amount I am age 65 to 74 less than $152,062 up to $762.50 I am age 75 and over less than $157,923 up to $838.75",
+  "notes": "The full pension (40 years) at 65 and from the month after the 75th birthday, in October to December 2026's amounts.",
+  "referenceYear": 2026,
+  "request": {
+    "birthDate": "1961-05-15",
+    "residencyYears": 40,
+    "inflationRate": 0,
+    "otherNetIncome": 0,
+    "starts": {
+      "_type": "EACH_AGE"
+    }
+  },
+  "expected": [
+    {
+      "path": "estimates[0].real.monthly",
+      "as": "$762.50"
+    },
+    {
+      "path": "estimates[0].real.monthlyFrom75",
+      "as": "$838.75"
+    }
+  ]
+}

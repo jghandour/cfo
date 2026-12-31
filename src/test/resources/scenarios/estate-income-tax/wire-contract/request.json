@@ -1,0 +1,33 @@
+{
+  "year": 2026,
+  "trustType": "INTER_VIVOS_TRUST",
+  "trustCreated": "2005-06-15",
+  "investmentIncome": 100000,
+  "holdings": [
+    {
+      "name": "opco",
+      "costAmount": 100,
+      "yearEndValue": 90000,
+      "previousYearEndValue": 60000,
+      "contributions": [
+        {
+          "name": "pat",
+          "share": 0.25
+        }
+      ]
+    }
+  ],
+  "distributions": [
+    {
+      "name": "sam",
+      "date": "2026-09-30",
+      "properties": [
+        {
+          "name": "opco",
+          "share": 0.5
+        }
+      ],
+      "subsection75Applied": true
+    }
+  ]
+}

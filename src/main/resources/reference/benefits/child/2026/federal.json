@@ -1,0 +1,122 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Canada child benefit (ITA s. 122.61) for the benefit year July 2026 to June 2027, on 2025 adjusted family net income (AFNI: the recipient's net income and their spouse's). The year is named by the July it starts; January to June of a calendar year belong to the year before.",
+      "Per child under 18, the maximum for its age (under 6, or 6 to 17), reduced on AFNI over the first threshold at the first rate for the number of children up to the second threshold, then at the second rate above it: above the second threshold the reduction is the Act's own amount (s. 122.61(1) Q(c): $2,450, $4,725, $6,650 and $8,050 when enacted, indexed and rounded to the dollar under (5) and (7); $3,123, $6,022, $8,476 and $10,260 for July 2026) plus the second rate on income over it, not the first rate × the gap between the thresholds.",
+      "Paid at once (s. 122.61(2)): where a month's overpayment, (A + M)/12, is under $20 (lumpSumUnder, not indexed), those expected of the base year's later months are deemed to arise in it.",
+      "Child disability benefit, for each child eligible for the disability tax credit: the maximum, reduced on AFNI over its threshold at 3.2% (one such child) or 5.7% (two or more).",
+      "Amounts and thresholds are indexed each July to the CPI (s. 122.61(5)), rounded to the dollar.",
+      "unrounded: each amount before s. 122.61(7)'s rounding, which July 2027's is indexed from (s. 122.61(5)(a): \"the amount that would, but for subsection (7), be the relevant amount used ... for the month that is one year before\"): s. 122.61(1)'s amounts as enacted for July 2016 ($6,400, $5,400, $30,000, $65,000, $2,450, $4,725, $6,650, $8,050, $2,730) × CRA's indexation increases for July 2018 to July 2026 (1.5%, 2.2%, 1.9%, 1.0%, 2.4%, 6.3%, 4.7%, 2.7%, 2.0%: its \"Indexation adjustment for personal income tax and benefit amounts\", the 2019-12-20 and 2023-01-01 copies and the page read 2026-11-01), each year's on the last's unrounded amount, to ten decimals. Each rounds to the year's amount above, which CRA publishes (checked at start); a chain from the rounded amounts gives $8,158, $6,882, $38,238 and $82,845 instead.",
+      "deathResidenceTestFrom: s. 122.62(10)(c), a person deemed an eligible individual in respect of a child who has died must be resident in Canada at the deemed month's beginning, for months that begin after August 31, 2025 (S.C. 2026, c. 3, s. 44(2)); before it, (10) had only (a) and (b). s. 122.62(9) to (12) apply to deaths after 2024 (S.C. 2024, c. 17, s. 31(2)), which deem no month before July 2025's benefit year: deathsDeemedAfter, the last day before them. Statutory ages and period: youngChildUnderAge (6, s. 122.61(1) E(a)), eligibleChildUnderAge (18, s. 122.6 \"qualified dependant\" (a)), deemedMonthsAfterDeath (6, s. 122.62(9)(b))."
+    ]
+  },
+  "year": 2026,
+  "canadaChildBenefit": {
+    "lumpSumUnder": 20,
+    "maximumUnder6": 8157,
+    "maximum6To17": 6883,
+    "firstThreshold": 38237,
+    "secondThreshold": 82847,
+    "reductions": [
+      {
+        "children": 1,
+        "firstRate": 0.07,
+        "firstPhaseReduction": 3123,
+        "secondRate": 0.032
+      },
+      {
+        "children": 2,
+        "firstRate": 0.135,
+        "firstPhaseReduction": 6022,
+        "secondRate": 0.057
+      },
+      {
+        "children": 3,
+        "firstRate": 0.19,
+        "firstPhaseReduction": 8476,
+        "secondRate": 0.08
+      },
+      {
+        "children": 4,
+        "firstRate": 0.23,
+        "firstPhaseReduction": 10260,
+        "secondRate": 0.095
+      }
+    ]
+  },
+  "childDisabilityBenefit": {
+    "maximum": 3480,
+    "threshold": 82847,
+    "oneChildRate": 0.032,
+    "moreChildrenRate": 0.057
+  },
+  "deathResidenceTestFrom": "2025-09",
+  "deathsDeemedAfter": "2024-12-31",
+  "youngChildUnderAge": 6,
+  "eligibleChildUnderAge": 18,
+  "deemedMonthsAfterDeath": 6,
+  "indexing": {
+    "ratioDecimals": 3,
+    "roundTo": 1,
+    "rounding": "HALF_UP"
+  },
+  "unrounded": {
+    "canadaChildBenefit": {
+      "maximumUnder6": 8157.2352637066,
+      "maximum6To17": 6882.6672537525,
+      "firstThreshold": 38237.0402986248,
+      "secondThreshold": 82846.9206470204,
+      "reductions": [
+        {
+          "firstPhaseReduction": 3122.6916243877
+        },
+        {
+          "firstPhaseReduction": 6022.3338470334
+        },
+        {
+          "firstPhaseReduction": 8475.8772661952
+        },
+        {
+          "firstPhaseReduction": 10260.272480131
+        }
+      ]
+    },
+    "childDisabilityBenefit": {
+      "maximum": 3479.5706671749,
+      "threshold": 82846.9206470204
+    }
+  },
+  "sources": [
+    {
+      "name": "CRA - Canada child benefit: how we calculate your CCB",
+      "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit-overview/canada-child-benefit-we-calculate-your-ccb.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "CRA - Child disability benefit",
+      "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/child-disability-benefit.html",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "CRA - Indexation adjustment for personal income tax and benefit amounts (indexation increase per year, 2017 to 2026: the Internet Archive's copies of 2019-12-20 and 2023-01-01, and the current page)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "Income Tax Act, s. 122.6 \"qualified dependant\" (under 18), s. 122.61(1) (the Canada child benefit and child disability benefit; under 6), s. 122.62(5) to (7) (the adjusted income after a change of cohabiting status), and s. 122.62(9) (six deemed months after death)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "name": "Interpretation Act, s. 30 (an age is attained at the commencement of its anniversary)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-21/",
+      "retrieved": "2026-11-01"
+    },
+    {
+      "name": "Budget Implementation Act, 2024, No. 1 (S.C. 2024, c. 17), s. 31 (s. 122.62(9) to (12), deaths after 2024); Budget 2025 Implementation Act, No. 1 (S.C. 2026, c. 3), s. 44 (s. 122.62(10)(c), months beginning after August 31, 2025)",
+      "url": "https://laws-lois.justice.gc.ca/eng/annualstatutes/",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}

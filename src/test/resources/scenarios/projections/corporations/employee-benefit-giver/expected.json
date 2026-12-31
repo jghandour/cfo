@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.accounts.opco-chequing.closing": 81139.84,
+  "years[year=2026].corporations.opco.nominal.activeBusinessIncome": 79018.25,
+  "years[year=2026].corporations.opco.nominal.payrollRemittancesOwing": 2121.59,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 44860.25,
+  "years[year=2026].household.accounts.chequing.nominal.withdrawals": 4804.59,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 11391.25,
+  "years[year=2026].nominal.netWorth.household": 44860.25,
+  "years[year=2026].nominal.personalTax": 11391.25,
+  "years[year=2026].nominal.taxSettled": 4804.59,
+  "years[year=2026].nominal.taxWithheld": 6586.66
+}

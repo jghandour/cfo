@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 13113.74,
+  "years[year=2026].household.taxes.p2.nominal.netFederalTax": 13113.74,
+  "years[year=2027].household.taxes.p1.nominal.totalTax": 750,
+  "years[year=2027].household.taxes.p2.nominal.allowableDonations": 40000,
+  "years[year=2027].household.taxes.p2.nominal.federalDonationCredit": 11570,
+  "years[year=2027].household.taxes.p2.nominal.provincial.donationCredit": 4451.78,
+  "summary.estates[nominal.personId=p1].nominal.charitableGiftsByWill": 100000,
+  "summary.estates[nominal.personId=p2].nominal.charitableGiftsByWill": 40000
+}

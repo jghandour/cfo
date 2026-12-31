@@ -1,0 +1,47 @@
+# The specifications' budgets: seconds a class at 20,000 cases (-Plong-running) on the pom's forks, the machine quiet.
+# tools/long-running.sh fails a class past its budget, or with none; `tools/long-running.sh --record <models>` writes
+# them, 1.25 times as measured and at least 10 s, when a model's cases change on purpose (docs/performance.md).
+BoundaryRegionsTest 10
+BusinessLimitAssignmentHandWorkedTest 10
+CorporateTaxComparisonTest 84
+CoupleExamplesTest 10
+CppDisabilityModelTest 10
+CppDivisionModelTest 10
+CppModelComparisonTest 51
+CppPropertiesTest 10
+CppSurvivorModelTest 10
+CreditsHandWorkedTest 10
+DividendAccountsModelTest 10
+DividendAccountsPropertiesTest 10
+HoldingCompanyReturnTest 10
+InvestmentIncomeModelTest 10
+InvestmentIncomePropertiesTest 10
+LossCarryBackModelTest 10
+LossesHandWorkedTest 10
+NetIncomeHandWorkedTest 10
+NonCapitalLossYearsHandWorkedTest 10
+OntarioCorporateTaxModelTest 10
+OntarioCorporateTaxPropertiesTest 10
+PartIHandWorkedTest 10
+PartIPropertiesTest 10
+PayableHandWorkedTest 10
+PayrollModelComparisonTest 76
+PayrollPastTheCashTest 10
+PayrollPropertiesTest 10
+PayrollYearPropertiesTest 10
+PersonalTaxComparisonTest 84
+PersonalTaxExamplesTest 10
+PersonalTaxModelCoverageTest 10
+PoliciesOnTheWindingUpHandWorkedTest 10
+ReassessmentModelTest 10
+SafeIncomePropertiesTest 10
+SelfEmploymentHandWorkedTest 10
+SelfEmploymentModelTest 10
+SpineHandWorkedTest 10
+SpinePropertiesTest 10
+SurveyCaseShrinkTest 10
+TaxationYearsHandWorkedTest 10
+UnpaidRemunerationHandWorkedTest 10
+WindUpHoldersHandWorkedTest 10
+YearEndHandWorkedTest 10
+YearEndPropertiesTest 10

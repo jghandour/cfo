@@ -1,0 +1,28 @@
+{
+  "birthDate": "1961-05-10",
+  "source": {
+    "_type": "ESTIMATE",
+    "annualAt65": 12000
+  },
+  "inflationRate": 0,
+  "asOfYear": 2026,
+  "starts": {
+    "_type": "ONE_START",
+    "firstPayment": "2026-06",
+    "scheduleUntil": "2027-12",
+    "assignment": {
+      "approved": "2027-02",
+      "spouse": {
+        "_type": "CONTRIBUTOR",
+        "birthDate": "1962-01-20",
+        "source": {
+          "_type": "ESTIMATE",
+          "annualAt65": 6000
+        },
+        "firstPayment": "2027-02"
+      },
+      "cohabitedFrom": "1990-07",
+      "livingApartFrom": "2027-06"
+    }
+  }
+}

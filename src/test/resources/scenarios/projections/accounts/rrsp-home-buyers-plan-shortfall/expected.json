@@ -1,0 +1,6 @@
+{
+  "years[year=2026].household.accounts.rrsp.nominal.withdrawals": 57142.86,
+  "years[year=2026].household.accounts.rrsp.nominal.closing": 42857.14,
+  "years[year=2026].household.taxes.p1.nominal.rrspDeduction": 0,
+  "years[year=2027].household.accounts.rrsp.nominal.personal.taxedAtDeath": 42857.14
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4058, Quick Method of Accounting for GST/HST",
+    "edition": "RC4058(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4058/quick-method-accounting-gst-hst.html",
+    "read": "2026-11-01",
+    "section": "Line 115 – Amount owing: \"Example\" (Al and Bob's Lumber Yard)"
+  },
+  "quote": "Multiply the eligible sales made in Manitoba ($9,000), including the GST, by the 0% remittance rate $ 0 Multiply the eligible sales made in Ontario ($36,000), including the HST, by the 4.4% remittance rate $ 1,584 ... Deduct 2.8% for the $9,000 eligible sales made in Manitoba (Al and Bob’s Lumber Yard would enter this amount on line 106 of its GST/HST return) $ (252) Deduct 1% for the first $30,000 of eligible sales (Al and Bob’s Lumber Yard would enter this amount on line 107 of its GST/HST return) $ (300) First quarter remittance (Al and Bob’s Lumber Yard would enter this amount on line 115 of its GST/HST return) $ 1,032",
+  "pending": "A fifth of its sales are made in Manitoba through its Ontario establishment, at the 0% rate with the 2.8% credit (Streamlined Accounting (GST/HST) Regulations s. 15(5)(a)(i)(C), 17(1) C(c)): the request takes every sale as made in its one province. The Ontario part alone ($36,000 at 4.4%, $1,584) is one quarter's return, and the response gives the year's lines, not each period's; the 1% credit on the first $30,000 counts the Manitoba sales too.",
+  "request": null,
+  "expected": [
+    {
+      "as": "$ 1,584"
+    },
+    {
+      "as": "$ (252)"
+    },
+    {
+      "as": "$ (300)"
+    },
+    {
+      "as": "$ 1,032"
+    }
+  ]
+}

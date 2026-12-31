@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.taxWithheld": 41415.52,
+  "years[year=2026].nominal.income": 162000,
+  "years[year=2026].corporations.opco.nominal.cash": 38000,
+  "years[year=2027].corporations.opco.nominal.cash": 38000,
+  "years[year=2026].corporations.opco.nominal.tax.partIVTax": 0,
+  "years[year=2027].corporations.opco.nominal.tax.partIVTax": 0,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.basicPersonal": 16452,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.canadaEmployment": 1501,
+  "years[year=2026].household.taxes.p1.nominal.provincial.healthPremium": 750,
+  "years[year=2026].household.taxes.p1.nominal.provincial.credits.basicPersonal": 12989
+}

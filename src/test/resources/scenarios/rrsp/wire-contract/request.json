@@ -1,0 +1,26 @@
+{
+  "year": 2026,
+  "province": "ON",
+  "birthDate": "1980-05-01",
+  "unusedRoom": 10000,
+  "unusedContributions": 5000,
+  "contributions": [
+    {
+      "date": "2026-02-19",
+      "amount": 1000,
+      "withdrawnWithin90Days": 400,
+      "homeBuyersPlanRepayment": 1000
+    }
+  ],
+  "homeBuyersPlan": {
+    "eligibleAmountsReceived": 30000,
+    "completionDate": "2020-10-01"
+  },
+  "withdrawals": [
+    {
+      "_type": "LIFELONG_LEARNING_PLAN",
+      "date": "2026-03-15",
+      "amount": 400
+    }
+  ]
+}

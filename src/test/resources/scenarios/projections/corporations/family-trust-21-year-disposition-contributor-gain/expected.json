@@ -1,0 +1,11 @@
+{
+  "years[year=2027].household.taxes.p1.nominal.taxableIncome": 29950,
+  "years[year=2027].household.taxes.p1.nominal.totalTax": 300,
+  "years[year=2026].corporations.opco.nominal.cash": 60000,
+  "years[year=2027].corporations.opco.nominal.cash": 60000,
+  "years[year=2026].trusts.family-trust.nominal.cash": 0,
+  "years[year=2027].trusts.family-trust.nominal.cash": 0,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 59900,
+  "summary.totals.nominal.personalTax": 300,
+  "summary.milestones[type=END_OF_PLAN].nominal.familyShares": 60000
+}

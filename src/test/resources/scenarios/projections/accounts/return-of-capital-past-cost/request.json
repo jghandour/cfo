@@ -1,0 +1,95 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 60
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": []
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0
+    },
+    {
+      "id": "fund",
+      "name": "Fund",
+      "_type": "NON_REGISTERED",
+      "distributions": "PAY_OUT",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "holding",
+            "name": "Holding",
+            "balance": 100000,
+            "adjustedCostBase": 1000,
+            "annualReturnRate": 0,
+            "yields": {
+              "returnOfCapitalRate": 0.02
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-fund",
+          "name": "Fund",
+          "_type": "NON_REGISTERED",
+          "distributions": "PAY_OUT",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "holdco-holding",
+                "name": "Holding",
+                "balance": 100000,
+                "adjustedCostBase": 1000,
+                "annualReturnRate": 0,
+                "yields": {
+                  "returnOfCapitalRate": 0.02
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

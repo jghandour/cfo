@@ -1,0 +1,12 @@
+{
+  "years[year=2026].trusts.quarterly-trust.nominal.investments": 1009164.24,
+  "years[year=2026].trusts.family-trust.nominal.balanceDueDay.dueDate": "2027-03-31",
+  "years[year=2026].trusts.family-trust.nominal.tax.federalTax": 16368.41,
+  "years[year=2026].trusts.quarterly-trust.nominal.step5.totalTax": 26317.62,
+  "years[year=2026].trusts.quarterly-trust.nominal.tax.federalTax": 16224.2,
+  "years[year=2026].trusts.quarterly-trust.nominal.tax.provincial.tax": 10093.42,
+  "years[year=2026].trusts.quarterly-trust.nominal.tax.netIncome": 49164.24,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.excess": 0,
+  "years[year=2026].trusts.quarterly-trust.nominal.step5.balanceOwingOrRefund": -13682.38,
+  "years[year=2026].trusts.family-trust.nominal.step5.instalmentsPaid": 40000
+}

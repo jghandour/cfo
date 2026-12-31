@@ -1,0 +1,80 @@
+{
+  "startDate": "2026-09-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-09-01",
+      "lifeExpectancy": 61
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "taxYearEnd": "--06-30",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "opening": {
+        "taxableIncome": 100000,
+        "federalTax": 9000,
+        "provincialTax": 3200,
+        "smallBusinessDeductionClaimed": true,
+        "taxOwing": 2000,
+        "notional": {
+          "grip": 10000,
+          "nonEligibleRdtoh": 5000,
+          "cda": 20000
+        },
+        "precedingCalendarYear": {
+          "adjustedAggregateInvestmentIncome": 0,
+          "taxableCapital": 0
+        }
+      },
+      "beforeStart": {
+        "businessIncome": 20000,
+        "expenses": 2000
+      },
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 120000
+        }
+      },
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 100000,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ]
+}

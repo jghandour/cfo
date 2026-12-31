@@ -1,0 +1,226 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1970-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 58,
+      "opening": {
+        "tfsaRoom": 100000
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "fund-sale",
+        "name": "Fund sale",
+        "amount": {
+          "_type": "FIXED",
+          "value": 60000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-12-01"
+        },
+        "fromAccountId": "fund",
+        "toAccountId": "chequing"
+      },
+      {
+        "id": "xeqt-sale",
+        "name": "XEQT sale",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-12-20"
+        },
+        "fromAccountId": "xeqt",
+        "toAccountId": "chequing"
+      },
+      {
+        "id": "veqt-sale",
+        "name": "VEQT sale",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-12-20"
+        },
+        "fromAccountId": "veqt",
+        "toAccountId": "chequing"
+      },
+      {
+        "id": "tfsa-buys",
+        "name": "TFSA buys",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-10"
+        },
+        "fromAccountId": "chequing",
+        "toAccountId": "tfsa"
+      },
+      {
+        "id": "holdco-buys",
+        "name": "HoldCo buys",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-10"
+        },
+        "fromAccountId": "holdco-chequing",
+        "toAccountId": "holdco-investments"
+      }
+    ]
+  },
+  "incomes": [],
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 20000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "xeqt",
+      "name": "XEQT account",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "xeqt-equity",
+            "name": "XEQT",
+            "balance": 1000,
+            "annualReturnRate": 0,
+            "adjustedCostBase": 1080,
+            "security": "XEQT"
+          }
+        ]
+      }
+    },
+    {
+      "id": "veqt",
+      "name": "VEQT account",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "veqt-equity",
+            "name": "VEQT",
+            "balance": 1000,
+            "annualReturnRate": 0,
+            "adjustedCostBase": 1080,
+            "security": "VEQT"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fund",
+      "name": "Fund account",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "fund-equity",
+            "name": "Fund",
+            "balance": 60000,
+            "annualReturnRate": 0,
+            "adjustedCostBase": 1746
+          }
+        ]
+      }
+    },
+    {
+      "id": "tfsa",
+      "name": "TFSA",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "tfsa-equity",
+            "name": "All-equity ETF",
+            "balance": 0,
+            "annualReturnRate": 0,
+            "security": "XEQT"
+          }
+        ]
+      }
+    }
+  ],
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 20000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "holdco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "holdco-equity",
+                "name": "All-equity ETF",
+                "balance": 0,
+                "annualReturnRate": 0,
+                "security": "VEQT",
+                "adjustedCostBase": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

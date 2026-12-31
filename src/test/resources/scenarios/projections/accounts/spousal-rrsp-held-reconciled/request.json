@@ -1,0 +1,129 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1960-01-01",
+      "retirementDate": "2025-01-01",
+      "lifeExpectancy": 69
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1962-01-01",
+      "retirementDate": "2025-01-01",
+      "lifeExpectancy": 66
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "together",
+        "name": "Before the separation",
+        "amount": {
+          "_type": "FIXED",
+          "value": 900
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-02-01"
+        },
+        "fromAccountId": "spousal"
+      },
+      {
+        "id": "apart",
+        "name": "While apart",
+        "amount": {
+          "_type": "FIXED",
+          "value": 900
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-06-01"
+        },
+        "fromAccountId": "spousal"
+      },
+      {
+        "id": "reconciled",
+        "name": "After the reconciliation",
+        "amount": {
+          "_type": "FIXED",
+          "value": 900
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-10-01"
+        },
+        "fromAccountId": "spousal"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 100000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "spousal",
+      "name": "Spousal RRSP",
+      "_type": "SPOUSAL_RRSP",
+      "ownerId": "p2",
+      "contributorId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 10000
+      },
+      "priorContributions": {
+        "2025": 2000
+      }
+    }
+  ],
+  "drawdown": {
+    "sources": [
+      {
+        "_type": "ACCOUNT",
+        "accountId": "chequing"
+      }
+    ],
+    "spousalAttribution": "AVOID"
+  },
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ],
+      "endDate": "2027-03-01"
+    },
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ],
+      "startDate": "2027-09-01"
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ]
+}

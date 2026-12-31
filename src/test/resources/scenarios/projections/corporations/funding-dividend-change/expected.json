@@ -1,0 +1,10 @@
+{
+  "years[year=2026].nominal.sharesFinalReturnTax": 0,
+  "years[year=2027].nominal.sharesFinalReturnTax": 0,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule89.capitalDividendsPayable[date=2027-01-01].capitalDividends": 40000,
+  "years[year=2027].nominal.spending": 40000,
+  "years[year=2028].nominal.spending": 40000,
+  "years[year=2027].corporations.holdco.nominal.tax.capitalDividendElections[payable=2027-01-01].dividend": 40000,
+  "years[year=2026].nominal.netWorth.corporations": 200000,
+  "years[year=2026].corporations.holdco.nominal.tax.cda.closing": 40000
+}

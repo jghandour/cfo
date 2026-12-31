@@ -1,0 +1,311 @@
+Source: https://www.canada.ca/en/revenue-agency/services/payments/payments-cra/individual-payments/income-tax-instalments.html
+Form: CRA_INCOME_TAX_INSTALMENTS
+Version: CRA web pages (successor to P110, Paying Your Income Tax by Instalments; latest page modified 2026-01-20, read 2026-12-08)
+Downloaded: 2026-12-08
+Note: This is not the official version. It is a plain-text copy of the pages' main text as the CRA publishes them on canada.ca, extracted for checking this project's instalments and sources; for the official pages, see canada.ca, which is authoritative.
+Contents: the individual income tax instalments pages (who-pays-instalments.html, options-calculate.html, due-dates.html, interest-penalty-charges.html), each under a line ##### with its file name; navigation, header and footer left out, tables' cells joined with ' | '.
+----------------------------------------------------------------------
+
+##### who-pays-instalments.html (modified 2026-01-20)
+Who has to pay
+
+You may have to pay tax by instalments if your income does not have enough tax withheld or if you are self-employed, have rental or investment income, certain pension payments, or have income from more than one job.
+
+On this page
+
+Factors to consider
+
+Receiving an instalment reminder
+
+Factors to consider
+
+There are two factors to help determine if you have to pay tax instalments:
+
+Province or territory where you live
+
+The province or territory where you live on December 31 determines your net tax owing for tax instalments.
+
+All residents (except Quebec): Option 1 of 2
+
+If your net tax owing is more than $3,000.
+
+Quebec residents: Option 2 of 2
+
+If your net tax owing is more than $1,800.
+
+Net tax owing
+
+Use the calculation chart for instalment payments for 2026 (PDF) to determine your estimated net tax owing and the total instalment amount you owe.
+
+You have to pay your income tax by instalments for 2026 if both apply:
+
+Net tax owing in 2026
+
+If your net tax owing is more than $3,000, or $1,800 for Quebec.
+
+Net tax owing in 2025 or 2024
+
+If your net tax owing in either 2025 or 2024 is also more than $3,000, or $1,800 for Quebec.
+
+If your main source of income in 2026 is from farming or fishing, you may also have to make instalment payments.
+
+Receiving an instalment reminder
+
+The Canada Revenue Agency (CRA) sends instalment reminders to people who will likely have to pay tax instalments. The reminders suggest the amount to pay and lists the calculation options.
+
+There are two instalment reminders (form INNS1) sent:
+
+February reminder is for the March and June payments
+
+August reminder is for the September and December payments
+
+You can view your instalment reminders online by going to Sign in to your CRA account.
+
+If you received an instalment reminder in 2026, but your 2026 net tax owing is $3,000 or less ($1,800 or less for Quebec), you do not have to pay tax instalments for 2026.
+
+If you received an August reminder only
+
+You can decide to reduce or stop your instalment payments for 2026 if one of the following applies:
+
+Instalments already paid this year will cover your estimated 2026 net tax owing
+
+Your 2026 net tax owing will be $3,000 or less ($1,800 or less for Quebec)
+
+If your August reminder does not mention a March or June 2026 instalment payment, select the option that applies to you:
+
+No-calculation option – Pay the amount in box 2 of your reminder for September 15 and December 15.
+
+Prior-year option – Calculate your 2025 net tax owing and add any CPP contributions payable, and any voluntary EI premiums payable. Pay 75% of the total on September 15 and 25% on December 15.
+
+Current-year option – Estimate your 2026 net tax owing and add any CPP contributions payable, and any voluntary EI premiums payable. Pay 75% of the total on September 15 and 25% on December 15.
+
+If you received an instalment reminder and are required to pay instalments, but you do not pay, you may have instalment interest and penalty charges.
+
+##### options-calculate.html (modified 2026-01-20)
+Options to calculate
+
+You have 3 options to calculate your instalment payments which could help reduce or eliminate the amounts you are required to pay.
+
+On this page
+
+Decide which option to use
+
+No-calculation option
+
+Prior-year option
+
+Current-year option
+
+Reduce or eliminate tax instalment payments
+
+Decide which option to use
+
+No-calculation option
+
+This option is best if your income, deductions, and credits stay about the same from year to year.
+
+The CRA determines the amount of your instalment payments based on the information from your latest assessed tax return. The amount for the no-calculation option will be indicated on the instalment reminders that the CRA sends you.
+
+Prior-year option
+
+This option is best if your 2026 income, deductions, and credits will be similar to your 2025 amount, but significantly different from those in 2024.
+
+You determine the amount of your instalment payments based on the information from your tax return for the 2025 tax year. Use the calculation chart for instalment payments for 2026 (PDF, 94 KB) to help you calculate your total instalment amount due.
+
+If you make your payments in full by the 2026 due dates, the CRA will not charge instalment interest or a penalty, unless your estimated instalment amounts are too low.
+
+Current-year option
+
+This option is best if your 2026 income, deductions, and credits will be significantly different from those in 2025 and 2024.
+
+You determine the amount of your instalment payments based on your estimated current year (2026):
+
+net tax owing
+
+CPP contributions payable
+
+voluntary EI premiums
+
+Use the calculation chart for instalment payments for 2026 (PDF, 94 KB) to help you calculate your total instalment amount due.
+
+If you make your payments in full by the 2026 due dates, the CRA will not charge instalment interest or a penalty, unless your estimated instalment amounts are too low.
+
+Reduce or eliminate tax instalment payments
+
+You can reduce or eliminate your instalment payments by having tax withheld or increasing the amount of tax deducted from these sources:
+
+Old age security
+
+Use Request for Voluntary Federal Income Tax Deductions (form ISP3520OAS) and send to a Service Canada office
+
+Canada Pension Plan benefits
+
+Use Request for Income Tax Deductions (form ISP3520CPP) and send to a Service Canada office
+
+Quebec Pension Plan benefits
+
+For details: Retraite Québec
+
+EI or pension benefits (employer-sponsored pension plan)
+
+Use Form TD1, 2026 Personal Tax Credits Return, and send to your employer or pension plan administrator
+
+Income tax cannot be withheld from certain types of income, such as self-employment, investment, rental income, and capital gains.
+
+Example – How to eliminate the amount of your instalment payments
+
+Hugh is a resident of Alberta and pays his tax by instalments. His net tax owing has been $3,500 for several years and he expects it will stay the same in 2026.
+
+He decides to have more tax withheld from his income in 2026. In January 2026, Hugh filled out Form TD1 to ask his pension plan administrator to withhold an extra $250 each month from his pension income.
+
+Hugh now estimates his net tax owing will be $500 for 2026. Based on his estimate, he does not have to make instalment payments in 2026 because his net tax owing will not be over $3,000 for 2026. Hugh would disregard the instalment reminders he receives for 2026.
+
+##### due-dates.html (modified 2026-01-20)
+Payment due dates
+
+Most individuals who have to pay tax instalments for 2026 are required to pay by these payment due dates:
+
+March 15
+
+June 15
+
+September 15
+
+December 15
+
+When a due date falls on a Saturday, a Sunday, or a public holiday recognized by the CRA, the CRA considers your payment to be paid on time if it is received on the next business day.
+
+If your instalment payments are late or insufficient, you may have to pay instalment interest and penalty charges.
+
+Exceptions to the quarterly due dates
+
+Farmers and fishers
+
+If your main source of income is self-employment income from farming or fishing, you only have one instalment payment due date per year.
+
+You will receive an instalment reminder in November and must make your payments in the current year by:
+
+December 31
+
+Deceased person
+
+If an individual who has to pay tax by instalments dies during the year, instalment payments due on or after the date of death do not have to be paid.
+
+##### interest-penalty-charges.html (modified 2026-01-20)
+Interest and penalty charges – Required tax instalments for individuals
+
+Instalment interest and possible penalty charges will be applied if you do not pay your required tax instalments or paid insufficient amounts.
+
+On this page
+
+Instalment interest
+
+Instalment penalty
+
+Reduce your instalment interest and penalty charges
+
+Instalment interest
+
+You will be charged instalment interest if all the following apply:
+
+You are required to pay by instalments in 2026
+
+You receive an instalment reminder in 2026 that shows an amount to pay
+
+You did not make any of your instalment payments, paid late, or paid less than what you had to pay
+
+The CRA charges instalment interest on all late or insufficient instalment payments. Instalment interest is compounded daily at the prescribed interest rate, which can change every three months.
+
+How your interest rate is calculated
+
+$A
+
+Interest on each instalment payment you should have paid
+
+Interest is calculated from the day it was due to your balance due date, based on the payment calculation option that results in the least amount of interest.
+
+−
+
+$B
+
+Interest on each instalment you paid
+
+The interest is calculated for the year starting from the date the payment was made or January 1 (whichever date is later) up to the balance due date.
+
+=
+
+$C
+
+Your charge (if more than $25)
+
+The interest you owe is the difference between A and B.
+
+Instalment penalty
+
+You may have to pay a penalty if your instalment payments are late or less than the required amount. The CRA applies this penalty only if your instalment interest charges for 2026 are more than $1,000.
+
+To calculate the penalty, the CRA determines which of the following amounts is higher.
+
+If a flat rate of $1,000 is higher: Option 1 of 2
+
+You are charged: $1,000
+
+If 25% of the interest is higher: Option 2 of 2
+
+You are charged: 25% of the instalment interest you would have paid if you had not made instalment payments for 2026
+
+The higher amount is subtracted from your actual instalment interest charges for 2026. Then the difference is divided by 2 and the result is your penalty.
+
+Example – Instalment penalty and interest
+
+For 2026, John made instalment payments that were less than what he should have paid. As a result, his actual instalment interest charge for 2026 is $2,500.
+
+If John had not made any instalment payments in 2026, his instalment interest charge would have been $3,200.
+
+To determine John’s penalty, the CRA first calculates which rate is higher:
+
+$3,200
+
+(interest if no payments were made)
+
+×
+
+25%
+
+(percentage rate)
+
+=
+
+$800
+
+(total using the 25% calculation)
+
+Since the flat rate ($1,000) is higher than the 25% calculation ($800), the CRA uses the flat rate to calculate John's penalty:
+
+$2,500
+
+(actual interest charges)
+
+−
+
+$1,000
+
+(flat rate)
+
+=
+
+$1,500
+
+(difference between actual interest and rate)
+
+Now you divide the $1,500 by 2. John's instalment penalty would be $750.
+
+Reduce your instalment interest and penalty charges
+
+You can reduce or eliminate interest and penalties if you do one of the following:
+
+overpay your next instalment payment
+
+pay your next instalment early
+
+This will allow you to earn instalment credit interest. This credit interest is not refundable and can only be used against any interest charges on insufficient or late payments for the same tax year.

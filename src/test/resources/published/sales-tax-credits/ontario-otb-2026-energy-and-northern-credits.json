@@ -1,0 +1,238 @@
+{
+  "source": {
+    "publisher": "Government of Ontario",
+    "document": "Ontario Trillium Benefit",
+    "edition": "Updated: April 27, 2026",
+    "section": "Ontario Energy and Property Tax Credit; Northern Ontario Energy Credit; Payments",
+    "url": "https://www.ontario.ca/page/ontario-trillium-benefit",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Ontario's page says $1,488 \"if you are 65 or older\"; the Taxation Act, 2007's senior is 64 at the base year's end (s. 103.4(1), 103.10(1)), CRA's sheets say 64 too: the case's senior is 70, on either.",
+    "Moves: leaving Ontario, typed as leaving Canada (the move the request has); Sudbury to London, as leaving Northern Ontario at the end of November.",
+    "The request's residence (rent, propertyTax, heldAtYearEnd, and Ontario's part, provincial: studentResidence, longTermCare, reserveEnergyCosts, northern, leftNorth, seniorHomeownersGrantForBaseYear, seniorHomeownersGrant; each the base year's) and the response's provincialBenefit (its energyAndPropertyTaxCredit, northernEnergyCredit and paid) are the engine's names for what the reference model's spec named first: a change of names, not of the source's figures.",
+    "The quote is the page's lines as read, joined; a figure's words are each in it."
+  ],
+  "cases": [
+    {
+      "quote": "You could get a maximum of: $1,307 if you are between 18 and 64 years old $1,488 if you are 65 or older $290 if you live on a reserve or in a public long-term care home $25 for the time you lived in a designated college, university or private school residence in 2025",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0,
+          "residence": {
+            "rent": 100000
+          }
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 1307,
+          "quoted": "$1,307 if you are between 18 and 64 years old"
+        }
+      ]
+    },
+    {
+      "quote": "You could get a maximum of: $1,307 if you are between 18 and 64 years old $1,488 if you are 65 or older $290 if you live on a reserve or in a public long-term care home $25 for the time you lived in a designated college, university or private school residence in 2025",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1955-01-15",
+          "netIncome": 0,
+          "residence": {
+            "propertyTax": 6000
+          }
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 1488,
+          "quoted": "$1,488 if you are 65 or older"
+        }
+      ]
+    },
+    {
+      "quote": "You could get a maximum of: $1,307 if you are between 18 and 64 years old $1,488 if you are 65 or older $290 if you live on a reserve or in a public long-term care home $25 for the time you lived in a designated college, university or private school residence in 2025",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0,
+          "residence": {
+            "provincial": {
+              "_type": "ON",
+              "longTermCare": 20000
+            }
+          }
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 290,
+          "quoted": "$290 if you live on a reserve or in a public long-term care home"
+        }
+      ]
+    },
+    {
+      "quote": "You could get a maximum of: $1,307 if you are between 18 and 64 years old $1,488 if you are 65 or older $290 if you live on a reserve or in a public long-term care home $25 for the time you lived in a designated college, university or private school residence in 2025",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0,
+          "residence": {
+            "provincial": {
+              "_type": "ON",
+              "studentResidence": true
+            }
+          }
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 25,
+          "quoted": "$25 for the time you lived in a"
+        }
+      ]
+    },
+    {
+      "quote": "If you're single, you could receive a maximum of $189. Families could receive a maximum of $290.",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0,
+          "residence": {
+            "rent": 12000,
+            "provincial": {
+              "_type": "ON",
+              "northern": true
+            }
+          }
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/northernEnergyCredit/annual",
+          "value": 189,
+          "quoted": "If you're single, you could receive a maximum of $189."
+        }
+      ]
+    },
+    {
+      "quote": "If you're single, you could receive a maximum of $189. Families could receive a maximum of $290.",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0,
+          "residence": {
+            "rent": 12000,
+            "provincial": {
+              "_type": "ON",
+              "northern": true
+            }
+          }
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/northernEnergyCredit/annual",
+          "value": 290,
+          "quoted": "Families could receive a maximum of $290."
+        }
+      ]
+    },
+    {
+      "quote": "Your eligibility also depends on where you live on the 1st of each month. For example, if you move out of Ontario on November 10, you would be eligible for the November OEPTC payment, but you wouldn't be eligible for any subsequent payments.",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0,
+          "residence": {
+            "rent": 12000
+          },
+          "leftCanada": "2026-11-10"
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/4/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 603,
+          "quoted": "you would be eligible for the November OEPTC payment",
+          "reads": "November's month, a year's worth"
+        },
+        {
+          "path": "/months/5/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 0,
+          "quoted": "you wouldn't be eligible for any subsequent payments",
+          "reads": "nothing from December"
+        }
+      ]
+    },
+    {
+      "quote": "Your eligibility also depends on where you live on the 1st of each month. For example, if you live in Sudbury on November 1 and move to London (Southern Ontario) at the end of November, you would be eligible for the November NOEC payment, but you wouldn't be eligible for any subsequent payments.",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0,
+          "residence": {
+            "rent": 12000,
+            "provincial": {
+              "_type": "ON",
+              "northern": true,
+              "leftNorth": "2026-11-30"
+            }
+          }
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/4/provincialBenefit/northernEnergyCredit/annual",
+          "value": 189,
+          "quoted": "you would be eligible for the November NOEC payment",
+          "reads": "November's month, a year's worth"
+        },
+        {
+          "path": "/months/5/provincialBenefit/northernEnergyCredit/annual",
+          "value": 0,
+          "quoted": "you wouldn't be eligible for any subsequent payments",
+          "reads": "nothing from December"
+        }
+      ]
+    },
+    {
+      "quote": "For the 2026 benefit year, if you qualify for: more than $500, you will have a choice between: monthly payments starting July 2026 or a single payment in June 2027. You get the same total amount regardless of which option you choose $500 or less, you will receive a single payment in July 2026",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0,
+          "residence": {
+            "rent": 12000
+          },
+          "leftCanada": "2026-11-10"
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/paid",
+          "value": 408.75,
+          "quoted": "$500 or less, you will receive a single payment in July 2026",
+          "reads": "July to November: the energy and property tax credit's $50.25 and the sales tax credit's $31.50 a month, $408.75 at once"
+        }
+      ]
+    }
+  ]
+}

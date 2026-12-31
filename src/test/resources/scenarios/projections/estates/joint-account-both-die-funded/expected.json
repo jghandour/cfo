@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.accounts.joint.nominal.closing": 110000,
+  "years[year=2026].household.accounts.joint.nominal.personal.gainAtDeath": 10000,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 10000,
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 5000,
+  "summary.estates[nominal.personId=p1].nominal.primaryWill": 55000,
+  "summary.estates[nominal.personId=p2].nominal.primaryWill": 55000
+}

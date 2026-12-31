@@ -1,0 +1,19 @@
+{
+  "engine": {
+    "tables": [
+      {
+        "type": "RRIF_MINIMUMS",
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "year": 2026,
+  "minimumAge": 71,
+  "minimum": {
+    "rate": 0.052632,
+    "amount": 5263.16
+  },
+  "_type": "RRIF"
+}

@@ -1,0 +1,43 @@
+{
+  "status": "verified",
+  "sources": [
+    {
+      "name": "Test",
+      "url": "https://example.com",
+      "retrieved": "2026-10-18"
+    }
+  ],
+  "notes": {
+    "general": "A test file for frozen collections."
+  },
+  "list": [100, 200],
+  "collection": [10, 20],
+  "set": ["a", "b"],
+  "sequencedSet": ["b", "a"],
+  "sortedSet": ["b", "a"],
+  "navigableSet": ["c", "a"],
+  "enumSet": ["verified", "partial"],
+  "map": {
+    "first": 10,
+    "second": 20
+  },
+  "sequencedMap": {
+    "second": 20,
+    "first": 10
+  },
+  "sortedMap": {
+    "2026": [100, 200],
+    "2025": [50]
+  },
+  "navigableMap": {
+    "2026": 300,
+    "2025": 100
+  },
+  "enumMap": {
+    "verified": 500
+  },
+  "emptyList": [],
+  "emptyMap": {},
+  "nullableList": null,
+  "nullableMap": null
+}

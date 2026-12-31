@@ -1,0 +1,8 @@
+{
+  "years[year=2026].nominal.taxWithheld": 15550.59,
+  "years[year=2026].household.income.nominal.salary": 85000,
+  "years[year=2027].household.contributionRoom.p1.nominal.rrsp.newRoom": 10300,
+  "years[year=2026].household.taxes.p1.nominal.provincial.credits.basicPersonal": 12989,
+  "years[year=2026].nominal.sharesFinalReturnTax": 0,
+  "years[year=2027].nominal.sharesFinalReturnTax": 0
+}

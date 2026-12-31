@@ -1,0 +1,39 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Province of Ontario - Canada.ca (provincial and territorial programs)",
+    "edition": "as read 2026-11-01",
+    "section": "Ontario child benefit (OCB)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/province-ontario.html",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "One child under 6 in Ontario with no adjusted family net income: the full $146.66 a month.",
+    "$146.66 is $1,760 ÷ 12 cut to the cent: a figure marked cut is the engine's nearest cent or a cent less."
+  ],
+  "quote": "OCB payments are delivered with the Canada child benefit in a single monthly payment. For July 2026 to June 2027, you may be eligible to receive up to $146.66 per month for each child under 18 years of age. If your adjusted family net income is above $26,865, you may receive a partial benefit.",
+  "request": {
+    "benefitYear": 2026,
+    "netIncome": 0,
+    "province": "ON",
+    "children": [
+      {
+        "birthDate": "2022-01-15"
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/months/0/monthly/provincialChildBenefit",
+      "value": 146.66,
+      "quoted": "up to $146.66 per month",
+      "cut": true
+    },
+    {
+      "path": "/months/11/monthly/provincialChildBenefit",
+      "value": 146.66,
+      "quoted": "up to $146.66 per month",
+      "cut": true
+    }
+  ]
+}

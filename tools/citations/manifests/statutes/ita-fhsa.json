@@ -1,0 +1,18 @@
+{
+  "act": "INCOME_TAX_ACT",
+  "area": "personal-registered-fhsa",
+  "provisions": [
+    "146.6(1) \"maximum participation period\"",
+    "146.6(6)",
+    "146.6(11)",
+    "146.6(12)",
+    "207.01(1) \"designated amount\"",
+    "207.01(1) \"excess FHSA amount\"",
+    "207.021",
+    "207.022",
+    "207.04",
+    "207.05",
+    "207.06"
+  ],
+  "pending": []
+}

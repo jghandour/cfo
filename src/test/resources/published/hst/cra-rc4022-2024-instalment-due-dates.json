@@ -1,0 +1,29 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4022, General Information for GST/HST Registrants",
+    "edition": "RC4022(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+    "read": "2026-11-01",
+    "section": "Instalment payments, Instalment due dates: \"Example\""
+  },
+  "quote": "Instalment payments are due within one month after the end of each of your fiscal quarters. Example You are an annual filer and you have a December 31 fiscal year‑end. Your net tax on your 2023 GST/HST return was $3,500 and you expect it will be at least that much for 2024. This means you have to make instalment payments throughout your 2024 fiscal year.",
+  "notes": "2024's net tax is taken as 2023's, $3,500 (the HST on $26,923.08 at 13%, $3,500.0004, to the cent), the business excluded from the quick method as in the other instalment examples.",
+  "request": {
+    "sales": 26923.08,
+    "priorNetTax": 3500,
+    "excludedBusiness": true
+  },
+  "expected": [
+    {
+      "as": "you have to make instalment payments",
+      "path": "reporting.annual.instalmentsRequired",
+      "value": true
+    },
+    {
+      "as": "within one month after the end of each of your fiscal quarters",
+      "path": "reporting.annual.instalmentDueMonthsAfterQuarter",
+      "value": 1
+    }
+  ]
+}

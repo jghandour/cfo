@@ -1,0 +1,48 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4022, General Information for GST/HST Registrants",
+    "edition": "RC4022(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+    "read": "2026-11-01",
+    "section": "Small supplier, Determining the effective date of registration for small supplier: \"Example 2\""
+  },
+  "quote": "First quarter (April 1, 2024 to June 30, 2024) $ 2,000 Second quarter (July 1, 2024 to September 30, 2024) $10,000 Third quarter (October 1, 2024 to December 31, 2024) $12,000 Fourth quarter (January 1, 2025 to March 31, 2025) $ 8,000 Total revenues for four consecutive quarters $32,000 In this case, you cease to be a small supplier at the end of the month following the fourth quarter (end of April 2025 ), since you have exceeded the $30,000 limit in the last four consecutive calendar quarters. You have to start collecting the GST/HST in May 2025.",
+  "request": {
+    "sales": 0,
+    "smallSupplier": {
+      "fromYear": 2024,
+      "fromQuarter": 2,
+      "quarters": [
+        {
+          "taxableSupplies": 2000
+        },
+        {
+          "taxableSupplies": 10000
+        },
+        {
+          "taxableSupplies": 12000
+        },
+        {
+          "taxableSupplies": 8000
+        }
+      ]
+    }
+  },
+  "expected": [
+    {
+      "as": "$32,000",
+      "path": "smallSupplier.quarters[3].lastFourQuarters"
+    },
+    {
+      "as": "you cease to be a small supplier at the end of the month following the fourth quarter",
+      "path": "smallSupplier.smallSupplier",
+      "value": true
+    },
+    {
+      "as": "May 2025",
+      "path": "smallSupplier.notSmallSupplierFrom",
+      "value": "2025-05-01"
+    }
+  ]
+}

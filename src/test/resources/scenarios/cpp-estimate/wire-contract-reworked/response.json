@@ -1,0 +1,487 @@
+{
+  "_type": "ONE_START",
+  "asOfYear": 2026,
+  "disabilities": [
+    {
+      "_type": "NONE",
+      "deemed": "2026-02",
+      "qualification": {
+        "contributedOfLastYears": 2,
+        "contributedYears": 3,
+        "countedYears": 24,
+        "qualifies": false
+      }
+    }
+  ],
+  "engine": {
+    "tables": [
+      {
+        "estimatedFrom": 2028,
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CPP",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CPP_PENSION"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "YMPE_HISTORY"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "inPay": {
+    "2052-05": 81.44,
+    "2052-09": 168.38,
+    "2053-01": 168.38
+  },
+  "pension": {
+    "_type": "EARNINGS",
+    "adjustmentFactor": 1.168,
+    "base": 59.83,
+    "firstAdditional": 9.9,
+    "firstPayment": "2052-05",
+    "mpea": 76700,
+    "nominal": {
+      "monthly": 81.44,
+      "yearly": 977.28
+    },
+    "secondAdditional": 0,
+    "startAge": 67,
+    "years": [
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "AFTER_65",
+        "months": 8,
+        "year": 2003,
+        "ympe": 26600,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "AFTER_65",
+        "months": 12,
+        "year": 2004,
+        "ympe": 40500,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "AFTER_65",
+        "months": 12,
+        "year": 2005,
+        "ympe": 41100,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 12,
+        "year": 2006,
+        "ympe": 42100,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 12,
+        "year": 2007,
+        "ympe": 43700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 12,
+        "year": 2008,
+        "ympe": 44900,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 12,
+        "year": 2009,
+        "ympe": 46300,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 12,
+        "year": 2010,
+        "ympe": 47200,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 12,
+        "year": 2011,
+        "ympe": 48300,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 0,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 12,
+        "year": 2012,
+        "ympe": 50100,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 8,
+        "earnings": 0,
+        "excluded": "DROPOUT",
+        "months": 12,
+        "year": 2013,
+        "ympe": 51100,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2014,
+        "ympe": 52500,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2015,
+        "ympe": 53600,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2016,
+        "ympe": 54900,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2017,
+        "ympe": 55300,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2018,
+        "ympe": 55900,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2019,
+        "ympe": 57400,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 30000,
+        "months": 12,
+        "year": 2020,
+        "ympe": 58700,
+        "ympeShare": 0.511073
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 30000,
+        "months": 12,
+        "year": 2021,
+        "ympe": 61600,
+        "ympeShare": 0.487013
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 30000,
+        "months": 12,
+        "year": 2022,
+        "ympe": 64900,
+        "ympeShare": 0.46225
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2023,
+        "ympe": 66600,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2024,
+        "ympe": 68500,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2025,
+        "ympe": 71300,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2026,
+        "ympe": 74600,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2027,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2028,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2029,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2030,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2031,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2032,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2033,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2034,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2035,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2036,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2037,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2038,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2039,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2040,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2041,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2042,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2043,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2044,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2045,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2046,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2047,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2048,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2049,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 4,
+        "earnings": 0,
+        "months": 4,
+        "year": 2050,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 8,
+        "earnings": 0,
+        "months": 8,
+        "year": 2050,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 12,
+        "earnings": 0,
+        "months": 12,
+        "year": 2051,
+        "ympe": 76700,
+        "ympeShare": 0
+      },
+      {
+        "countedMonths": 4,
+        "earnings": 0,
+        "months": 4,
+        "year": 2052,
+        "ympe": 25566.67,
+        "ympeShare": 0
+      }
+    ]
+  },
+  "reworked": [
+    {
+      "adjustmentFactor": 1.074773,
+      "base": 121.29,
+      "firstAdditional": 29.86,
+      "from": "2052-09",
+      "secondAdditional": 5.52
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Federal rules for capital property (Income Tax Act), read by the capital property calculator and, through capital.TrustShareLoss, the estate income tax and shares at death calculators."
+    ],
+    "estatesFirstThreeYearsFrom": "s. 112(3.2)(a)(iii) reaches a disposition in a graduated rate estate's first three taxation years for a death on or after this day, in its first taxation year before it (S.C. 2026, c. 3, s. 40(2), (4)).",
+    "capitalDividendStopLossShare": "s. 112(3.2): a trust's loss on a share is reduced by the amount, if any, by which the lesser of (i) the capital dividends (s. 83(2)) it received on the share and (ii) the loss less the taxable dividends it received on the share, exceeds, for a graduated rate estate with a share acquired on the death and disposed of in its first three taxation years (its first, for a death before August 12, 2024: S.C. 2026, c. 3, s. 40(4)), this share of the lesser of the loss and the deceased's capital gain on the share at death (para. (a)(iii)); s. 112(3.3)(a)(iii) takes the same share of the lesser of the loss and the s. 104(4) day's gain.",
+    "superficialLossPeriodDays": "s. 54 \"superficial loss\" (a), (b) and s. 40(3.4)(a), (b)(i): the 30 days before and 30 days after a disposition (s. 40(3.4)(b)(i)'s 30-day period ending at the 29th day after its start, preceded by 31 days before its start).",
+    "smallHoldingThreshold": "s. 112(3.01)(a), (3.31)(a), (3.32)(b), (3.2)(a)(ii)(C): a qualified dividend is left out only where the holder and persons not dealing at arm's length with it owned in total no more than this share of the issued shares of each class of the payer."
+  },
+  "capitalDividendStopLossShare": 0.5,
+  "estatesFirstThreeYearsFrom": "2024-08-12",
+  "superficialLossPeriodDays": 30,
+  "smallHoldingThreshold": 0.05,
+  "sources": [
+    {
+      "name": "Budget 2025 Implementation Act, No. 1, S.C. 2026, c. 3, s. 40(2), (4) (s. 112(3.2)(a)(iii)'s first three taxation years, for graduated rate estates of individuals who died on or after August 12, 2024)",
+      "url": "https://laws-lois.justice.gc.ca/eng/AnnualStatutes/2026_3/FullText.html",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "Income Tax Act, s. 112(3.01) and (3.2) (as amended by S.C. 2026, c. 3, s. 40(2)) and (3.3)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-112.html",
+      "retrieved": "2026-10-20"
+    },
+    {
+      "name": "Income Tax Act, s. 54 \"superficial loss\" and s. 40(3.4)(a), (b) (30-day period for substituted and identical property)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-54.html",
+      "retrieved": "2026-10-20"
+    }
+  ]
+}

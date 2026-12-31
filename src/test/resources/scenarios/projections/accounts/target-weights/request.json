@@ -1,0 +1,119 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1961-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 66
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "living",
+        "name": "Living",
+        "amount": {
+          "_type": "FIXED",
+          "value": 25000
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-01"
+        }
+      }
+    ],
+    "transfers": [
+      {
+        "id": "invest",
+        "name": "Invest",
+        "amount": {
+          "_type": "FIXED",
+          "value": 30000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "toAccountId": "investments"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 30000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "investments",
+      "name": "Investments",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "trading": {
+          "_type": "TARGET_WEIGHTS",
+          "weights": [
+            {
+              "investmentId": "bonds",
+              "share": 0.4
+            },
+            {
+              "investmentId": "stocks",
+              "share": 0.4
+            },
+            {
+              "investmentId": "international",
+              "share": 0.2
+            }
+          ]
+        },
+        "investments": [
+          {
+            "id": "bonds",
+            "name": "Bonds",
+            "balance": 20000,
+            "adjustedCostBase": 20000,
+            "annualReturnRate": 0
+          },
+          {
+            "id": "stocks",
+            "name": "Stocks",
+            "balance": 80000,
+            "adjustedCostBase": 40000,
+            "annualReturnRate": 0
+          },
+          {
+            "id": "international",
+            "name": "International",
+            "balance": 10000,
+            "adjustedCostBase": 10000,
+            "annualReturnRate": 0
+          },
+          {
+            "id": "legacy",
+            "name": "Legacy fund",
+            "balance": 10000,
+            "adjustedCostBase": 4000,
+            "annualReturnRate": 0
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2027].nominal.income": 4075.68,
+  "years[year=2027].trusts.family-trust.nominal.tax.taxableIncome": 1018.92,
+  "years[year=2026].nominal.income": 12080,
+  "years[year=2026].corporations.opco.nominal.tax.partIVTax": 0,
+  "years[year=2026].trusts.family-trust.nominal.tax.otherInvestmentIncome": 5100,
+  "years[year=2026].trusts.family-trust.nominal.tax.totalIncome": 15100,
+  "years[year=2026].trusts.family-trust.nominal.tax.actualDividends": 10000,
+  "summary.milestones[type=TODAY].nominal.household": 100000,
+  "years[year=2026].household.accounts.investments.nominal.withdrawals": 100000,
+  "years[year=2027].corporations.opco.nominal.tax.schedule33.deductions": 10000
+}

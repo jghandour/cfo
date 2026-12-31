@@ -1,0 +1,105 @@
+{
+  "source": {
+    "publisher": "Ontario Ministry of Finance",
+    "document": "Ontario Trillium Benefit",
+    "edition": "updated April 27, 2026",
+    "url": "https://www.ontario.ca/page/ontario-trillium-benefit",
+    "read": "2026-11-01",
+    "section": "Payments"
+  },
+  "notes": [
+    "Illustrative: the source gives the rule, so each household is typed here; the Ontario sales tax credit is the trillium benefit's only part modelled.",
+    "Single, no children: $378 − 4% × (income − $29,047). At $38,372, $5.00 a year: more than $2 and less than $10, so $10, in one payment in July 2026. At $38,472, $1.00: nothing. At $0, $378: $500 or less, all in July 2026."
+  ],
+  "cases": [
+    {
+      "quote": "For the 2026 benefit year, if you qualify for: more than $500, you will have a choice between:monthly payments starting July 2026 or a single payment in June 2027. You get the same total amount regardless of which option you choose $500 or less, you will receive a single payment in July 2026 more than $2 but less than $10, it will be increased to $10 $2 or less, you will not receive a payment View the Canada Revenue Agency benefit payment dates",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/paid",
+          "value": 378,
+          "quoted": "$500 or less, you will receive a single payment in July 2026"
+        },
+        {
+          "path": "/months/1/provincialBenefit/paid",
+          "value": 0,
+          "quoted": "a single payment in July 2026"
+        }
+      ]
+    },
+    {
+      "quote": "For the 2026 benefit year, if you qualify for: more than $500, you will have a choice between:monthly payments starting July 2026 or a single payment in June 2027. You get the same total amount regardless of which option you choose $500 or less, you will receive a single payment in July 2026 more than $2 but less than $10, it will be increased to $10 $2 or less, you will not receive a payment View the Canada Revenue Agency benefit payment dates",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/paid",
+          "value": 63,
+          "quoted": "monthly payments starting July 2026",
+          "reads": "$756 ÷ 12"
+        },
+        {
+          "path": "/months/11/provincialBenefit/paid",
+          "value": 63,
+          "quoted": "monthly payments starting July 2026",
+          "reads": "$756 ÷ 12"
+        }
+      ]
+    },
+    {
+      "quote": "For the 2026 benefit year, if you qualify for: more than $500, you will have a choice between:monthly payments starting July 2026 or a single payment in June 2027. You get the same total amount regardless of which option you choose $500 or less, you will receive a single payment in July 2026 more than $2 but less than $10, it will be increased to $10 $2 or less, you will not receive a payment View the Canada Revenue Agency benefit payment dates",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 38372
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/paid",
+          "value": 10,
+          "quoted": "more than $2 but less than $10, it will be increased to $10"
+        },
+        {
+          "path": "/paid/provincialBenefit",
+          "value": 10,
+          "quoted": "it will be increased to $10"
+        }
+      ]
+    },
+    {
+      "quote": "For the 2026 benefit year, if you qualify for: more than $500, you will have a choice between:monthly payments starting July 2026 or a single payment in June 2027. You get the same total amount regardless of which option you choose $500 or less, you will receive a single payment in July 2026 more than $2 but less than $10, it will be increased to $10 $2 or less, you will not receive a payment View the Canada Revenue Agency benefit payment dates",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 38472
+        }
+      },
+      "expected": [
+        {
+          "path": "/paid/provincialBenefit",
+          "value": 0,
+          "quoted": "$2 or less, you will not receive a payment"
+        }
+      ]
+    }
+  ]
+}

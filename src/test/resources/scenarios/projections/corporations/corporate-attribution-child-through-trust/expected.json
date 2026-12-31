@@ -1,0 +1,11 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.cdaBeforeDividends[date=2026-06-01].date": "2026-06-01",
+  "years[year=2026].household.deemedInterest.nominal.p1": 4029.45,
+  "years[year=2026].household.taxes.p1.nominal.income.interestAndInvestmentIncome": 4029.45,
+  "years[year=2026].household.taxes.p1.nominal.nonEligibleTaxableDividends": 2300,
+  "years[year=2026].household.taxes.p1.nominal.taxableDividends": 2300,
+  "years[year=2026].trusts.family-trust.nominal.tax.elections[election=T3 line 29].amount": 1000,
+  "years[year=2026].trusts.family-trust.nominal.tax.slips[name=Kid].nonEligibleDividends": 1000,
+  "years[year=2026].trusts.family-trust.nominal.tax.slips[name=Kid].taxableNonEligibleDividends": 1150,
+  "summary.milestones[type=END_OF_PLAN].nominal.familyShares": 10
+}

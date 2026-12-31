@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.cda.closing": 30000,
+  "years[year=2026].corporations.opco.nominal.activeBusinessIncome": 49229.04,
+  "years[year=2026].corporations.opco.nominal.businessIncome": 49589.04,
+  "years[year=2026].corporations.opco.nominal.householdExpenses.total": 360,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 4160,
+  "years[year=2026].household.accounts.chequing.nominal.withdrawals": 840,
+  "years[year=2026].household.spending.nominal.phone": 1200,
+  "years[year=2026].nominal.netWorth.household": 4160,
+  "years[year=2027].corporations.holdco.nominal.tax.cda.closing": 30000,
+  "years[year=2027].household.accounts.chequing.nominal.withdrawals": 1200
+}

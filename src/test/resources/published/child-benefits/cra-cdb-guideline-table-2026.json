@@ -1,0 +1,1819 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "CDB guideline table effective July 2026 – June 2027 (2025 base year)",
+    "edition": "page details 2026-06-15",
+    "section": "Child disability benefit (CDB) amounts per month for one to three eligible dependants",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/cdb-table-july-2026.html",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Columns: Adjusted family net income ($) | One eligible dependant ($/month) | Two eligible dependants ($/month) | Three eligible dependants ($/month).",
+    "\"Under $82,847\" is typed at $82,847, the income the reduction starts above (ITA s. 122.61(1) O(a)).",
+    "Each eligible dependant is a child of 6 to 17 eligible for the disability tax credit for the whole period.",
+    "Each monthly figure is the year's ÷ 12 cut to the cent ($3,411.104 ÷ 12 = $284.2587, shown as $284.25): a figure marked cut is the engine's nearest cent or a cent less."
+  ],
+  "cases": [
+    {
+      "quote": "Under $82,847 | $290.00 | $580.00 | $870.00",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 82847,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 290.0,
+          "quoted": "$290.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "Under $82,847 | $290.00 | $580.00 | $870.00",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 82847,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 580.0,
+          "quoted": "$580.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "Under $82,847 | $290.00 | $580.00 | $870.00",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 82847,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 870.0,
+          "quoted": "$870.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$85,000 | $284.25 | $569.77 | $859.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 85000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 284.25,
+          "quoted": "$284.25",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$85,000 | $284.25 | $569.77 | $859.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 85000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 569.77,
+          "quoted": "$569.77",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$85,000 | $284.25 | $569.77 | $859.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 85000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 859.77,
+          "quoted": "$859.77",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$90,000 | $270.92 | $546.02 | $836.02",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 90000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 270.92,
+          "quoted": "$270.92",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$90,000 | $270.92 | $546.02 | $836.02",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 90000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 546.02,
+          "quoted": "$546.02",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$90,000 | $270.92 | $546.02 | $836.02",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 90000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 836.02,
+          "quoted": "$836.02",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$95,000 | $257.59 | $522.27 | $812.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 95000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 257.59,
+          "quoted": "$257.59",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$95,000 | $257.59 | $522.27 | $812.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 95000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 522.27,
+          "quoted": "$522.27",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$95,000 | $257.59 | $522.27 | $812.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 95000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 812.27,
+          "quoted": "$812.27",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$100,000 | $244.25 | $498.52 | $788.52",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 100000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 244.25,
+          "quoted": "$244.25",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$100,000 | $244.25 | $498.52 | $788.52",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 100000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 498.52,
+          "quoted": "$498.52",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$100,000 | $244.25 | $498.52 | $788.52",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 100000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 788.52,
+          "quoted": "$788.52",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$105,000 | $230.92 | $474.77 | $764.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 105000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 230.92,
+          "quoted": "$230.92",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$105,000 | $230.92 | $474.77 | $764.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 105000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 474.77,
+          "quoted": "$474.77",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$105,000 | $230.92 | $474.77 | $764.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 105000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 764.77,
+          "quoted": "$764.77",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$115,000 | $204.25 | $427.27 | $717.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 115000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 204.25,
+          "quoted": "$204.25",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$115,000 | $204.25 | $427.27 | $717.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 115000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 427.27,
+          "quoted": "$427.27",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$115,000 | $204.25 | $427.27 | $717.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 115000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 717.27,
+          "quoted": "$717.27",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$125,000 | $177.59 | $379.77 | $669.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 125000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 177.59,
+          "quoted": "$177.59",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$125,000 | $177.59 | $379.77 | $669.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 125000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 379.77,
+          "quoted": "$379.77",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$125,000 | $177.59 | $379.77 | $669.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 125000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 669.77,
+          "quoted": "$669.77",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$135,000 | $150.92 | $332.27 | $622.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 135000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 150.92,
+          "quoted": "$150.92",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$135,000 | $150.92 | $332.27 | $622.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 135000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 332.27,
+          "quoted": "$332.27",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$135,000 | $150.92 | $332.27 | $622.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 135000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 622.27,
+          "quoted": "$622.27",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$145,000 | $124.25 | $284.77 | $574.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 145000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 124.25,
+          "quoted": "$124.25",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$145,000 | $124.25 | $284.77 | $574.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 145000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 284.77,
+          "quoted": "$284.77",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$145,000 | $124.25 | $284.77 | $574.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 145000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 574.77,
+          "quoted": "$574.77",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$155,000 | $97.59 | $237.27 | $527.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 155000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 97.59,
+          "quoted": "$97.59",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$155,000 | $97.59 | $237.27 | $527.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 155000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 237.27,
+          "quoted": "$237.27",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$155,000 | $97.59 | $237.27 | $527.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 155000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 527.27,
+          "quoted": "$527.27",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$165,000 | $70.92 | $189.77 | $479.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 165000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 70.92,
+          "quoted": "$70.92",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$165,000 | $70.92 | $189.77 | $479.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 165000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 189.77,
+          "quoted": "$189.77",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$165,000 | $70.92 | $189.77 | $479.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 165000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 479.77,
+          "quoted": "$479.77",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$175,000 | $44.25 | $142.27 | $432.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 175000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 44.25,
+          "quoted": "$44.25",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$175,000 | $44.25 | $142.27 | $432.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 175000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 142.27,
+          "quoted": "$142.27",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$175,000 | $44.25 | $142.27 | $432.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 175000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 432.27,
+          "quoted": "$432.27",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$185,000 | $17.591 | $94.77 | $384.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 185000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 17.59,
+          "quoted": "$17.591",
+          "cut": true,
+          "reads": "\"$17.591\", the table's other figures being to the cent: read as $17.59 (($3,480 − 3.2% × ($185,000 − $82,847)) ÷ 12 = $17.592, cut to the cent)"
+        }
+      ]
+    },
+    {
+      "quote": "$185,000 | $17.591 | $94.77 | $384.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 185000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 94.77,
+          "quoted": "$94.77",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$185,000 | $17.591 | $94.77 | $384.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 185000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 384.77,
+          "quoted": "$384.77",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$195,000 | $0.00 | $47.27 | $337.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 195000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$195,000 | $0.00 | $47.27 | $337.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 195000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 47.27,
+          "quoted": "$47.27",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$195,000 | $0.00 | $47.27 | $337.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 195000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 337.27,
+          "quoted": "$337.27",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$205,000 | $0.00 | $0.00 | $289.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 205000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$205,000 | $0.00 | $0.00 | $289.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 205000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$205,000 | $0.00 | $0.00 | $289.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 205000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 289.77,
+          "quoted": "$289.77",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$215,000 | $0.00 | $0.00 | $242.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 215000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$215,000 | $0.00 | $0.00 | $242.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 215000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$215,000 | $0.00 | $0.00 | $242.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 215000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 242.27,
+          "quoted": "$242.27",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$225,000 | $0.00 | $0.00 | $194.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 225000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$225,000 | $0.00 | $0.00 | $194.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 225000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$225,000 | $0.00 | $0.00 | $194.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 225000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 194.77,
+          "quoted": "$194.77",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$235,000 | $0.00 | $0.00 | $147.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 235000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$235,000 | $0.00 | $0.00 | $147.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 235000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$235,000 | $0.00 | $0.00 | $147.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 235000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 147.27,
+          "quoted": "$147.27",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$245,000 | $0.00 | $0.00 | $99.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 245000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$245,000 | $0.00 | $0.00 | $99.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 245000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$245,000 | $0.00 | $0.00 | $99.77",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 245000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 99.77,
+          "quoted": "$99.77",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$250,000 | $0.00 | $0.00 | $76.02",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 250000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$250,000 | $0.00 | $0.00 | $76.02",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 250000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$250,000 | $0.00 | $0.00 | $76.02",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 250000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 76.02,
+          "quoted": "$76.02",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$255,000 | $0.00 | $0.00 | $52.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 255000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$255,000 | $0.00 | $0.00 | $52.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 255000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$255,000 | $0.00 | $0.00 | $52.27",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 255000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 52.27,
+          "quoted": "$52.27",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$260,000 | $0.00 | $0.00 | $28.52",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 260000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$260,000 | $0.00 | $0.00 | $28.52",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 260000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$260,000 | $0.00 | $0.00 | $28.52",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 260000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 28.52,
+          "quoted": "$28.52",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$270,000 | $0.00 | $0.00 | $0.00",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 270000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$270,000 | $0.00 | $0.00 | $0.00",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 270000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    },
+    {
+      "quote": "$270,000 | $0.00 | $0.00 | $0.00",
+      "request": {
+        "benefitYear": 2026,
+        "netIncome": 270000,
+        "children": [
+          {
+            "birthDate": "2015-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2016-01-15",
+            "disabilityTaxCredit": true
+          },
+          {
+            "birthDate": "2017-01-15",
+            "disabilityTaxCredit": true
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/months/0/monthly/childDisabilityBenefit",
+          "value": 0.0,
+          "quoted": "$0.00",
+          "cut": true
+        }
+      ]
+    }
+  ]
+}

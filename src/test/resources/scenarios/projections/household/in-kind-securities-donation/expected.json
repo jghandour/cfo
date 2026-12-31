@@ -1,0 +1,11 @@
+{
+  "years[year=2026].household.accounts.gift-investments.nominal.closing": 0,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 300000,
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 150000,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 150000,
+  "years[year=2026].household.taxes.p1.nominal.allowableDonations": 91328.44,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 8138.96,
+  "years[year=2026].household.taxes.p1.nominal.minimumTax": 8138.96,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 12421.94,
+  "years[year=2026].nominal.netWorth.household": 287578.06
+}

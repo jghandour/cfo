@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.deemedInterest.nominal.p1": 5179.45,
+  "years[year=2026].household.taxes.p1.nominal.federalDividendTaxCredit": 207.69,
+  "years[year=2026].household.taxes.p1.nominal.income.interestAndInvestmentIncome": 5179.45,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 7479.45,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 7479.45,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2026].household.taxes.p1.nominal.unusedDividendTaxCredit": 207.69,
+  "years[year=2026].nominal.income": 2000,
+  "years[year=2026].nominal.sources.income": 2000,
+  "years[year=2027].household.taxes.p1.nominal.totalTax": 0
+}

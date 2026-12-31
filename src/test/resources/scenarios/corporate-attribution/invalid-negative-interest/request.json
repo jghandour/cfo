@@ -1,0 +1,44 @@
+{
+  "year": 2026,
+  "interestReceived": -200,
+  "loan": {
+    "advances": [
+      {
+        "date": "2025-12-31",
+        "principalAmount": 100000
+      }
+    ]
+  },
+  "periods": [
+    {
+      "startDate": "2026-01-01",
+      "endDate": "2026-12-31",
+      "prescribedRate": 0.03
+    }
+  ],
+  "dividendsOnShares": [
+    {
+      "amount": 1000,
+      "type": "NON_ELIGIBLE",
+      "deemedBySection84": false
+    }
+  ],
+  "persons": [
+    {
+      "id": "sam",
+      "birthDate": "1985-06-01",
+      "sharesOwned": [
+        {
+          "owned": 100,
+          "issued": 100
+        }
+      ],
+      "spousePeriods": [
+        {
+          "startDate": "2026-01-01",
+          "endDate": "2026-12-31"
+        }
+      ]
+    }
+  ]
+}

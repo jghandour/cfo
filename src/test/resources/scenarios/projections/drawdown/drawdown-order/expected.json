@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.accounts.savings.nominal.withdrawals": 5000,
+  "years[year=2026].household.accounts.tfsa.nominal.withdrawals": 25000,
+  "years[year=2026].household.accounts.rrsp.nominal.withdrawals": 0,
+  "years[year=2026].household.accounts.rrsp.nominal.closing": 50000,
+  "years[year=2027].household.accounts.tfsa.nominal.withdrawals": 25000,
+  "years[year=2027].funded": false,
+  "years[year=2027].nominal.shortfall": 5000,
+  "years[year=2027].household.taxes.p1.nominal.income.rrspIncome": 50000
+}

@@ -1,0 +1,176 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Statistics Canada's Consumer Price Index for Ontario, all-items (2002=100), monthly, not seasonally adjusted: Table 18-10-0004-01, vector v41691919, as published (one decimal). The cost of living index of Ontario's Guaranteed Annual Income Act s. 1.1(1) is its average over the 12 months to September 30 of the fiscal year (July to June, s. 1(1) \"fiscal year\" (c)) before the one adjusted; a month not yet published is the latest grown with the plan's prices, to publishedDecimals.",
+      "Checks against the published maximums: the averages October 2023 to September 2024, 161.742 (to three decimals), and October 2024 to September 2025, 164.775, change by 0.019 to the thousandth, $90 x 1.019 = $91.71, rounded up to $92 (s. 1.1(3), (4)): Ontario's $92 for July 2026. October 2025 to September 2026, 168.2: 0.021, July 2027's $92 x 1.021 = $93.93, $94."
+    ]
+  },
+  "publishedDecimals": 1,
+  "months": [
+    {
+      "month": "2023-10",
+      "indexFactor": 160.3
+    },
+    {
+      "month": "2023-11",
+      "indexFactor": 160.6
+    },
+    {
+      "month": "2023-12",
+      "indexFactor": 160.0
+    },
+    {
+      "month": "2024-01",
+      "indexFactor": 159.9
+    },
+    {
+      "month": "2024-02",
+      "indexFactor": 160.2
+    },
+    {
+      "month": "2024-03",
+      "indexFactor": 161.4
+    },
+    {
+      "month": "2024-04",
+      "indexFactor": 162.2
+    },
+    {
+      "month": "2024-05",
+      "indexFactor": 163.2
+    },
+    {
+      "month": "2024-06",
+      "indexFactor": 163.1
+    },
+    {
+      "month": "2024-07",
+      "indexFactor": 163.9
+    },
+    {
+      "month": "2024-08",
+      "indexFactor": 163.3
+    },
+    {
+      "month": "2024-09",
+      "indexFactor": 162.8
+    },
+    {
+      "month": "2024-10",
+      "indexFactor": 163.5
+    },
+    {
+      "month": "2024-11",
+      "indexFactor": 163.5
+    },
+    {
+      "month": "2024-12",
+      "indexFactor": 162.7
+    },
+    {
+      "month": "2025-01",
+      "indexFactor": 162.6
+    },
+    {
+      "month": "2025-02",
+      "indexFactor": 164.6
+    },
+    {
+      "month": "2025-03",
+      "indexFactor": 165.1
+    },
+    {
+      "month": "2025-04",
+      "indexFactor": 164.8
+    },
+    {
+      "month": "2025-05",
+      "indexFactor": 165.9
+    },
+    {
+      "month": "2025-06",
+      "indexFactor": 166.0
+    },
+    {
+      "month": "2025-07",
+      "indexFactor": 166.5
+    },
+    {
+      "month": "2025-08",
+      "indexFactor": 166.0
+    },
+    {
+      "month": "2025-09",
+      "indexFactor": 166.1
+    },
+    {
+      "month": "2025-10",
+      "indexFactor": 166.4
+    },
+    {
+      "month": "2025-11",
+      "indexFactor": 166.6
+    },
+    {
+      "month": "2025-12",
+      "indexFactor": 166.1
+    },
+    {
+      "month": "2026-01",
+      "indexFactor": 165.9
+    },
+    {
+      "month": "2026-02",
+      "indexFactor": 166.7
+    },
+    {
+      "month": "2026-03",
+      "indexFactor": 168.2
+    },
+    {
+      "month": "2026-04",
+      "indexFactor": 168.8
+    },
+    {
+      "month": "2026-05",
+      "indexFactor": 170.2
+    },
+    {
+      "month": "2026-06",
+      "indexFactor": 169.3
+    },
+    {
+      "month": "2026-07",
+      "indexFactor": 169.9
+    },
+    {
+      "month": "2026-08",
+      "indexFactor": 170.0
+    },
+    {
+      "month": "2026-09",
+      "indexFactor": 170.3
+    },
+    {
+      "month": "2026-10",
+      "indexFactor": 170.6
+    },
+    {
+      "month": "2026-11",
+      "indexFactor": 169.7
+    }
+  ],
+  "sources": [
+    {
+      "name": "Statistics Canada, Table 18-10-0004-01 Consumer Price Index, monthly, not seasonally adjusted: Ontario, all-items (vector v41691919), read through its Web Data Service (through November 2026, released 2026-12-14)",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Ontario Guaranteed Annual Income Act, R.S.O. 1990, c. O.17",
+      "url": "https://www.ontario.ca/laws/statute/90o17",
+      "retrieved": "2026-11-01"
+    }
+  ]
+}

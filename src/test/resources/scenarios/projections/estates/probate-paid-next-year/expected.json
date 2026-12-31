@@ -1,0 +1,9 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.primaryWill": 150000,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 1500,
+  "summary.estates[nominal.personId=p1].nominal.probate.deposited": "2027-03-31",
+  "summary.estates[nominal.personId=p1].nominal.probate.provincial.returnDue.dueDate": "2027-11-26",
+  "years[year=2026].nominal.probate": 0,
+  "years[year=2027].nominal.probate": 1500,
+  "summary.estates[nominal.personId=p2].nominal.probate.tax": 1800
+}

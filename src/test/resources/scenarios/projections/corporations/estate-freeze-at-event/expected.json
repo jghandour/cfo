@@ -1,0 +1,12 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.secondaryWill": 1090250,
+  "years[year=2026].nominal.taxOwing": 0,
+  "years[year=2026].corporations.holdco.nominal.adjustedCostBase": 1000000,
+  "summary.milestones[type=END_OF_PLAN].nominal.corporations": 1210100,
+  "summary.milestones[type=END_OF_PLAN].nominal.familyShares": 99375,
+  "years[year=2027].nominal.netWorth.corporations": 1210100,
+  "years[year=2027].corporations.holdco.nominal.cash": 100,
+  "years[year=2027].corporations.holdco.nominal.portfolio": 1210000,
+  "summary.milestones[type=TODAY].nominal.corporations": 1000000,
+  "summary.milestones[type=TODAY].nominal.combined": 1000000
+}

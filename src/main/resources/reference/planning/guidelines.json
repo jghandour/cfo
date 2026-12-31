@@ -1,0 +1,20 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "FP Canada and the Institute of Financial Planning's Projection Assumption Guidelines (2026, published April 16, 2026): the assumptions planners use for projections of 10 years or more, free of bias. Inflation 2.1%; the YMPE/MPE growth rate 3.1%, inflation + 1%; shelter (primary residence appreciation and rents) 3.1%, inflation + 1%.",
+      "Kept as the spread over inflation, so a plan's own inflation (and a simulation's path) carries them; a plan's own rate wins."
+    ],
+    "wageGrowthOverInflationRate": "YMPE/MPE growth rate: inflation + 1%. The YMPE, YAMPE, EI maximum and RRSP dollar limit follow average wages, as does a salary growing with wages.",
+    "shelterOverInflationRate": "Shelter projection considerations (primary residence appreciation and primary residence rents): inflation + 1%. A principal residence without its own growth appreciates at it, and an expense growing with shelter costs follows it."
+  },
+  "wageGrowthOverInflationRate": 0.01,
+  "shelterOverInflationRate": 0.01,
+  "sources": [
+    {
+      "name": "FP Canada - FP Canada and the Institute of Financial Planning jointly publish the 2026 Projection Assumption Guidelines (April 16, 2026)",
+      "url": "https://www.fpcanada.ca/newsdetail/fp-canada--and-the-institute-of-financial-planning-jointly-publish-the-2026-projection-assumption-guidelines-for-financial-planners",
+      "retrieved": "2026-10-21"
+    }
+  ]
+}

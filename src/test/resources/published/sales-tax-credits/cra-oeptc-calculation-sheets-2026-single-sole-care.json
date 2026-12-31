@@ -1,0 +1,43 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "2026 Ontario Energy and Property Tax Credit (OEPTC) calculation sheets",
+    "edition": "2026 benefit year (July 2026 to June 2027), page details 2026-07-30",
+    "section": "Calculation sheet for single individuals who have the sole care of at least one child",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/provincial-territorial-programs/ontario-energy-property-tax-credit-oeptc-calculation-sheets/2026-ontario-energy-property-tax-credit-calculation-sheets/2026-ontario-energy-property-tax-credit-calculation-sheet-single-individuals-sole-care-one-child.html",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Alex (1980), single with a child born 2015, $15,000 of rent for 2025, income $45,000.",
+    "The request's residence (rent, propertyTax, heldAtYearEnd, and Ontario's part, provincial: studentResidence, longTermCare, reserveEnergyCosts, northern, leftNorth, seniorHomeownersGrantForBaseYear, seniorHomeownersGrant; each the base year's) and the response's provincialBenefit (its energyAndPropertyTaxCredit, northernEnergyCredit and paid) are the engine's names for what the reference model's spec named first: a change of names, not of the source's figures.",
+    "The quote is the page's lines as read, joined; a figure's words are each in it."
+  ],
+  "cases": [
+    {
+      "quote": "Step 1 - Occupancy cost: Multiply your rent paid in Ontario for 2025 by 20%. Add your property tax paid in Ontario for 2025. Add $25.00 if you lived in a student residence. Step 2 - Energy component: Multiply the amount paid for a public or non-profit long-term care home in Ontario for 2025 by 20%. Add the amount paid for home energy costs on a reserve in Ontario for 2025. Add the result of Step 1. Subtract $25.00 if you lived in a student residence. Your energy component is D or $290.00, whichever is less. Step 3 - Property tax component: Multiply the result of Step 1 by 10%. Use A or $944.00, whichever is less. Add $73.00 to B. Your property tax component is C or the result of Step 1, whichever is less. Step 4 - Energy and property tax credit: Add the results of Step 2 and Step 3. Subtract $36,309.00 from your adjusted family net income for 2025 (if negative, the result is zero). Multiply B by 2%. Subtract C from A. Divide D by 12.",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 45000,
+          "residence": {
+            "rent": 15000
+          },
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/energyAndPropertyTaxCredit/annual",
+          "value": 489.18,
+          "quoted": "Subtract $36,309.00 from your adjusted family net income",
+          "reads": "$290 + ($300 + $73) = $663 less 2% of $8,691"
+        }
+      ]
+    }
+  ]
+}

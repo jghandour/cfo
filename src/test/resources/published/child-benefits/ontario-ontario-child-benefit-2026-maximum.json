@@ -1,0 +1,31 @@
+{
+  "source": {
+    "publisher": "Government of Ontario",
+    "document": "Ontario Child Benefit",
+    "edition": "updated 2026-06-30",
+    "section": "About the benefit; Monthly payments",
+    "url": "https://www.ontario.ca/page/ontario-child-benefit",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "One child of 6 to 17 in Ontario with no adjusted family net income, for the year from July 2026."
+  ],
+  "quote": "Low-income to moderate-income families can get up to $1,760 per child each year through the Ontario Child Benefit (OCB).",
+  "request": {
+    "benefitYear": 2026,
+    "netIncome": 0,
+    "province": "ON",
+    "children": [
+      {
+        "birthDate": "2015-01-15"
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/annual/provincialChildBenefit",
+      "value": 1760,
+      "quoted": "up to $1,760 per child each year"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "errors": [
+    {
+      "field": "unknownField",
+      "message": "is not a recognized field"
+    }
+  ],
+  "status": 400,
+  "title": "Bad Request"
+}

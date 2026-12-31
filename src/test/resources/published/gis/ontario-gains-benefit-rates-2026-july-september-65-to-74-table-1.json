@@ -1,0 +1,428 @@
+{
+  "source": {
+    "publisher": "Ontario Ministry of Finance",
+    "document": "Ontario Guaranteed Annual Income System benefit rates",
+    "edition": "July 1, 2026 to September 30, 2026, Ages 65 to 74 benefit rates (XLSX)",
+    "section": "Table 1: 65 to 74 - Single Pensioner",
+    "url": "https://data.ontario.ca/dataset/ontario-guaranteed-annual-income-system-benefit-rates",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Each case is a row: Annual Income Private (min.) (the base calendar year's income, as the GIS counts it; a couple's combined) is the request's income, the row's OAS the recipient's full monthly pension where the Act's case (c) reads it (s. 2(4)(c): 12 times the maximum pension).",
+    "Rows are picked: the first three and last two, about every twelfth, either side of where GAINS ends, and the first paying less than $2.50.",
+    "A row whose GAINS is over zero and under $2.50 is the table's; the Act pays $2.50 (s. 5(4), quoted beside it as the law's figure), which the engine is held to.",
+    "The table's GIS column is ESDC's amount for the quarter, as Ontario prints it beside GAINS."
+  ],
+  "cases": [
+    {
+      "quote": "Annual Income Private (min.) 0.00, Annual Income Private (max.) 23.99, GAINS 92.00, GIS 1123.17, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 92.00",
+          "value": 92
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 1123.17",
+          "value": 1123.17
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 24.00, Annual Income Private (max.) 47.99, GAINS 91.50, GIS 1122.17, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 24
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 91.50",
+          "value": 91.5
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 1122.17",
+          "value": 1122.17
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 48.00, Annual Income Private (max.) 71.99, GAINS 91.00, GIS 1121.17, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 48
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 91.00",
+          "value": 91
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 1121.17",
+          "value": 1121.17
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 2160.00, Annual Income Private (max.) 2183.99, GAINS 47.00, GIS 1030.17, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 2160
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 47.00",
+          "value": 47
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 1030.17",
+          "value": 1030.17
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 3648.00, Annual Income Private (max.) 3671.99, GAINS 16.00, GIS 937.17, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 3648
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 16.00",
+          "value": 16
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 937.17",
+          "value": 937.17
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 4320.00, Annual Income Private (max.) 4343.99, GAINS 2.00, GIS 895.17, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 4320
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 2.00",
+          "value": 2,
+          "law": {
+            "provision": "Ontario Guaranteed Annual Income Act, R.S.O. 1990, c. O.17, s. 5(4)",
+            "words": "Where the increment to which a beneficiary is entitled in any month is more than zero and less than $2.50, the beneficiary shall be paid an increment in the amount of $2.50 for that month.",
+            "value": 2.5
+          }
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 895.17",
+          "value": 895.17
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 4400.00, Annual Income Private (max.) 4415.99, GAINS 0.50, GIS 890.17, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 4400
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.50",
+          "value": 0.5,
+          "law": {
+            "provision": "Ontario Guaranteed Annual Income Act, R.S.O. 1990, c. O.17, s. 5(4)",
+            "words": "Where the increment to which a beneficiary is entitled in any month is more than zero and less than $2.50, the beneficiary shall be paid an increment in the amount of $2.50 for that month.",
+            "value": 2.5
+          }
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 890.17",
+          "value": 890.17
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 4416.00, Annual Income Private (max.) 4439.99, GAINS 0.00, GIS 889.17, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 4416
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 889.17",
+          "value": 889.17
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 5136.00, Annual Income Private (max.) 5159.99, GAINS 0.00, GIS 844.17, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 5136
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 844.17",
+          "value": 844.17
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 6624.00, Annual Income Private (max.) 6647.99, GAINS 0.00, GIS 751.17, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 6624
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 751.17",
+          "value": 751.17
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 8112.00, Annual Income Private (max.) 8135.99, GAINS 0.00, GIS 658.17, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 8112
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 658.17",
+          "value": 658.17
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 9600.00, Annual Income Private (max.) 9623.99, GAINS 0.00, GIS 565.17, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 9600
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 565.17",
+          "value": 565.17
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 11448.00, Annual Income Private (max.) 11471.99, GAINS 0.00, GIS 472.20, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 11448
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 472.20",
+          "value": 472.2
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 13680.00, Annual Income Private (max.) 13703.99, GAINS 0.00, GIS 379.20, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 13680
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 379.20",
+          "value": 379.2
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 15912.00, Annual Income Private (max.) 15935.99, GAINS 0.00, GIS 286.20, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 15912
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 286.20",
+          "value": 286.2
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 18144.00, Annual Income Private (max.) 18167.99, GAINS 0.00, GIS 193.20, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 18144
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 193.20",
+          "value": 193.2
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 20376.00, Annual Income Private (max.) 20399.99, GAINS 0.00, GIS 100.20, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 20376
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 100.20",
+          "value": 100.2
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 22608.00, Annual Income Private (max.) 22631.99, GAINS 0.00, GIS 7.20, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 22608
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 7.20",
+          "value": 7.2
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 22752.00, Annual Income Private (max.) 22775.99, GAINS 0.00, GIS 1.20, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 22752
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 1.20",
+          "value": 1.2
+        }
+      ]
+    },
+    {
+      "quote": "Annual Income Private (min.) 22776.00, Annual Income Private (max.) 22799.99, GAINS 0.00, GIS 0.20, OAS 751.97",
+      "request": {
+        "month": "2026-07",
+        "province": "ON",
+        "income": 22776
+      },
+      "expected": [
+        {
+          "path": "/provincialSupplement/monthly",
+          "quoted": "GAINS 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "GIS 0.20",
+          "value": 0.2
+        }
+      ]
+    }
+  ]
+}

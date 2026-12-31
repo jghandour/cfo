@@ -1,0 +1,155 @@
+{
+  "slug": "estate-property-at-death",
+  "entries": [
+    {
+      "id": "property-at-death-excluded-kinds-and-elections",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "70(5.2)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "70(5.4)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "70(6.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "70(6)(d.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "70(9)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "60.02"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "60.011"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146(8.92)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146.3(6.3)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "41"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "146(8.1)"
+        }
+      ],
+      "formLines": [
+        {
+          "form": "T4RIF",
+          "line": "20"
+        },
+        {
+          "form": "T4RIF",
+          "line": "28"
+        },
+        {
+          "form": "T4RIF",
+          "line": "30"
+        },
+        {
+          "form": "T4RIF",
+          "line": "32"
+        },
+        {
+          "form": "T4RIF",
+          "line": "36"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The request has no field for resource property and land inventory (s. 70(5.2)), a NISA (s. 70(5.4), (6.1)), a partnership interest (s. 70(6)(d.1)), farm or fishing property to a child (s. 70(9) to (9.8)), a matured RRSP's annuity, a transfer to an RDSP (s. 60.02), a lifetime benefit trust (s. 60.011), a residence's pre-1994 capital gains election (s. 40(2)(b)'s D), post-death changes in an RRSP or RRIF's value (s. 146(8.92), 146.3(6.3)), personal-use property other than a residence and listed personal property (s. 41, 46(1)), the spouse's own designations of a principal residence (s. 54 (c)(ii)(B)), a plan's benefit reaching a qualifying survivor through the estate by joint designation (ss. 146(8.1), 146.3(1)), a spouse trust's residence (s. 70(6)(b), taken as in Canada), or non-death T4RIF boxes (boxes 20, 28, 30, 32, 36). Each property is worked out as if none applied.",
+      "reason": "A household's deaths never meet them (the owner's rule: a fact the law asks becomes an input only where a plan can reach it)."
+    },
+    {
+      "id": "property-at-death-pre-1982-residence",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "40(6)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.estate.PassesAsTheLawAllows$Validator",
+      "roadmap": null,
+      "behavior": "A principal residence owned before 1982 is refused on `properties[].yearsOwned` (\"s. 40(6): a residence owned before 1982 isn't covered\").",
+      "reason": "Pre-1982 principal residence transitional rules (s. 40(6)) are outside the household's scope."
+    },
+    {
+      "id": "property-at-death-excluded-cca-classes",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "13(2)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "20(16.1)(a)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "70(5.1)"
+        },
+        {
+          "act": "INCOME_TAX_REGULATIONS",
+          "section": "1101(5b.1)"
+        },
+        {
+          "act": "INCOME_TAX_REGULATIONS",
+          "section": "1101(5p)"
+        },
+        {
+          "act": "INCOME_TAX_REGULATIONS",
+          "section": "1101(5s)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.estate.PassesAsTheLawAllows$Validator",
+      "roadmap": null,
+      "behavior": "Class 10.1, Class 14.1, and Class 54 are refused on `depreciableClasses[].classNumber`, and elected separate classes of the same number for one rental or business (Reg. 1101(5b.1), (5p), (5s)) are refused on `depreciableClasses[].classNumber`.",
+      "reason": "Passenger vehicles (Class 10.1, Class 54), goodwill (Class 14.1), and elected separate classes have special rules outside the household's scope."
+    },
+    {
+      "id": "property-at-death-planning-unwired-fields",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.estate.PropertyAtDeathCalculator$ChildOrGrandchild.financiallyDependent",
+        "com.jagsits.financial.estate.PropertyAtDeathCalculator$Property.capitalGainsWithinThreeYears",
+        "com.jagsits.financial.estate.PropertyAtDeathCalculator$Property.subjacentLandOwnedNotAtArmsLength",
+        "com.jagsits.financial.estate.PropertyAtDeathCalculator$Property.vestedIndefeasibly",
+        "com.jagsits.financial.estate.PropertyAtDeathCalculator$Spouse.age"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "In the projection, the surviving spouse is always identified by `birthDate` (the calculator derives `age`), child financial dependency is determined from prior-year net income rather than `financiallyDependent`, spousal/child property transfers vest indefeasibly (`vestedIndefeasibly` defaults true), and s. 13(21.1) standalone overrides (`capitalGainsWithinThreeYears`, `subjacentLandOwnedNotAtArmsLength`) are not exposed on plan properties. Standalone callers set every field.",
+      "reason": "The projection carries exact birth dates and prior-year net incomes, assumes indefeasible vesting on estate rollovers, and does not model standalone s. 13(21.1) prior-3-year land-gain or non-arm's-length land flags."
+    }
+  ]
+}

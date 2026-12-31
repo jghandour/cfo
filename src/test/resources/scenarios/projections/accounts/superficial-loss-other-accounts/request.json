@@ -1,0 +1,168 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 61,
+      "opening": {
+        "tfsaRoom": 100000
+      }
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 61
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "renovation",
+        "name": "Renovation",
+        "amount": {
+          "_type": "FIXED",
+          "value": 20000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "fromAccountId": "broker"
+      }
+    ],
+    "transfers": [
+      {
+        "id": "to-tfsa",
+        "name": "To the TFSA",
+        "amount": {
+          "_type": "FIXED",
+          "value": 5000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-02-15"
+        },
+        "fromAccountId": "chequing",
+        "toAccountId": "tfsa"
+      },
+      {
+        "id": "sam-buys",
+        "name": "Sam buys",
+        "amount": {
+          "_type": "FIXED",
+          "value": 3000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-20"
+        },
+        "fromAccountId": "sam-chequing",
+        "toAccountId": "sam-broker"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 10000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "sam-chequing",
+      "name": "Sam's chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p2",
+      "balance": 10000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "broker",
+      "name": "Broker",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "equity",
+            "name": "All-equity ETF",
+            "security": "XEQT",
+            "balance": 100000,
+            "annualReturnRate": 0,
+            "adjustedCostBase": 150000
+          }
+        ]
+      }
+    },
+    {
+      "id": "tfsa",
+      "name": "TFSA",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "tfsa-equity",
+            "name": "All-equity ETF",
+            "security": "XEQT",
+            "balance": 50000,
+            "annualReturnRate": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "sam-broker",
+      "name": "Sam's broker",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p2",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "sam-equity",
+            "name": "All-equity ETF",
+            "security": "XEQT",
+            "balance": 10000,
+            "annualReturnRate": 0,
+            "adjustedCostBase": 10000
+          }
+        ]
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ]
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ]
+}

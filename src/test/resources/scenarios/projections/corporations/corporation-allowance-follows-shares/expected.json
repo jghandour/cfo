@@ -1,0 +1,8 @@
+{
+  "years[year=2026].corporations.holdco.nominal.adjustedCostBase": 1000000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule33.investmentAllowance": 1100000,
+  "years[year=2026].corporations.holdco.nominal.tax.taxableIncome": 500000,
+  "years[year=2027].corporations.holdco.nominal.adjustedCostBase": 1000000,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule33.investmentAllowance": 1210000,
+  "years[year=2027].corporations.holdco.nominal.tax.taxableIncome": 500000
+}

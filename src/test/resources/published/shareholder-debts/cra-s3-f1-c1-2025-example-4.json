@@ -1,0 +1,49 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Income Tax Folio S3-F1-C1, Shareholder Loans and Debts",
+    "edition": "effective April 10, 2025 (page modified 2025-04-10)",
+    "section": "Repayments, ¶1.81, Example 4",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/folio-1-shares-shareholders-security-transactions/income-tax-folio-s3-f1-c1-shareholder-loans-debts.html",
+    "read": "2026-11-11"
+  },
+  "quote": "Example 4 The following example illustrates how repayments are applied on a first-in, first-out basis where a shareholder has more than one loan outstanding at the time of a repayment. Facts Crystal is the sole shareholder of Company D, which has a tax year that ends on December 31 each year. In Year 1, Company D loans Crystal $8,000. None of the exceptions to subsection 15(2) apply at the time the loan is made. In Year 2, Company D loans Crystal $11,000. None of the exceptions to subsection 15(2) apply at the time the Year 2 loan is made. In Year 3, Crystal repays $10,000 to Company D in respect of her outstanding loans from the company. There is no evidence that the $10,000 repayment is intended to apply to a specific loan. The $10,000 repayment in Year 3 is not part of a series of loans or other transactions or repayments. Tax consequences As there are no facts indicating how the $10,000 repayment is to be applied, $8,000 is first applied against the $8,000 loan outstanding from Year 1. The remaining $2,000 is applied against the $11,000 loan she received in Year 2. This means that at the end of Year 3, Crystal has no outstanding loan from Year 1. However, for purposes of subsection 15(2.6), Crystal has an outstanding loan amount from Year 2 calculated as: $11,000 ‑ $2,000 = $9,000. Year 1 To qualify for the exception in subsection 15(2.6), the Year 1 loan of $8,000 must have been repaid by the end of Company D’s tax year ended December 31, Year 2. Since it was not repaid by that time, the $8,000 loan amount must be included in Crystal’s income for Year 1 under subsection 15(2). Crystal must amend her personal tax return for Year 1 if she did not include $8,000 in respect of the Year 1 loan in her income when she filed her original tax return for that year. Year 2 To qualify for the exception in subsection 15(2.6), the Year 2 loan amount of $11,000 must have been repaid by the end of Company D’s tax year ended December 31, Year 3. A repayment of $2,000 of the Year 2 loan amount is considered to have been made by December 31, Year 3. As a result, the remaining outstanding loan amount of $9,000 must be included in Crystal’s Year 2 income under subsection 15(2). Crystal must amend her personal tax return for Year 2 if she did not include $9,000 in respect of the Year 2 loan in her income when she filed her original tax return for that year. Year 3 In Year 3, Crystal may be able to claim a deduction under paragraph 20(1)(j) for the $8,000 repayment of the Year 1 loan. See ¶1.76 to 1.79 for an explanation of how Crystal could claim this deduction.",
+  "notes": "Year 1 is typed as 2025, the folio's edition year; the folio dates the $10,000 repayment only \"In Year 3\", typed as June 30, 2027. The request starts on January 1, Year 3, the year the folio works: the Year 1 loan's window closed on December 31, Year 2, before the start, so it was income for Year 1 and repaying it is deducted (s. 20(1)(j)); the Year 2 loan's closes on December 31, Year 3, within the run. The $9,000 of the Year 2 loan owed at its window's close is what's included in income for Year 2.",
+  "request": {
+    "startDate": "2027-01-01",
+    "endDate": "2027-12-31",
+    "advances": [
+      {
+        "year": 2025,
+        "amount": 8000
+      },
+      {
+        "year": 2026,
+        "amount": 11000
+      }
+    ],
+    "repayments": [
+      {
+        "date": "2027-06-30",
+        "amount": 10000
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "Crystal may be able to claim a deduction under paragraph 20(1)(j) for the $8,000",
+      "path": "repayments[0].deductible",
+      "value": 8000
+    },
+    {
+      "as": "$8,000 loan amount must be included in Crystal’s income for Year 1",
+      "path": "advances[0].included",
+      "value": 8000
+    },
+    {
+      "as": "the remaining outstanding loan amount of $9,000 must be included in Crystal’s Year 2 income",
+      "path": "advances[1].included",
+      "value": 9000
+    }
+  ]
+}

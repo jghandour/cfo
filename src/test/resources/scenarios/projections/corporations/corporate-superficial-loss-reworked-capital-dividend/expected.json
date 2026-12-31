@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-xeqt.withdrawals": 10000,
+  "years[year=2026].corporations.holdco.nominal.tax.capitalDividendElections[payable=2026-12-27].excess": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.cdaBeforeDividends[date=2026-02-01].balance": 5000,
+  "years[year=2026].corporations.holdco.nominal.tax.cdaBeforeDividends[date=2026-12-20].balance": 4000,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 4000,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.excess": 0,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.total": 16452,
+  "years[year=2026].household.taxes.p1.nominal.federalCreditsAtRate": 2303.28,
+  "years[year=2026].household.taxes.p1.nominal.federalNonRefundableCredits": 2303.28,
+  "years[year=2026].household.taxes.p1.nominal.provincial.creditsAtRate": 655.94
+}

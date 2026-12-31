@@ -1,0 +1,8 @@
+{
+  "years[year=2026].funded": false,
+  "years[year=2026].household.accounts.lif.nominal.personal.minimumWithdrawal": 3333.34,
+  "years[year=2026].household.accounts.lif.nominal.personal.maximumWithdrawal": 6772.85,
+  "years[year=2026].household.accounts.lif.nominal.personal.taxedAtDeath": 93227.15,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 100000,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 21520.57
+}

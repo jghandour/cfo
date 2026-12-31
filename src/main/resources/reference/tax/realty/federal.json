@@ -1,0 +1,47 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Federal rules for real property dispositions, rentals, capital cost allowance, and change of use (Income Tax Act and Income Tax Regulations).",
+      "Personal-use property (s. 46(1)): adjusted cost base and proceeds of disposition are each deemed to be at least $1,000 (personalUseFloor).",
+      "Principal residences owned before 1982: out of scope; acquisition years start at 1982 (principalResidencesFrom).",
+      "Flipped property (ss. 12(12) to (14), S.C. 2022, c. 19, s. 2(4); S.C. 2023, c. 26, s. 4(4)): applies to dispositions on or after 2023-01-01 (flippedPropertyFrom) of a housing unit located in Canada owned for less than 365 consecutive days prior to its disposition with no s. 12(13)(b) life event (flippedPropertyDays).",
+      "Building CCA classes (Reg. 1100(1)(a), Schedule II): Class 1 at 4%, Class 3 at 5%, Class 6 at 10%.",
+      "Reaccelerated investment incentive property (Reg. 1100(2), 1104(4.01)): acquired after 2024 and available for use before 2034; A.1 is 0.5 before 2030 and nil from 2030 to 2033 (excluded from half-year rule C); non-RIIP additions take the 0.5 half-year rule."
+    ]
+  },
+  "personalUseFloor": 1000,
+  "principalResidencesFrom": 1982,
+  "flippedPropertyFrom": "2023-01-01",
+  "flippedPropertyDays": 365,
+  "class1CcaRate": 0.04,
+  "class3CcaRate": 0.05,
+  "class6CcaRate": 0.10,
+  "riipBonusFactor": 0.5,
+  "riipAcquiredFrom": 2025,
+  "riipBonusBefore": 2030,
+  "riipAvailableBefore": 2034,
+  "halfYearFactor": 0.5,
+  "sources": [
+    {
+      "name": "Income Tax Act, s. 46(1) (personal-use property $1,000 floor)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-46.html",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "name": "Income Tax Act, s. 12(13) (flipped property held less than 365 consecutive days)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-12.html",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "name": "Income Tax Regulations, s. 1100(1)(a) (Class 1, 3, and 6 CCA rates)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-1100.html",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "name": "Income Tax Regulations, s. 1100(2) and s. 1104(4.01) (RIIP and half-year CCA adjustments)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-1104.html",
+      "retrieved": "2026-12-14"
+    }
+  ]
+}

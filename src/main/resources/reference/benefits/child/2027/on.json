@@ -1,0 +1,58 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Ontario child benefit for the benefit year July 2027 to June 2028, on 2026 adjusted family net income, paid by CRA with the Canada child benefit: per child under 18, reduced by 8% of AFNI over the threshold (Ontario's data catalogue gives the rate).",
+      "The maximum is the Taxation Act, 2007's annual amount (s. 104(5), \"A\"; adjusted each July, s. 23(3.5), to the dollar, s. 23(4)). Amounts and the threshold are indexed each July (to the dollar).",
+      "unrounded: the maximum and threshold before s. 23(4)'s rounding, which July 2028's are indexed from (s. 23(3.5) J: \"the amount that would, but for subsection (4), be the amount used ... for the month that is one year before\"): July 2026's unrounded $1,759.6585141092 and $26,865.0154825826 × 1.021 (Ontario's CPI averaged over the 12 months to September 2026 over the 12 before, 168.2 over 164.775, the same 0.021 ratio T4127's January 2027 edition has for Ontario's 2027 amounts): $1,796.61 and $27,429.18, so $1,797 and $27,429 from July 2027 (CRA's and Ontario's pages for July 2027 aren't published yet; confirm against them when they are, docs/roadmap.md).",
+      "deathsDeemedAfter: s. 104(2.1) applies ITA s. 122.62(9) and (10) \"in respect of the death of a qualified dependant that occurs after 2024\" (2024, c. 20, Sched. 16, s. 5): the last day before such a death."
+    ]
+  },
+  "year": 2027,
+  "ontarioChildBenefit": {
+    "maximum": 1797,
+    "threshold": 27429,
+    "reductionRate": 0.08
+  },
+  "smallestYear": 2.01,
+  "repaymentThreshold": 2,
+  "deathsDeemedAfter": "2024-12-31",
+  "indexing": {
+    "ratioDecimals": 3,
+    "roundTo": 1,
+    "rounding": "HALF_UP"
+  },
+  "unrounded": {
+    "ontarioChildBenefit": {
+      "maximum": 1796.6113429055,
+      "threshold": 27429.1808077168
+    }
+  },
+  "sources": [
+    {
+      "name": "Taxation Act, 2007, s. 104(6.2), (8) and (9) (a year of less than $2.01 is nil, smallestYear; nothing repayable for a year of $2 or less, repaymentThreshold)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-11-11"
+    },
+    {
+      "name": "Taxation Act, 2007 (Ontario), s. 104(5) (the Ontario child benefit) and s. 23(3.5) and (4) (its amounts adjusted each July, to the dollar)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-10-27"
+    },
+    {
+      "name": "Ontario Data Catalogue - personal income tax rates (Ontario child benefit reduction rate)",
+      "url": "https://data.ontario.ca/dataset/6e252f87-6578-4929-a4f0-21b6fc0bfe4f/resource/feaa1663-1067-495a-b8ff-a6de5feeb9f5/download/personal-income-tax-rates-en.csv",
+      "retrieved": "2026-10-18"
+    },
+    {
+      "name": "Statistics Canada - Consumer Price Index, monthly, not seasonally adjusted (table 18-10-0004-01), Ontario all-items, vector 41691919 (12 months to September 2026 average 168.2 over 164.775 = 2.1%)",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "CRA T4127 Payroll Deductions Formulas, 124th edition (Jan 1, 2027), Table 8.2 (stored: forms/t4127-edition-124-2027-01.txt): Ontario's index rate for 2027, 0.021",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4127-jan/t4127-01-27e.pdf",
+      "retrieved": "2026-12-11"
+    }
+  ]
+}

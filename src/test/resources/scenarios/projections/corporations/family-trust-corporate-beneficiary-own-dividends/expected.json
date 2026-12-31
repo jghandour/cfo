@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.partIVTax": 15334,
+  "years[year=2026].corporations.holdco.nominal.tax.payments.dividendRefund": 7667,
+  "years[year=2026].corporations.opco.nominal.tax.payments.dividendRefund": 30667,
+  "years[year=2026].corporations.opco.nominal.cash": 110000,
+  "years[year=2026].corporations.opco.nominal.taxOwing": -30667,
+  "years[year=2026].trusts.family-trust.nominal.cash": 0,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 65000,
+  "years[year=2026].trusts.family-trust.nominal.tax.slips[name=HoldCo].nonEligibleDividends": 45000,
+  "years[year=2026].corporations.holdco.nominal.dividendsPaid.toPeople.nonEligible": 20000,
+  "years[year=2026].corporations.opco.nominal.dividendsPaid.toPeople.nonEligible": 90000
+}

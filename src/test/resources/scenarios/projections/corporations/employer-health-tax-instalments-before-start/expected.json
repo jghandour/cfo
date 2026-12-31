@@ -1,0 +1,10 @@
+{
+  "years[year=2027].corporations.opco.nominal.accounts.opco-chequing.opening": 2000000,
+  "years[year=2027].corporations.opco.nominal.openingCash": 2000000,
+  "years[year=2027].corporations.opco.nominal.payrollTax": 39000,
+  "years[year=2027].corporations.opco.nominal.payrollTaxInstalmentsBeforeStart": 4875,
+  "years[year=2027].household.taxes.p1.nominal.income.employmentIncome": 3000000,
+  "years[year=2027].household.taxes.p1.nominal.totalIncome": 3000000,
+  "years[year=2028].corporations.opco.nominal.tax.federal.abatement": 400000,
+  "summary.startDate": "2027-07-01"
+}

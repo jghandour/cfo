@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.cdaBeforeDividends[date=2026-03-01].balance": 8000,
+  "years[year=2026].corporations.holdco.nominal.tax.partIIITax": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule4.capital.closing": 4000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": -4000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule7.allowableCapitalLosses": 2000,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 8000,
+  "years[year=2027].corporations.holdco.nominal.tax.partIIITax": 0,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule4.capital.closing": 4000,
+  "summary.estates[nominal.personId=p1].nominal.secondaryWill": 22000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 22000
+}

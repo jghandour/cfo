@@ -1,0 +1,17 @@
+{
+  "slug": "corporate-tax-passive-income",
+  "entries": [
+    {
+      "id": "passive-income-planner-group-as-one",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Evaluates the associated group as one corporation with combined income and taxable capital, omitting tax on the passive investment income itself (constant across grind levels); use corporate-tax for per-corporation Schedule 23 allocation.",
+      "reason": "By design, the passive income planner isolates the s. 125(5.1)(b) small business limit grind impact."
+    }
+  ]
+}

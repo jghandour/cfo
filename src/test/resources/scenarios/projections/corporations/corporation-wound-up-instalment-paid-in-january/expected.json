@@ -1,0 +1,12 @@
+{
+  "years[year=2028].corporations.holdco.nominal.netAssets": 969398,
+  "years[year=2028].corporations.holdco.nominal.tax.cdaBeforeDividends[date=2028-02-29].balance": 2000,
+  "years[year=2028].corporations.holdco.nominal.tax.netTax": 30602,
+  "years[year=2028].corporations.holdco.nominal.tax.payments.balanceDue.dueDate": "2029-02-28",
+  "years[year=2028].corporations.holdco.nominal.tax.payments.instalments[dueDate=2028-12-31].dueDate": "2028-12-31",
+  "years[year=2028].corporations.holdco.nominal.tax.schedule6.shares": 122000,
+  "years[year=2028].corporations.holdco.nominal.tax.totalTax": 30602,
+  "years[year=2028].nominal.netWorth.corporations": 969398,
+  "summary.estates[nominal.personId=p1].nominal.secondaryWill": 922000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 922000
+}

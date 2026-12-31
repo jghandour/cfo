@@ -1,0 +1,38 @@
+{
+  "source": {
+    "publisher": "Ontario Ministry of Finance",
+    "document": "Estate Administration Tax",
+    "edition": "updated June 24, 2026",
+    "url": "https://www.ontario.ca/page/estate-administration-tax",
+    "read": "2026-11-04",
+    "section": "Calculating the tax"
+  },
+  "quote": "The estate value is rounded up to the nearest thousand. So, for an estate valued at $239,250, the tax rate would be calculated on $240,000. The Estate Administration Tax is calculated on the total value of the estate. For example, for an estate valued at $240,000, the tax would be calculated as follows: $0 per $1,000 for the first $50,000 of the estate $15 per $1,000 for the remaining $190,000 of the estate $240,000 - $50,000 = $190,000 $190,000 ÷ $1,000 = $190 $190 X $15 = $2,850 The total of $2,850 payable to the Minister of Finance.",
+  "notes": "The page gives the estate's value, not its assets: the request is one asset of that value passing under the will. Its two sentences are one estate ($239,250, its tax on $240,000), as the Estate Information Return's line 7 rounds it.",
+  "request": {
+    "assets": [
+      {
+        "_type": "OTHER",
+        "fairMarketValue": 239250
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$239,250",
+      "path": "valueOfEstate"
+    },
+    {
+      "as": "$240,000",
+      "path": "provincial.roundedEstateAssets"
+    },
+    {
+      "as": "$2,850",
+      "path": "tax"
+    },
+    {
+      "as": "$2,850",
+      "path": "provincial.taxPayable"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "dividends": [
+    {
+      "corporationId": "opco",
+      "excluded": true,
+      "excludedAmount": 5000,
+      "exclusion": "SPOUSE_AGED_64",
+      "taxableAmount": 5000
+    },
+    {
+      "corporationId": "opco",
+      "excluded": false,
+      "excludedAmount": 1000,
+      "exclusion": "DECEASED_SPOUSE",
+      "taxableAmount": 5000
+    }
+  ],
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "TOSI_RULES"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PRESCRIBED_RATES"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "specifiedIndividual": true,
+  "splitIncome": 4000,
+  "year": 2026
+}

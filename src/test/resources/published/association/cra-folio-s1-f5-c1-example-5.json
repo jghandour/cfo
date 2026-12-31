@@ -1,0 +1,226 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Income Tax Folio S1-F5-C1, Related Persons and Dealing at Arm's Length",
+    "edition": "S1-F5-C1 (2015-11-24)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-5-transfer-income-property-rights-third-parties/income-tax-folio-s1-f5-c1-related-persons-dealing-arms-length.html",
+    "read": "2026-11-11",
+    "section": "¶1.21, Related through a third corporation, Example 5"
+  },
+  "quote": "A and B are sisters Each of A and B has an adult child, being C and D, respectively. Each of A, B, C and D owns all of the issued shares of one corporation, ACo, BCo, CCo and DCo, respectively. In this situation, ACo and BCo are related to each other by virtue of subparagraph 251(2)(c)(ii). Also, ACo and CCo are related to each other and BCo and DCo are related to each other by virtue of subparagraph 251(2)(c)(ii). Therefore, ACo and DCo will be related to each other by virtue of subsection 251(3) because each of them is related to BCo. Similarly, BCo and CCo will be related under subsection 251(3) because each of them is related to ACo. However, since subsection 251(3) does not apply for the purposes of a subsequent application of subsection 251(3), CCo will not be related to DCo.",
+  "notes": "One class each, voting common. C and D are cousins, not related (¶1.13). Each corporation's Schedule 9 in full: no two are associated (each controlled by one person, none holding shares of another's corporation).",
+  "request": {
+    "year": 2026,
+    "individuals": [
+      {
+        "id": "a"
+      },
+      {
+        "id": "b"
+      },
+      {
+        "id": "c"
+      },
+      {
+        "id": "d"
+      }
+    ],
+    "corporations": [
+      {
+        "id": "aco",
+        "name": "ACo"
+      },
+      {
+        "id": "bco",
+        "name": "BCo"
+      },
+      {
+        "id": "cco",
+        "name": "CCo"
+      },
+      {
+        "id": "dco",
+        "name": "DCo"
+      }
+    ],
+    "periods": [
+      {
+        "startDate": "2026-01-01",
+        "relatedIndividuals": [
+          {
+            "personIds": [
+              "a",
+              "b"
+            ]
+          },
+          {
+            "personIds": [
+              "a",
+              "c"
+            ]
+          },
+          {
+            "personIds": [
+              "b",
+              "d"
+            ]
+          }
+        ],
+        "corporations": [
+          {
+            "corporationId": "aco",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "a",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          },
+          {
+            "corporationId": "bco",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "b",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          },
+          {
+            "corporationId": "cco",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "c",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          },
+          {
+            "corporationId": "dco",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "d",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "ACo and DCo will be related",
+      "path": "corporations.aco.schedule9",
+      "value": [
+        {
+          "corporationId": "bco",
+          "relationship": "RELATED",
+          "commonShares": 0,
+          "commonSharesShare": 0,
+          "preferredShares": 0,
+          "preferredSharesShare": 0
+        },
+        {
+          "corporationId": "cco",
+          "relationship": "RELATED",
+          "commonShares": 0,
+          "commonSharesShare": 0,
+          "preferredShares": 0,
+          "preferredSharesShare": 0
+        },
+        {
+          "corporationId": "dco",
+          "relationship": "RELATED",
+          "commonShares": 0,
+          "commonSharesShare": 0,
+          "preferredShares": 0,
+          "preferredSharesShare": 0
+        }
+      ]
+    },
+    {
+      "as": "CCo will not be related to DCo",
+      "path": "corporations.cco.schedule9",
+      "value": [
+        {
+          "corporationId": "aco",
+          "relationship": "RELATED",
+          "commonShares": 0,
+          "commonSharesShare": 0,
+          "preferredShares": 0,
+          "preferredSharesShare": 0
+        },
+        {
+          "corporationId": "bco",
+          "relationship": "RELATED",
+          "commonShares": 0,
+          "commonSharesShare": 0,
+          "preferredShares": 0,
+          "preferredSharesShare": 0
+        }
+      ]
+    },
+    {
+      "as": "BCo and DCo are related",
+      "path": "corporations.dco.schedule9",
+      "value": [
+        {
+          "corporationId": "aco",
+          "relationship": "RELATED",
+          "commonShares": 0,
+          "commonSharesShare": 0,
+          "preferredShares": 0,
+          "preferredSharesShare": 0
+        },
+        {
+          "corporationId": "bco",
+          "relationship": "RELATED",
+          "commonShares": 0,
+          "commonSharesShare": 0,
+          "preferredShares": 0,
+          "preferredSharesShare": 0
+        }
+      ]
+    }
+  ]
+}

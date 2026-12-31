@@ -1,0 +1,46 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "How much you can get - Canada child benefit (CCB)",
+    "edition": "page details 2026-10-22",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html",
+    "read": "2026-11-01",
+    "section": "Payments are based on your adjusted family net income (AFNI): \"You have two children in your care\", Fatima's example (second)"
+  },
+  "notes": [
+    "The page gives each child as under 6 or over 6 for the period; each is typed with a birth date that keeps it in that age group from July 2026 to June 2027.",
+    "Its monthly figure is \"about\" the annual ÷ 12: the twelfth cut to the cent ($7,683.59 ÷ 12 = $640.2991..., shown as $640.29), where the API writes it to the nearest cent; a figure marked cut is the engine's or a cent less."
+  ],
+  "quote": "Fatima has: two children under 6 an adjusted family net income of $125,000 Fatima's total reduction: $125,000 (AFNI) − $82,847 = $42,153 (income over threshold) × 5.7 % = $2,402.72 (partial reduction) + $6,022 = $8,424.72 (total reduction) Fatima's annual payment: $16,314 (maximum amount = $8,157 × 2) − $8,424.72 (total reduction) = $7,889.28 (annual payment) Fatima would receive $7,889.28 (about $657.44 per month) for the July 2026 to June 2027 period.",
+  "request": {
+    "benefitYear": 2026,
+    "netIncome": 125000,
+    "children": [
+      {
+        "birthDate": "2022-01-15"
+      },
+      {
+        "birthDate": "2022-01-15"
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/annual/canadaChildBenefit",
+      "value": 7889.28,
+      "quoted": "$7,889.28 (annual payment)"
+    },
+    {
+      "path": "/months/0/monthly/canadaChildBenefit",
+      "value": 657.44,
+      "quoted": "about $657.44 per month",
+      "cut": true
+    },
+    {
+      "path": "/months/11/monthly/canadaChildBenefit",
+      "value": 657.44,
+      "quoted": "about $657.44 per month",
+      "cut": true
+    }
+  ]
+}

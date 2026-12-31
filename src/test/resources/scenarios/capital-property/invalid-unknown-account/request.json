@@ -1,0 +1,27 @@
+{
+  "people": [
+    {
+      "id": "alex"
+    }
+  ],
+  "corporations": [],
+  "accounts": [
+    {
+      "id": "alex-cash",
+      "ownerId": "sam"
+    }
+  ],
+  "holdings": [],
+  "trades": [
+    {
+      "_type": "ACQUISITION",
+      "date": "2026-03-10",
+      "accountId": "alex-tfsa",
+      "security": "XEQT",
+      "units": 100
+    }
+  ],
+  "affiliations": [],
+  "windingUps": [],
+  "suspendedLosses": []
+}

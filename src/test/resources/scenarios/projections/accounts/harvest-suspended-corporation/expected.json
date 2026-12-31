@@ -1,0 +1,9 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-gain.adjustedCostBase": 54000,
+  "years[year=2026].corporations.holdco.nominal.harvestedGain": 4000,
+  "years[year=2026].corporations.holdco.nominal.harvestedLoss": 4000,
+  "years[year=2026].corporations.holdco.nominal.suspendedLosses": 1000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.capitalGainsOrLosses": 1000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.taxableCapitalGains": 500,
+  "years[year=2027].corporations.opco.nominal.accounts.opco-investments.adjustedCostBase": 2000
+}

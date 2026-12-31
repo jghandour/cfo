@@ -1,0 +1,149 @@
+{
+  "annual": {
+    "canadaChildBenefit": 13192.42,
+    "childDisabilityBenefit": 4930,
+    "provincialChildBenefit": 3122.53,
+    "total": 21244.95
+  },
+  "benefitYear": 2026,
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CHILD_BENEFITS",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "CHILD_BENEFITS",
+        "year": 2026
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "months": [
+    {
+      "children": 2,
+      "month": "2026-07",
+      "monthly": {
+        "canadaChildBenefit": 1147.17,
+        "childDisabilityBenefit": 290,
+        "provincialChildBenefit": 272.43,
+        "total": 1709.6
+      }
+    },
+    {
+      "children": 2,
+      "month": "2026-08",
+      "monthly": {
+        "canadaChildBenefit": 1147.16,
+        "childDisabilityBenefit": 290,
+        "provincialChildBenefit": 272.44,
+        "total": 1709.6
+      }
+    },
+    {
+      "children": 2,
+      "month": "2026-09",
+      "monthly": {
+        "canadaChildBenefit": 1147.17,
+        "childDisabilityBenefit": 290,
+        "provincialChildBenefit": 272.43,
+        "total": 1709.6
+      }
+    },
+    {
+      "children": 2,
+      "month": "2026-10",
+      "monthly": {
+        "canadaChildBenefit": 1147.17,
+        "childDisabilityBenefit": 290,
+        "provincialChildBenefit": 272.43,
+        "total": 1709.6
+      }
+    },
+    {
+      "children": 2,
+      "month": "2026-11",
+      "monthly": {
+        "canadaChildBenefit": 1147.16,
+        "childDisabilityBenefit": 290,
+        "provincialChildBenefit": 272.44,
+        "total": 1709.6
+      }
+    },
+    {
+      "children": 2,
+      "month": "2026-12",
+      "monthly": {
+        "canadaChildBenefit": 1147.17,
+        "childDisabilityBenefit": 290,
+        "provincialChildBenefit": 272.43,
+        "total": 1709.6
+      }
+    },
+    {
+      "children": 2,
+      "month": "2027-01",
+      "monthly": {
+        "canadaChildBenefit": 1147.17,
+        "childDisabilityBenefit": 580,
+        "provincialChildBenefit": 272.43,
+        "total": 1999.6
+      }
+    },
+    {
+      "children": 2,
+      "month": "2027-02",
+      "monthly": {
+        "canadaChildBenefit": 1147.16,
+        "childDisabilityBenefit": 580,
+        "provincialChildBenefit": 272.44,
+        "total": 1999.6
+      }
+    },
+    {
+      "children": 2,
+      "month": "2027-03",
+      "monthly": {
+        "canadaChildBenefit": 1147.17,
+        "childDisabilityBenefit": 580,
+        "provincialChildBenefit": 272.43,
+        "total": 1999.6
+      }
+    },
+    {
+      "children": 2,
+      "month": "2027-04",
+      "monthly": {
+        "canadaChildBenefit": 1147.17,
+        "childDisabilityBenefit": 580,
+        "provincialChildBenefit": 272.43,
+        "total": 1999.6
+      }
+    },
+    {
+      "children": 2,
+      "month": "2027-05",
+      "monthly": {
+        "canadaChildBenefit": 1147.16,
+        "childDisabilityBenefit": 580,
+        "provincialChildBenefit": 272.44,
+        "total": 1999.6
+      }
+    },
+    {
+      "children": 1,
+      "month": "2027-06",
+      "monthly": {
+        "canadaChildBenefit": 573.59,
+        "childDisabilityBenefit": 290,
+        "provincialChildBenefit": 125.76,
+        "total": 989.35
+      }
+    }
+  ],
+  "province": "ON"
+}

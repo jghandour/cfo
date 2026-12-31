@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 13113.74,
+  "years[year=2026].household.taxes.p1.nominal.provincial.total": 6722.75,
+  "years[year=2027].corporations.holdco.nominal.tax.cda.closing": 40000,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 60000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 60000
+}

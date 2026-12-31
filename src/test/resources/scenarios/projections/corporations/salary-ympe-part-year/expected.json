@@ -1,0 +1,10 @@
+{
+  "years[year=2026].nominal.payrollDeductions": 5353.52,
+  "years[year=2026].nominal.taxOwing": -7263.41,
+  "years[year=2026].nominal.taxWithheld": 19854.22,
+  "years[year=2027].nominal.taxSettled": -7263.41,
+  "years[year=2026].household.income.nominal.salary": 74600,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 12590.81,
+  "years[year=2026].nominal.accountBalances": 49392.26,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.eiPremiums": 1123.07
+}

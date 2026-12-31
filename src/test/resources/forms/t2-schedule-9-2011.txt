@@ -1,0 +1,66 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2sch9/t2sch9-11e.pdf
+Form: T2_SCHEDULE_9
+Version: T2 SCH 9 (11)
+Downloaded: 2026-11-07
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+Year
+Note 1: Enter "NR" if the corporation is not registered or does not have a business number.
+Note 2: Enter the code number of the relationship that applies from the following order: 2 - Subsidiary 3 - Associated 4 - Related but not associated
+RELATED AND ASSOCIATED CORPORATIONS 
+(2011 and later tax years)
+Complete this schedule if the corporation is related to or associated with at least one other corporation.
+Month
+Tax year endName of corporation Business number
+Day
+Name Country of residence 
+(other than Canada) 
+Number of 
+common
+shares you 
+own
+% of 
+common
+shares you 
+own
+Number of 
+preferred
+shares you 
+own
+% of 
+preferred
+shares you 
+own
+Book value of 
+capital stock 
+Business number
+ (see note 1) 
+Relationship
+code
+(see note 2) 
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+SCHEDULE 9 
+Code 1101
+T2 SCH 9 (11) (Vous pouvez obtenir ce formulaire en français à www.arc.gc.ca/formulaires ou au 1-800-959-3376.)
+100 200 300 400 500 550 600 650 700
+1 - Parent
+For more information, see the T2 Corporation Income Tax Guide.
+/L50539
+/L50539
+

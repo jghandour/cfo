@@ -1,0 +1,105 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "T4012 T2 Corporation – Income Tax Guide",
+    "edition": "T4012(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-2-page-2-t2-return.html",
+    "read": "2026-11-11",
+    "section": "Chapter 2, Schedule 9, Related and Associated Corporations: When is a corporation associated? Condition 3"
+  },
+  "quote": "Billy owns 100% of the issued share capital of Corp AB. He also owns 25% of the class A shares (other than shares of a specified class) of Corp CD, whose controlling shareholder is Billy's brother. Corps AB and CD are associated.",
+  "notes": "Corp CD's only class is its class A, voting common; the brother's holding isn't given: 75%, which makes him its controlling shareholder. s. 256(1)(c).",
+  "request": {
+    "year": 2026,
+    "individuals": [
+      {
+        "id": "billy"
+      },
+      {
+        "id": "billys-brother"
+      }
+    ],
+    "corporations": [
+      {
+        "id": "ab",
+        "name": "Corp AB"
+      },
+      {
+        "id": "cd",
+        "name": "Corp CD"
+      }
+    ],
+    "periods": [
+      {
+        "startDate": "2026-01-01",
+        "relatedIndividuals": [
+          {
+            "personIds": [
+              "billy",
+              "billys-brother"
+            ]
+          }
+        ],
+        "corporations": [
+          {
+            "corporationId": "ab",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "billy",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          },
+          {
+            "corporationId": "cd",
+            "shareClasses": [
+              {
+                "id": "class-a",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "billy",
+                "shareClassId": "class-a",
+                "shares": 25
+              },
+              {
+                "holderId": "billys-brother",
+                "shareClassId": "class-a",
+                "shares": 75
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "Corps AB and CD are associated",
+      "path": "associatedGroups",
+      "value": [
+        {
+          "corporationIds": [
+            "ab",
+            "cd"
+          ]
+        }
+      ]
+    }
+  ]
+}

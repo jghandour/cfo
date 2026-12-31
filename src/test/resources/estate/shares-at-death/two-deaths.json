@@ -1,0 +1,45 @@
+{
+  "year": 2026,
+  "finalReturns": {
+    "people": [
+      {
+        "dateOfDeath": "2026-06-15",
+        "id": "p1",
+        "name": "Alex",
+        "age": 80,
+        "supportsSpouse": true
+      },
+      {
+        "dateOfDeath": "2026-09-15",
+        "id": "p2",
+        "name": "Sam",
+        "age": 78,
+        "supportsSpouse": true
+      }
+    ]
+  },
+  "corporations": [
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "windUp": {
+        "cash": 100000,
+        "paidUpCapital": 100
+      }
+    }
+  ],
+  "holdings": [
+    {
+      "holderId": "p1",
+      "corporationId": "holdco",
+      "payoutShare": 0.5,
+      "sharesAdjustedCostBase": 50
+    },
+    {
+      "holderId": "p2",
+      "corporationId": "holdco",
+      "payoutShare": 0.5,
+      "sharesAdjustedCostBase": 50
+    }
+  ]
+}

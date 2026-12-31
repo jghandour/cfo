@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "incomes[0].dividendType",
+      "message": "is not a recognized field"
+    }
+  ]
+}

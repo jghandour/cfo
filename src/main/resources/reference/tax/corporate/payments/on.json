@@ -1,0 +1,28 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "No Ontario instalments are needed if the corporation's taxes payable under the Taxation Act, 2007 for the year (before specified future tax consequences) or its first instalment base for the year is not more than $3,000 (s. 116(5)), tested apart from the federal tax. Ontario's corporate tax is administered by CRA and paid with the federal instalments."
+    ]
+  },
+  "instalments": {
+    "threshold": 3000,
+    "penalty": {
+      "rate": 0.50,
+      "threshold": 1000,
+      "noInstalmentInterestShare": 0.25
+    }
+  },
+  "sources": [
+    {
+      "name": "Taxation Act, 2007, S.O. 2007, c. 11, Sched. A, s. 116(5)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "Taxation Act, 2007, S.O. 2007, c. 11, Sched. A, ss. 117(1), 118, 119, 122 (instalment interest, daily compounding, collection-agreement method, and instalment penalty)",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-12-26"
+    }
+  ]
+}

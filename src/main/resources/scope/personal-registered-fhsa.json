@@ -1,0 +1,86 @@
+{
+  "slug": "personal-registered-fhsa",
+  "entries": [
+    {
+      "id": "fhsa-prohibited-and-non-qualified-investments",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "207.04" }
+      ],
+      "formLines": [
+        { "form": "RC728", "line": "Part B line 1" },
+        { "form": "RC728", "line": "Part B line 3" },
+        { "form": "RC728", "line": "Part C line 1" },
+        { "form": "RC728", "line": "Part C line 3" }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses non-qualified or prohibited investments; RC728 Parts B and C are omitted.",
+      "reason": "Household plans hold only qualified, non-prohibited investments inside FHSAs."
+    },
+    {
+      "id": "fhsa-advantages-tax",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "207.05" }
+      ],
+      "formLines": [
+        { "form": "RC728", "line": "Part D line 1" },
+        { "form": "RC728", "line": "Part D line 3" }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses advantages; RC728 Part D is omitted.",
+      "reason": "Household plans do not enter into swap transactions or advantage schemes."
+    },
+    {
+      "id": "fhsa-minister-waiver",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "207.06" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses discretionary Ministerial waiver under s. 207.06 or s. 207.01(1) \"excess FHSA amount\" (b); statutory excess tax applies in full.",
+      "reason": "Discretionary CRA relief cannot be predicted in a deterministic calculator or plan."
+    },
+    {
+      "id": "fhsa-property-used-as-loan-security",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "146.6(11)" },
+        { "act": "INCOME_TAX_ACT", "section": "146.6(12)" }
+      ],
+      "formLines": [
+        { "form": "T4FHSA", "line": "28" }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses FHSA property pledged as security for a loan; T4FHSA box 28 is omitted.",
+      "reason": "Household plans do not pledge FHSA assets as collateral for loans."
+    },
+    {
+      "id": "fhsa-successor-holder-deemed-contribution",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        { "act": "INCOME_TAX_ACT", "section": "207.022" }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses a deceased holder's excess FHSA amount deemed contributed by a successor holder; the calculator stops the deceased holder's excess tax after the month of death.",
+      "reason": "Household plans do not carry an excess FHSA into death for a successor holder."
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1954-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 73
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1954-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 73
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "march",
+        "name": "March",
+        "amount": {
+          "_type": "FIXED",
+          "value": 6000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-02"
+        },
+        "fromAccountId": "rrif"
+      },
+      {
+        "id": "september",
+        "name": "September",
+        "amount": {
+          "_type": "FIXED",
+          "value": 3000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-09-01"
+        },
+        "fromAccountId": "rrif"
+      }
+    ],
+    "transfers": [
+      {
+        "id": "spousal-to-own",
+        "name": "Spousal RRIF to Sam's RRIF",
+        "amount": {
+          "_type": "BALANCE"
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-06-01"
+        },
+        "fromAccountId": "spousal",
+        "toAccountId": "rrif"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 50000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "rrif",
+      "name": "Sam's RRIF",
+      "_type": "RRSP",
+      "ownerId": "p2",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 100000
+      }
+    },
+    {
+      "id": "spousal",
+      "name": "Spousal RRIF",
+      "_type": "SPOUSAL_RRSP",
+      "ownerId": "p2",
+      "contributorId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 20000
+      },
+      "priorContributions": {
+        "2025": 8000
+      }
+    }
+  ],
+  "drawdown": {
+    "sources": [
+      {
+        "_type": "ACCOUNT",
+        "accountId": "chequing"
+      }
+    ],
+    "spousalAttribution": "ALLOW",
+    "conversions": [
+      {
+        "_type": "RRIF",
+        "accountId": "rrif",
+        "converts": {
+          "_type": "DATE",
+          "date": "2025-06-01"
+        }
+      },
+      {
+        "_type": "RRIF",
+        "accountId": "spousal",
+        "converts": {
+          "_type": "DATE",
+          "date": "2025-06-01"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Lifetime RESP contribution limit is $50,000 per beneficiary (ITA s. 204.9(1) 'RESP lifetime limit'); no annual contribution limit since 2007.",
+      "Basic CESG: 20% of annual contributions, accruing $500/year of grant room up to the year the beneficiary turns 17 (CESA s. 5(2), (3)); maximum $1,000/year when carryforward room is available, $7,200 lifetime cap including Additional CESG (CESA s. 5(10)).",
+      "Age 16/17 eligibility (CESR s. 4(1)(c)): a beneficiary turning 16 or 17 in the year qualifies for CESG only if before the year they turned 16 either at least $2,000 was contributed (and not withdrawn) or at least $100/year was contributed in any 4 prior years.",
+      "Additional CESG (CESA s. 5(4)): +20% (up to $100/year) on the first $500 of annual contributions when adjusted family income <= first federal bracket threshold, or +10% (up to $50/year) between first and second thresholds; counts toward the $7,200 lifetime CESG cap.",
+      "Canada Learning Bond, more than three qualified dependants (CESA s. 6(2)(a)(i)(B), (2.1)): adjusted income less than A + [(B + C + (D × E))/Y], A = F − (B/0.122), F the first threshold, E the dependants in excess of two, Y 0.333 (clbFormula's bDivisor and y; not adjusted). B, C and D are $2,308.27, $2,041.94 and $1,942.55 as enacted, adjusted as ITA s. 117.1 sets out for each year after 2016 (s. 6(2.2)): each year's from the year before's before rounding × the year's indexation factor (the brackets' and the TFSA limit's: 1.4, 1.5, 2.2, 1.9, 1.0, 2.4, 6.3, 4.7, 2.7 and 2.0% for 2017 to 2026), rounded to the dollar (s. 117.1(3)); a benefit year uses those of the year it begins in (s. 6(2.3)). They reproduce ESDC's published thresholds for July 2025 to June 2026 (four dependants less than $64,733, five less than $72,123; the formula gives $64,732.92 and $72,123.31, which the Act doesn't round). 2022's, $2,559, $2,264 and $2,153, the first year stored (the July 2022 benefit year's, the first of a beneficiary born from January to May 2023), reproduce ESDC's notice #948 for July 2022 to June 2023 to the dollar below (four less than $56,636, five less than $63,101; the formula gives $56,636.00 and $63,101.47); its first and second thresholds, $50,197 and $100,392, are ESDC notice #1020's for 2022.",
+      "The first and second thresholds (CESA s. 2(1)) are ITA s. 117(2)(a) and (b)'s amounts as adjusted, the federal brackets (reference/tax/personal); 2026's first unrounded is the brackets' $58,522.50. Years after the last published are indexed as s. 117.1 does, from the amounts before rounding (indexing).",
+      "Canada Learning Bond (CESA s. 6): $500 for the first eligible benefit year (+ optional $25 admin fee under CESR s. 15) and $100 for each subsequent eligible benefit year up to $2,000 lifetime for beneficiaries born in 2004 or later while less than 15 years of age on June 1 (the beginning of the month immediately before the July 1–June 30 benefit year — so a child turning 15 on June 2–30 still qualifies for the following July 1 benefit year, while one born on or before June 1 does not; or, for the first benefit year, born during it or that June; application while under age 21) whose family income is at or below the threshold.",
+      "EAP limits (ITA s. 146.1(2)(g.1)(ii)): a full-time student's payments in the 12-month period ending at a payment at most twelveMonthLimit until they have been enrolled 13 consecutive weeks in it ((A)(II)); a part-time student's in the 13-week period ending at it at most thirteenWeekLimit ((B)); each or a greater amount the Minister approves in writing. eapLimits holds the figures from each one's first day, each payment tested with those of its own day (the paragraph as it reads when the payment is made): $5,000 and $2,500 for the 2007 and subsequent taxation years (S.C. 2007, c. 29, s. 18(4), (8): from January 1, 2007, before any year the calculator takes), $8,000 and $4,000 from March 28, 2023 (S.C. 2023, c. 26, s. 39(2), (3), deemed in force on that day by s. 39(4)). The response's planLimits give those in force at the year's end. EAPs are apportioned across CLB, CESG (capped at $7,200 lifetime per beneficiary), provincial grants and accumulated income under CESR s. 10.",
+      "Accumulated income payments (ITA s. 146.1(2)(d.1)(iii)(A)): permitted after the aipYearsAfterOpening-th (9th) year following the year the plan was entered into, each beneficiary having attained aipMinAge (21) before the payment and not eligible for an EAP; or in the year the plan must be terminated ((B), terminationYears).",
+      "Excess contribution tax (ITA s. 204.91, Form T1E-OVP): 1% per month on the subscriber's share of excess contributions above $50,000 at month end; withdrawing excess stops future monthly tax but does not restore lifetime contribution room.",
+      "Accumulated Income Payment additional tax (ITA s. 204.94, Form T1172): 20% (60% federal factor in Quebec -> 12% federal) on AIPs not rolled over to an eligible subscriber's or spouse's RRSP (lifetime RRSP rollover cap $50,000)."
+    ]
+  },
+  "rules": {
+    "lifetimeContributionLimit": 50000,
+    "basicCesgRate": 0.20,
+    "annualBasicCesgRoom": 500,
+    "annualBasicCesgMax": 1000,
+    "lifetimeCesgMax": 7200,
+    "cesgMaxAgeAtPrevYearEnd": 16,
+    "age16And17Ages": [16, 17],
+    "age16And17MinCumulative": 2000,
+    "age16And17MinAnnual": 100,
+    "age16And17MinYears": 4,
+    "additionalCesgTier1Rate": 0.20,
+    "additionalCesgTier1Max": 100,
+    "additionalCesgTier2Rate": 0.10,
+    "additionalCesgTier2Max": 50,
+    "clbFirstYearAmount": 500,
+    "clbSubsequentYearAmount": 100,
+    "clbLifetimeMax": 2000,
+    "clbMaxAgeAtBenefitYearStart": 14,
+    "clbMaxApplicationAge": 20,
+    "clbFirstEligibleBirthYear": 2004,
+    "clbAdminFee": 25,
+    "eapLimits": [
+      {"from": "2007-01-01", "twelveMonthLimit": 5000, "thirteenWeekLimit": 2500},
+      {"from": "2023-03-28", "twelveMonthLimit": 8000, "thirteenWeekLimit": 4000}
+    ],
+    "eapSpecifiedProgramMinAge": 16,
+    "overContributionTaxPerMonthRate": 0.01,
+    "noGrantRepaymentExcessCap": 4000,
+    "aipAdditionalTaxRate": 0.20,
+    "aipRrspRolloverLifetimeMax": 50000,
+    "aipYearsAfterOpening": 9,
+    "aipMinAge": 21,
+    "contributionPeriodYears": 31,
+    "terminationYears": 35,
+    "specifiedPlanContributionPeriodYears": 35,
+    "specifiedPlanTerminationYears": 40,
+    "clbFormula": {
+      "bDivisor": 0.122,
+      "y": 0.333
+    },
+    "indexing": {
+      "ratioDecimals": 3,
+      "roundTo": 1,
+      "rounding": "HALF_UP"
+    }
+  },
+  "thresholdsByYear": {
+    "2022": {
+      "firstThreshold": 50197,
+      "secondThreshold": 100392,
+      "clbFormula": {
+        "b": 2559,
+        "c": 2264,
+        "d": 2153
+      },
+      "unrounded": {
+        "clbFormula": {
+          "b": 2558.8039629888,
+          "c": 2263.5671581684,
+          "d": 2153.3896113989
+        }
+      }
+    },
+    "2023": {
+      "firstThreshold": 53359,
+      "secondThreshold": 106717,
+      "clbFormula": {
+        "b": 2720,
+        "c": 2406,
+        "d": 2289
+      },
+      "unrounded": {
+        "clbFormula": {
+          "b": 2720.0086126571,
+          "c": 2406.1718891330,
+          "d": 2289.0531569171
+        }
+      }
+    },
+    "2024": {
+      "firstThreshold": 55867,
+      "secondThreshold": 111733,
+      "clbFormula": {
+        "b": 2848,
+        "c": 2519,
+        "d": 2397
+      },
+      "unrounded": {
+        "clbFormula": {
+          "b": 2847.8490174519,
+          "c": 2519.2619679222,
+          "d": 2396.6386552922
+        }
+      }
+    },
+    "2025": {
+      "firstThreshold": 57375,
+      "secondThreshold": 114750,
+      "clbFormula": {
+        "b": 2925,
+        "c": 2587,
+        "d": 2461
+      },
+      "unrounded": {
+        "clbFormula": {
+          "b": 2924.7409409231,
+          "c": 2587.2820410561,
+          "d": 2461.3478989851
+        }
+      }
+    },
+    "2026": {
+      "firstThreshold": 58523,
+      "secondThreshold": 117045,
+      "clbFormula": {
+        "b": 2983,
+        "c": 2639,
+        "d": 2511
+      },
+      "unrounded": {
+        "firstThreshold": 58522.5,
+        "clbFormula": {
+          "b": 2983.2357597416,
+          "c": 2639.0276818772,
+          "d": 2510.5748569648
+        }
+      }
+    },
+    "2027": {
+      "firstThreshold": 60044,
+      "secondThreshold": 120088,
+      "clbFormula": {
+        "b": 3061,
+        "c": 2708,
+        "d": 2576
+      },
+      "unrounded": {
+        "firstThreshold": 60044.085,
+        "secondThreshold": 120088.17,
+        "clbFormula": {
+          "b": 3060.7998894949,
+          "c": 2707.642401606,
+          "d": 2575.8498032459
+        }
+      }
+    }
+  },
+  "sources": [
+    {
+      "name": "ESDC notice #948 (June 23, 2022): the Canada Learning Bond's adjusted income brackets for July 1, 2022 to June 30, 2023 (three or fewer dependants $50,197, four less than $56,636, five less than $63,101)",
+      "url": "https://www.canada.ca/en/employment-social-development/services/student-financial-aid/education-savings/resp/resp-promoters/bulletin/notice-2022-948.html",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "ESDC notice #1020 (December 4, 2023): the Additional CESG's first and second thresholds for 2022, 2023 and 2024",
+      "url": "https://www.canada.ca/en/employment-social-development/services/student-financial-aid/education-savings/resp/resp-promoters/bulletin/notice-2023-1020.html",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "ESDC notice #1000 (June 21, 2023): the Canada Learning Bond's adjusted income brackets for July 1, 2023 to June 30, 2024 (three or fewer dependants $53,359, four $60,205, five $67,079)",
+      "url": "https://www.canada.ca/en/employment-social-development/services/student-financial-aid/education-savings/resp/resp-promoters/bulletin/notice-2023-1000.html",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "Canada Education Savings Act s. 5(2): Basic Canada Education Savings Grant",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-3.6/section-5.html",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "name": "Canada Education Savings Act s. 5(4): Additional Canada Education Savings Grant",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-3.6/section-5.html",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "name": "Canada Education Savings Act s. 5(10): Lifetime CESG cap",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-3.6/section-5.html",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "name": "Canada Education Savings Act s. 6(2): Canada Learning Bond",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/C-3.6/section-6.html",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "name": "Canada Education Savings Regulations (SOR/2005-151) ss. 4(1)(c), 10, 15: age 16/17 contribution thresholds, EAP apportionment, and $25 CLB administrative fee",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2005-151/index.html",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "name": "Income Tax Act s. 146.1(2)(g.1)(ii)(A)(II) and (B) as amended for the 2007 and subsequent taxation years: $5,000 in the 12-month period and $2,500 in the 13-week period ending at a payment (S.C. 2007, c. 29, s. 18(4), (8); Bill C-52 as assented to, the Parliament of Canada's copy)",
+      "url": "https://www.parl.ca/Content/Bills/391/Government/C-52/C-52_4/C-52_4.PDF",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "name": "Income Tax Act s. 146.1(2)(g.1)(ii)(A)(II) and (B) as amended from March 28, 2023: $8,000 in the 12-month period and $4,000 in the 13-week period ending at a payment (S.C. 2023, c. 26, s. 39(2) to (4); Bill C-47 as assented to, the Parliament of Canada's copy)",
+      "url": "https://www.parl.ca/DocumentViewer/en/44-1/bill/C-47/royal-assent",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "name": "Income Tax Act s. 146.1(2)(d.1)(iii)(A): an accumulated income payment after the 9th year following the year the plan was entered into, each beneficiary having attained 21",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.1.html",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "name": "Income Tax Act s. 204.9(1): RESP lifetime contribution limit",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-204.9.html",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "name": "Income Tax Act s. 204.91(1): 1% monthly tax on RESP excess contributions",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-204.91.html",
+      "retrieved": "2026-12-01"
+    },
+    {
+      "name": "Income Tax Act s. 204.94(2): 20% additional tax on RESP accumulated income payments",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-204.94.html",
+      "retrieved": "2026-12-01"
+    }
+  ]
+}

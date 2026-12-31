@@ -1,0 +1,163 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t5sum/t5sum-26b.pdf
+Form: T5_SUMMARY
+Version: T5SUM (26)
+Downloaded: 2026-12-29
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+Return of Investment Income
+Déclaration des revenus de placements
+Protected B when completed
+Protégé B une fois rempli
+T5
+Summary– Sommaire
+Fill out this information return using the instructions in the Guide T4015, T5 Guide – Return of Investment Income.
+Remplissez cette déclaration de renseignements selon les instructions données dans le guide T4015,
+Guide T5 – Déclaration des revenus de placements.
+Do not use this area.
+N'inscrivez rien ici.
+Information return for the year ending December 31
+Déclaration de renseignements pour l'année se terminant le 31 décembre
+Year – Année
+Program account number
+Numéro de compte de programme
+If this is an additional T5 Summary, enter " " here.
+S'il s'agit d'un formulaire T5 Sommaire supplémentaire, inscrivez un « » ici.
+Name of filer or nominee, and address of branch or office filing this T5 Summary
+Nom du déclarant ou du mandataire et adresse de la succursale ou du bureau qui produit ce T5 Sommaire
+Name – Nom
+Address –Adresse
+City –Ville Prov. / Terr. Yes
+No
+Oui
+Non
+Do not use this area.
+N'inscrivez rien ici.
+10
+11
+12
+Postal Code – Code postal
+Have you filed a T5 information
+return before?
+Avez-vous déjà produit une
+déclaration de renseignements T5?
+Indicate your choice of language for
+correspondence.
+Indiquez dans quelle langue vous
+voulez recevoir votre correspondance.
+English Français
+T5 slip totals– Totaux des feuillets T5
+Do not include amounts for which a T5 slip has not been issued.
+N'incluez pas des montants pour lesquels vous n'avez pas produit un feuillet T5.
+Actual amount of dividends other than eligible dividends
+Montant réel des dividendes autres que des dividendes déterminés.........
+Taxable amount of dividends other than eligible dividends
+Montant imposable des dividendes autres que des dividendes déterminés ....
+Dividend tax credit for dividends other than eligible dividends
+Crédit d'impôt pour dividendes autres que des dividendes déterminés .......
+Interest from Canadian sources – Intérêts de source canadienne ..........
+Other income from Canadian sources – Autres revenus de source canadienne . .
+Foreign income – Revenus étrangers ...........................
+Foreign tax paid – Impôt étranger payé ..........................
+Royalties from Canadian sources – Redevances de source canadienne ......
+Capital gains dividends – Dividendes sur gains en capital ...............
+Accrued income: Annuities – Revenus accumulés : Rentes ..............
+Actual amount of eligible dividends – Montant réel des dividendes déterminés . .
+Taxable amount of eligible dividends
+Montant imposable des dividendes déterminés .....................
+Dividend tax credit for eligible dividends
+Crédit d'impôt pour dividendes déterminés ........................
+Unclaimed amounts – Dividends and interest
+Revenus de propriétaires inconnus : Dividendes et intérêts . . .
+Tax deducted from unclaimed amounts
+Impôt retenu sur les revenus de propriétaires inconnus ....
+32
+33
+13
+14
+15
+16
+17
+18
+19
+50
+24
+25
+51
+26
+Total number of T5 slips filed
+Nombre total de feuillets T5 produits
+31
+Contact person – Personne-ressource
+Name (print) – Nom (en lettres moulées)
+Telephone number – Numéro de téléphone
+41
+42
+Attestation
+Certification– I certify that the information given on this information return and related slips is correct and complete.
+J'atteste que les renseignements fournis dans cette déclaration de renseignements et sur tous les feuillets connexes sont exacts et complets.
+Signature of authorized person – Signature d'une personne autorisée Position or office – Titre ou poste Date
+See the privacy notice on your return / Consultez l'avis de confidentialité dans votre déclaration.
+T5 SUM (26)
+
+=== page 2
+If you file your T5 information return electronically, do
+not fill out this summary.
+Mandatory electronic filing
+If you file more than 5 T5 slips for a calendar year,
+you must file the T5 information return over the Internet.
+You may choose one of the following electronic filing formats:
+1) Internet file transfer (XML)
+2) Web Forms
+For more information about filing electronically, go
+to canada.ca/filing-info-returns.
+You can also file information returns online using "File a
+return" through your CRA Account at canada.ca/cra-sign-in
+-services, if you are the business owner, an authorized
+representative or an employee.
+Filing on paper
+Fill out this form using the instructions in Guide T4015,
+T5 Guide – Return of Investment Income.
+If you make certain payments to a non-resident of Canada,
+the amounts should be reported on an NR4 return. For more
+information, see T4061, NR4 – Non-Resident Tax
+Withholding, Remitting, and Reporting.
+To get our forms and publications, go
+to canada.ca/cra-forms or call 1-800-959-5525.
+Send this T5 Summary and the related T5 slips to:
+T5 Program
+Jonquière Tax Centre
+Post Office Box 1300, LCD Jonquière
+Jonquière QC G7S 0L5
+T5 SUM (26)
+Si vous produisez votre déclaration de renseignements T5
+par voie électronique, ne remplissez pas ce formulaire.
+Production obligatoire par voie électronique
+Si vous produisez plus de 5 feuillets T5 pour une année civile,
+vous devez produire la déclaration de renseignements par Internet.
+Vous pouvez choisir une des méthodes de production par voie
+électronique suivante :
+1) Transfert de fichiers par Internet (XML)
+2) Formulaires Web
+Pour en savoir plus sur la façon de produire par voie électronique,
+allez à canada.ca/declarations-renseignements.
+Vous pouvez également produire en ligne vos déclarations de
+renseignements au moyen de votre compte de l'ARC « Produire une
+déclaration » à canada.ca/arc-services-ouverture-session, si vous
+êtes le propriétaire d'entreprise, un représentant ou un employé.
+Production sur papier
+Remplissez ce formulaire selon les instructions dans le
+guide T4015, Guide T5 – Déclaration des revenus de placements.
+Si vous faites certains paiements à un non-résident du Canada,
+vous devez les déclarer dans une déclaration NR4. Pour en
+savoir plus, consultez la publication T4061, NR4 – Retenue
+d'impôt des non-résidents, versements et déclaration.
+Pour obtenir nos formulaires et publications, allez
+à canada.ca/arc-formulaires ou composez le 1-800-959-5525.
+Envoyez ce T5 Sommaire et les feuillets T5 connexes au :
+Programme T5
+Centre fiscal de Jonquière
+Case postale 1300, PDF Jonquière
+Jonquière QC G7S 0L5

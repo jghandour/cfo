@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.closing": 10118.66,
+  "years[year=2026].corporations.holdco.nominal.netAssets": 10073.66,
+  "years[year=2026].corporations.opco.nominal.accounts.opco-chequing.withdrawals": 10147.66,
+  "years[year=2026].corporations.opco.nominal.accounts.opco-savings.income": 147.66,
+  "years[year=2026].corporations.opco.nominal.accounts.opco-savings.withdrawals": 10147.66,
+  "years[year=2026].corporations.opco.nominal.cashInterest": 147.66,
+  "years[year=2026].corporations.opco.nominal.tax.aggregateInvestmentIncome": 148,
+  "years[year=2026].corporations.opco.nominal.tax.totalTax": 74,
+  "years[year=2027].corporations.holdco.nominal.accounts.holdco-chequing.closing": 10073.66,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 10118.66
+}

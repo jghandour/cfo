@@ -1,0 +1,226 @@
+{
+  "cases": [
+    {
+      "outcome": {
+        "amounts": {
+          "nominal": {
+            "shortfall": 6300,
+            "toHeirs": 421.5,
+            "toHeirsChange": 0
+          },
+          "real": {
+            "shortfall": 6300,
+            "toHeirs": 421.5,
+            "toHeirsChange": 0
+          }
+        },
+        "firstHouseholdShortfallYear": 2027,
+        "firstShortfallYear": 2027,
+        "funded": false,
+        "lastYear": 2027,
+        "lowestReserve": 421.5
+      },
+      "stressCase": {
+        "_type": "MARKET",
+        "from": "RETIREMENT",
+        "name": "Crash written out",
+        "path": [
+          {
+            "excessReturnRate": -0.3,
+            "years": 1
+          },
+          {
+            "excessReturnRate": -0.15,
+            "years": 1
+          }
+        ]
+      },
+      "applies": true
+    },
+    {
+      "outcome": {
+        "amounts": {
+          "nominal": {
+            "shortfall": 10500,
+            "toHeirs": 421.5,
+            "toHeirsChange": 0
+          },
+          "real": {
+            "shortfall": 10500,
+            "toHeirs": 421.5,
+            "toHeirsChange": 0
+          }
+        },
+        "firstHouseholdShortfallYear": 2027,
+        "firstShortfallYear": 2027,
+        "funded": false,
+        "lastYear": 2027,
+        "lowestReserve": 421.5
+      },
+      "stressCase": {
+        "_type": "MARKET",
+        "from": "START",
+        "name": "Halved",
+        "path": [
+          {
+            "excessReturnRate": -0.5,
+            "years": 1
+          }
+        ]
+      },
+      "applies": true
+    },
+    {
+      "outcome": {
+        "amounts": {
+          "nominal": {
+            "toHeirs": 421.5,
+            "shortfall": 0,
+            "toHeirsChange": 0
+          },
+          "real": {
+            "toHeirs": 421.5,
+            "shortfall": 0,
+            "toHeirsChange": 0
+          }
+        },
+        "funded": true,
+        "lastYear": 2027,
+        "lowestReserve": 421.5
+      },
+      "stressCase": {
+        "_type": "LONGER_LIFE",
+        "age": 47,
+        "name": "Alex to 47",
+        "personId": "p1"
+      },
+      "applies": false
+    },
+    {
+      "outcome": {
+        "amounts": {
+          "nominal": {
+            "toHeirs": 421.5,
+            "shortfall": 0,
+            "toHeirsChange": 0
+          },
+          "real": {
+            "toHeirs": 421.5,
+            "shortfall": 0,
+            "toHeirsChange": 0
+          }
+        },
+        "funded": true,
+        "lastYear": 2027,
+        "lowestReserve": 421.5
+      },
+      "personId": "p1",
+      "stressCase": {
+        "_type": "EARLY_DEATH",
+        "name": "Alex dies early",
+        "personId": "p1",
+        "yearsAfterRetirement": 5
+      },
+      "applies": false
+    }
+  ],
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "BENEFIT_PAYMENT_DATES"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "BENEFIT_PAYMENT_DATES"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "TFSA"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "RRSP"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "SALES_TAX_CREDITS",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "SALES_TAX_CREDITS",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PROBATE"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "plan": {
+    "amounts": {
+      "nominal": {
+        "toHeirs": 421.5,
+        "shortfall": 0,
+        "toHeirsChange": 0
+      },
+      "real": {
+        "toHeirs": 421.5,
+        "shortfall": 0,
+        "toHeirsChange": 0
+      }
+    },
+    "funded": true,
+    "lastYear": 2027,
+    "lowestReserve": 421.5
+  },
+  "summary": {
+    "funded": 2,
+    "shortRuns": [
+      0,
+      1
+    ],
+    "worst": {
+      "nominal": 0,
+      "real": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.opco.nominal.accounts.opco-chequing.closing": 200000,
+  "years[year=2026].corporations.opco.nominal.netAssets": 200000,
+  "years[year=2026].corporations.opco.nominal.tax.cda.closing": 50000,
+  "years[year=2027].corporations.opco.nominal.tax.cda.closing": 20020,
+  "years[year=2027].corporations.opco.nominal.tax.schedule89.capitalDividendsPayable[date=2027-01-01].capitalDividends": 29980,
+  "years[year=2028].corporations.opco.nominal.tax.schedule89.capitalDividendsPayable[date=2028-01-01].capitalDividends": 20020,
+  "years[year=2028].household.dependantTaxes.kid.nominal.t5Slips[payerId=opco].nonEligibleDividends": 50000,
+  "years[year=2028].household.taxes.p1.nominal.income.nonEligibleDividends": 99900,
+  "years[year=2028].household.taxes.p1.nominal.income.sharesGainOrLoss": -99900,
+  "years[year=2028].household.taxes.p1.nominal.t5Slips[payerId=opco].nonEligibleDividends": 99900
+}

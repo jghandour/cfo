@@ -1,0 +1,14 @@
+{
+  "warnings[nominal.code=CONVERSION_AT_DEADLINE].nominal.code": "CONVERSION_AT_DEADLINE",
+  "summary.events[event._type=RrifConversion,event.accountId=rrsp-a].event.date": "2027-12-31",
+  "summary.events[event._type=RrifConversion,event.accountId=rrsp-b].event.date": "2027-12-31",
+  "summary.events[event._type=RrifConversion,event.accountId=rrsp-c].event.date": "2032-12-31",
+  "years[year=2028].household.accounts.rrsp-a.nominal.personal.minimumWithdrawal": 4166.67,
+  "years[year=2028].household.accounts.rrsp-b.nominal.personal.minimumWithdrawal": 2083.34,
+  "years[year=2033].household.accounts.rrsp-a.nominal.personal.minimumWithdrawal": 4180,
+  "years[year=2033].household.accounts.rrsp-b.nominal.personal.minimumWithdrawal": 2090,
+  "years[year=2033].household.accounts.rrsp-c.nominal.personal.minimumWithdrawal": 1056,
+  "years[year=2034].household.accounts.rrsp-a.nominal.personal.minimumWithdrawal": 4049.28,
+  "years[year=2035].household.accounts.rrsp-a.nominal.personal.minimumWithdrawal": 3922.84,
+  "summary.estates[nominal.personId=p1].nominal.probate.provincial.returnDue.paymentDate": "2036-06-30"
+}

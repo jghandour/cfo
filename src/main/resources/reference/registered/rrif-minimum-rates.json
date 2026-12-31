@@ -1,0 +1,75 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Minimum = factor × fair market value on January 1, using the age at January 1 (or the spouse's age, if elected when the fund is set up).",
+      "No minimum in the year the fund is established.",
+      "Factors are s. 7308(4)'s for a fund other than a qualifying one, and s. 7308(3)'s for a qualifying one (s. 7308(2): entered into before 1993, taking no property after 1992 but from another qualifying fund): the same table from 72, the formula below it (qualifyingFirstTableAge), so only 71 differs (1/19 against 0.0528)."
+    ],
+    "appliesTo": [
+      "RRIF",
+      "LIF",
+      "LRIF",
+      "PRIF"
+    ],
+    "formulaAge": "Under the table's first age (71) the factor is 1 / (formulaAge - age) (Income Tax Regulations s. 7308(4)).",
+    "firstYear": "The factors are those of the Regulations as they read for 2015 and later years (s. 146.3(1.3) keeps 2014's for some purposes in 2015): an earlier year's aren't stored, and a request for one is refused.",
+    "adjustedYears": "The share of the minimum otherwise determined that is a year's minimum where the Act adjusts the year: 75% for 2020 (s. 146.3(1.4)). The unadjusted amount stays the one read for the attribution of a spousal fund's payments and for withholding (s. 146.3(1.5)), which this file's readers don't work out."
+  },
+  "rates": {
+    "71": 0.0528,
+    "72": 0.054,
+    "73": 0.0553,
+    "74": 0.0567,
+    "75": 0.0582,
+    "76": 0.0598,
+    "77": 0.0617,
+    "78": 0.0636,
+    "79": 0.0658,
+    "80": 0.0682,
+    "81": 0.0708,
+    "82": 0.0738,
+    "83": 0.0771,
+    "84": 0.0808,
+    "85": 0.0851,
+    "86": 0.0899,
+    "87": 0.0955,
+    "88": 0.1021,
+    "89": 0.1099,
+    "90": 0.1192,
+    "91": 0.1306,
+    "92": 0.1449,
+    "93": 0.1634,
+    "94": 0.1879,
+    "95": 0.2
+  },
+  "age95AndOverRate": 0.2,
+  "formulaAge": 90,
+  "qualifyingFirstTableAge": 72,
+  "firstYear": 2015,
+  "adjustedYears": {
+    "2020": 0.75
+  },
+  "sources": [
+    {
+      "name": "CRA - Chart: Prescribed factors (RRIF minimum amount)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/payments/chart-prescribed-factors.html",
+      "retrieved": "2026-10-10"
+    },
+    {
+      "name": "Income Tax Regulations s. 7308(4): the prescribed factors (1/(90 - Y) under 71, the table from 71)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7308.html",
+      "retrieved": "2026-10-29"
+    },
+    {
+      "name": "Income Tax Regulations s. 7308(2), (3): a qualifying fund and its prescribed factors (1/(90 - X) under 72, the table from 72)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/C.R.C.,_c._945/section-7308.html",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "Income Tax Act s. 146.3(1.4): the minimum amount for 2020 is 75% of the amount otherwise determined",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-146.3.html",
+      "retrieved": "2026-12-13"
+    }
+  ]
+}

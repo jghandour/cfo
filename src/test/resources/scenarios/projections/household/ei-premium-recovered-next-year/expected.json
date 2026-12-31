@@ -1,0 +1,6 @@
+{
+  "years[year=2026].household.taxes.p2.nominal.totalIncome": 10000,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 0,
+  "years[year=2026].household.taxes.p2.nominal.federalCredits.eiPremiums": 0,
+  "years[year=2027].nominal.reassessedTax": 0
+}

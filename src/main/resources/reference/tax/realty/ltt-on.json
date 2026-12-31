@@ -1,0 +1,99 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Ontario Land Transfer Tax Act, R.S.O. 1990, c. L.6, s. 2(1) (conveyances on or after January 1, 2017): 0.5% up to $55,000; 1.0% on $55,000 to $250,000; 1.5% on $250,000 to $400,000; 2.0% over $400,000; plus an additional 0.5% over $2,000,000 where the land contains 1 or 2 single family residences (s. 2(1)(b)).",
+      "First-time homebuyer refund (s. 9.2(2), (2.1)(b), (3)): up to $4,000 for conveyances on or after January 1, 2017, prorated to the qualifying purchasers' combined ownership share.",
+      "City of Toronto Municipal Land Transfer Tax (Toronto Municipal Code Chapter 760, §§ 760-9.1, 760-9.2, 760-10, 760-60; amended by By-law 132-2026 effective April 1, 2026): harmonized rates from March 1, 2017; graduated luxury rates over $3,000,000 for 1 or 2 single-family residences from January 1, 2024 (3.5% to 7.5%) and raised from April 1, 2026 (4.40% to 8.60%); $72 minimum net tax payable (§ 760-10); first-time purchaser rebate up to $4,475 (§ 760-60 C(2), D)."
+    ]
+  },
+  "fromDate": "2017-01-01",
+  "brackets": [
+    { "upTo": 55000, "rate": 0.005 },
+    { "upTo": 250000, "rate": 0.01 },
+    { "upTo": 400000, "rate": 0.015 },
+    { "upTo": null, "rate": 0.02 }
+  ],
+  "residentialSurtaxThreshold": 2000000,
+  "residentialSurtaxRate": 0.005,
+  "residentialSurtaxMinUnits": 1,
+  "residentialSurtaxMaxUnits": 2,
+  "maxFirstTimeRefund": 4000,
+  "toronto": {
+    "fromDate": "2017-03-01",
+    "residentialMinUnits": 1,
+    "residentialMaxUnits": 2,
+    "minimumTaxPayable": 72,
+    "maxFirstTimeRefund": 4475,
+    "nonResidentialBrackets": [
+      { "upTo": 55000, "rate": 0.005 },
+      { "upTo": 250000, "rate": 0.01 },
+      { "upTo": 400000, "rate": 0.015 },
+      { "upTo": null, "rate": 0.02 }
+    ],
+    "residentialSchedules": [
+      {
+        "effectiveFrom": "2017-03-01",
+        "brackets": [
+          { "upTo": 55000, "rate": 0.005 },
+          { "upTo": 250000, "rate": 0.01 },
+          { "upTo": 400000, "rate": 0.015 },
+          { "upTo": 2000000, "rate": 0.02 },
+          { "upTo": null, "rate": 0.025 }
+        ]
+      },
+      {
+        "effectiveFrom": "2024-01-01",
+        "brackets": [
+          { "upTo": 55000, "rate": 0.005 },
+          { "upTo": 250000, "rate": 0.01 },
+          { "upTo": 400000, "rate": 0.015 },
+          { "upTo": 2000000, "rate": 0.02 },
+          { "upTo": 3000000, "rate": 0.025 },
+          { "upTo": 4000000, "rate": 0.035 },
+          { "upTo": 5000000, "rate": 0.045 },
+          { "upTo": 10000000, "rate": 0.055 },
+          { "upTo": 20000000, "rate": 0.065 },
+          { "upTo": null, "rate": 0.075 }
+        ]
+      },
+      {
+        "effectiveFrom": "2026-04-01",
+        "brackets": [
+          { "upTo": 55000, "rate": 0.005 },
+          { "upTo": 250000, "rate": 0.01 },
+          { "upTo": 400000, "rate": 0.015 },
+          { "upTo": 2000000, "rate": 0.02 },
+          { "upTo": 3000000, "rate": 0.025 },
+          { "upTo": 4000000, "rate": 0.044 },
+          { "upTo": 5000000, "rate": 0.0545 },
+          { "upTo": 10000000, "rate": 0.065 },
+          { "upTo": 20000000, "rate": 0.0755 },
+          { "upTo": null, "rate": 0.086 }
+        ]
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "Land Transfer Tax Act, R.S.O. 1990, c. L.6, s. 2(1) (rates for conveyances on or after January 1, 2017)",
+      "url": "https://www.ontario.ca/laws/statute/90l06",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "name": "Land Transfer Tax Act, R.S.O. 1990, c. L.6, s. 9.2(2), (2.1)(b), (3) (first-time homebuyer refund up to $4,000)",
+      "url": "https://www.ontario.ca/laws/statute/90l06",
+      "retrieved": "2026-12-08"
+    },
+    {
+      "name": "Toronto Municipal Code Chapter 760, §§ 760-9.1, 760-9.2, 760-10, 760-60 (MLTT rates, $72 minimum, $4,475 first-time purchaser rebate)",
+      "url": "https://www.toronto.ca/legdocs/municode/1184_760.pdf",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "name": "City of Toronto By-law 132-2026 (MLTT luxury residential rates effective April 1, 2026)",
+      "url": "https://www.toronto.ca/services-payments/property-taxes-utilities/municipal-land-transfer-tax-mltt/municipal-land-transfer-tax-mltt-rates-and-fees/",
+      "retrieved": "2026-12-30"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4210 Canada Groceries and Essentials Benefit",
+    "edition": "For the 2026-2027 payment period (page details 2026-07-02)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+    "read": "2026-11-01",
+    "section": "How much you can expect to receive"
+  },
+  "notes": [
+    "A single person gets the most from $23,264 (the single supplement's $234 is 2% of $11,700 over the $11,564 phase-in threshold) up to the $46,432 the reduction starts above (ITA s. 122.5(3.005) A(f), B): typed at $25,000.",
+    "A couple and a couple with one child at nil income; the child born in 2015, under 19 throughout the period."
+  ],
+  "cases": [
+    {
+      "quote": "For the 2025 base year (payment period from July 2026 to June 2027), you could get up to: $679 if you are single $890 if you are married or have a common-law partner $234 for each child under 19 years of age",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 25000
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 679,
+          "quoted": "$679 if you are single"
+        }
+      ]
+    },
+    {
+      "quote": "For the 2025 base year (payment period from July 2026 to June 2027), you could get up to: $679 if you are single $890 if you are married or have a common-law partner $234 for each child under 19 years of age",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 890,
+          "quoted": "$890 if you are married or have a common-law partner"
+        }
+      ]
+    },
+    {
+      "quote": "For the 2025 base year (payment period from July 2026 to June 2027), you could get up to: $679 if you are single $890 if you are married or have a common-law partner $234 for each child under 19 years of age",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/groceriesAndEssentials/annual",
+          "value": 1124,
+          "quoted": "$234 for each child under 19 years of age",
+          "reads": "$890 for the couple and $234 for their child"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.aco.nominal.tax.netTax": 46783,
+  "years[year=2026].corporations.aco.nominal.tax.taxableIncome": 400000,
+  "years[year=2026].corporations.aco.nominal.tax.totalTax": 46783,
+  "years[year=2026].corporations.bco.nominal.tax.netTax": 23392,
+  "years[year=2026].corporations.bco.nominal.tax.totalTax": 23392,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 282573.6,
+  "years[year=2026].nominal.netWorth.household": 100000,
+  "years[year=2027].corporations.aco.nominal.tax.totalTax": 44800,
+  "years[year=2027].corporations.bco.nominal.tax.totalTax": 37700,
+  "summary.estates[nominal.personId=p1].nominal.shares": 282573.6
+}

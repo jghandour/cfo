@@ -1,0 +1,63 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### macOS ###
+.DS_Store
+
+### Personal plans (local-plan.json, loaded by the page instead of example.json, and notes on it) ###
+/plans
+
+### Corporate books (saved locally through /api/v1/books) ###
+/books
+
+# Python bytecode (tools/)
+__pycache__/
+*.pyc
+
+# maven-release-plugin's working files (release:prepare; removed by release:perform or release:clean)
+release.properties
+pom.xml.releaseBackup
+pom.xml.tag
+pom.xml.next
+
+# Agent worktrees (parallel work, each a checkout of its own branch)
+.worktrees/
+.claude/worktrees/
+
+# Frontend build outputs and dependencies
+frontend/node_modules/
+frontend/dist/
+
+# SpannerCG local code-graph index (tools/spannercg/)
+.spannercg/

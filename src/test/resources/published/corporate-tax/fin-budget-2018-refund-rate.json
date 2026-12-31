@@ -1,0 +1,52 @@
+{
+  "source": {
+    "publisher": "Department of Finance Canada",
+    "document": "Budget 2018, Tax Measures: Supplementary Information (archived)",
+    "edition": "page modified 2018-02-27",
+    "section": "Passive Investment Income, Refundability of Taxes on Investment Income",
+    "url": "https://www.budget.canada.ca/2018/docs/tm-mf/si-rs-en.html",
+    "read": "2026-11-12",
+    "stored": "fin-budget-2018-tax-measures-2018-02.txt"
+  },
+  "quote": "Some or all of these taxes are added to the corporation's refundable dividend tax on hand (RDTOH) account and are refundable at a rate of $38.33 for every $100 of taxable dividends paid to shareholders.",
+  "notes": "The refund of $38.33 for every $100 of taxable dividends: s. 129(1)(a)(ii)(A), 38 1/3% of the non-eligible dividends paid, within the NERDTOH at the year's end. The case pays a $100 non-eligible dividend from a NERDTOH of $1,000 (the opening's, nothing else in the year), so the refund is the rate's alone; 2026, the rate unchanged.",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "payer",
+        "name": "Payer",
+        "dividendsPaid": {
+          "nonEligible": 100
+        },
+        "opening": {
+          "notional": {
+            "nonEligibleRdtoh": 1000
+          }
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$38.33",
+      "path": "corporations.payer.dividendRefund.nonEligible",
+      "sourceRounds": {
+        "engine": 38,
+        "precision": "DOLLARS",
+        "rounds": "38 1/3% of $100, $38.33, written $38. The T2 has the filer write each line in whole dollars (its fillable copy's amount fields; the nearest dollar, half up): line 784 and its parts CC, FF and II, and lines 530 and 545.",
+        "provision": "ITA s. 129(1)(a): the refund is the lesser of 38 1/3% of the taxable dividends paid and the RDTOH at the year's end, each written on the T2 at its line (lines 784, 530 and 545)."
+      }
+    },
+    {
+      "as": "$38.33",
+      "path": "corporations.payer.dividendRefund.total",
+      "sourceRounds": {
+        "engine": 38,
+        "precision": "DOLLARS",
+        "rounds": "38 1/3% of $100, $38.33, written $38. The T2 has the filer write each line in whole dollars (its fillable copy's amount fields; the nearest dollar, half up): line 784 and its parts CC, FF and II, and lines 530 and 545.",
+        "provision": "ITA s. 129(1)(a): the refund is the lesser of 38 1/3% of the taxable dividends paid and the RDTOH at the year's end, each written on the T2 at its line (lines 784, 530 and 545)."
+      }
+    }
+  ]
+}

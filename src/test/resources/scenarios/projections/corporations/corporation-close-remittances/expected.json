@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.closing": 50000,
+  "years[year=2026].corporations.opco.nominal.activeBusinessIncome": -100000,
+  "years[year=2026].corporations.opco.nominal.tax.netIncome": -100000,
+  "years[year=2026].corporations.opco.nominal.tax.schedule33.deductions": 150000,
+  "years[year=2026].corporations.opco.nominal.tax.schedule4.nonCapital.closing": 100000,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.basicPersonal": 16452,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.canadaEmployment": 1501,
+  "years[year=2026].household.taxes.p1.nominal.provincial.credits.total": 12989,
+  "years[year=2027].corporations.holdco.nominal.accounts.holdco-chequing.closing": 50000,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule4.nonCapital.closing": 100000
+}

@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.rrspDeduction": 10000,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.carriedForward": 5000,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.roomRemaining": -5000,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.overContributionTax": 120,
+  "years[year=2027].household.contributionRoom.p1.nominal.rrsp.overContributionTax": 0
+}

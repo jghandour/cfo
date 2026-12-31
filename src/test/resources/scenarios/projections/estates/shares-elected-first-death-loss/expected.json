@@ -1,0 +1,7 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": -140000,
+  "summary.estates[nominal.personId=p1].nominal.refund": 180,
+  "summary.estates[nominal.personId=p2].nominal.shares": 120000,
+  "summary.estates[nominal.personId=p2].nominal.sharesGain": -40000,
+  "summary.estates[nominal.personId=p2].nominal.sharesFinalReturnTax": -180
+}

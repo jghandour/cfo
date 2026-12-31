@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.accounts.investments.nominal.withdrawals": 20000,
+  "years[year=2026].household.accounts.investments.nominal.closing": 80000,
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 0,
+  "years[year=2027].household.accounts.investments.nominal.withdrawals": 20000,
+  "years[year=2027].household.accounts.investments.nominal.personal.gainAtDeath": 40000,
+  "years[year=2027].household.taxes.p1.nominal.taxableCapitalGains": 20000
+}

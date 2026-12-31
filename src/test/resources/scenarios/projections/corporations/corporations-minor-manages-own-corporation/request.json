@@ -1,0 +1,98 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 51
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "jordan",
+      "name": "Jordan",
+      "birthDate": "2010-06-01",
+      "independentlyManagedCorporationIds": [
+        "jordanco"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "PARENT",
+      "parentId": "p1",
+      "childId": "jordan"
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 100000,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "alexco",
+      "name": "Alex Consulting",
+      "shareholders": [
+        {
+          "holderId": "p1"
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 300000
+        }
+      },
+      "accounts": [
+        {
+          "id": "alexco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    },
+    {
+      "id": "jordanco",
+      "name": "Jordan Designs",
+      "shareholders": [
+        {
+          "holderId": "jordan"
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 300000
+        }
+      },
+      "accounts": [
+        {
+          "id": "jordanco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ]
+}

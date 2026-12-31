@@ -1,0 +1,367 @@
+Source: https://fin.canada.ca/drleg-apl/2023/ita-lir-0823-n-1-eng.pdf
+Form: FIN_AMT_EXPLANATORY_NOTES_2023
+Version: Explanatory Notes to Legislative Proposals Relating to the Income Tax Act and Regulations, August 2023, Alternative Minimum Tax for High-Income Individuals
+Downloaded: 2026-11-22
+Note: This is not the official version. It is a plain-text copy of the text in the Department of Finance Canada's PDF, extracted for checking this project's sources; for the official document, see budget.canada.ca, which is authoritative.
+Contents: the section 'Alternative Minimum Tax for High-Income Individuals' of the PDF (ss. 127.5 to 127.55 and related), its text only (the rest of the document left out).
+----------------------------------------------------------------------
+
+Alternative Minimum Tax for High-Income Individuals 
+ 
+Clause 1 
+ 
+ITA 
+127.51 
+18 
+ 
+ 
+ 
+Section 127.51 provides for the calculation of an individual’s minimum tax, if any, for the year. 
+An individual’s minimum tax for a taxation year is determined in accordance with the formula: 
+A × (B - C) - D. 
+ 
+A is the appropriate percentage (currently 15%); B is the individual’s adjusted taxable income 
+determined in accordance with the rules providing for the minimum tax; C is the individual’s 
+basic minimum tax exemption for the year; and, D is the individual’s basic tax credit for the 
+year. 
+ 
+The description of A is amended to provide that the minimum tax percentage will be 20.5%. 
+ 
+The description of C in the formula in section 127.51 reduces the minimum tax amount by an 
+individual’s basic exemption for the year, which is currently $40,000. 
+ 
+The description of C is amended to provide that the basic exemption will be the first dollar 
+amount referred to in paragraph 117(2)(d). This is the lower bound for the fourth income tax 
+bracket. The existing income tax bracket inflation indexing will apply to this basic exemption 
+amount. 
+ 
+Currently the basic exemption is only available to individuals (other than trusts) and graduated 
+rate estates. Paragraph C is also amended to provide that the basic exemption is available to 
+qualified disability trusts (as defined in subsection 122(3)). The reference to graduated rate 
+estates is also removed because graduated rate estates are exempt from the minimum tax under 
+new clause 127.55(f)(i)(A). 
+ 
+The description of D in section 127.51 is an individual’s basic tax credit for the year for the 
+purposes of the minimum tax. This credit is determined under section 127.531. 
+ 
+The description of D is amended to provide that, for the purposes of computing an individual’s 
+minimum tax, an individual’s basic tax credit is one half of the amount otherwise determined 
+under section 127.531. 
+ 
+These amendments will apply for taxation years that begin after 2023. 
+ 
+Clause 2 
+ 
+Section 127.52 includes rules for calculating an individual’s adjusted taxable income for the 
+purposes of the minimum tax payable under section 127.5. This is the base on which minimum 
+tax is calculated. An individual’s adjusted taxable income is generally their income for the year 
+calculated based on regular rules except with fewer deductions, exemptions and tax credits. 
+ 
+Section 127.52 is amended in several ways. These amendments apply to taxation years that begin 
+after 2023. 
+ 
+19 
+ 
+ 
+ITA 
+127.52(1)(d)(i) 
+ 
+Subparagraph 127.52(1)(d)(i) provides that in computing an individual’s adjusted taxable income 
+for minimum tax purposes, taxable capital gains (paragraph 38(a)), allowable capital losses 
+(paragraph 38(b)), allowable business investment losses (paragraph 38(c)) and gains from listed 
+personal property (section 41) are included at a rate of 4/5, or 80%. These amounts would 
+otherwise be included at a rate of 50%. 
+ 
+This amendment will set the minimum tax inclusion rate for capital gains, allowable capital 
+losses and gains from listed personal property at 100%, or 1/1. Allowable business investment 
+losses will now be included at a rate of 50% (like under regular rules), since the inclusion rate 
+applicable to allowable business investment losses under paragraph 38(c) is no longer modified 
+by subsection 127.52(1). 
+ 
+The exception for gifts to qualified donees is also removed, such that capital gains on gifts to 
+qualified donees would be included at the 100% rate. An exception is provided in new paragraph 
+127.52(1)(d.1) to address gifts of publicly listed securities, which would be included at a 30% 
+rate. 
+ 
+ITA 
+127.52(1)(d)(ii) 
+ 
+Subparagraph 127.52(1)(d)(ii) provides that in computing an individual’s adjusted taxable 
+income for minimum tax purposes, there is an inclusion in the individual’s income of a taxable 
+capital gain where a trust designates a taxable capital gain to be a taxable capital gain of a 
+beneficiary. This inclusion is currently computed as 80% of the capital gain. 
+ 
+This amendment will change the taxable capital gain inclusion rate for a taxable capital gain 
+allocated by a trust to a beneficiary to be 100% of the capital gain. This will now match the 
+100% taxable capital gain inclusion rate provided for in newly amended subparagraph 
+127.52(d)(i). 
+ 
+The amendment will apply for taxation years that begin after 2023. 
+ 
+ITA 
+127.52(1)(d.1) 
+ 
+This amendment adds new paragraph 127.52(1)(d.1). Paragraph 38(a.1) provides that the taxable 
+capital gains inclusion rate is 0% on the donation of publicly listed securities to qualified donees. 
+This amendment provides that the taxable capital gains inclusion rate on the donation of publicly 
+listed securities will be 3/10 (or 30%) for the purposes of computing an individual’s minimum 
+tax. 
+ 
+ITA 
+20 
+ 
+ 
+127.52(1)(g) 
+ 
+Paragraph 127.52(1)(g) is relevant to calculating the minimum tax of a trust. It deals with taxable 
+capital gains of a trust that are generally deductible by the trust and included in the income of a 
+beneficiary (including, if applicable, for minimum tax purposes). More specifically, paragraph 
+127.52(1)(g) provides that, for the purpose of computing the adjusted taxable income of a trust 
+for a year, the non-taxable portion of certain net taxable capital gains of the trust is to be 
+deducted. These net taxable capital gains are those designated by the trust under subsection 
+104(21), those included by virtue of subsection 104(13) or section 105 in computing the income 
+of a non-resident beneficiary and those paid to a beneficiary by a trust governed by an employee 
+benefit plan. 
+ 
+Under subparagraph (g)(i) the trust can deduct the amount otherwise deductible under 127.52, 
+which is generally 1/2 of relevant capital gains (i.e., the taxable capital gain amount). Under 
+existing subparagraph (g)(ii), the trust can deduct an extra 3/5 of those amounts. This provides an 
+additional deduction of 30% of the capital gain (i.e., 3/5 × 1/2 = 3/10). As such, the total trust 
+deduction for relevant taxable capital gain amounts for the purposes of the minimum tax is 
+currently 80% of the capital gain (i.e., 3/10 + 1/2 = 8/10). This matches the current 80% 
+minimum tax inclusion of the trust beneficiary. 
+ 
+This amendment removes the reference to 3/5 in the formula. As such, the trust’s deduction for 
+minimum tax purposes is now 100% (i.e., 1/2 + 1/2 = 100%) of relevant capital gains that are 
+allocated to beneficiaries. This matches the new 100% minimum tax inclusion by the recipient of 
+the allocated amount. 
+ 
+ITA 
+127.52(1)(h) 
+ 
+Paragraph 127.52(1)(h) limits, for the purposes of computing an individual’s minimum tax, the 
+amounts deductible under sections 110 to 110.7. Only those amounts specifically listed in 
+paragraph 127.52(1)(h) may be deducted. This amendment replaces subparagraphs 
+127.52(1)(h)(i) to (v) with new subparagraphs (i) to (iv). Existing subparagraph 127.52(1)(h)(vi) 
+(amounts deductible under paragraph 110(1)(g), tuition assistance for basic adult education) is 
+not changed by these amendments. 
+ 
+New subparagraph 127.52(1)(h)(i) retains the deduction available under subsection 110(2) (the 
+deduction for those taking vows of perpetual poverty). 
+ 
+New subparagraph 127.52(h)(ii) provides for the deduction under subsections 110.6(2) and (2.1) 
+(the lifetime capital gains exemption) and paragraph 110(1)(d.01) (the deduction for donated 
+stock options of publicly listed shares). For the purposes of computing an individual’s minimum 
+tax, these deductions are being increased by a factor of 7/5. The amendment to paragraph 
+127.52(h) removes the 50% deduction under paragraph 110(1)(d), the regular stock option 
+deduction which would otherwise decrease the stock option inclusion rate to 50%. It is now 
+100%. As such, with the capital gains inclusion rate and stock option rate being increased to 
+100%, an increased 7/5 deduction for the lifetime capital gains exemption and donated stock 
+21 
+ 
+ 
+options, provides that the minimum tax net inclusion rate for capital gains that are subject to the 
+lifetime capital gains exemption and income from donated stock options will be 30%. Other 
+deductions for stock options provided under paragraphs 110(1)(d.1) – (d.3) will no longer be 
+available. 
+ 
+Example 
+Daniel realizes a capital gain of $3,000,000 in 2024 on the disposition of shares that qualify for 
+the lifetime capital gains exemption. For regular income tax purposes, he claims a lifetime 
+capital gains deduction of $500,000 under subsection 110.6(2.1). Pursuant to amended paragraph 
+127.52(1)(d), 100% of the $3,000,000 capital gain must be included in Daniel’s income for 
+alternative minimum tax purposes. Amended subparagraph 127.52(h)(ii) will allow Daniel to 
+claim a deduction, for minimum tax purposes, equal to 7/5 of $500,000 (i.e., a deduction of 
+$700,000). Accordingly, for minimum tax purposes, Daniel will have a net inclusion of $2.3 
+million dollars in respect of the capital gain. This is equal to a 30% inclusion rate for the portion 
+of the capital gain that benefited from the lifetime capital gains inclusion rate (i.e., $1,000,000 of 
+the capital gain) and a 100% inclusion rate for the balance (i.e., $2,000,000). 
+ 
+Example 
+In 2024, Caroline exercises an employee stock option with a nominal price strike price, pursuant 
+to which she acquires publicly listed shares worth $1,000,000. Immediately thereafter she 
+disposes of the underlying shares to a qualified donee. For regular income tax purposes, Caroline 
+includes $1,000,000 in her income under subsection 7(1), but is entitled to deduct $500,000 
+under paragraph 110(1)(d) (the stock option deduction) and an additional $500,000 under 
+paragraph 110(1)(d.01) (the deduction for donated securities). For minimum tax purposes, she 
+must include $1,000,000 in her income and cannot claim a deduction under paragraph 110(1)(d). 
+However, she can claim a deduction equal to 7/5 of her deduction under 110(1)(d.01) (i.e., 
+$700,000). Accordingly, her net inclusion for minimum tax purposes is $300,000 (or 30% of her 
+employment benefit). If Caroline had not qualified for a deduction under paragraph 110(1)(d.01), 
+for minimum tax purposes she would have been required to include in income the full 
+$1,000,000 employment benefit with no deduction. 
+ 
+New subparagraph 127.52(h)(iii) provides for deductions available under paragraph 110(1)(f). 
+New clauses 127.52(h)(iii)(A) and (B) limit to 50% the amount otherwise deductible for the old 
+age pension supplement (included in income under clause 56(1)(a)(i)(A)) and social assistance 
+(included in income under paragraph 56(1)(u)), workers compensation (deductible under 
+subparagraph 110(1)(f)(ii)) and the deduction for Canadian Forces and police for designated 
+international missions (deductible under subparagraph 110(1)(f)(v)). 
+ 
+New subparagraph 127.52(h)(iv) reduces to 50% the Northern Residents deduction (available 
+under subsection 110.7(1)). 
+ 
+ITA 
+127.52(1)(i)(i) 
+ 
+22 
+ 
+ 
+For the purpose of calculating an individual’s adjusted taxable income for the minimum tax, 
+paragraph 127.52(i) restricts the application of an individual’s losses arising in other taxation 
+years that are deductible in computing the individual’s taxable income under Part I of the Act. 
+The carried losses from other years that may be deducted for the purposes of the minimum tax 
+under paragraphs 111(a), (c), (d) and (e) are the lesser of those that were otherwise deducted in 
+the year (clause 127.52(1)(i)(i)(A)) and the calculation of those losses for the other years by 
+reference to how the relevant portions of subsection 127.52(1) applied in those other taxation 
+years (clause 127.52(l)(i)(i)(B)). In general, if, for minimum tax purposes, such losses would 
+have been reduced in calculating adjusted taxable income for the taxation years in which the 
+losses arose, they will not be available in calculating adjusted taxable income for the current 
+taxation year. 
+ 
+The amendment to clause 127.52(1)(i)(i)(A) limits the use of other years’ non-capital loss 
+(paragraph 111(1)(a)) and limited partnership loss (paragraph 111(1)(e)) carried amounts. For the 
+purposes of determining an individual’s minimum tax, the amounts that may be deducted under 
+paragraphs 111(1)(a) and (e) are half of the amounts that the individual otherwise deducted for 
+the year under those paragraphs. 
+ 
+ITA 
+127.52(1)(i)(i) 
+ 
+Clause 127.52(l)(i)(i)(B) provides that the calculation of losses available under paragraphs 
+111(a), (c), (d) and (e) for other years is by reference to how the relevant portions of subsection 
+127.52(1) applied in those other taxation years. 
+ 
+The amendment to clause 127.52(1)(i)(i)(B) limits the use of other years’ non-capital loss 
+(paragraph 111(1)(a)) and limited partnership loss (paragraph 111(1)(e)) carried amounts under 
+the alternative calculation of the losses that are available. For the purposes of determining an 
+individual’s minimum tax, the amounts that may be deducted under paragraphs 111(1)(a) and (e) 
+are half of the amounts that would otherwise be deductible by the individual for the respective 
+year under those paragraphs. 
+ 
+The amendment will apply for taxation years that begin after 2023. 
+ 
+ITA 
+127.52(1)(i)(ii) 
+ 
+Subparagraph 127.52(1)(i)(ii) allows the use of other year’s capital loss carried amounts 
+(provided under paragraph 111(1)(b)). The maximum amount that may be deducted is the 
+amount that the taxpayer would have deducted under paragraph 111(1)(b) if paragraph 
+127.52(1)(d) had been applicable in computing the amount deductible under paragraph 
+111(1)(b). This allows the taxpayer to calculate and deduct their loss carry amount using the 
+higher inclusion rate provided in 127.52(1)(d) (currently 80%). 
+ 
+Similar to subparagraph 127.52(1)(i)(i), the carried losses from other years that may be deducted 
+for the purposes of the minimum tax under paragraph 111(1)(b) are the lesser of those amounts 
+23 
+ 
+ 
+that would have been deducted in the year (determined based on the inclusion rate in 
+127.52(1)(d), as described above) and the calculation of those losses for the other years by 
+reference to how the relevant portions of subsection 127.52(1) applied in those other taxation 
+years (clause 127.52(l)(i)(ii)(B)). 
+ 
+The amendment to clause 127.52(1)(i)(ii)(A) removes the application of paragraph 127.51(1)(d) 
+in determining the amount of other year capital losses that may be deducted. As such, for the 
+purposes of determining an individual’s minimum tax, the amount that may be deducted under 
+paragraph 111(1)(b) is the amount that the individual actually deducted for the year under that 
+paragraph. Accordingly, the inclusion rate for capital loss carryforwards is reduced to 50%, 
+instead of the current 80%. 
+ 
+ITA 
+127.52(1)(i)(ii) 
+ 
+Clause 127.52(l)(i)(ii)(B) provides that the calculation of capital losses available under paragraph 
+111(b) for other years is by reference to how the relevant portions of subsection 127.52(1) 
+applied in those other taxation years. 
+ 
+The amendment to clause 127.52(1)(i)(ii)(B) removes, for taxation years beginning after 2023, 
+the application of paragraph 127.52(1)(d) in determining the computation of capital losses that 
+are available to be carried forward or backward for a year. 
+ 
+ITA 
+127.52(1)(k) 
+ 
+New paragraph 127.52(1)(k) limits certain deductions to a rate of 50% for the purposes of 
+computing an individual’s minimum tax. As such, for the purposes of computing an individual’s 
+minimum tax, the individual may only deduct one half of the amounts otherwise deducted in the 
+year: 
+ 
+• For certain office and employment expenses. 
+• For interest and financing expenses in respect of an amount borrowed to earn income 
+from property. This limitation does not apply for the purposes of other provisions of the 
+minimum tax rules that apply to limit the deduction of interest and financing expenses for 
+specific purposes. The limitation also does not apply to money borrowed by an employee 
+ownership trust (or a Canadian-controlled private corporation that is controlled and 
+wholly-owned by the trust) to acquire a qualifying business pursuant to a qualifying 
+business transfer. 
+• For Canada Pension Plan/Quebec Pension Plan contributions on self-employed earnings, 
+enhanced CPP contributions and Quebec parental insurance plan self-employed 
+premiums. 
+• For moving expenses. 
+• For child care expenses. 
+• For the disability supports deduction. 
+24 
+ 
+ 
+ 
+Clause 3 
+ 
+ITA 
+127.531(a) 
+ 
+An individual’s basic minimum tax credit, half of which is deductible under 127.51 in computing 
+minimum tax, is determined under section 127.531. Paragraph 127.531(a) is amended so that the 
+tax credit provided under subsections 118.3(2) (which provides criteria for determining the 
+entitlement of a supporting individual of a disabled person to claim the disabled person’s unused 
+disability tax credit) and (3) (the allocation of the disability tax credit where more than one 
+individual is entitled to the credit in respect of the same dependant) and sections 118.8 to 118.9 
+(the transfer of unused tuition credits), are included in computing the basic minimum tax credit. 
+ 
+The amendment will apply for taxation years that begin after 2023. 
+ 
+Clause 4 
+ 
+ITA 
+127.55(f) 
+ 
+Section 127.55 limits the application of the minimum tax set out in section 127.5. Paragraph 
+127.55(f) is amended to provide that certain trusts will not be subject to the minimum tax. These 
+exempted trusts are trusts which throughout the taxation year are: 
+ 
+• A mutual fund trust. 
+• A related segregated fund trust. 
+• A trust, all of the units of which are traded on a designated stock exchange. 
+• A master trust. 
+• A graduated rate estate. 
+• An employee life and health trust. 
+• A trust governed under: 
+o a deferred profit sharing plan, 
+o a pooled registered pension plan, 
+o a registered education savings plan, 
+o a registered pension plan, 
+o a registered retirement income fund, 
+o a registered retirement savings plan, 
+o a tax-free savings account, 
+o an employee profit sharing plan, 
+o a registered supplementary unemployment benefit plan, or 
+o a first home savings account. 
+• A trust, some of the classes of the units of which are traded on a designated stock 
+exchange. 
+25 
+ 
+ 
+• An investment fund as defined under subsection 251.2(1), unless the trust is an 
+investment fund throughout the taxation year as part of a transaction or event or series of 
+transactions or events one of the main purposes of which is to avoid the minimum tax. 
+• A trust that meets the following conditions:  
+o all of the beneficiaries of the trust are exempt from minimum tax or are trusts, all 
+of the beneficiaries of which are exempt from minimum tax,  
+o no beneficiary, other than one described above, can be added, 
+o all of the interests are fixed interests (as defined in subsection 94(1)), and 
+o it is irrevocable. 
+• A trust that is otherwise exempt from tax under Part I. 
+• A trust deemed to have been created under paragraph 143(1)(a) (a communal 
+organization). 
+ 
+The amendment will apply for taxation years that begin after 2023.

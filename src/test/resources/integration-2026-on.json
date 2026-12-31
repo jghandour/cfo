@@ -1,0 +1,42 @@
+{
+  "notes": [
+    "Corporate plus personal tax on $100,000 of corporate income paid out as a dividend to an Ontario shareholder already in the top bracket (other income $400,000: the surtax's top tier and the health premium's cap reached, the basic personal amount fully phased out), against the integrated rates RSM publishes for Ontario (Integration of corporate and personal tax, September 2025: 54.12% small business with the pre-July 3.2%, 55.42% general rate, 57.93% investment income) recomputed with the 2026 rates, and the 2027 ones the files carry forward.",
+    "Worked by hand. Small business: federal 38% - 10% - 19% = 9%; Ontario 3.2% before July 1, 2026 and 2.2% after, by days (Bill 97, S.O. 2026 c. 2): (3.2% x 181 + 2.2% x 184) / 365 = 2.69589%, so $11,695.89 in 2026 and $11,200 in 2027, or as Schedule 500 writes its lines in dollars, Ontario's 11.5% less lines 2M (8.3% x 181/365 x $100,000 = $4,115.89, written $4,116) and 2N (9.3% x 184/365 = $4,688.22, written $4,688), $11,500 - $8,804 = $2,696, and $11,696 in 2026; the rest paid as a non-eligible dividend. General rate: the corporation's income above the business limit (the difference of $600,000 and $700,000 of active business income) at 15% + 11.5%, $26,500; the rest an eligible dividend. Investment income: $100,000 of interest, Part I 38% - 10% + 10 2/3% = 38 2/3% and Ontario 11.5%, the refundable 30 2/3% recovered in full by paying the cash left as non-eligible dividends ($80,500, whose 38 1/3% refund is capped at the $30,666.67 non-eligible RDTOH).",
+    "The shareholder's top marginal rate, a dollar of dividend at a time, the credits on the gross-up at the Acts' rates (ITA s. 121: 9/13 of the 15% gross-up, 6/11 of the 38%; Taxation Act, 2007 s. 19.1: 22.895% of the first, 15.2283% from 2027, and 36.3158% of the second): on a non-eligible dividend (2026's $88,304: $42,156.49) 1.15 x 33% - 0.15 x 9/13 + 1.15 x 13.16% x 1.56 - 0.15 x 22.895% = 37.95% - 10.384615% + 23.609040% - 3.434250% = 47.740175% in 2026 (from 2027, 0.15 x 15.2283% = 2.284245% off in Ontario: 48.890180%); on an eligible dividend 1.38 x 33% - 0.38 x 6/11 + 1.38 x 13.16% x 1.56 - 0.38 x 36.3158% = 45.54% - 20.727273% + 28.330848% - 13.800004% = 39.343571%. Ontario's surtax is on its tax before the dividend tax credit (ON428), so the 13.16% carries the 56% surtax and the credit doesn't. The eligible case's $73,500 as the return writes its lines (each to the cent): gross-up $27,930, taxable $101,430; federal $33,471.90 less the credit $15,234.55 (6/11 x $27,930 = $15,234.545) = $18,237.35; Ontario $13,348.19 + surtax $7,474.99 less the credit $10,143.00 (36.3158% x $27,930 = $10,143.003) = $10,680.18; $28,917.53.",
+    "Re-worked 2026-11-08: the credits at the Acts' shares of the gross-up, where this file first took CRA's worksheet rates of the taxable amount (9.0301%, 15.0198%, 2.9863%, 1.9863%, 10%; 47.740180%, 48.890180% and 39.343524%, the eligible cases $28,917.49). The non-eligible cases move by under a cent; the eligible ones by 4 cents.",
+    "Re-worked 2026-11-16: the corporate tax from Schedule 500's lines as written in dollars ($11,696, was $11,695.89), and the dividend the $88,304 it leaves (was $88,304.11; personal tax $42,156.49, was $42,156.54).",
+    "Cross-checked with TaxTips' 2026 Ontario marginal rates (taxtips.ca/taxrates/on.htm: 47.74% and 39.34% above $258,482, which the Act's rates give too, to the hundredth) and EY's 2026 Tax Alert No. 21 (11.70% combined small business rate for a calendar 2026 year end)."
+  ],
+  "cases": [
+    {
+      "name": "2026 small business income, non-eligible dividend",
+      "year": 2026, "activeBusinessIncome": 100000, "dividend": {"nonEligibleDividends": 88304},
+      "corporateTax": 11696, "personalTax": 42156.49, "publishedTotalRate": 0.5385
+    },
+    {
+      "name": "2026 general rate income, eligible dividend",
+      "year": 2026, "baseActiveBusinessIncome": 600000, "activeBusinessIncome": 700000, "dividend": {"eligibleDividends": 73500},
+      "corporateTax": 26500.00, "personalTax": 28917.53, "publishedTotalRate": 0.5542
+    },
+    {
+      "name": "2026 investment income, non-eligible dividend with the refund",
+      "year": 2026, "interest": 100000, "dividendsPaid": {"nonEligible": 80500}, "dividend": {"nonEligibleDividends": 80500},
+      "corporateTax": 19500.00, "personalTax": 38430.84, "publishedTotalRate": 0.5793
+    },
+    {
+      "name": "2027 small business income, non-eligible dividend",
+      "year": 2027, "activeBusinessIncome": 100000, "dividend": {"nonEligibleDividends": 88800},
+      "corporateTax": 11200.00, "personalTax": 43414.48, "publishedTotalRate": 0.5461
+    },
+    {
+      "name": "2027 general rate income, eligible dividend",
+      "year": 2027, "baseActiveBusinessIncome": 600000, "activeBusinessIncome": 700000, "dividend": {"eligibleDividends": 73500},
+      "corporateTax": 26500.00, "personalTax": 28917.53, "publishedTotalRate": 0.5542
+    },
+    {
+      "name": "2027 investment income, non-eligible dividend with the refund",
+      "year": 2027, "interest": 100000, "dividendsPaid": {"nonEligible": 80500}, "dividend": {"nonEligibleDividends": 80500},
+      "corporateTax": 19500.00, "personalTax": 39356.59, "publishedTotalRate": 0.5886
+    }
+  ]
+}

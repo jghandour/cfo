@@ -1,0 +1,107 @@
+{
+  "childrenOrGrandchildren": {
+    "robin": {
+      "businessIncome": 0,
+      "commissionIncome": 0,
+      "otherDeductions": 116000,
+      "otherIncome": 120000,
+      "pensionIncome": 0,
+      "professionalIncome": 0,
+      "rentalIncome": 0,
+      "rrspDeduction": 80000,
+      "rrspIncome": 80000,
+      "taxableCapitalGains": 0,
+      "totalCapitalGains": 0
+    }
+  },
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2025
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "finalReturn": {
+    "businessIncome": 0,
+    "commissionIncome": 0,
+    "otherDeductions": 0,
+    "otherIncome": 0,
+    "pensionIncome": 0,
+    "professionalIncome": 0,
+    "rentalIncome": 0,
+    "rrspDeduction": 0,
+    "rrspIncome": 0,
+    "taxableCapitalGains": 0,
+    "totalCapitalGains": 0
+  },
+  "properties": [
+    {
+      "adjustedCostBase": 0,
+      "capitalGain": 0,
+      "deemedProceeds": 0,
+      "depreciationDeemedAllowed": 0,
+      "designatedBenefit": 0,
+      "eligibleAmount": 0,
+      "fairMarketValue": 80000,
+      "propertyId": "alex-rrsp",
+      "passesTo": "CHILD_OR_GRANDCHILD",
+      "principalResidenceExemption": 0,
+      "recipientCapitalCost": 0,
+      "recipientCost": 0,
+      "refundOfPremiums": 80000,
+      "rolledOver": true,
+      "rrifDeemedReceived": 0,
+      "rrspDeemedReceived": 80000,
+      "toChildOrGrandchild": 80000,
+      "toEstate": 0,
+      "toSpouse": 0,
+      "type": "RRSP"
+    },
+    {
+      "adjustedCostBase": 0,
+      "capitalGain": 0,
+      "deemedProceeds": 0,
+      "depreciationDeemedAllowed": 0,
+      "designatedBenefit": 120000,
+      "eligibleAmount": 116000,
+      "fairMarketValue": 120000,
+      "propertyId": "alex-rrif",
+      "passesTo": "CHILD_OR_GRANDCHILD",
+      "principalResidenceExemption": 0,
+      "recipientCapitalCost": 0,
+      "recipientCost": 0,
+      "refundOfPremiums": 0,
+      "rolledOver": true,
+      "rrifDeemedReceived": 120000,
+      "rrspDeemedReceived": 0,
+      "toChildOrGrandchild": 120000,
+      "toEstate": 0,
+      "toSpouse": 0,
+      "type": "RRIF"
+    }
+  ],
+  "spouse": {
+    "businessIncome": 0,
+    "commissionIncome": 0,
+    "otherDeductions": 0,
+    "otherIncome": 0,
+    "pensionIncome": 0,
+    "professionalIncome": 0,
+    "rentalIncome": 0,
+    "rrspDeduction": 0,
+    "rrspIncome": 0,
+    "taxableCapitalGains": 0,
+    "totalCapitalGains": 0
+  },
+  "year": 2026
+}

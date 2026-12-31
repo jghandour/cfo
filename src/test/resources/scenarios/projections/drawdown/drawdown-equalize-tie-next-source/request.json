@@ -1,0 +1,153 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1981-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 46
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1981-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 46
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kid1",
+      "name": "Jordan",
+      "birthDate": "2016-05-10"
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kid2",
+      "name": "Riley",
+      "birthDate": "2018-09-20"
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ]
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "incomes": [
+    {
+      "id": "dividends-alex",
+      "name": "Dividends",
+      "personId": "p1",
+      "_type": "DIVIDEND",
+      "dividendType": "NON_ELIGIBLE",
+      "amount": {
+        "_type": "FIXED",
+        "value": 50000
+      },
+      "frequency": "YEARLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-01-15"
+      },
+      "ends": {
+        "_type": "DATE",
+        "date": "2026-12-31"
+      }
+    },
+    {
+      "id": "dividends-sam",
+      "name": "Dividends",
+      "personId": "p2",
+      "_type": "DIVIDEND",
+      "dividendType": "NON_ELIGIBLE",
+      "amount": {
+        "_type": "FIXED",
+        "value": 50000
+      },
+      "frequency": "YEARLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-01-15"
+      },
+      "ends": {
+        "_type": "DATE",
+        "date": "2026-12-31"
+      }
+    }
+  ],
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0
+    },
+    {
+      "id": "rrsp-alex-empty",
+      "name": "RRSP Alex (empty)",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 0
+      }
+    },
+    {
+      "id": "rrsp-alex",
+      "name": "RRSP Alex",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 1000
+      }
+    },
+    {
+      "id": "rrsp-sam",
+      "name": "RRSP Sam",
+      "_type": "RRSP",
+      "ownerId": "p2",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 1000
+      }
+    }
+  ],
+  "drawdown": {
+    "sources": [
+      {
+        "_type": "ACCOUNT",
+        "accountId": "rrsp-alex-empty"
+      },
+      {
+        "_type": "ACCOUNT",
+        "accountId": "rrsp-alex"
+      },
+      {
+        "_type": "ACCOUNT",
+        "accountId": "rrsp-sam"
+      }
+    ],
+    "split": "EQUALIZE"
+  }
+}

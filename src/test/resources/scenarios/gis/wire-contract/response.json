@@ -1,0 +1,169 @@
+{
+  "annual": {
+    "base": 4031.89,
+    "topUp": 539.2,
+    "total": 4571.09
+  },
+  "countedIncome": 20000,
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "OAS",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "GIS_SUPPLEMENT",
+        "year": 2025
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "GIS_SUPPLEMENT",
+        "year": 2026
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "estimatedIncome": {
+    "baseYearIncome": 400,
+    "employmentIncome": 1000,
+    "from": "2026-09",
+    "income": 5000,
+    "pensionIncome": 3600,
+    "subsection": "S14_4",
+    "year": 2026
+  },
+  "month": "2026-11",
+  "monthly": {
+    "base": 796.49,
+    "topUp": 135.41,
+    "total": 931.9
+  },
+  "months": [
+    {
+      "gis": {
+        "base": 104,
+        "total": 104,
+        "topUp": 0
+      },
+      "month": "2026-01",
+      "provincialSupplement": 0
+    },
+    {
+      "gis": {
+        "base": 104,
+        "total": 104,
+        "topUp": 0
+      },
+      "month": "2026-02",
+      "provincialSupplement": 0
+    },
+    {
+      "gis": {
+        "base": 104,
+        "total": 104,
+        "topUp": 0
+      },
+      "month": "2026-03",
+      "provincialSupplement": 0
+    },
+    {
+      "gis": {
+        "base": 104.94,
+        "total": 104.94,
+        "topUp": 0
+      },
+      "month": "2026-04",
+      "provincialSupplement": 0
+    },
+    {
+      "gis": {
+        "base": 104.94,
+        "total": 104.94,
+        "topUp": 0
+      },
+      "month": "2026-05",
+      "provincialSupplement": 0
+    },
+    {
+      "gis": {
+        "base": 104.94,
+        "total": 104.94,
+        "topUp": 0
+      },
+      "month": "2026-06",
+      "provincialSupplement": 0
+    },
+    {
+      "gis": {
+        "base": 116.2,
+        "total": 116.2,
+        "topUp": 0
+      },
+      "month": "2026-07",
+      "provincialSupplement": 0
+    },
+    {
+      "gis": {
+        "base": 116.2,
+        "total": 116.2,
+        "topUp": 0
+      },
+      "month": "2026-08",
+      "provincialSupplement": 0
+    },
+    {
+      "gis": {
+        "base": 783.2,
+        "topUp": 132.97,
+        "total": 916.17
+      },
+      "month": "2026-09",
+      "provincialSupplement": 0
+    },
+    {
+      "gis": {
+        "base": 796.49,
+        "topUp": 135.41,
+        "total": 931.9
+      },
+      "month": "2026-10",
+      "provincialSupplement": 0
+    },
+    {
+      "gis": {
+        "base": 796.49,
+        "topUp": 135.41,
+        "total": 931.9
+      },
+      "month": "2026-11",
+      "provincialSupplement": 0
+    },
+    {
+      "gis": {
+        "base": 796.49,
+        "topUp": 135.41,
+        "total": 931.9
+      },
+      "month": "2026-12",
+      "provincialSupplement": 0
+    }
+  ],
+  "provincialSupplement": {
+    "annual": 0,
+    "monthly": 0
+  },
+  "year": 2026,
+  "provincialEstimatedIncome": {
+    "employmentIncome": 1000,
+    "from": "2026-09",
+    "income": 25254.02,
+    "provision": "6(3)",
+    "year": 2026
+  },
+  "employmentExemption": 0
+}

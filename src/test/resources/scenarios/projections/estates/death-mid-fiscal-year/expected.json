@@ -1,0 +1,10 @@
+{
+  "years[year=2026].corporations.holdco.nominal.cash": 397534.25,
+  "years[year=2026].corporations.holdco.nominal.tax.netTax": 87500,
+  "years[year=2026].corporations.holdco.nominal.tax.grip.closing": 72000,
+  "years[year=2027].corporations.holdco.nominal.tax.netTax": 82500,
+  "years[year=2027].corporations.holdco.nominal.tax.grip.closing": 144000,
+  "summary.milestones[type=END_OF_PLAN].nominal.corporations": 1388410,
+  "summary.estates[nominal.personId=p1].nominal.secondaryWill": 1369121,
+  "summary.estates[nominal.personId=p1].nominal.shares": 1369121
+}

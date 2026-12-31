@@ -1,0 +1,12 @@
+{
+  "years[year=2027].corporations.holdco.nominal.activeBusinessIncome": 117616.44,
+  "years[year=2027].corporations.holdco.nominal.cash": 188616.44,
+  "years[year=2027].corporations.holdco.nominal.tax.payments.balanceDue.dueDate": "2027-08-30",
+  "years[year=2027].corporations.holdco.nominal.taxOwing": 4173,
+  "years[year=2027].corporations.holdco.nominal.tax.netIncome": 117616,
+  "years[year=2027].corporations.holdco.nominal.tax.netTax": 13173,
+  "years[year=2027].corporations.holdco.nominal.tax.payments.instalments[dueDate=2026-09-30].paymentDate": "2026-10-01",
+  "years[year=2027].corporations.holdco.nominal.tax.payments.instalments[dueDate=2026-12-31].paymentDate": "2026-12-31",
+  "years[year=2027].corporations.holdco.nominal.tax.payments.instalments[dueDate=2027-03-31].paymentDate": "2027-03-31",
+  "years[year=2027].corporations.holdco.nominal.tax.payments.instalments[dueDate=2027-06-30].paymentDate": "2027-06-30"
+}

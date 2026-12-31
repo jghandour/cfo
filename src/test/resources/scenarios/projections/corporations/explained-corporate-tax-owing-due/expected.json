@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.payments.balanceDue.dueDate": "2027-02-28",
+  "years[year=2026].corporations.holdco.nominal.tax.payments.lastYearBalanceDue.dueDate": "2026-03-31",
+  "years[year=2026].corporations.holdco.nominal.netAssets": 90000,
+  "years[year=2026].corporations.holdco.nominal.taxPaid": 10000,
+  "years[year=2026].corporations.holdco.nominal.tax.payments.lastYearBalance": 10000,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.basicPersonal": 16452,
+  "years[year=2026].household.taxes.p1.nominal.provincial.credits.basicPersonal": 12989,
+  "summary.estates[nominal.personId=p1].nominal.shares": 90000,
+  "summary.estates[nominal.personId=p1].nominal.primaryWill": 10000,
+  "years[year=2026].nominal.netWorth.combined": 100000
+}

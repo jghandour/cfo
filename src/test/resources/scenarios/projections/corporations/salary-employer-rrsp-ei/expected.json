@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.taxSettled": 681.74,
+  "years[year=2026].nominal.taxWithheld": 4306.04,
+  "years[year=2026].household.taxes.p1.nominal.federalTax": 3349.6,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 4987.78,
+  "years[year=2026].household.taxes.p1.nominal.provincial.tax": 1188.18,
+  "years[year=2026].nominal.payrollDeductions": 3121.25,
+  "years[year=2026].household.income.nominal.salary": 40000,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.cppContributions": 2054.25,
+  "years[year=2026].nominal.netWorth.total": 36890.97,
+  "years[year=2026].nominal.income": 45000
+}

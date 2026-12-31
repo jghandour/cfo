@@ -1,0 +1,26 @@
+{
+  "remitting": {
+    "secondYearBefore": {
+      "required": 360000,
+      "months": 12
+    },
+    "firstYearBefore": {
+      "required": 24000,
+      "months": 12
+    },
+    "precedingYearElection": true,
+    "remitsQuarterly": true
+  },
+  "employees": [
+    {
+      "pays": [
+        {
+          "year": 2026,
+          "frequency": "YEARLY",
+          "grossPay": 60000,
+          "age": 40
+        }
+      ]
+    }
+  ]
+}

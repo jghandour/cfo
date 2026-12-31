@@ -1,0 +1,132 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "T4012 T2 Corporation – Income Tax Guide",
+    "edition": "T4012(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-2-page-2-t2-return.html",
+    "read": "2026-11-11",
+    "section": "Chapter 2, Schedule 9, Related and Associated Corporations: When is a corporation associated? Condition 4"
+  },
+  "quote": "Buddy controls Corp AY. His two daughters control Corp AZ. Buddy also owns 50% of the class A preferred shares of Corp AZ. Corps AY and AZ are associated.",
+  "notes": "Buddy holds all of Corp AY's voting common shares; the daughters half each of Corp AZ's; Corp AZ's class A preferred shares are non-voting and not common, not of a specified class (the guide's condition excludes one), and the other half held at arm's length. s. 256(1)(d).",
+  "request": {
+    "year": 2026,
+    "individuals": [
+      {
+        "id": "buddy"
+      },
+      {
+        "id": "daughter-1"
+      },
+      {
+        "id": "daughter-2"
+      }
+    ],
+    "corporations": [
+      {
+        "id": "ay",
+        "name": "Corp AY"
+      },
+      {
+        "id": "az",
+        "name": "Corp AZ"
+      }
+    ],
+    "periods": [
+      {
+        "startDate": "2026-01-01",
+        "relatedIndividuals": [
+          {
+            "personIds": [
+              "buddy",
+              "daughter-1"
+            ]
+          },
+          {
+            "personIds": [
+              "buddy",
+              "daughter-2"
+            ]
+          },
+          {
+            "personIds": [
+              "daughter-1",
+              "daughter-2"
+            ]
+          }
+        ],
+        "corporations": [
+          {
+            "corporationId": "ay",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "buddy",
+                "shareClassId": "common",
+                "shares": 100
+              }
+            ]
+          },
+          {
+            "corporationId": "az",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              },
+              {
+                "id": "class-a-preferred",
+                "voting": false,
+                "common": false,
+                "issuedShares": 100,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "daughter-1",
+                "shareClassId": "common",
+                "shares": 50
+              },
+              {
+                "holderId": "daughter-2",
+                "shareClassId": "common",
+                "shares": 50
+              },
+              {
+                "holderId": "buddy",
+                "shareClassId": "class-a-preferred",
+                "shares": 50
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "Corps AY and AZ are associated",
+      "path": "associatedGroups",
+      "value": [
+        {
+          "corporationIds": [
+            "ay",
+            "az"
+          ]
+        }
+      ]
+    }
+  ]
+}

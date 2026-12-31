@@ -1,0 +1,38 @@
+{
+  "status": "verified",
+  "notes": {
+    "rule": "Pension Benefits Standards Regulations, 1985, s. 20.1(1)(d): before the year the holder reaches 90 the maximum is C/F, C the balance at the beginning of the year (or, if that is zero, when the initial amount was transferred), F 'the value, as at the beginning of the calendar year, of a pension benefit of which the annual payment is $1, payable on January 1 of each year between the beginning of that calendar year and December 31 of the year in which the holder reaches 90 years of age' (lastPaymentAge); (d.1) from that year, the whole fund. Prorated in the year the fund is set up (s. 20.1(1)(e)). No greater-of with last year's investment earnings, which Ontario allows.",
+    "rates": "F's 'interest rate that (i) for the first 15 years [firstYears] ... is less than or equal to the monthly average yield on Government of Canada marketable bonds of maturity over 10 years, as published by the Bank of Canada, for the month of November before the beginning of the calendar year [novemberYieldRate], and (ii) for any subsequent year, is not more than 6% [laterYearsRate]': the most allowed is at those rates, with no floor (firstYearsFloorRate 0).",
+    "novemberYieldRate": "CANSIM V122487, November 2026: 3.92% (the Bank of Canada's Valet, bankofcanada.ca/valet/observations/V122487; OSFI's Table 1 for 2027 states the same).",
+    "ageBasis": "F counts the calendar years from this one to the year the holder reaches 90 (lastPaymentAge): 91 − the age on December 31 payments. OSFI's table is by the 'age on December 31, 2026', one less.",
+    "wholeFundFromLastPaymentAge": "s. 20.1(1)(d.1): from the year the holder reaches 90, not more than 'the value of the funds held in the fund immediately before the time of the payment': the whole fund, its growth in the year with it, not its January 1 value.",
+    "general": [
+      "Federally regulated (PBSA) LIF, RLIF and variable benefit accounts; territories' plans are federally regulated."
+    ]
+  },
+  "novemberYieldRate": 0.0392,
+  "firstYearsFloorRate": 0,
+  "firstYears": 15,
+  "laterYearsRate": 0.06,
+  "lastPaymentAge": 90,
+  "lastYearEarningsAllowed": false,
+  "transferringFundEarningsAllowed": false,
+  "wholeFundFromLastPaymentAge": true,
+  "sources": [
+    {
+      "name": "Pension Benefits Standards Regulations, 1985, s. 20.1",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-87-19/FullText.html",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "Bank of Canada - Government of Canada marketable bonds, average yield, over 10 years (V122487, November 2026: 3.92%)",
+      "url": "https://www.bankofcanada.ca/valet/observations/V122487/json",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "OSFI - Life income funds, restricted life income funds and variable benefit accounts (Table 1, 2027: November 2026 V122487 rate 3.92%, cross-check)",
+      "url": "https://www.osfi-bsif.gc.ca/en/supervision/pensions/administering-pension-plans/guidance-topic/life-income-funds-restricted-life-income-funds-variable-benefits-accounts",
+      "retrieved": "2026-12-21"
+    }
+  ]
+}

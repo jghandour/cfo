@@ -1,0 +1,111 @@
+{
+  "source": {
+    "publisher": "ESDC",
+    "document": "CPP retirement pension: When to start your pension",
+    "edition": "page details 2026-10-02",
+    "section": "How age affects your pension",
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/cpp/when-start.html",
+    "read": "2026-10-31"
+  },
+  "quote": "If you start your CPP pension before age 65 Payments decrease by 0.6% each month (7.2% per year), up to a maximum reduction of 36% if you start at age 60. If you start your CPP pension after age 65 Payments increase by 0.7% each month (8.4% per year), up to 42% at age 70.",
+  "notes": [
+    "Born in June 1966, with earnings of $50,000 a year from 1984 to 2025: each start age's adjustment factor, a reduction or increase from 1."
+  ],
+  "request": {
+    "birthDate": "1966-06-15",
+    "source": {
+      "_type": "EARNINGS",
+      "earnings": {
+        "1984": 50000,
+        "1985": 50000,
+        "1986": 50000,
+        "1987": 50000,
+        "1988": 50000,
+        "1989": 50000,
+        "1990": 50000,
+        "1991": 50000,
+        "1992": 50000,
+        "1993": 50000,
+        "1994": 50000,
+        "1995": 50000,
+        "1996": 50000,
+        "1997": 50000,
+        "1998": 50000,
+        "1999": 50000,
+        "2000": 50000,
+        "2001": 50000,
+        "2002": 50000,
+        "2003": 50000,
+        "2004": 50000,
+        "2005": 50000,
+        "2006": 50000,
+        "2007": 50000,
+        "2008": 50000,
+        "2009": 50000,
+        "2010": 50000,
+        "2011": 50000,
+        "2012": 50000,
+        "2013": 50000,
+        "2014": 50000,
+        "2015": 50000,
+        "2016": 50000,
+        "2017": 50000,
+        "2018": 50000,
+        "2019": 50000,
+        "2020": 50000,
+        "2021": 50000,
+        "2022": 50000,
+        "2023": 50000,
+        "2024": 50000,
+        "2025": 50000
+      }
+    },
+    "inflationRate": 0.025,
+    "asOfYear": 2026,
+    "starts": {
+      "_type": "EACH_AGE"
+    }
+  },
+  "expected": [
+    {
+      "path": "/estimates/0/pension/startAge",
+      "value": 60,
+      "quoted": "age 60"
+    },
+    {
+      "path": "/estimates/0/pension/adjustmentFactor",
+      "value": 0.64,
+      "quoted": "a maximum reduction of 36%",
+      "reads": "1 less 36%"
+    },
+    {
+      "path": "/estimates/4/pension/adjustmentFactor",
+      "value": 0.928,
+      "quoted": "7.2% per year",
+      "reads": "1 less 7.2%: at 64"
+    },
+    {
+      "path": "/estimates/5/pension/adjustmentFactor",
+      "value": 1,
+      "quoted": "age 65",
+      "reads": "no adjustment at 65"
+    },
+    {
+      "path": "/estimates/6/pension/adjustmentFactor",
+      "value": 1.084,
+      "quoted": "8.4% per year",
+      "reads": "1 and 8.4%: at 66"
+    },
+    {
+      "path": "/estimates/10/pension/startAge",
+      "value": 70,
+      "quoted": "age 70"
+    },
+    {
+      "path": "/estimates/10/pension/adjustmentFactor",
+      "value": 1.42,
+      "quoted": "up to 42% at age 70",
+      "reads": "1 and 42%"
+    }
+  ]
+}

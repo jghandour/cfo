@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.netAssets": 22150,
+  "years[year=2026].corporations.holdco.nominal.tax.totalTax": 0,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 29850,
+  "years[year=2026].household.accounts.chequing.nominal.withdrawals": 20150,
+  "years[year=2026].household.taxes.p1.nominal.netIncome": 50598.36,
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 50598.36,
+  "years[year=2026].nominal.cashBalance": 29850,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 22150,
+  "years[year=2027].household.taxes.p1.nominal.netIncome": 50000,
+  "years[year=2027].household.taxes.p1.nominal.taxableIncome": 50000
+}

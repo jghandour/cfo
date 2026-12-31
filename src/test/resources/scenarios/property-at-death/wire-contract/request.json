@@ -1,0 +1,47 @@
+{
+  "dateOfDeath": "2026-06-30",
+  "depreciableClasses": [
+    {
+      "id": "bakery-equipment",
+      "classNumber": "8",
+      "incomeFrom": "BUSINESS",
+      "businessName": "Alex's Bakery",
+      "undepreciatedCapitalCost": 30000
+    },
+    {
+      "id": "rental-appliances",
+      "classNumber": "8",
+      "undepreciatedCapitalCost": 2000
+    },
+    {
+      "id": "practice-computers",
+      "classNumber": "50",
+      "incomeFrom": "PROFESSION",
+      "businessName": "Alex Consulting",
+      "undepreciatedCapitalCost": 1000
+    }
+  ],
+  "properties": [
+    {
+      "id": "ovens",
+      "type": "DEPRECIABLE_PROPERTY",
+      "classId": "bakery-equipment",
+      "capitalCost": 50000,
+      "fairMarketValue": 10000
+    },
+    {
+      "id": "fridge-and-stove",
+      "type": "DEPRECIABLE_PROPERTY",
+      "classId": "rental-appliances",
+      "capitalCost": 5000,
+      "fairMarketValue": 4000
+    },
+    {
+      "id": "laptop",
+      "type": "DEPRECIABLE_PROPERTY",
+      "classId": "practice-computers",
+      "capitalCost": 3000,
+      "fairMarketValue": 1500
+    }
+  ]
+}

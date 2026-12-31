@@ -1,0 +1,110 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4001 Employers' Guide - Payroll Deductions and Remittances",
+    "edition": "2025 (the web edition read 2026-11-01)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4001/employers-guide-payroll-deductions-remittances.html",
+    "read": "2026-11-01",
+    "section": "Chapter 3, \"Recovering EI premiums\", Example"
+  },
+  "notes": [
+    "The example's year isn't named: its earlier premiums are 2025's, recovered from 2026's pays, each earlier payment dated its month's last pay day (the example gives months). Each pay's gross is set so 2026's rate gives the current column: 4,539.88 x 1.63% = $74.00, 4,785.28 x 1.63% = $78.00, 4,907.98 x 1.63% = $80.00."
+  ],
+  "quote": "You did not deduct or remit EI premiums that you should have deducted as follows: Month September October November December Total EI $74.00 $74.00 $78.00 $75.00 $301.00 ... The following year, you can recover the employee’s premiums of $301.00 as follows: ... April | $74.00 | + | $74.00 (for September) | = | $148.00 | May | $78.00 | + | $74.00 (for October) | = | $152.00 | June | $80.00 | + | $78.00 (for November) | = | $158.00 | July | $80.00 | + | $75.00 (for December) | = | $155.00 | ... The recovered amount does not affect the current year-to-date EI premiums deducted.",
+  "request": {
+    "employees": [
+      {
+        "deductionsNotRecovered": [
+          {
+            "payDate": "2025-09-30",
+            "eiPremiums": 74.00
+          },
+          {
+            "payDate": "2025-10-31",
+            "eiPremiums": 74.00
+          },
+          {
+            "payDate": "2025-11-28",
+            "eiPremiums": 78.00
+          },
+          {
+            "payDate": "2025-12-31",
+            "eiPremiums": 75.00
+          }
+        ],
+        "pays": [
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "payDate": "2026-04-30",
+            "grossPay": 4539.88,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "payDate": "2026-05-29",
+            "grossPay": 4785.28,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "payDate": "2026-06-30",
+            "grossPay": 4907.98,
+            "age": 40
+          },
+          {
+            "year": 2026,
+            "frequency": "MONTHLY",
+            "payDate": "2026-07-31",
+            "grossPay": 4907.98,
+            "age": 40
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "path": "/employees/0/pays/0/eiPremiums",
+      "value": 74.00,
+      "quoted": "April | $74.00 | +"
+    },
+    {
+      "path": "/employees/0/pays/0/eiPremiumsRecovered/amount",
+      "value": 74.00,
+      "quoted": "$74.00 (for September)"
+    },
+    {
+      "path": "/employees/0/pays/1/eiPremiums",
+      "value": 78.00,
+      "quoted": "May | $78.00 | +"
+    },
+    {
+      "path": "/employees/0/pays/1/eiPremiumsRecovered/amount",
+      "value": 74.00,
+      "quoted": "$74.00 (for October)"
+    },
+    {
+      "path": "/employees/0/pays/2/eiPremiums",
+      "value": 80.00,
+      "quoted": "June | $80.00 | +"
+    },
+    {
+      "path": "/employees/0/pays/2/eiPremiumsRecovered/amount",
+      "value": 78.00,
+      "quoted": "$78.00 (for November)"
+    },
+    {
+      "path": "/employees/0/pays/3/eiPremiums",
+      "value": 80.00,
+      "quoted": "July | $80.00 | +"
+    },
+    {
+      "path": "/employees/0/pays/3/eiPremiumsRecovered/amount",
+      "value": 75.00,
+      "quoted": "$75.00 (for December)"
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "employees": [
+    {
+      "deductionsNotRecovered": [
+        {
+          "cpp": 167.1,
+          "eiPremiums": 1.63,
+          "payDate": "2026-12-31",
+          "secondAdditionalCpp": 0
+        }
+      ],
+      "eiPremiumsNotDeducted": 1.63,
+      "name": "Alex",
+      "payPeriods": 12,
+      "pays": [
+        {
+          "bonus": 0,
+          "bonusEnhancedCpp": 0,
+          "bonusRegisteredPlanContributions": 0,
+          "bonusRegisteredPlanContributionsNotDeducted": 0,
+          "bonusTax": 0,
+          "cpp": 280.15,
+          "cppNotDeducted": 0,
+          "cppRecovered": {
+            "amount": 167.1,
+            "payDate": "2025-12-31"
+          },
+          "eiPremiums": 81.5,
+          "eiPremiumsNotDeducted": 0,
+          "eiPremiumsRecovered": {
+            "amount": 1.63,
+            "payDate": "2025-12-31"
+          },
+          "employerCost": 5225.52,
+          "employerCpp": 280.15,
+          "employerEi": 114.1,
+          "enhancedCpp": 47.08,
+          "grossPay": 5000,
+          "incomeTax": 712.76,
+          "incomeTaxNotWithheld": 0,
+          "insurableEarnings": 5000,
+          "netPay": 3756.86,
+          "paysPerYear": 12,
+          "pensionableEarnings": 5000,
+          "registeredPlanContributions": 0,
+          "registeredPlanContributionsNotDeducted": 0,
+          "remittance": 1468.66,
+          "secondAdditionalCpp": 0,
+          "secondAdditionalCppNotDeducted": 0,
+          "supportPayments": 0,
+          "supportPaymentsNotDeducted": 0,
+          "tax": {
+            "additionalTax": 0,
+            "annualTaxableIncome": 59098.08,
+            "annualTaxableIncomeWithBonus": 0,
+            "basicProvincialTax": 2350.9,
+            "bonusTax": 0,
+            "expectedRemuneration": 0,
+            "expectedTax": 0,
+            "federalClaim": 15537,
+            "federalPerPay": 466.85,
+            "notionalRemuneration": 59028,
+            "notionalTax": 5602.05,
+            "perPay": 712.76,
+            "provincialAdditionalTax": 600,
+            "provincialClaim": 12989,
+            "provincialPerPay": 245.91,
+            "provincialSurtax": 0,
+            "provincialTax": 2950.9,
+            "provincialTaxReduction": 0
+          },
+          "totalDeductions": 1243.14,
+          "unionDues": 0,
+          "unionDuesNotDeducted": 0,
+          "payDate": "2026-01-30"
+        },
+        {
+          "bonus": 0,
+          "bonusEnhancedCpp": 0,
+          "bonusRegisteredPlanContributions": 0,
+          "bonusRegisteredPlanContributionsNotDeducted": 0,
+          "bonusTax": 0,
+          "cpp": 167.1,
+          "cppNotDeducted": 167.1,
+          "eiPremiums": 1.63,
+          "eiPremiumsNotDeducted": 1.63,
+          "employerCost": 438.11,
+          "employerCpp": 167.1,
+          "employerEi": 2.28,
+          "enhancedCpp": 0,
+          "grossPay": 3100,
+          "incomeTax": 100,
+          "incomeTaxNotWithheld": 251.19,
+          "insurableEarnings": 100,
+          "netPay": 0,
+          "paysPerYear": 12,
+          "pensionableEarnings": 3100,
+          "registeredPlanContributions": 0,
+          "registeredPlanContributionsNotDeducted": 0,
+          "remittance": 438.11,
+          "secondAdditionalCpp": 0,
+          "secondAdditionalCppNotDeducted": 0,
+          "supportPayments": 0,
+          "supportPaymentsNotDeducted": 0,
+          "tax": {
+            "additionalTax": 0,
+            "annualTaxableIncome": 37200,
+            "annualTaxableIncomeWithBonus": 0,
+            "basicProvincialTax": 1137.42,
+            "bonusTax": 0,
+            "expectedRemuneration": 0,
+            "expectedTax": 0,
+            "federalClaim": 15537,
+            "federalPerPay": 225.4,
+            "notionalRemuneration": 37128,
+            "notionalTax": 2704.97,
+            "perPay": 351.19,
+            "provincialAdditionalTax": 372,
+            "provincialClaim": 12989,
+            "provincialPerPay": 125.79,
+            "provincialSurtax": 0,
+            "provincialTax": 1509.42,
+            "provincialTaxReduction": 0
+          },
+          "totalDeductions": 100,
+          "unionDues": 0,
+          "unionDuesNotDeducted": 0,
+          "payDate": "2026-12-31"
+        }
+      ],
+      "t1": {
+        "balanceOwing": 0,
+        "cppOverpayment": 173.55,
+        "eiOverpayment": 0,
+        "refund": 986.31,
+        "totalPayable": 0
+      },
+      "t4": {
+        "cpp": 447.25,
+        "cppExempt": false,
+        "eiExempt": false,
+        "eiPremiums": 81.5,
+        "employmentIncome": 8100,
+        "incomeTaxDeducted": 812.76,
+        "insurableEarnings": 5100,
+        "pensionableEarnings": 8100,
+        "provinceOfEmployment": "ON",
+        "rppContributions": 0,
+        "secondAdditionalCpp": 0,
+        "unionDues": 0,
+        "otherTaxableBenefits": 0
+      },
+      "eiPremiumsRecoveredYearBefore": 1.63
+    }
+  ],
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CPP",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "EI",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PAYROLL_REMITTANCES"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PAYROLL_REMUNERATION_RANGES"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PAYROLL_TAX"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "payrollTax": {
+    "_type": "ON",
+    "balanceDue": 0,
+    "due": {
+      "dueDate": "2027-03-15",
+      "paymentDate": "2027-03-15"
+    },
+    "exemption": 1000000,
+    "exemptionThreshold": 5000000,
+    "instalmentsPaid": 0,
+    "rate": 0.0098,
+    "remuneration": 8100,
+    "tax": 0,
+    "taxableRemuneration": 0
+  },
+  "remittances": [
+    {
+      "amountPaid": 1468.66,
+      "dueDate": "2026-02-15",
+      "grossPayroll": 5000,
+      "numberOfEmployees": 1,
+      "paymentDate": "2026-02-16",
+      "periodEnd": "2026-01-31",
+      "periodStart": "2026-01-01",
+      "type": "REGULAR"
+    },
+    {
+      "amountPaid": 438.11,
+      "dueDate": "2027-01-15",
+      "grossPayroll": 3100,
+      "numberOfEmployees": 1,
+      "paymentDate": "2027-01-15",
+      "periodEnd": "2026-12-31",
+      "periodStart": "2026-12-01",
+      "type": "REGULAR"
+    }
+  ],
+  "remitting": {
+    "averageMonthlyWithholding": 953.39,
+    "remitted": {
+      "1": 1468.66,
+      "12": 438.11
+    },
+    "type": "REGULAR"
+  },
+  "t4Summary": {
+    "cpp": 447.25,
+    "eiPremiums": 81.5,
+    "employerCpp": 447.25,
+    "employerEi": 116.38,
+    "employerSecondAdditionalCpp": 0,
+    "employmentIncome": 8100,
+    "incomeTaxDeducted": 812.76,
+    "secondAdditionalCpp": 0,
+    "slips": 1,
+    "totalDeductions": 1905.14,
+    "rppContributions": 0
+  },
+  "year": 2026
+}

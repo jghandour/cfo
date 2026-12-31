@@ -1,0 +1,117 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1961-07-01",
+      "retirementDate": "2027-07-01",
+      "lifeExpectancy": 66
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1961-07-01",
+      "retirementDate": "2029-07-01",
+      "lifeExpectancy": 68
+    }
+  ],
+  "supporterIds": [
+    "p1",
+    "p2"
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "alex-gift",
+        "name": "Charity",
+        "amount": {
+          "_type": "FIXED",
+          "value": 90000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-03-01"
+        },
+        "credit": "DONATION",
+        "fromAccountId": "chequing",
+        "donor": "p1"
+      },
+      {
+        "id": "couple-gift",
+        "name": "Charity",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-04-01"
+        },
+        "credit": "DONATION",
+        "fromAccountId": "chequing"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 300000,
+      "annualReturnRate": 0
+    }
+  ],
+  "incomes": [
+    {
+      "_type": "SALARY",
+      "id": "alex-salary",
+      "name": "Salary",
+      "personId": "p1",
+      "amount": {
+        "_type": "FIXED",
+        "value": 100000
+      },
+      "frequency": "YEARLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-01-01"
+      },
+      "ends": {
+        "_type": "DATE",
+        "date": "2027-06-30"
+      }
+    },
+    {
+      "_type": "SALARY",
+      "id": "sam-salary",
+      "name": "Salary",
+      "personId": "p2",
+      "amount": {
+        "_type": "FIXED",
+        "value": 60000
+      },
+      "frequency": "YEARLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-01-01"
+      },
+      "ends": {
+        "_type": "DATE",
+        "date": "2029-06-30"
+      }
+    }
+  ]
+}

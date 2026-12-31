@@ -1,0 +1,69 @@
+{
+  "year": 2033,
+  "windUpYear": 2035,
+  "finalReturns": {
+    "couple": true,
+    "people": [
+      {
+        "age": 80,
+        "dateOfDeath": "2033-05-21",
+        "id": "p1",
+        "sharesGainOrLoss": 10.49,
+        "name": "Alex",
+        "supportsSpouse": true
+      },
+      {
+        "age": 21,
+        "dateOfDeath": "2033-05-31",
+        "id": "p2",
+        "otherIncome": 3.62,
+        "name": "Sam"
+      }
+    ],
+    "year": 2033
+  },
+  "corporations": [
+    {
+      "id": "holdco",
+      "opening": {
+        "notional": {
+          "grip": 2,
+          "cda": 0.58,
+          "cdaNetGains": 0.58
+        }
+      },
+      "taxYearEnd": "2035-11-23",
+      "taxYearStart": "2035-01-01",
+      "windUp": {
+        "cash": 1.13
+      },
+      "name": "HoldCo"
+    }
+  ],
+  "holdings": [
+    {
+      "corporationId": "holdco",
+      "holderId": "p1",
+      "payoutShare": 0.47,
+      "sharesAdjustedCostBase": 1.73
+    },
+    {
+      "corporationId": "holdco",
+      "holderId": "p2",
+      "payoutShare": 0.53,
+      "sharesAdjustedCostBase": 46.92
+    }
+  ],
+  "estates": [
+    {
+      "deceasedId": "p1",
+      "otherIncome": 25.13,
+      "taxYearEnd": "2036-05-20"
+    },
+    {
+      "deceasedId": "p2",
+      "otherIncome": 17.52,
+      "taxYearEnd": "2036-05-30"
+    }
+  ]
+}

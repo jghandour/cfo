@@ -1,0 +1,80 @@
+{
+  "source": {
+    "publisher": "Finance",
+    "document": "Technical Backgrounder on Measures to Address Income Sprinkling",
+    "edition": "page modified 2017-12-21 (on the December 13, 2017 draft proposals)",
+    "url": "https://www.canada.ca/en/department-finance/news/2017/12/technical_backgrounderonmeasurestoaddressincomesprinkling.html",
+    "read": "2026-11-11",
+    "section": "Excluded shares, Example 3"
+  },
+  "notes": [
+    "Finance's backgrounder describes the December 13, 2017 draft; each case is codified only where the enacted s. 120.4 (law/ita-2026-11-29.txt) gives the same rule, said in its notes. It gives no year and no amounts: each case is of 2026 and each dividend a fictional $10,000, grossed up.",
+    "Each age is the person's age at the end of 2026 (born June 15) unless the notes say otherwise."
+  ],
+  "cases": [
+    {
+      "name": "anaya",
+      "quote": "Example 3: Two sisters, Anaya and Saanvi, are seniors. Each of them owns 50 per cent of the common shares of a corporation, which earns investment income and does not have any other source of income. There are no other classes of shares of the corporation. The money in the corporation was originally sourced from the proceeds of a sale of land by their father in the 1970s. Each year, the corporation pays Anaya and Saanvi dividends. The application of the TOSI would not need to be considered on the dividends received by Anaya and Saanvi because each sister owns capital stock representing at least ten per cent of the value of the corporation, and the corporation neither earns income from the provision of services nor meets the definition \"professional corporation\" (nor is all or substantially all of the corporation's income derived from a related business).",
+      "notes": [
+        "Anaya and Saanvi, seniors (typed 70), each own half the common shares, the only class: half the votes and value. The corporation earns investment income only and has no other source of income: typed as carrying on no business, its income from no services and from no related business.",
+        "Enacted, 'excluded shares' (a)(i) reads 'less than 90% of the business income', where the draft Finance describes said income; with no business income, none of it is from services, as both Finance and the CRA (its Examples 8 and 12) read it. On these facts the dividend isn't derived from a related business at all, so the response names (e)(i), the first exclusion that applies, before Finance's excluded shares ((g)(i)): only that it is excluded is asserted. Saanvi's facts are Anaya's."
+      ],
+      "request": {
+        "year": 2026,
+        "individual": {
+          "id": "anaya",
+          "birthDate": "1956-06-15",
+          "sourceIndividuals": [
+            "saanvi"
+          ],
+          "holdings": [
+            {
+              "corporationId": "investco",
+              "averageWeeklyHours": 0,
+              "votes": 0.5,
+              "value": 0.5
+            }
+          ]
+        },
+        "corporations": [
+          {
+            "id": "investco",
+            "servicesIncome": false,
+            "professionalCorporation": false,
+            "ownBusinessIncome": true,
+            "carriesOnBusiness": false,
+            "shareholders": [
+              {
+                "personId": "anaya",
+                "value": 0.5
+              },
+              {
+                "personId": "saanvi",
+                "value": 0.5
+              }
+            ]
+          }
+        ],
+        "dividends": [
+          {
+            "corporationId": "investco",
+            "taxableAmount": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "path": "/dividends/0/excluded",
+          "quoted": "The application of the TOSI would not need to be considered on the dividends received by Anaya and Saanvi",
+          "value": true
+        },
+        {
+          "path": "/splitIncome",
+          "quoted": "The application of the TOSI would not need to be considered on the dividends received by Anaya and Saanvi",
+          "value": 0,
+          "reads": "none of it: the source gives no amount"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 3000,
+  "years[year=2026].household.taxes.p1.nominal.taxableCapitalGains": 1500,
+  "years[year=2026].household.taxes.p2.nominal.income.sharesGainOrLoss": 1000,
+  "years[year=2026].household.taxes.p2.nominal.taxableCapitalGains": 500,
+  "years[year=2026].nominal.accountBalances": 16000,
+  "years[year=2027].household.transfers.nominal.out-of-joint": 16000
+}

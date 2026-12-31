@@ -1,0 +1,12 @@
+{
+  "years[year=2027].nominal.income": 394139.04,
+  "years[year=2027].corporations.opco.nominal.activeBusinessIncome": 50410.96,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule53.grip": 43200,
+  "years[year=2027].corporations.opco.nominal.earlierYear.tax.schedule53.grip": 28800,
+  "years[year=2026].corporations.opco.nominal.tax.payments.balanceDue.dueDate": "2026-09-30",
+  "years[year=2027].corporations.opco.nominal.tax.payments.balanceDue.dueDate": "2027-11-30",
+  "years[year=2027].corporations.opco.nominal.tax.payments.lastYearBalanceDue.dueDate": "2027-08-30",
+  "years[year=2027].corporations.opco.nominal.earlierYear.tax.payments.lastYearBalanceDue.dueDate": "2026-09-30",
+  "years[year=2026].corporations.holdco.nominal.tax.totalTax": 70204,
+  "years[year=2026].corporations.opco.nominal.tax.totalTax": 24400
+}

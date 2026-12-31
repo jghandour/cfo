@@ -1,0 +1,617 @@
+{
+  "source": {
+    "publisher": "ESDC",
+    "document": "Old Age Security (OAS) - Table of Benefit Amounts by marital status and income level",
+    "edition": "October to December 2026, table2.xlsx (dataset modified 2026-09-29), cells to the cent",
+    "section": "Table 2 - GIS for spouse/common-law partner of someone who receives an OAS pension",
+    "url": "https://open.canada.ca/data/en/dataset/dfa4daf1-669e-4514-82cd-982f27707ed0",
+    "read": "2026-11-01"
+  },
+  "notes": [
+    "Each case is a row: income_from (the base calendar year 2025's income, without the OAS pension and the GIS, as the data dictionary says; a couple's combined) is the request's income, in October 2026.",
+    "Rows are picked: the first and last three, about every sixteenth, and either side of where the top-up ends or the amount steps up.",
+    "The couple's combined income is the pensioner's here, the spouse's none."
+  ],
+  "cases": [
+    {
+      "quote": "income_from 0.00, income_to 47.99, gis 635.57, topup 49.99, gistotal 685.56",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 0
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 635.57",
+          "value": 635.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 49.99",
+          "value": 49.99
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 685.56",
+          "value": 685.56
+        }
+      ]
+    },
+    {
+      "quote": "income_from 48.00, income_to 95.99, gis 634.57, topup 49.99, gistotal 684.56",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 48
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 634.57",
+          "value": 634.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 49.99",
+          "value": 49.99
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 684.56",
+          "value": 684.56
+        }
+      ]
+    },
+    {
+      "quote": "income_from 96.00, income_to 143.99, gis 633.57, topup 49.99, gistotal 683.56",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 96
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 633.57",
+          "value": 633.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 49.99",
+          "value": 49.99
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 683.56",
+          "value": 683.56
+        }
+      ]
+    },
+    {
+      "quote": "income_from 2016.00, income_to 2063.99, gis 593.57, topup 49.99, gistotal 643.56",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 2016
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 593.57",
+          "value": 593.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 49.99",
+          "value": 49.99
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 643.56",
+          "value": 643.56
+        }
+      ]
+    },
+    {
+      "quote": "income_from 4032.00, income_to 4079.99, gis 551.57, topup 49.99, gistotal 601.56",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 4032
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 551.57",
+          "value": 551.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 49.99",
+          "value": 49.99
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 601.56",
+          "value": 601.56
+        }
+      ]
+    },
+    {
+      "quote": "income_from 5376.00, income_to 5423.99, gis 523.57, topup 35.99, gistotal 559.56",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 5376
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 523.57",
+          "value": 523.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 35.99",
+          "value": 35.99
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 559.56",
+          "value": 559.56
+        }
+      ]
+    },
+    {
+      "quote": "income_from 6720.00, income_to 6767.99, gis 495.57, topup 21.99, gistotal 517.56",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 6720
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 495.57",
+          "value": 495.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 21.99",
+          "value": 21.99
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 517.56",
+          "value": 517.56
+        }
+      ]
+    },
+    {
+      "quote": "income_from 8064.00, income_to 8111.99, gis 467.57, topup 7.99, gistotal 475.56",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 8064
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 467.57",
+          "value": 467.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 7.99",
+          "value": 7.99
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 475.56",
+          "value": 475.56
+        }
+      ]
+    },
+    {
+      "quote": "income_from 8784.00, income_to 8799.99, gis 452.57, topup 0.99, gistotal 453.56",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 8784
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 452.57",
+          "value": 452.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.99",
+          "value": 0.99
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 453.56",
+          "value": 453.56
+        }
+      ]
+    },
+    {
+      "quote": "income_from 8800.00, income_to 8831.99, gis 452.57, topup 0.00, gistotal 452.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 8800
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 452.57",
+          "value": 452.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 452.57",
+          "value": 452.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 9696.00, income_to 9743.99, gis 433.57, topup 0.00, gistotal 433.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 9696
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 433.57",
+          "value": 433.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 433.57",
+          "value": 433.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 11712.00, income_to 11759.99, gis 391.57, topup 0.00, gistotal 391.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 11712
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 391.57",
+          "value": 391.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 391.57",
+          "value": 391.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 13728.00, income_to 13775.99, gis 349.57, topup 0.00, gistotal 349.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 13728
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 349.57",
+          "value": 349.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 349.57",
+          "value": 349.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 15744.00, income_to 15791.99, gis 307.57, topup 0.00, gistotal 307.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 15744
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 307.57",
+          "value": 307.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 307.57",
+          "value": 307.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 17760.00, income_to 17807.99, gis 265.57, topup 0.00, gistotal 265.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 17760
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 265.57",
+          "value": 265.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 265.57",
+          "value": 265.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 19776.00, income_to 19823.99, gis 223.57, topup 0.00, gistotal 223.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 19776
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 223.57",
+          "value": 223.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 223.57",
+          "value": 223.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 21792.00, income_to 21839.99, gis 181.57, topup 0.00, gistotal 181.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 21792
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 181.57",
+          "value": 181.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 181.57",
+          "value": 181.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 23808.00, income_to 23855.99, gis 139.57, topup 0.00, gistotal 139.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 23808
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 139.57",
+          "value": 139.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 139.57",
+          "value": 139.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 25824.00, income_to 25871.99, gis 97.57, topup 0.00, gistotal 97.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 25824
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 97.57",
+          "value": 97.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 97.57",
+          "value": 97.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 27840.00, income_to 27887.99, gis 55.57, topup 0.00, gistotal 55.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 27840
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 55.57",
+          "value": 55.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 55.57",
+          "value": 55.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 29856.00, income_to 29903.99, gis 13.57, topup 0.00, gistotal 13.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 29856
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 13.57",
+          "value": 13.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 13.57",
+          "value": 13.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 30384.00, income_to 30431.99, gis 2.57, topup 0.00, gistotal 2.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 30384
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 2.57",
+          "value": 2.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 2.57",
+          "value": 2.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 30432.00, income_to 30479.99, gis 1.57, topup 0.00, gistotal 1.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 30432
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 1.57",
+          "value": 1.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 1.57",
+          "value": 1.57
+        }
+      ]
+    },
+    {
+      "quote": "income_from 30480.00, income_to 30527.99, gis 0.57, topup 0.00, gistotal 0.57",
+      "request": {
+        "month": "2026-10",
+        "spouse": "RECEIVES_OAS",
+        "income": 30480
+      },
+      "expected": [
+        {
+          "path": "/monthly/base",
+          "quoted": "gis 0.57",
+          "value": 0.57
+        },
+        {
+          "path": "/monthly/topUp",
+          "quoted": "topup 0.00",
+          "value": 0
+        },
+        {
+          "path": "/monthly/total",
+          "quoted": "gistotal 0.57",
+          "value": 0.57
+        }
+      ]
+    }
+  ]
+}

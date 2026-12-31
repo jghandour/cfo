@@ -1,0 +1,12 @@
+{
+  "years[year=2026].nominal.taxWithheld": 20249.07,
+  "years[year=2026].corporations.opco.nominal.cash": 145353.55,
+  "years[year=2027].corporations.opco.nominal.cash": 143353.55,
+  "years[year=2026].corporations.opco.nominal.accounts.opco-chequing.withdrawals": 104646.45,
+  "years[year=2026].nominal.payrollDeductions": 4646.45,
+  "years[year=2026].corporations.opco.nominal.activeBusinessIncome": -104646.45,
+  "years[year=2026].nominal.cashBalance": 75104.48,
+  "years[year=2026].corporations.opco.nominal.payrollRemittancesOwing": 0,
+  "years[year=2027].corporations.opco.nominal.payrollRemittancesOwing": 0,
+  "years[year=2026].household.taxes.p1.nominal.federalCredits.cppContributions": 3519.45
+}

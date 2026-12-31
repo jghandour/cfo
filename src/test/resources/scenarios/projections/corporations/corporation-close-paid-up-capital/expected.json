@@ -1,0 +1,8 @@
+{
+  "years[year=2026].corporations.holdco.nominal.netAssets": 100000,
+  "years[year=2026].corporations.opco.nominal.paidUpCapitalReturned": 90000,
+  "years[year=2026].corporations.opco.nominal.tax.refundableDividendTaxOnHand.nerdtohAtEndOfPreviousYear": 20000,
+  "years[year=2026].corporations.opco.nominal.tax.refundableDividendTaxOnHand.nerdtohAtEndOfYear": 20000,
+  "years[year=2027].corporations.holdco.nominal.accounts.holdco-chequing.closing": 100000,
+  "summary.retirementStartDate": "2026-06-30"
+}

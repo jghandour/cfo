@@ -1,0 +1,258 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t10/t10-fill-26e.pdf
+Form: T10
+Version: T10 (26)
+Downloaded: 2026-11-24
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+
+T10Pension Adjustment Reversal (PAR) or Pension Adjustment Correction (PAC)
+Facteur d'équivalence rectifié (FER) ou correction du facteur d'équivalence (CFE)
+Protected B when completed
+Protégé B une fois rempli
+1 Year of PAR or PAC
+Année du FER ou CFE
+2 PAR or PAC amount
+Montant du FER ou CFE
+3 Plan registration number
+Numéro d'agrément du régime
+4 Social insurance number
+Numéro d'assurance sociale
+5 Report Code
+Code du genre de
+déclaration
+Name and address of employee– Nom et adresse de l'employé
+Last name– Nom de famille First name– Prénom Initials– Initiales
+Name and address of registered pension plan (RPP) administrator or deferred profit sharing
+plan (DPSP) trustee or employer
+Nom et adresse de l'administrateur du régime de pension agréé (RPA) ou du fiduciaire ou
+de l'employeur du régime de participation différée aux bénéfices (RPDB)
+For more information, see the back.
+Pour en savoir plus, consultez le verso.
+See the privacy notice on the next page.
+Consultez l'avis de confidentialité à la page suivante. CRA copy
+Copie de l'ARC 1
+T10 (26)
+
+
+T10Pension Adjustment Reversal (PAR) or Pension Adjustment Correction (PAC)
+Facteur d'équivalence rectifié (FER) ou correction du facteur d'équivalence (CFE)
+Protected B when completed
+Protégé B une fois rempli
+1 Year of PAR or PAC
+Année du FER ou CFE
+2 PAR or PAC amount
+Montant du FER ou CFE
+3 Plan registration number
+Numéro d'agrément du régime
+4 Social insurance number
+Numéro d'assurance sociale
+5 Report Code
+Code du genre de
+déclaration
+Name and address of employee– Nom et adresse de l'employé
+Last name– Nom de famille First name– Prénom Initials– Initiales
+Name and address of registered pension plan (RPP) administrator or deferred profit sharing
+plan (DPSP) trustee or employer
+Nom et adresse de l'administrateur du régime de pension agréé (RPA) ou du fiduciaire ou
+de l'employeur du régime de participation différée aux bénéfices (RPDB)
+For more information, see the back.
+Pour en savoir plus, consultez le verso.
+See the privacy notice on the next page.
+Consultez l'avis de confidentialité à la page suivante. Employee copy
+Copie de l'employé 2
+T10 (26)
+
+
+T10Pension Adjustment Reversal (PAR) or Pension Adjustment Correction (PAC)
+Facteur d'équivalence rectifié (FER) ou correction du facteur d'équivalence (CFE)
+Protected B when completed
+Protégé B une fois rempli
+1 Year of PAR or PAC
+Année du FER ou CFE
+2 PAR or PAC amount
+Montant du FER ou CFE
+3 Plan registration number
+Numéro d'agrément du régime
+4 Social insurance number
+Numéro d'assurance sociale
+5 Report Code
+Code du genre de
+déclaration
+Name and address of employee– Nom et adresse de l'employé
+Last name– Nom de famille First name– Prénom Initials– Initiales
+Name and address of registered pension plan (RPP) administrator or deferred profit sharing
+plan (DPSP) trustee or employer
+Nom et adresse de l'administrateur du régime de pension agréé (RPA) ou du fiduciaire ou
+de l'employeur du régime de participation différée aux bénéfices (RPDB)
+For more information, see the back.
+Pour en savoir plus, consultez le verso.
+See the privacy notice on the next page.
+Consultez l'avis de confidentialité à la page suivante. Administrator or trustee copy
+Copie de l'administrateur ou du fiduciaire 3
+T10 (26)
+
+For information on how to complete this form, see
+the back.
+Les renseignements sur la façon de remplir ce feuillet se
+trouvent au verso.
+=== page 2
+Distribution of copies
+Copy 1: Send it no later than 60 days after the end of the calendar quarter in which
+the termination or correction occurs (no later than 31 days after the end of December
+for the last calendar quarter) to the Winnipeg Tax Centre, T1 Electronic Processing,
+Post Office Box 14000, Station Main, Winnipeg MB R3C 3M2. Attach all required
+T10 Summary and T10 Segment forms.
+Copy 2: Mail it to the employee's last known address no later than 60 days after the
+end of the calendar quarter in which the termination or correction occurs (no later than
+31 days after the end of December for the last calendar quarter).
+Copy 3: Keep it for your records.
+Note
+For the definition of "calendar quarter" and more information on filing requirements,
+refer to Guide RC4137, Pension Adjustment Reversal Guide.
+Personal information (including the SIN) is collected and used to administer
+or enforce the Income Tax Act and related programs and activities including
+administering tax, benefits, audit, compliance, and collection. The information
+collected may be disclosed to other federal, provincial, territorial, aboriginal,
+or foreign government institutions to the extent authorized by law. Failure to
+provide this information may result in paying interest or penalties, or in other
+actions. Under the Privacy Act, individuals have a right of protection, access
+to and correction of their personal information, and to file a complaint with the
+Privacy Commissioner of Canada regarding the handling of their personal
+information. Refer to Personal Information Bank CRA PPU 005 on Info
+Source at canada.ca/cra-information-about-programs.
+Distribution des copies
+Copie 1 : Envoyez-la au plus tard 60 jours après la fin du trimestre de l'année civile
+où le retrait ou la correction a lieu (au plus tard 31 jours après la fin de décembre
+pour le dernier trimestre) au Centre fiscal de Winnipeg, Traitement électronique T1,
+Case postale 14000, Succursale Main, Winnipeg MB R3C 3M2. Incluez tous les
+formulaires T10 Sommaire et T10 Segment tel que requis.
+Copie 2 : Postez-la à l'employé, à sa dernière adresse connue, au plus tard 60 jours
+après la fin du trimestre de l'année civile où le retrait ou la correction a lieu (au plus
+tard 31 jours après la fin de décembre pour le dernier trimestre).
+Copie 3 : Conservez-la pour vos dossiers.
+Remarque
+Pour connaître la définition du terme « trimestre de l'année civile » et pour en savoir
+plus sur les exigences de production, consultez le guide RC4137, Guide du facteur
+d'équivalence rectifié.
+Les renseignements personnels (y compris le NAS) sont recueillis et utilisés aux
+fins d'application ou d'exécution de la Loi de l'impôt sur le revenu et des programmes et
+activités connexes incluant l'administration de l'impôt, des prestations, la vérification,
+l'observation et le recouvrement. Les renseignements recueillis peuvent être
+communiqués à une autre institution gouvernementale fédérale, provinciale, territoriale,
+autochtone ou étrangère dans la mesure où le droit l'autorise. Le défaut de fournir ces
+renseignements pourrait entraîner un paiement d'intérêts ou de pénalités, ou d'autres
+mesures. Selon la Loi sur la protection des renseignements personnels, les particuliers
+ont le droit à la protection, à l'accès et à la correction de leurs renseignements
+personnels et de déposer une plainte auprès du Commissaire à la protection de la vie
+privée du Canada concernant le traitement de leurs renseignements personnels.
+Consultez le fichier de renseignements personnels ARC PPU 005 sur Info Source à
+canada.ca/arc-renseignements-sur-les-programmes.
+T10 (26)
+Information for the employee
+• The Canada Revenue Agency will take into consideration the PAR or
+PAC amount reported in box 2 to determine your RRSP deduction limit for the
+year indicated in box 1. This will result in an increase of your RRSP deduction
+limit for that year.
+• This copy is for your information. Do not send it to us. Your plan administrator,
+trustee or employer will send us a copy that we will use to adjust your RRSP
+deduction limit.
+• For more information on PAR or PAC, refer to Guide T4040, RRSPs and Other
+Registered Plans for Retirement.
+Personal information (including the SIN) is collected and used to administer
+or enforce the Income Tax Act and related programs and activities including
+administering tax, benefits, audit, compliance, and collection. The information
+collected may be disclosed to other federal, provincial, territorial, aboriginal,
+or foreign government institutions to the extent authorized by law. Failure to
+provide this information may result in paying interest or penalties, or in other
+actions. Under the Privacy Act, individuals have a right of protection, access
+to and correction of their personal information, and to file a complaint with the
+Privacy Commissioner of Canada regarding the handling of their personal
+information. Refer to Personal Information Bank CRA PPU 005 on Info
+Source at canada.ca/cra-information-about-programs.
+Renseignements pour l'employé
+• L'Agence du revenu du Canada, tiendra compte du montant du FER ou CFE
+indiqué dans la case 2 afin d'établir votre maximum déductible au titre des REER
+pour l'année indiquée dans la case 1. Ceci aura pour conséquence d'augmenter
+votre maximum déductible au titre des REER pour cette année-là.
+• Cette copie du feuillet vous est fournie à titre de renseignement. Ne nous la
+soumettez pas. Nous modifierons votre maximum déductible au titre des REER
+selon la copie produite par l'administrateur de votre régime ou de votre fiduciaire
+ou employeur.
+• Pour en savoir plus sur le FER ou CFE, consultez le guide T4040, REER et autres
+régimes enregistrés pour la retraite.
+Les renseignements personnels (y compris le NAS) sont recueillis et utilisés aux
+fins d'application ou d'exécution de la Loi de l'impôt sur le revenu et des programmes
+et activités connexes incluant l'administration de l'impôt, des prestations, la vérification,
+l'observation et le recouvrement. Les renseignements recueillis peuvent être
+communiqués à une autre institution gouvernementale fédérale, provinciale,
+territoriale, autochtone ou étrangère dans la mesure où le droit l'autorise. Le défaut
+de fournir ces renseignements pourrait entraîner un paiement d'intérêts ou de
+pénalités, ou d'autres mesures. Selon la Loi sur la protection des renseignements
+personnels, les particuliers ont le droit à la protection, à l'accès et à la correction de
+leurs renseignements personnels et de déposer une plainte auprès du Commissaire
+à la protection de la vie privée du Canada concernant le traitement de leurs
+renseignements personnels. Consultez le fichier de renseignements personnels ARC
+PPU 005 sur Info Source à canada.ca/arc-renseignements-sur-les-programmes.
+T10 (26)
+Instructions for the RPP administrator or DPSP trustee
+or employer
+• A PAR is an amount that is calculated under section 8304.1 of the Income
+Tax Regulations.
+• Complete a T10 slip whenever:
+– the cumulative total of the PAR or PAC of an employee is equal to or
+greater than $50 for an original information slip
+– the employee asks that the PAR or PAC be reported accurately
+– the Canada Revenue Agency (CRA) asks you to report the PAR
+or PAC accurately
+– the difference between the previously reported PAR or PAC and the
+amended PAR or PAC is equal to or greater than $250
+• For information about calculating the PAR amount, see Guide RC4137,
+Pension Adjustment Reversal Guide.
+• Enter the amount rounded to the nearest dollar in box 2.
+• Report code – The code in this box indicates that this slip is the original ("O"), an
+amended ("A"), or a cancelled slip ("C").
+Personal information (including the SIN) is collected and used to administer
+or enforce the Income Tax Act and related programs and activities including
+administering tax, benefits, audit, compliance, and collection. The information
+collected may be disclosed to other federal, provincial, territorial, aboriginal,
+or foreign government institutions to the extent authorized by law. Failure to
+provide this information may result in paying interest or penalties, or in other
+actions. Under the Privacy Act, individuals have a right of protection, access
+to and correction of their personal information, and to file a complaint with the
+Privacy Commissioner of Canada regarding the handling of their personal
+information. Refer to Personal Information Bank CRA PPU 005 on Info
+Source at canada.ca/cra-information-about-programs.
+Instructions pour l'administrateur du RPA ou du fiduciaire
+ou de l'employeur du RPDB
+• Un FER est un montant qui est calculé selon l'article 8304.1 du Règlement de
+l'impôt sur le revenu.
+• Remplissez un feuillet T10 lorsque :
+– le total cumulatif du FESP ou du FER d'un employé est égal ou
+supérieur à 50 $ pour un feuillet de renseignements original.
+– l'employé désire déclarer son FER ou CFE avec exactitude.
+– l'Agence du Revenu du Canada (ARC) vous demande de déclarer
+le FER ou la CFE avec exactitude.
+– la différence entre le FER ou la CFE initiale et le FER ou la CFE
+modifiée est égale ou supérieure à 250 $.
+• Pour en savoir plus sur le calcul du FER, consultez le guide RC4137, Guide du
+facteur d'équivalence rectifié.
+• Inscrivez le montant dans la case 2, arrondi au dollar le plus près.
+• Code du genre de déclaration – Le code dans cette case indique que ce feuillet est
+l'original (« O »), un feuillet modifié (« M ») ou un feuillet annulé (« C »).
+Les renseignements personnels (y compris le NAS) sont recueillis et utilisés aux
+fins d'application ou d'exécution de la Loi de l'impôt sur le revenu et des programmes
+et activités connexes incluant l'administration de l'impôt, des prestations, la vérification,
+l'observation et le recouvrement. Les renseignements recueillis peuvent être
+communiqués à une autre institution gouvernementale fédérale, provinciale,
+territoriale, autochtone ou étrangère dans la mesure où le droit l'autorise. Le défaut
+de fournir ces renseignements pourrait entraîner un paiement d'intérêts ou de
+pénalités, ou d'autres mesures. Selon la Loi sur la protection des renseignements
+personnels, les particuliers ont le droit à la protection, à l'accès et à la correction de
+leurs renseignements personnels et de déposer une plainte auprès du Commissaire
+à la protection de la vie privée du Canada concernant le traitement de leurs
+renseignements personnels. Consultez le fichier de renseignements personnels ARC
+PPU 005 sur Info Source à canada.ca/arc-renseignements-sur-les-programmes.
+T10 (26)

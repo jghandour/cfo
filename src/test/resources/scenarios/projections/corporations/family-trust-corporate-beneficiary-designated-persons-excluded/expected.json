@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 11967.12,
+  "years[year=2026].corporations.holdco.nominal.cash": 10000,
+  "years[year=2027].corporations.holdco.nominal.cash": 10000,
+  "years[year=2026].trusts.family-trust.nominal.cash": 0,
+  "years[year=2027].trusts.family-trust.nominal.cash": 0,
+  "years[year=2027].household.taxes.p1.nominal.netIncome": 12000,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": -10000,
+  "years[year=2026].nominal.netWorth.corporations": 400000,
+  "years[year=2027].nominal.netWorth.corporations": 400000,
+  "summary.estates[nominal.personId=p2].nominal.shares": 10000
+}

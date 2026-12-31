@@ -1,0 +1,77 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1961-06-15",
+      "retirementDate": "2026-06-30",
+      "lifeExpectancy": 67
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 100000
+    },
+    {
+      "id": "rrsp-a",
+      "name": "RRSP-A",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 100000
+      }
+    },
+    {
+      "id": "rrsp-b",
+      "name": "RRSP-B",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 50000
+      }
+    }
+  ],
+  "drawdown": {
+    "conversions": [
+      {
+        "_type": "RRIF",
+        "accountId": "rrsp-a",
+        "converts": {
+          "_type": "YEAR_AFTER",
+          "event": {
+            "_type": "RETIREMENT",
+            "personId": "p1"
+          }
+        }
+      },
+      {
+        "_type": "RRIF",
+        "accountId": "rrsp-b",
+        "converts": {
+          "_type": "YEAR_AFTER",
+          "event": {
+            "_type": "CONVERSION",
+            "accountId": "rrsp-a"
+          }
+        }
+      }
+    ]
+  }
+}

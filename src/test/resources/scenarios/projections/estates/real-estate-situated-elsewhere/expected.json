@@ -1,0 +1,6 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.primaryWill": 800000,
+  "summary.estates[nominal.personId=p1].nominal.probate.valueOfEstate": 500000,
+  "summary.estates[nominal.personId=p1].nominal.probate.realEstateOutsideProvince": 300000,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 6750
+}

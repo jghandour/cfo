@@ -1,0 +1,142 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "Income Tax Folio S1-F5-C1, Related Persons and Dealing at Arm's Length",
+    "edition": "S1-F5-C1 (2015-11-24)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-5-transfer-income-property-rights-third-parties/income-tax-folio-s1-f5-c1-related-persons-dealing-arms-length.html",
+    "read": "2026-11-11",
+    "section": "¶1.20, Example 4"
+  },
+  "quote": "Mr. X, Mr. Y and Mr. Z are an unrelated group that controls XYZ Co. Their spouses, Mrs. X, Mrs. Y and Mrs. Z are an unrelated group that controls 123 Co. As Mr. X is related to Mrs. X, Mr. Y is related to Mrs. Y and Mr. Z is related to Mrs. Z, XYZ Co will be related to 123 Co pursuant to subparagraph 251(2)(c)(vi).",
+  "notes": "The holdings aren't given: a third of each corporation's voting common shares each. Only spouses are related.",
+  "request": {
+    "year": 2026,
+    "individuals": [
+      {
+        "id": "mr-x"
+      },
+      {
+        "id": "mr-y"
+      },
+      {
+        "id": "mr-z"
+      },
+      {
+        "id": "mrs-x"
+      },
+      {
+        "id": "mrs-y"
+      },
+      {
+        "id": "mrs-z"
+      }
+    ],
+    "corporations": [
+      {
+        "id": "xyz-co",
+        "name": "XYZ Co"
+      },
+      {
+        "id": "123-co",
+        "name": "123 Co"
+      }
+    ],
+    "periods": [
+      {
+        "startDate": "2026-01-01",
+        "relatedIndividuals": [
+          {
+            "personIds": [
+              "mr-x",
+              "mrs-x"
+            ]
+          },
+          {
+            "personIds": [
+              "mr-y",
+              "mrs-y"
+            ]
+          },
+          {
+            "personIds": [
+              "mr-z",
+              "mrs-z"
+            ]
+          }
+        ],
+        "corporations": [
+          {
+            "corporationId": "xyz-co",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 3,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "mr-x",
+                "shareClassId": "common",
+                "shares": 1
+              },
+              {
+                "holderId": "mr-y",
+                "shareClassId": "common",
+                "shares": 1
+              },
+              {
+                "holderId": "mr-z",
+                "shareClassId": "common",
+                "shares": 1
+              }
+            ]
+          },
+          {
+            "corporationId": "123-co",
+            "shareClasses": [
+              {
+                "id": "common",
+                "voting": true,
+                "common": true,
+                "issuedShares": 3,
+                "fairMarketValuePerShare": 1
+              }
+            ],
+            "shareholders": [
+              {
+                "holderId": "mrs-x",
+                "shareClassId": "common",
+                "shares": 1
+              },
+              {
+                "holderId": "mrs-y",
+                "shareClassId": "common",
+                "shares": 1
+              },
+              {
+                "holderId": "mrs-z",
+                "shareClassId": "common",
+                "shares": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "123 Co",
+      "path": "corporations.xyz-co.schedule9[0].corporationId",
+      "value": "123-co"
+    },
+    {
+      "as": "related",
+      "path": "corporations.xyz-co.schedule9[0].relationship",
+      "value": "RELATED"
+    }
+  ]
+}

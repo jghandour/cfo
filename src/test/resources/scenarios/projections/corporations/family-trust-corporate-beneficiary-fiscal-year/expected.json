@@ -1,0 +1,12 @@
+{
+  "years[year=2027].corporations.opco.nominal.taxPaid": -30667,
+  "years[year=2027].corporations.holdco.nominal.tax.partIVTax": 15334,
+  "years[year=2026].corporations.opco.nominal.tax.payments.dividendRefund": 30667,
+  "years[year=2026].nominal.income": 45000,
+  "years[year=2026].corporations.opco.nominal.taxOwing": -30667,
+  "years[year=2026].corporations.holdco.nominal.tax.partIVTax": 0,
+  "years[year=2027].corporations.holdco.nominal.accounts.holdco-chequing.closing": 45000,
+  "years[year=2026].corporations.opco.nominal.dividendsPaid.toPeople.nonEligible": 90000,
+  "years[year=2027].corporations.opco.nominal.tax.refundableDividendTaxOnHand.nerdtohAtEndOfPreviousYear": 30667,
+  "summary.estates[nominal.personId=p1].nominal.shares": 45000
+}

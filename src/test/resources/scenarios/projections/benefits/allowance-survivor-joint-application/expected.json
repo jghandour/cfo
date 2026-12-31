@@ -1,0 +1,8 @@
+{
+  "years[year=2026].household.governmentPensions.p1.nominal.oas.gross": 4543.41,
+  "years[year=2027].household.governmentPensions.p1.nominal.oas.gross": 9186.6,
+  "years[year=2027].nominal.personalTax": 0,
+  "years[year=2028].nominal.personalTax": 0,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 0,
+  "summary.estates[nominal.personId=p2].nominal.probate.tax": 0
+}

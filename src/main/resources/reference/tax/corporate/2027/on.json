@@ -1,0 +1,57 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Ontario 2026 Budget cut the small business rate from 3.2% to 2.2% effective July 1, 2026, enacted by S.O. 2026, c. 2 (Bill 97, royal assent April 24, 2026), Schedule 15: the small business deduction rate is 9.3% for days after June 30, 2026 (11.5% - 9.3% = 2.2%). Both rates remain listed so a 2027 taxation year that began before July 1, 2026 prorates by days.",
+      "Ontario does not parallel the federal passive-income grind of the business limit (2018 Fall Economic Statement); it parallels the taxable-capital grind ($10M to $50M) for taxation years beginning on or after April 7, 2022 (Ontario.ca).",
+      "smallBusinessDeductionSplit: the day Schedule 500's 2026 edition splits the small business deduction at, line 2M the days before it and line 2N the days from it, where Taxation Act, 2007 s. 31(4)(e) and (f) change the rate (July 1, 2026)."
+    ]
+  },
+  "generalRate": 0.115,
+  "smallBusinessRate": [
+    {
+      "from": "2026-01-01",
+      "rate": 0.032
+    },
+    {
+      "from": "2026-07-01",
+      "rate": 0.022
+    }
+  ],
+  "smallBusinessDeductionSplit": "2026-07-01",
+  "businessLimit": 500000,
+  "investmentIncomeRate": 0.115,
+  "passiveIncomeGrindApplies": false,
+  "sources": [
+    {
+      "name": "Plan to Protect Ontario Act (Budget Measures), 2026, S.O. 2026, c. 2 (Bill 97, royal assent April 24, 2026), Schedule 15 (Taxation Act, 2007)",
+      "url": "https://www.ola.org/en/legislative-business/bills/parliament-44/session-1/bill-97",
+      "retrieved": "2026-10-25"
+    },
+    {
+      "name": "2018 Ontario Fall Economic Statement, Annex: Ontario will not parallel the federal passive investment income limit on the small business deduction",
+      "url": "https://budget.ontario.ca/2018/fallstatement/annex.html",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "name": "2026 Ontario Budget, Annex: small business rate cut from 3.2% to 2.2% effective July 1, 2026, prorated for taxation years straddling it",
+      "url": "https://budget.ontario.ca/2026/annex.html",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "name": "Ontario.ca - Corporate Income Tax (updated April 27, 2026): \"Effective July 1, 2026, the lower rate of Ontario corporate income tax is reduced from 3.2 per cent to 2.2 per cent.\" and \"Ontario does not parallel the federal government measure that phases out the $500,000 small business limit for corporations earning between $50,000 and $150,000 of passive investment income in a taxation year.\"",
+      "url": "https://www.ontario.ca/document/corporations-tax/corporate-income-tax",
+      "retrieved": "2026-10-12"
+    },
+    {
+      "name": "CRA - Corporation tax rates",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Taxation Act, 2007 (Ontario), ss. 26, 29 and 31: Ontario domestic factor, basic income tax, the Ontario small business deduction and its associated-corporations rule",
+      "url": "https://www.ontario.ca/laws/statute/07t11",
+      "retrieved": "2026-11-07"
+    }
+  ]
+}

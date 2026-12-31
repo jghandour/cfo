@@ -1,0 +1,172 @@
+{
+  "cases": [
+    {
+      "history": {
+        "shortStarts": [
+          {
+            "firstShortfallYear": 2027,
+            "startYear": 1930
+          },
+          {
+            "firstShortfallYear": 2027,
+            "startYear": 1931
+          },
+          {
+            "firstShortfallYear": 2027,
+            "startYear": 1937
+          },
+          {
+            "firstShortfallYear": 2027,
+            "startYear": 1974
+          },
+          {
+            "firstShortfallYear": 2027,
+            "startYear": 2002
+          },
+          {
+            "firstShortfallYear": 2027,
+            "startYear": 2008
+          },
+          {
+            "firstShortfallYear": 2027,
+            "startYear": 2022
+          }
+        ],
+        "startYears": 98,
+        "worstStartYear": 1931
+      },
+      "outcome": {
+        "amounts": {
+          "nominal": {
+            "shortfall": 5280.33,
+            "toHeirs": 421.5,
+            "toHeirsChange": -5250
+          },
+          "real": {
+            "shortfall": 5946.12,
+            "toHeirs": 474.65,
+            "toHeirsChange": -5196.85
+          }
+        },
+        "firstHouseholdShortfallYear": 2027,
+        "firstShortfallYear": 2027,
+        "funded": false,
+        "lastYear": 2027,
+        "lowestReserve": 474.65
+      },
+      "stressCase": {
+        "_type": "PRESET",
+        "preset": "HISTORICAL"
+      },
+      "applies": true
+    }
+  ],
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "BENEFIT_PAYMENT_DATES"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "BENEFIT_PAYMENT_DATES"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "TFSA"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "RRSP"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "SALES_TAX_CREDITS",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "SALES_TAX_CREDITS",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "PROBATE"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "STRESS_CASES"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "MARKET_HISTORY"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "plan": {
+    "amounts": {
+      "nominal": {
+        "toHeirs": 5671.5,
+        "shortfall": 0,
+        "toHeirsChange": 0
+      },
+      "real": {
+        "toHeirs": 5671.5,
+        "shortfall": 0,
+        "toHeirsChange": 0
+      }
+    },
+    "funded": true,
+    "lastYear": 2027,
+    "lowestReserve": 5671.5
+  },
+  "summary": {
+    "funded": 0,
+    "shortRuns": [
+      0
+    ],
+    "worst": {
+      "nominal": 0,
+      "real": 0
+    }
+  }
+}

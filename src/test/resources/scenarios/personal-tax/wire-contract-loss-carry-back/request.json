@@ -1,0 +1,39 @@
+{
+  "year": 2027,
+  "people": [
+    {
+      "id": "p1",
+      "name": "Alex",
+      "age": 50,
+      "rentalIncome": -20000,
+      "lossCarryback": {
+        "nonCapitalLossToFirstYear": 3000,
+        "nonCapitalLossToSecondYear": 2000
+      }
+    }
+  ],
+  "precedingYears": [
+    {
+      "year": 2026,
+      "people": [
+        {
+          "id": "p1",
+          "name": "Alex",
+          "age": 49,
+          "interestAndInvestmentIncome": 52000
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "people": [
+        {
+          "id": "p1",
+          "name": "Alex",
+          "age": 48,
+          "interestAndInvestmentIncome": 52000
+        }
+      ]
+    }
+  ]
+}

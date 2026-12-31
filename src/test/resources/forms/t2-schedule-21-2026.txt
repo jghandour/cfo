@@ -1,0 +1,317 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2sch21/t2sch21-26e.pdf
+Form: T2_SCHEDULE_21
+Version: T2 SCH 21 E (26)
+Downloaded: 2026-11-22
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+5
+False
+=== page 1
+Schedule 21
+Code 2301
+Protected B
+when completedFederal and Provincial or Territorial Foreign Income Tax Credits
+and Federal Logging Tax Credi
+(2023 and later tax years)
+Corporation's name Business number  Tax year-end
+       Year       Month  Day
+ Corporations resident in Canada at any time in the year and authorized foreign banks can use this schedule to claim a federal foreign non-business income
+tax credit, a federal foreign business income tax credit, or a provincial or territorial foreign non-business income tax credit.
+ Corporations can use this schedule to claim a federal logging tax credit.
+ Calculate the foreign income tax credits for each country separately. Attach another schedule if the corporation is claiming credits for more than five countries.
+ Calculate the provincial or territorial foreign non-business income tax credits for each country and province or territory separately.
+ Unless otherwise noted, all legislative references are to the Income Tax Act.
+ For more information on foreign tax credits, see Income Tax Folio S5-F2-C1, Foreign Tax Credit.
+Part 1 – Federal foreign non-business income tax credi
+100
+1A
+Country of source of foreign
+non-business income
+110
+1B
+Net foreign non-business
+income earned in the year 1
+120
+1C
+Foreign non-business
+income tax paid for the year 2
+130
+1D
+Foreign non-business income
+tax paid, deducted from income
+under subsection 20(12)
+1E
+Column 1C minus
+column 1D
+1F
+Adjusted net income
+(amount from line 600
+in Part 6)
+1G
+Part I tax otherwise payable
+(amount from line 610
+in Part 7)
+1H
+The result of column 1B multiplied by 1G,
+divided by column 1F
+(cannot be more than column 1G)
+180
+1I
+Deductible credi
+(column 1E or 1H,
+whichever is less)
+Total deductible federal foreign non-business income tax credit (total of column 1I)
+Enter the total deductible federal foreign non-business income tax credit, or a lesser amount, on line 632 of the T2 return.
+1 Net foreign non-business income is the excess of qualifying income over qualifying losses, as determined according to subsection 126(9).
+Do not include:
+– income that is exempt from tax in Canada under an income tax treaty
+– dividends received from foreign affiliates
+– tax-exempt income as defined in subsection 126(7)
+2 Do not include:
+– tax paid to a foreign government on income that is exempt from tax in Canada under an income tax treaty
+– foreign tax paid on dividends received from foreign affiliates
+– foreign tax that may reasonably be regarded as relating to an amount that any other person or partnership has received, or is entitled to receive, from
+that governmen
+– tax paid for property (other than capital property) from which the corporation is not expected to realize a profi
+– tax paid that is in excess of the limit and paid for dividends or interest on a share or debt obligation held for one year or less
+T2 SCH 21 E (26) (Ce formulaire est disponible en français.) Page 1 of 5
+
+=== page 2
+Protected B when completed
+Part 2 – Federal foreign business income tax credi
+200
+2A
+Country in which foreign
+business income was earned
+210
+2B
+Net foreign business income
+earned in the year 3
+220
+2C
+Foreign business income tax
+paid for the year 4
+230
+2D
+Unused foreign income tax
+credits from previous
+tax years
+2E
+Column 2C plus column 2D
+2F
+Adjusted net income
+(amount from line 600 in
+Part 6)
+2G
+Part I tax otherwise payable
+(amount from line 620 in
+Part 8)
+2H
+Part I tax otherwise payable
+minus foreign non-business
+income tax credits claimed
+2I
+The result of column 2B
+multiplied by 2G, divided by
+column 2F
+280
+2J
+Deductible credi
+(column 2E, 2H, or 2I,
+whichever is least)
+Total deductible federal foreign business income tax credit (total of column 2J)
+Enter the total deductible federal foreign business income tax credit, or a lesser amount, on line 636 of the T2 return.
+3 Net foreign business income is the excess of qualifying income over qualifying losses, as determined according to subsection 126(9).
+Do not include:
+– income that is exempt from tax in Canada under an income tax treaty
+– tax-exempt income as defined in subsection 126(7)
+4 Do not include:
+– tax paid to a foreign government on income that is exempt from tax in Canada under an income tax treaty
+– foreign tax that may reasonably be regarded as relating to an amount that any other person or partnership has received, or is entitled to
+receive, from that governmen
+– tax paid for property (other than capital property) from which the corporation is not expected to realize a profi
+– tax paid that is in excess of the limit and paid for dividends or interest on a share or debt obligation held for one year or less
+Part 3 – Continuity of unused federal foreign business income tax credits
+345
+3K
+Country in which foreign
+business income was earned
+3L
+Balance at end of the
+previous tax year
+348
+3M
+Amount expired
+in the year 5
+350
+3N
+Opening balance
+(column 3L minus
+column 3M)
+360
+3O
+Credits transferred on an
+amalgamation or the wind-up
+of a subsidiary
+3P
+Foreign business income tax
+paid for the year
+(column 2C in Part 2)
+3Q
+Foreign business income tax
+credit deductible in the year
+(cannot be more than
+column 2J in Part 2)
+3R
+Carryback to previous years
+(total of columns 4V, 4W, and
+4X in Part 4)
+380
+3S
+Closing balance
+(total of columns 3N, 3O,
+and 3P minus
+columns 3Q and 3R)
+5 An unused federal foreign business income tax credit expires after 10 tax years.
+T2 SCH 21 E (26) Page 2 of 5
+=== page 3
+Protected B when completed
+Part 4 – Request for a federal foreign business income tax credit carryback
+900
+4T
+Country in which foreign
+business income was earned
+4U
+Unused foreign business
+income tax credi
+(column 3P minus
+column 3Q, in Part 3)
+901
+4V
+Carry back to 1st previous
+tax year 6
+902
+4W
+Carry back to 2nd previous
+tax year 6
+903
+4X
+Carry back to 3rd previous
+tax year 6
+6 Total of carryback (amounts from columns 4V, 4W, and 4X) cannot be more than the unused foreign business income tax credit (amount from column 4U).
+Part 5 – Federal logging tax credi
+5A
+Province
+5B
+Income from logging
+under Regulation 700
+5C
+Column 5B multiplied by
+6 2/3%
+5D
+Logging tax paid on
+income in column 5B
+5E
+Column 5D multiplied by
+2/3
+5F
+Column 5C or 5E,
+whichever is less
+British Columbia 500 510
+Quebec 520 530
+5GTotal of column 5F
+5H6 2/3% of taxable income (or, for non-residents, 6 2/3% of taxable income earned in Canada)
+580Federal logging tax credit (amount 5G or 5H, whichever is less) ............................................
+Enter line 580 or a lesser amount on line 640 of the T2 return.
+Part 6 – Adjusted net income
+To be filled out by all corporations other than authorized foreign banks
+6ANet income for income tax purposes (line 300 of the T2 return) (if negative, enter "0")....................................
+6BNet capital losses claimed under paragraph 111(1)(b) (line 332 of the T2 return)...............
+6CTaxable dividends deductible under sections 112 and 113 ................................
+6DProspector's and grubstaker's shares (line 350 of the T2 return) ...........................
+6EEmployer deduction for non-qualified securities (line 352 of the T2 return) ...................
+6FSubtotal (total of amounts 6B to 6E) Ż
+6GSubtotal (amount 6A minus amount 6F) (if negative, enter "0")
+6HAmount added to taxable income for foreign tax deductions under section 110.5 (line 355 of the T2 return) ...................
+6ITotal (amount 6G plus amount 6H)
+To be filled out by authorized foreign banks only (see subsection 126(1.1))
+6JTaxable income earned in Canada (line 360 of the T2 return) (if negative, enter "0") .....................................
+6KIncome from its Canadian banking business (line 300 of the T2 return) (if negative, enter "0").....
+6LAmount added to taxable income for foreign tax deductions under subparagraph 115(1)(a)(vii) (line 355 of the T2 return) ..............................
+6MSubtotal (amount 6K plus amount 6L) Ż
+6NAmount 6J or amount 6M, whichever is less ....................................................................
+600Adjusted net income (amount 6I or amount 6N, whichever is applicable) .......................................
+T2 SCH 21 E (26) Page 3 of 5
+=== page 4
+Protected B when completed
+Part 7 – Part I tax otherwise payable (foreign non-business income tax credit)
+7ABase amount of Part 1 tax (line 550 of the T2 return) .............................................................
+7BFederal tax abatement (line 608 of the T2 return) ........................................
+7CInvestment corporation deduction (line 620 of the T2 return) ...............................
+7DGeneral tax reduction (line 639 of the T2 return).........................................
+7ESubtotal (total of amounts 7B to 7D) Ź
+7FAdditional tax on personal services business income (line 560 of the T2 return) ................
+7GAdditional tax on banks and life insurers (line 565 of the T2 return) ..........................
+7HTotal labour requirements addition to tax (line 580 of the T2 return) ..........................
+7IRecapture of investment tax credit (line 602 of the T2 return)...............................
+7JRefundable tax on Canadian-controlled private corporation's (CCPC) or substantive CCPC's investment income (line 604 of the T2 return) ...........................................
+7KSubtotal (total of amounts 7F to 7J) Ź
+610Part I tax otherwise payable (foreign non-business income tax credit) (amount 7A minus amount 7E plus amount 7K) ...........................................................
+Part 8 – Part I tax otherwise payable (foreign business income tax credit)
+8ABase amount of Part 1 tax (line 550 of the T2 return)..............................................................
+8BInvestment corporation deduction (line 620 of the T2 return) ................................
+8CGeneral tax reduction for CCPCs (line 638 of the T2 return) ................................
+8DGeneral tax reduction (line 639 of the T2 return) .........................................
+8ESubtotal (total of amounts 8B to 8D) Ź
+8FAdditional tax on personal services business income (line 560 of the T2 return) .................
+8GAdditional tax on banks and life insurers (line 565 of the T2 return) ..........................
+8HTotal labour requirements addition to tax (line 580 of the T2 return) ..........................
+8IRecapture of investment tax credit (line 602 of the T2 return) ...............................
+8JSubtotal (total of amounts 8F to 8I) Ź
+620Part I tax otherwise payable (foreign business income tax credit) (amount 8A minus amount 8E plus amount 8J) ............................................................
+T2 SCH 21 E (26) Page 4 of 5
+=== page 5
+Protected B when completed
+Part 9 – Provincial or territorial foreign tax credi
+ Fill out a separate calculation for each province or territory for which you are claiming the credit.
+ If you have foreign non-business income from more than one country, fill out a separate calculation for each country and total these calculations to
+determine the credit for the applicable province or territory.
+Province or territory for which you are claiming this credit ....
+Country of source of foreign non-business income .........
+Foreign non-business income tax available for provincial or territorial foreign tax credit:
+9AForeign non-business income tax paid for the year (amount from column 1C in Part 1) ...................................
+9BForeign non-business income tax paid, deducted from income under subsection 20(12) (amount from column 1D in Part 1) ......
+9CSubtotal (amount 9A minus amount 9B)
+9DFederal foreign non-business income tax credit deductible (amount from column 1I in Part 1)..............................
+9EForeign non-business income tax credit available (amount 9C minus amount 9D) ......................................
+Note: If amount 9E is "0", no provincial or territorial foreign tax credit may be claimed in respect of the foreign country.
+9FAmount 9E ×
+Taxable income earned in the
+province or territory 7
+Taxable income 8
+= ......................
+Limit on amount of foreign non-business income tax that can be claimed:
+9GNet foreign non-business income earned in the year (amount from column 1B in Part 1) ............
+9HAmount 9G ×
+Provincial or
+territorial tax rate 9 =
+9IAmount 9H ×
+Taxable income earned in the
+province or territory 7
+Taxable income 10
+= ......................
+9JProvincial or territorial foreign tax credit (amount 9F or 9I, whichever is less)........................................
+Enter amount 9J on the corresponding line in Part 2 of Schedule 5, Tax Calculation Supplementary – Corporations. If you have more than one
+calculation of the credit for a province or territory, enter the total credits calculated on the corresponding line in Part 2 of Schedule 5.
+For Ontario, if the corporation is not a life insurance corporation, also enter amount 9J on line 550 of Schedule 510, Ontario Corporate Minimum Tax.
+7 Enter the amount allocated to the province or territory in column F from Part 1 of Schedule 5. For Nova Scotia and Newfoundland and Labrador,
+include their offshore areas. For Ontario, if the corporation's taxable income is nil, calculate the amount in column F as if the taxable income
+were $1,000.
+8 Do not include taxable income earned outside Canada. For Ontario, if the corporation's taxable income is nil, enter "1,000."
+9 For all provinces and territories except Ontario, use the higher tax rate. If the rate has changed during the tax year, use the average rate based on the
+number of days in the tax year before and after the change. For Ontario, use the basic rate of tax calculated in Part 1 of Schedule 500, Ontario
+Corporation Tax Calculation.
+10 Enter the amount from line 360 of the T2 Corporation Income Tax Return. For Ontario, if the corporation's taxable income is nil, enter "1,000."
+T2 SCH 21 E (26) Page 5 of 5

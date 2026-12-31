@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.properties.nominal.land": 660000,
+  "years[year=2026].household.properties.nominal.rental": 400000,
+  "years[year=2026].household.taxes.p1.nominal.income.realEstateGainOrLoss": 360000,
+  "years[year=2026].household.taxes.p1.nominal.netFederalTax": 34255.25,
+  "years[year=2026].household.taxes.p1.nominal.provincial.tax": 20111.28,
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 55116.53,
+  "summary.estates[nominal.personId=p1].nominal.realEstateGain": 360000,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 15150
+}

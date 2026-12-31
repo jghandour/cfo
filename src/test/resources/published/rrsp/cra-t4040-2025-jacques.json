@@ -1,0 +1,29 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T4040, RRSPs and Other Registered Plans for Retirement",
+    "edition": "T4040(E) Rev. 25 (2025 tax year)",
+    "section": "Chapter 2, Contributions made after death: \"Example\" (Jacques)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4040/rrsps-other-registered-plans-retirement.html",
+    "read": "2026-10-31"
+  },
+  "quote": "On Jacques's behalf, his legal representative can contribute up to $7,000 to Claire's RRSP for 2025.",
+  "notes": "The guide's facts around the quote: Jacques died in August 2025 with a 2025 RRSP deduction limit of $7,000 and no 2025 contributions before his death. The guide gives the 2025 deduction limit, not its parts: the request carries it in as last year's unused room with no new room. The contribution's day (after the death, in 2025) and the birth date are not in the source; a contribution in the first 60 days of 2026, which the guide also allows, the request can't take (a contribution is the year it's paid).",
+  "request": {
+    "year": 2025,
+    "birthDate": "1950-01-01",
+    "unusedRoom": 7000,
+    "contributions": [
+      {
+        "date": "2025-10-01",
+        "amount": 7000
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$7,000",
+      "path": "deduction.deduction"
+    }
+  ]
+}

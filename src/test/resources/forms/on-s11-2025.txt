@@ -1,0 +1,50 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5006-s11/5006-s11-25e.pdf
+Form: ON_S11
+Version: 5006-S11 E (25)
+Downloaded: 2026-11-09
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+Ontario Tuition and Education Amounts
+Schedule ON(S11)
+2025
+Protected B when completed
+Only the student completes this schedule.
+Complete this schedule to claim your Ontario tuition and education amounts carried forward from a previous year, and to
+calculate your unused provincial tuition and education amounts available to carry forward to a future year.
+Attach a copy of this schedule to your paper return.
+For more information, go to canada.ca/on-tax-info. Also see Guide P105, Students and Income Tax.
+Notes: If you did not reside in Ontario on December 31, 2017, you cannot claim your unused tuition and education amounts.
+If you resided in Ontario on December 31, 2017, but were not resident in Ontario on the last day of any year since 2021,
+your unused Ontario tuition and education amounts balance will be zero.
+Unused tuition and education amounts:
+Enter your unused Ontario tuition and education amounts from your 2024 notice of assessment
+or reassessment.
+1
+Enter the amount from line 26000 of your return on line 2 if it is $52,886 or less.
+If it is more than $52,886, enter the result of the following calculation:
+Amount from line 8 of your Form ON428 ÷ 5.05% =
+Enter the amount from line 31 of your Form ON428.–
+Line 2 minus line 3 (if negative, enter "0")=
+2
+3
+4
+Enter whichever is less: amount from line 1 or line 4.
+Enter this amount on line 58560 of your Form ON428.
+Your unused Ontario tuition and
+education amounts claimed for 2025
+5
+Carryforward of unused amounts
+Complete this section to calculate your unused provincial tuition and education amounts available to carry forward to a future year.
+Amount from line 1 above
+Amount from line 5 above–
+6
+7
+Unused provincial tuition and education
+Line 6 minus line 7 =
+amounts available to carry forward to a future year
+8
+See the privacy notice on your return.
+5006-S11 E (25) (Ce formulaire est disponible en français.) Page 1 of 1

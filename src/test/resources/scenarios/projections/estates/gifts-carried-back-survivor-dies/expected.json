@@ -1,0 +1,7 @@
+{
+  "years[year=2027].household.giftCarryBacks.p1.nominal.gifts": 45323.23,
+  "years[year=2027].household.giftCarryBacks.p1.nominal.refund": 18185.38,
+  "years[year=2028].household.accounts.loss.nominal.personal.gainAtDeath": -200000,
+  "years[year=2028].household.taxes.p2.nominal.netCapitalLossDeduction": 59435,
+  "years[year=2028].household.lossCarryBacks.p2.nominal.netCapitalLosses.2027-12-31": 40565
+}

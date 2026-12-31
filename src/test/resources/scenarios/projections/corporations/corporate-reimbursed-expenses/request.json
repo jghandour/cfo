@@ -1,0 +1,104 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 52
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "home",
+        "name": "Home costs",
+        "group": "Home",
+        "amount": {
+          "_type": "FIXED",
+          "value": 2000
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-03-01"
+        },
+        "paidBy": {
+          "corporationId": "opco",
+          "share": 0.25,
+          "method": "REIMBURSED"
+        }
+      },
+      {
+        "id": "groceries",
+        "name": "Groceries",
+        "group": "Food",
+        "amount": {
+          "_type": "FIXED",
+          "value": 10000
+        },
+        "frequency": "YEARLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-06-01"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 50000,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 100000
+        }
+      },
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "opco-loan",
+          "name": "Due to Alex",
+          "_type": "SHAREHOLDER_LOAN",
+          "shareholderId": "p1",
+          "balance": 1000,
+          "repayment": {
+            "_type": "SCHEDULED",
+            "afterMonths": 6
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "year": 2026,
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "activeBusinessIncome": 300000,
+      "opening": {
+        "taxableIncome": 300000,
+        "federalTax": 24000.5,
+        "provincialTax": 9000.49
+      }
+    }
+  ]
+}

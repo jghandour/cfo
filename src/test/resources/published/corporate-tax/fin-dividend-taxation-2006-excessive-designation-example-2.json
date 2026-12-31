@@ -1,0 +1,50 @@
+{
+  "source": {
+    "publisher": "Department of Finance Canada",
+    "document": "Legislative Proposals and Explanatory Notes Relating to Income Tax: Dividend Taxation",
+    "edition": "June 2006",
+    "section": "Subsection 89(1), \"excessive eligible dividend designation\", paragraph (a), Examples, the second situation",
+    "url": "https://bac-lac.wayback.archive-it.org/web/20061130013628/http:/www.fin.gc.ca/drleg/ITAdtc06_e.pdf",
+    "read": "2026-11-12",
+    "stored": "fin-dividend-taxation-explanatory-notes-2006-06.txt"
+  },
+  "quote": "Situation: On January 15, 2007, a CCPC pays a $5,000 eligible dividend to each of its four Class C shareholders, for an aggregate amount of $20,000. The CCPC had a GRIP of nil at the end of its 2006 taxation year, and all of its business income for its 2007 taxation year was eligible for the small business deduction in subsection 125(1) of the Act. The CCPC did however receive, immediately prior to its December 31st, 2007 taxation year end, a $20,000 eligible dividend from a public corporation for which it claimed a deduction from income in computing its taxable income. At the end of its 2007 taxation year, the CCPC therefore had a $20,000 GRIP. Result:The CCPC even though it paid the eligible dividend of $20,000 at a time in its 2007 taxation year when it had no amounts to include in its GRIP made no excessive eligible dividend designation in respect of the $20,000 eligible dividend it paid, because it had a GRIP balance of $20,000 at the end of that taxation year.",
+  "notes": "The 2007 year run as 2026's: a GRIP of nil at last year's end (the opening's), all the year's business income eligible for the small business deduction (none given: the GRIP's after-tax income adds only income taxed at the general rate), a $20,000 eligible dividend received from a public corporation (a portfolio dividend, deducted under s. 112) and $20,000 of eligible dividends paid. The GRIP at the year's end is the dividend received, so no excessive designation.",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "ccpc",
+        "name": "CCPC",
+        "dividendsReceived": [
+          {
+            "fromCorporationId": "portfolio",
+            "dividends": {
+              "eligible": 20000
+            }
+          }
+        ],
+        "dividendsPaid": {
+          "eligible": 20000
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "a $20,000 eligible dividend from a public corporation",
+      "value": 20000,
+      "path": "corporations.ccpc.additions.grip.eligibleDividendsReceived"
+    },
+    {
+      "as": "the CCPC therefore had a $20,000 GRIP",
+      "value": 20000,
+      "path": "corporations.ccpc.schedule55.grip"
+    },
+    {
+      "as": "made no excessive eligible dividend designation",
+      "value": 0,
+      "path": "corporations.ccpc.schedule55.excessiveDesignation"
+    }
+  ]
+}

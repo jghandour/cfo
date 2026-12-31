@@ -1,0 +1,67 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1964-01-01",
+      "retirementDate": "2028-01-01",
+      "lifeExpectancy": 65
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0.02,
+    "wageGrowthRate": 0.02,
+    "shelterRate": 0.02,
+    "annualReturnRate": 0.04
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "living",
+        "name": "Living",
+        "amount": {
+          "_type": "FIXED",
+          "value": 20000
+        },
+        "starts": {
+          "_type": "DATE",
+          "date": "2028-01-01"
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "a",
+      "name": "TFSA A",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 10000,
+        "annualReturnRate": 0.05
+      }
+    },
+    {
+      "id": "b",
+      "name": "TFSA B",
+      "_type": "TFSA",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 50000
+      }
+    },
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ]
+}

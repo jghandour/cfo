@@ -1,0 +1,47 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "The Interpretation Act's holidays (s. 35(1) \"holiday\"), which a time limit in a federal enactment that falls on one runs past to the next day that isn't one (s. 26). Saturdays aren't holidays: where an enactment skips them too it says so (Income Tax Regulations s. 108(1.1)(b), \"not including a Saturday or holiday\").",
+      "The Sovereign's birthday: s. 35(1) makes it a holiday, or the day fixed by proclamation for its celebration, and the Proclamation Fixing Victoria Day as the Day for the Celebration in Canada of the Birthday of the Sovereign (SI/2023-15, Charles III, May 9, 2023) fixes it 'to be Victoria Day' for the Sovereign, not one by name, so it adds no day (November 14 isn't one).",
+      "Thanksgiving: s. 35(1) takes 'any day appointed by proclamation to be observed as a day of ... thanksgiving'; the proclamation of January 31, 1957 appointed 'the second Monday in October in each year' (Canada Gazette Part I, February 1957, not read here: its date and terms as the Yukon's C.O. 1957/100 recites them), so no yearly proclamation is needed.",
+      "Canada Day on a Sunday is July 2 (Holidays Act s. 2(2)); Victoria Day the Monday immediately preceding May 25 (s. 4).",
+      "A province's own holidays (s. 35(1) \"holiday\" (a): a day its lieutenant governor proclaims a public holiday, or a non-juridical day by an Act of its legislature) and a municipality's civic holidays ((b)) aren't here. Ontario's Legislation Act, 2006 s. 88 days (Family Day, Boxing Day) are neither: s. 89(1) extends Ontario's own time limits past them, and no Act makes them non-juridical; no proclaimed day is standing; a civic holiday, appointed by a council's resolution, has no data (docs/model/conventions.md)."
+    ]
+  },
+  "weekly": ["SUNDAY"],
+  "days": [
+    {"name": "New Year's Day", "rule": {"_type": "FIXED", "day": "--01-01", "sundayMovesToMonday": false}},
+    {"name": "Good Friday", "rule": {"_type": "FROM_EASTER", "days": -2}},
+    {"name": "Easter Monday", "rule": {"_type": "FROM_EASTER", "days": 1}},
+    {"name": "Victoria Day", "rule": {"_type": "WEEKDAY_BEFORE", "day": "--05-25", "weekday": "MONDAY"}},
+    {"name": "Canada Day", "rule": {"_type": "FIXED", "day": "--07-01", "sundayMovesToMonday": true}},
+    {"name": "Labour Day", "rule": {"_type": "NTH_WEEKDAY", "month": 9, "weekday": "MONDAY", "nth": 1}},
+    {"name": "National Day for Truth and Reconciliation", "rule": {"_type": "FIXED", "day": "--09-30", "sundayMovesToMonday": false}},
+    {"name": "Thanksgiving Day", "rule": {"_type": "NTH_WEEKDAY", "month": 10, "weekday": "MONDAY", "nth": 2}},
+    {"name": "Remembrance Day", "rule": {"_type": "FIXED", "day": "--11-11", "sundayMovesToMonday": false}},
+    {"name": "Christmas Day", "rule": {"_type": "FIXED", "day": "--12-25", "sundayMovesToMonday": false}}
+  ],
+  "sources": [
+    {
+      "name": "Interpretation Act s.26, s.35(1) \"holiday\" (the holidays; a time limit on one runs to the next day that isn't one)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-21/FullText.html",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "Holidays Act s.2(2), s.4 (Canada Day, July 2 when July 1 is a Sunday; Victoria Day)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/H-5/FullText.html",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "Proclamation Fixing Victoria Day as the Day for the Celebration in Canada of the Birthday of the Sovereign, SI/2023-15 (Canada Gazette Part II, Vol. 157, Extra No. 1, May 17, 2023)",
+      "url": "https://gazette.gc.ca/rp-pr/p2/2023/2023-05-17-x1/html/si-tr15-eng.html",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "Yukon C.O. 1957/100 (Interpretation Act), reciting the proclamation of January 31, 1957 appointing the second Monday in October in each year a day of general thanksgiving (Library and Archives Canada's web archive of the Yukon's regulations)",
+      "url": "https://bac-lac.wayback.archive-it.org/web/20061107154449/http://www.gov.yk.ca/legislation/regs/co1957_100.pdf",
+      "retrieved": "2026-10-30"
+    }
+  ]
+}

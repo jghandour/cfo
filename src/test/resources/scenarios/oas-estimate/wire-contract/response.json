@@ -1,0 +1,248 @@
+{
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PERSONAL_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "OAS",
+        "year": 2026
+      },
+      {
+        "estimatedFrom": 2028,
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "OAS",
+        "year": 2027
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "estimates": [
+    {
+      "firstFullYear": 2027,
+      "firstPayment": "2026-06",
+      "nominal": {
+        "annual": {
+          "gross": 3444.96,
+          "net": 3444.96,
+          "recovery": 0
+        },
+        "monthly": 278.64,
+        "monthlyFrom75": 0
+      },
+      "real": {
+        "annual": {
+          "gross": 3444.96,
+          "net": 3444.96,
+          "recovery": 0
+        },
+        "monthly": 287.08,
+        "monthlyFrom75": 0
+      },
+      "residencyYears": 15,
+      "startAge": 65,
+      "deferredMonths": 0,
+      "payable": true,
+      "suspensions": [
+        {
+          "from": "2028-03"
+        }
+      ],
+      "periodsAbroad": [
+        {
+          "from": "2027-08-20",
+          "type": "CEASED_TO_RESIDE"
+        }
+      ],
+      "deferralIncreaseRate": 0
+    },
+    {
+      "breakEvenVs65": {},
+      "deferralIncreaseRate": 0.072,
+      "firstFullYear": 2028,
+      "firstPayment": "2027-06",
+      "nominal": {
+        "annual": {
+          "gross": 615.5,
+          "net": 615.5,
+          "recovery": 0
+        },
+        "monthly": 307.75,
+        "monthlyFrom75": 0
+      },
+      "real": {
+        "annual": {
+          "gross": 615.5,
+          "net": 615.5,
+          "recovery": 0
+        },
+        "monthly": 307.75,
+        "monthlyFrom75": 0
+      },
+      "residencyYears": 15,
+      "startAge": 66,
+      "deferredMonths": 12,
+      "payable": true,
+      "suspensions": [
+        {
+          "from": "2028-03"
+        }
+      ],
+      "periodsAbroad": [
+        {
+          "from": "2027-08-20",
+          "type": "CEASED_TO_RESIDE"
+        }
+      ]
+    },
+    {
+      "breakEvenVs65": {},
+      "firstFullYear": 2029,
+      "firstPayment": "2028-06",
+      "nominal": {
+        "annual": {
+          "gross": 0,
+          "net": 0,
+          "recovery": 0
+        },
+        "monthly": 0,
+        "monthlyFrom75": 0
+      },
+      "real": {
+        "annual": {
+          "gross": 0,
+          "net": 0,
+          "recovery": 0
+        },
+        "monthly": 0,
+        "monthlyFrom75": 0
+      },
+      "residencyYears": 15,
+      "startAge": 67,
+      "deferredMonths": 0,
+      "payable": false,
+      "periodsAbroad": [
+        {
+          "from": "2027-08-20",
+          "type": "CEASED_TO_RESIDE"
+        }
+      ],
+      "deferralIncreaseRate": 0
+    },
+    {
+      "breakEvenVs65": {},
+      "firstFullYear": 2030,
+      "firstPayment": "2029-06",
+      "nominal": {
+        "annual": {
+          "gross": 0,
+          "net": 0,
+          "recovery": 0
+        },
+        "monthly": 0,
+        "monthlyFrom75": 0
+      },
+      "real": {
+        "annual": {
+          "gross": 0,
+          "net": 0,
+          "recovery": 0
+        },
+        "monthly": 0,
+        "monthlyFrom75": 0
+      },
+      "residencyYears": 15,
+      "startAge": 68,
+      "deferredMonths": 0,
+      "payable": false,
+      "periodsAbroad": [
+        {
+          "from": "2027-08-20",
+          "type": "CEASED_TO_RESIDE"
+        }
+      ],
+      "deferralIncreaseRate": 0
+    },
+    {
+      "breakEvenVs65": {},
+      "firstFullYear": 2031,
+      "firstPayment": "2030-06",
+      "nominal": {
+        "annual": {
+          "gross": 0,
+          "net": 0,
+          "recovery": 0
+        },
+        "monthly": 0,
+        "monthlyFrom75": 0
+      },
+      "real": {
+        "annual": {
+          "gross": 0,
+          "net": 0,
+          "recovery": 0
+        },
+        "monthly": 0,
+        "monthlyFrom75": 0
+      },
+      "residencyYears": 15,
+      "startAge": 69,
+      "deferredMonths": 0,
+      "payable": false,
+      "periodsAbroad": [
+        {
+          "from": "2027-08-20",
+          "type": "CEASED_TO_RESIDE"
+        }
+      ],
+      "deferralIncreaseRate": 0
+    },
+    {
+      "breakEvenVs65": {},
+      "firstFullYear": 2032,
+      "firstPayment": "2031-06",
+      "nominal": {
+        "annual": {
+          "gross": 0,
+          "net": 0,
+          "recovery": 0
+        },
+        "monthly": 0,
+        "monthlyFrom75": 0
+      },
+      "real": {
+        "annual": {
+          "gross": 0,
+          "net": 0,
+          "recovery": 0
+        },
+        "monthly": 0,
+        "monthlyFrom75": 0
+      },
+      "residencyYears": 15,
+      "startAge": 70,
+      "deferredMonths": 0,
+      "payable": false,
+      "periodsAbroad": [
+        {
+          "from": "2027-08-20",
+          "type": "CEASED_TO_RESIDE"
+        }
+      ],
+      "deferralIncreaseRate": 0
+    }
+  ],
+  "recoveryThreshold": 97801,
+  "_type": "EACH_AGE",
+  "asOfYear": 2027,
+  "breakEvenUntilAge": 100,
+  "earliestAge": 65,
+  "increaseAge": 75,
+  "latestAge": 70
+}

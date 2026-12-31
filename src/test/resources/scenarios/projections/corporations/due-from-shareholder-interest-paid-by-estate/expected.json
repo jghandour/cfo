@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.accounts.holdco-chequing.closing": 22000,
+  "years[year=2026].corporations.holdco.nominal.cash": 22000,
+  "years[year=2026].corporations.holdco.nominal.repaidByShareholders": 20000,
+  "years[year=2026].corporations.holdco.nominal.tax.aggregateInvestmentIncome": 200,
+  "years[year=2026].corporations.holdco.nominal.tax.provincial.basicTax": 23,
+  "years[year=2026].corporations.holdco.nominal.tax.provincial.total": 23,
+  "years[year=2026].corporations.holdco.nominal.tax.taxableIncome": 200,
+  "years[year=2026].household.accounts.chequing.nominal.withdrawals": 20000,
+  "years[year=2026].household.taxes.p1.nominal.income.otherIncome": 398.36,
+  "summary.estates[nominal.personId=p1].nominal.date": "2026-12-31"
+}

@@ -1,0 +1,68 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "Income Tax Folio S4-F8-C1, Business Investment Losses",
+    "edition": "page modified 2023-10-27",
+    "section": "¶1.71–1.72, Deceased taxpayers, Example 9",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-4-businesses/series-4-businesses-folio-8-losses/income-tax-folio-s4-f8-c1-business-investment-losses.html",
+    "read": "2026-11-14",
+    "stored": "cra-folio-s4-f8-c1-2023-10.txt"
+  },
+  "quote": "Example 9 In the first tax year of the estate of the deceased, the capital gains in the estate from dispositions of capital property totalled $900. The capital losses in the estate from other dispositions of capital property in the year totalled $2,000. The legal representative of the estate has determined that, of the capital losses realized in the first tax year of the estate, $1,200 is a business investment loss. The excess of capital losses over capital gains realized by the estate in the first year is $1,100 ($2,000 − $900). Therefore, $1,100 is the maximum amount of the business investment loss (or other capital loss) that can be the subject of an election under paragraph 164(6)(c). The remaining $100 of business investment loss cannot be the subject of an election under paragraph 164(6)(c).",
+  "notes": "The folio gives no year, no property and no deceased: the case is Alex, 80, dying in 2026, whose estate winds up two corporations holding only cash in its first taxation year, each paying its cash as paid-up capital returned (no dividend, s. 84(2); no capital dividend, so no stop-loss reduction, s. 112(3.2)), the shares' values at death given so that HoldCo's wind-up gives the estate the $900 capital gain (proceeds $1,900, its cost the $1,000 value at death, s. 70(5)(b)) and OpCo's the $2,000 capital loss (proceeds $1,000, its cost $3,000), in the shape of scenario wind-up-gain-and-loss. The figure is what s. 164(6)(a) and (c) allow elected the deceased's, the excess of the year's capital losses over its gains, which the loss carry-back and the 50% solution carry back whole. Left out: the folio's $1,200 business investment loss and the $100 of it that can't be elected. A business investment loss is a capital loss on a disposition to which s. 50(1) applies or to a person the taxpayer deals with at arm's length (s. 39(1)(c)); the estate's loss here is on the wind-up of a corporation it controls, an ordinary capital loss, and the calculator gives no other. The folio's limit is on 'the business investment loss (or other capital loss)', so the $1,100 holds for this one.",
+  "request": {
+    "year": 2026,
+    "finalReturns": {
+      "people": [
+        {
+          "dateOfDeath": "2026-06-15",
+          "id": "p1",
+          "name": "Alex",
+          "age": 80
+        }
+      ]
+    },
+    "corporations": [
+      {
+        "id": "holdco",
+        "name": "HoldCo",
+        "windUp": {
+          "cash": 1900,
+          "paidUpCapital": 1900
+        }
+      },
+      {
+        "id": "opco",
+        "name": "OpCo",
+        "windUp": {
+          "cash": 1000,
+          "paidUpCapital": 1000
+        }
+      }
+    ],
+    "holdings": [
+      {
+        "holderId": "p1",
+        "corporationId": "holdco",
+        "sharesAdjustedCostBase": 100,
+        "sharesFairMarketValue": 1000
+      },
+      {
+        "holderId": "p1",
+        "corporationId": "opco",
+        "sharesAdjustedCostBase": 100,
+        "sharesFairMarketValue": 3000
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$1,100",
+      "path": "deceased.p1.lossCarryBack.capitalLossesTransferred"
+    },
+    {
+      "as": "$1,100",
+      "path": "deceased.p1.fiftyPercentSolution.capitalLossesTransferred"
+    }
+  ]
+}

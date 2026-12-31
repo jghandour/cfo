@@ -1,0 +1,254 @@
+{
+  "slug": "capital-property",
+  "entries": [
+    {
+      "id": "capital-property-rights-to-acquire-and-exchanged-shares",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "40(3.5)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "40(3.6)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No request field expresses a right or option to acquire a property (deemed identical property: s. 54 \"superficial loss\" (i), s. 40(3.5)(a)), a share acquired in exchange for another (s. 40(3.5)(b)), a share of a corporation since merged, wound up into its parent or liquidated (s. 40(3.5)(c)), or a share redeemed, acquired or cancelled by its corporation (s. 40(3.5)(d), (3.6)); a disposition's substituted property is the units of the same security acquired and held, and its loss is worked out as if none of these applied.",
+      "reason": "A household's people, corporations and trusts never meet it (the owner's rule: a fact the law asks becomes an input only where a plan can reach it). A redemption of a plan's corporation's shares takes s. 40(3.6) in the plan and the estate's calculators, not here."
+    },
+    {
+      "id": "capital-property-partnerships",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "112(3.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "40(3.3)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "An owner is a person, a corporation or a trust: no request field names a partnership as a transferor (s. 40(3.3)(a)), a holder of substituted property or a member's share of a partnership's loss on a share (s. 112(3.1)); the dispositions are worked out as if no partnership held the property.",
+      "reason": "A household's people, corporations and trusts never meet it (the owner's rule: a fact the law asks becomes an input only where a plan can reach it)."
+    },
+    {
+      "id": "capital-property-trust-as-beneficiary-or-plan-holder",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "251.1(1)(g)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "REFUSED_BY_VALIDATION",
+      "validator": "com.jagsits.financial.capital.KnownCapitalPropertyReferences$Validator",
+      "roadmap": null,
+      "behavior": "A trust named as another trust's majority-interest beneficiary or in a majority-interest group of its beneficiaries is refused on its field (\"a trust as another's beneficiary isn't modelled\"), and a trust as the owner of a registered account is refused on the account's `registered` (\"a trust holds no registered plan\").",
+      "reason": "A household's personal trusts have people and its corporations as their beneficiaries, and a registered plan's annuitant or holder is an individual."
+    },
+    {
+      "id": "capital-property-other-dispositions-set-aside",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "54"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "40(2)(e.1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "69(5)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Of the dispositions s. 54 \"superficial loss\" (c) to (h) and s. 40(3.3)(a) set aside, a request gives only one deemed at a death or by s. 104(4) (`atDeath`); none says a change of use (s. 45(1)), a s. 50 deemed disposition, emigration (s. 128.1), the expiry of an option, a s. 40(2)(e.1) disposition of a debt, a loss restriction event or a change of exempt status within 30 days, or a s. 69(5) winding-up distribution, so every other disposition's loss is tested as a superficial or suspended loss.",
+      "reason": "A household's people, corporations and trusts never meet it (the owner's rule: a fact the law asks becomes an input only where a plan can reach it)."
+    },
+    {
+      "id": "capital-property-depreciable-property",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "13(21.2)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "A security is a share, a unit of a mutual fund trust or a bond (`properties[].type`): no request field gives depreciable property, whose loss on a transfer among affiliated persons s. 13(21.2) holds in its class in place of s. 40(3.3) and (3.4).",
+      "reason": "The calculator works the loss rules on securities; a plan's depreciable property is its corporations' and its real estate's capital cost allowance."
+    },
+    {
+      "id": "capital-property-other-times-a-suspended-loss-is-realized",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "40(3.4)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "A suspended loss is realized at the start of a 30-day period of s. 40(3.4)(b)(i) or as a winding-up that isn't s. 88(1)'s begins ((v)(B)); no request field says the transferor's emigration or change of exempt status ((ii)), a loss restriction event ((iii)), a s. 50 deemed disposition of a debt or share ((iv)), or a foreign affiliate's liquidation ((v)(A)), so none realizes it.",
+      "reason": "A household's people, corporations and trusts never meet it (the owner's rule: a fact the law asks becomes an input only where a plan can reach it)."
+    },
+    {
+      "id": "capital-property-de-facto-control",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "256(5.1)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Control of a corporation (s. 251.1(3) \"controlled\": \"directly or indirectly in any manner whatever\", s. 256(5.1)'s control in fact) is drawn from the votes each year's `affiliations[].corporations` give, directly or through controlled corporations; no request field says a person has influence that would give control in fact without the votes.",
+      "reason": "A household's corporations are controlled by its people and trusts through their voting shares; the same rule as the association calculator's."
+    },
+    {
+      "id": "capital-property-schedule-rows",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T1_SCHEDULE_3",
+          "line": "Part 3 column 1"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "100"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "105"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "106"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "110"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "150"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "300"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "305"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "307"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "310"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "320"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "330"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "340"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "350"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "400"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "410"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "420"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "430"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "440"
+        },
+        {
+          "form": "T2_SCHEDULE_6",
+          "line": "450"
+        },
+        {
+          "form": "T3_SCHEDULE_1",
+          "line": "line 3 column 1"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "A disposition is given and answered as one row, the same for every owner: its proceeds, adjusted cost base, outlays and gain or loss at the cent, named by T1 Schedule 3's Part 3 columns 2 to 5 in the response and by T2 Schedule 6's Part 1 lines 120, 130 and 140 in the request, a bond's and another property's among them. The response writes each form's totals (Schedule 3's 13199, 13200, 15199 and 15300; Schedule 6's A, C and D; T3 Schedule 1's 1031, 1032, 1041 and 1042); it writes no row under Schedule 6's Part 3 or Part 4 numbers, and no row's year or date of acquisition, number of shares, name, class, face value or maturity date.",
+      "reason": "The loss rules read dated acquisitions and units, not a row's descriptive columns, and one row shape serves a person's, a corporation's and a trust's form alike; the filer's own records give the rest of each row."
+    },
+    {
+      "id": "capital-property-planning-standalone-fields",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.capital.CapitalPropertyRequest$SuspendedLoss.units",
+        "com.jagsits.financial.capital.CapitalPropertyRequest$SuspendedLoss.unrealized",
+        "com.jagsits.financial.capital.CapitalPropertyRequest$Trust.graduatedRateEstate",
+        "com.jagsits.financial.capital.CapitalPropertyRequest$Disposition.capitalGainAtDeath"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "In the projection a suspended loss the plan itself carries in (a trust's loss at a rollout, s. 107(2.1)) gives no `units`, so it is realized whole once none of the shares distributed is held, and no `unrealized` (nothing has worked it out before); the losses the calculator suspends come back as its own states, `units` and `unrealized` with them, and are passed on untouched. No plan's trust is given as a `graduatedRateEstate` and no disposition gives `capitalGainAtDeath`: the plan's holdings pay no capital dividends, so s. 112(3.2)(a) is nil whatever (iii) takes off it.",
+      "reason": "A rollout's shares are one block of a private corporation's the beneficiary holds; the plan's portfolios pay taxable dividends alone. Standalone callers set every field."
+    }
+  ]
+}

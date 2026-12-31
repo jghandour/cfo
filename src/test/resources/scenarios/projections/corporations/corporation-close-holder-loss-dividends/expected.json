@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holda.nominal.accounts.holda-chequing.closing": 6000,
+  "years[year=2026].corporations.holda.nominal.netAssets": 6000,
+  "years[year=2026].corporations.opco.nominal.accounts.opco-chequing.closing": 94000,
+  "years[year=2027].corporations.holda.nominal.sharesGainOrLoss": -33000,
+  "years[year=2027].corporations.holda.nominal.tax.schedule4.capital.closing": 33000,
+  "years[year=2027].corporations.holda.nominal.tax.schedule6.shares": -33000,
+  "years[year=2027].corporations.holda.nominal.tax.schedule7.allowableCapitalLosses": 16500,
+  "years[year=2027].corporations.holdb.nominal.accounts.holdb-chequing.closing": 47000,
+  "years[year=2028].corporations.holda.nominal.tax.schedule4.capital.closing": 33000,
+  "years[year=2028].corporations.holdb.nominal.accounts.holdb-chequing.closing": 47000
+}

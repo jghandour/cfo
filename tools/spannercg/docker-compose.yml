@@ -1,0 +1,16 @@
+services:
+  spanner-omni:
+    image: us-docker.pkg.dev/spanner-omni/images/spanner-omni:2026.r4-lts.1
+    container_name: spannercg-omni
+    command: ["start-single-server"]
+    # Spanner Omni binds its internal and gRPC API services to loopback (127.0.0.1:15000-15025; console on 15026).
+    # On Docker Desktop (macOS/Windows), enable Settings -> Resources -> Network -> Enable host networking.
+    network_mode: host
+    cpus: "4"
+    volumes:
+      - spannercg-omni:/spanner
+    restart: unless-stopped
+
+volumes:
+  spannercg-omni:
+    name: spannercg-omni

@@ -1,0 +1,204 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4210 Canada Groceries and Essentials Benefit",
+    "edition": "For the 2026-2027 payment period (page details 2026-07-02)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4210/canada-groceries-essentials-benefit.html",
+    "read": "2026-11-01",
+    "section": "Ontario sales tax credit"
+  },
+  "notes": [
+    "Each case is typed from the rule the section gives; the households and incomes are typed here, the figures the rule's.",
+    "Seniors: the individual is born in 1955, 70 at the end of 2025, with a spouse; the seniors' income threshold $37,273 is above the family's $36,309.",
+    "Paid: a year of $500 or less in one payment in July 2026 (months/0), nothing after; a year over $500 a twelfth each month."
+  ],
+  "cases": [
+    {
+      "quote": "The program provides a maximum annual credit of $378 for each adult and each child under 19 years of age in a family. If you are a single individual with no children, the credit will be reduced by 4% of your adjusted net income over $29,047. If you are a single parent, or are married or living common‑law, the credit will be reduced by 4% of your adjusted family net income over $36,309. Your amount could be calculated using a seniors' income threshold of $37,273 if you are married, have a qualified dependant, or both, and you are 64 years old or older on December 31st of the applicable tax year. This amount is part of the Ontario trillium benefit. You can choose to get the payments monthly, issued on the 10th of each month, or in one payment at the end of the benefit year (in June 2027) if the annual entitlement is over $500. If the annual entitlement is $500 or less, it will be issued in one lump‑sum payment in the 1st payment month (usually in July 2026).",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialSalesTaxCredit/annual",
+          "value": 378,
+          "quoted": "a maximum annual credit of $378 for each adult"
+        }
+      ]
+    },
+    {
+      "quote": "The program provides a maximum annual credit of $378 for each adult and each child under 19 years of age in a family. If you are a single individual with no children, the credit will be reduced by 4% of your adjusted net income over $29,047. If you are a single parent, or are married or living common‑law, the credit will be reduced by 4% of your adjusted family net income over $36,309. Your amount could be calculated using a seniors' income threshold of $37,273 if you are married, have a qualified dependant, or both, and you are 64 years old or older on December 31st of the applicable tax year. This amount is part of the Ontario trillium benefit. You can choose to get the payments monthly, issued on the 10th of each month, or in one payment at the end of the benefit year (in June 2027) if the annual entitlement is over $500. If the annual entitlement is $500 or less, it will be issued in one lump‑sum payment in the 1st payment month (usually in July 2026).",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            },
+            {
+              "birthDate": "2016-01-15"
+            }
+          ]
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialSalesTaxCredit/annual",
+          "value": 1512,
+          "quoted": "a maximum annual credit of $378 for each adult and each child under 19 years of age in a family",
+          "reads": "$378 for each of two adults and two children"
+        }
+      ]
+    },
+    {
+      "quote": "The program provides a maximum annual credit of $378 for each adult and each child under 19 years of age in a family. If you are a single individual with no children, the credit will be reduced by 4% of your adjusted net income over $29,047. If you are a single parent, or are married or living common‑law, the credit will be reduced by 4% of your adjusted family net income over $36,309. Your amount could be calculated using a seniors' income threshold of $37,273 if you are married, have a qualified dependant, or both, and you are 64 years old or older on December 31st of the applicable tax year. This amount is part of the Ontario trillium benefit. You can choose to get the payments monthly, issued on the 10th of each month, or in one payment at the end of the benefit year (in June 2027) if the annual entitlement is over $500. If the annual entitlement is $500 or less, it will be issued in one lump‑sum payment in the 1st payment month (usually in July 2026).",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 30000
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialSalesTaxCredit/annual",
+          "value": 339.88,
+          "quoted": "reduced by 4% of your adjusted net income over $29,047",
+          "reads": "$378 less 4% of $953"
+        }
+      ]
+    },
+    {
+      "quote": "The program provides a maximum annual credit of $378 for each adult and each child under 19 years of age in a family. If you are a single individual with no children, the credit will be reduced by 4% of your adjusted net income over $29,047. If you are a single parent, or are married or living common‑law, the credit will be reduced by 4% of your adjusted family net income over $36,309. Your amount could be calculated using a seniors' income threshold of $37,273 if you are married, have a qualified dependant, or both, and you are 64 years old or older on December 31st of the applicable tax year. This amount is part of the Ontario trillium benefit. You can choose to get the payments monthly, issued on the 10th of each month, or in one payment at the end of the benefit year (in June 2027) if the annual entitlement is over $500. If the annual entitlement is $500 or less, it will be issued in one lump‑sum payment in the 1st payment month (usually in July 2026).",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 40000
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialSalesTaxCredit/annual",
+          "value": 608.36,
+          "quoted": "reduced by 4% of your adjusted family net income over $36,309",
+          "reads": "$756 less 4% of $3,691"
+        }
+      ]
+    },
+    {
+      "quote": "The program provides a maximum annual credit of $378 for each adult and each child under 19 years of age in a family. If you are a single individual with no children, the credit will be reduced by 4% of your adjusted net income over $29,047. If you are a single parent, or are married or living common‑law, the credit will be reduced by 4% of your adjusted family net income over $36,309. Your amount could be calculated using a seniors' income threshold of $37,273 if you are married, have a qualified dependant, or both, and you are 64 years old or older on December 31st of the applicable tax year. This amount is part of the Ontario trillium benefit. You can choose to get the payments monthly, issued on the 10th of each month, or in one payment at the end of the benefit year (in June 2027) if the annual entitlement is over $500. If the annual entitlement is $500 or less, it will be issued in one lump‑sum payment in the 1st payment month (usually in July 2026).",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 40000,
+          "children": [
+            {
+              "birthDate": "2015-01-15"
+            }
+          ]
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialSalesTaxCredit/annual",
+          "value": 608.36,
+          "quoted": "If you are a single parent",
+          "reads": "a single parent and one child: $756 less 4% of $3,691"
+        }
+      ]
+    },
+    {
+      "quote": "The program provides a maximum annual credit of $378 for each adult and each child under 19 years of age in a family. If you are a single individual with no children, the credit will be reduced by 4% of your adjusted net income over $29,047. If you are a single parent, or are married or living common‑law, the credit will be reduced by 4% of your adjusted family net income over $36,309. Your amount could be calculated using a seniors' income threshold of $37,273 if you are married, have a qualified dependant, or both, and you are 64 years old or older on December 31st of the applicable tax year. This amount is part of the Ontario trillium benefit. You can choose to get the payments monthly, issued on the 10th of each month, or in one payment at the end of the benefit year (in June 2027) if the annual entitlement is over $500. If the annual entitlement is $500 or less, it will be issued in one lump‑sum payment in the 1st payment month (usually in July 2026).",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1955-01-15",
+          "netIncome": 40000
+        },
+        "spouse": {
+          "birthDate": "1957-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialSalesTaxCredit/annual",
+          "value": 646.92,
+          "quoted": "a seniors' income threshold of $37,273",
+          "reads": "$756 less 4% of $2,727"
+        }
+      ]
+    },
+    {
+      "quote": "The program provides a maximum annual credit of $378 for each adult and each child under 19 years of age in a family. If you are a single individual with no children, the credit will be reduced by 4% of your adjusted net income over $29,047. If you are a single parent, or are married or living common‑law, the credit will be reduced by 4% of your adjusted family net income over $36,309. Your amount could be calculated using a seniors' income threshold of $37,273 if you are married, have a qualified dependant, or both, and you are 64 years old or older on December 31st of the applicable tax year. This amount is part of the Ontario trillium benefit. You can choose to get the payments monthly, issued on the 10th of each month, or in one payment at the end of the benefit year (in June 2027) if the annual entitlement is over $500. If the annual entitlement is $500 or less, it will be issued in one lump‑sum payment in the 1st payment month (usually in July 2026).",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/paid",
+          "equals": "/months/0/provincialSalesTaxCredit/annual",
+          "quoted": "If the annual entitlement is $500 or less, it will be issued in one lump"
+        },
+        {
+          "path": "/months/1/provincialBenefit/paid",
+          "value": 0,
+          "quoted": "it will be issued in one lump"
+        },
+        {
+          "path": "/months/11/provincialBenefit/paid",
+          "value": 0,
+          "quoted": "it will be issued in one lump"
+        }
+      ]
+    },
+    {
+      "quote": "The program provides a maximum annual credit of $378 for each adult and each child under 19 years of age in a family. If you are a single individual with no children, the credit will be reduced by 4% of your adjusted net income over $29,047. If you are a single parent, or are married or living common‑law, the credit will be reduced by 4% of your adjusted family net income over $36,309. Your amount could be calculated using a seniors' income threshold of $37,273 if you are married, have a qualified dependant, or both, and you are 64 years old or older on December 31st of the applicable tax year. This amount is part of the Ontario trillium benefit. You can choose to get the payments monthly, issued on the 10th of each month, or in one payment at the end of the benefit year (in June 2027) if the annual entitlement is over $500. If the annual entitlement is $500 or less, it will be issued in one lump‑sum payment in the 1st payment month (usually in July 2026).",
+      "request": {
+        "benefitYear": 2026,
+        "individual": {
+          "birthDate": "1980-01-15",
+          "netIncome": 0
+        },
+        "spouse": {
+          "birthDate": "1982-01-15",
+          "netIncome": 0
+        }
+      },
+      "expected": [
+        {
+          "path": "/months/0/provincialBenefit/paid",
+          "value": 63,
+          "quoted": "issued on the 10th of each month",
+          "reads": "$756 ÷ 12"
+        },
+        {
+          "path": "/months/11/provincialBenefit/paid",
+          "value": 63,
+          "quoted": "issued on the 10th of each month",
+          "reads": "$756 ÷ 12"
+        }
+      ]
+    }
+  ]
+}

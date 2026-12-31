@@ -1,0 +1,138 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1961-09-01",
+      "retirementDate": "2029-03-31",
+      "lifeExpectancy": 71,
+      "oas": {
+        "starts": {
+          "_type": "AGE",
+          "personId": "p1",
+          "age": 65
+        },
+        "residencyYears": 40
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "rrsp-2028",
+        "name": "RRSP withdrawal 2028",
+        "amount": {
+          "_type": "FIXED",
+          "value": 4039.2
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2028-10-15"
+        },
+        "fromAccountId": "rrsp",
+        "toAccountId": "chequing"
+      },
+      {
+        "id": "rrsp-2029",
+        "name": "RRSP withdrawal 2029",
+        "amount": {
+          "_type": "FIXED",
+          "value": 3067.2
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2029-10-15"
+        },
+        "fromAccountId": "rrsp",
+        "toAccountId": "chequing"
+      },
+      {
+        "id": "rrsp-2030",
+        "name": "RRSP withdrawal 2030",
+        "amount": {
+          "_type": "FIXED",
+          "value": 3240
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2030-10-15"
+        },
+        "fromAccountId": "rrsp",
+        "toAccountId": "chequing"
+      }
+    ]
+  },
+  "incomes": [
+    {
+      "id": "salary",
+      "name": "Salary",
+      "personId": "p1",
+      "_type": "SALARY",
+      "amount": {
+        "_type": "FIXED",
+        "value": 2500
+      },
+      "frequency": "MONTHLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-01-15"
+      },
+      "ends": {
+        "_type": "DATE",
+        "date": "2027-08-31"
+      }
+    },
+    {
+      "id": "contract",
+      "name": "Contract",
+      "personId": "p1",
+      "_type": "SALARY",
+      "amount": {
+        "_type": "FIXED",
+        "value": 6000
+      },
+      "frequency": "MONTHLY",
+      "starts": {
+        "_type": "DATE",
+        "date": "2029-01-15"
+      },
+      "ends": {
+        "_type": "DATE",
+        "date": "2029-03-31"
+      }
+    }
+  ],
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "rrsp",
+      "name": "RRSP",
+      "_type": "RRSP",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "SUMMARY",
+        "balance": 11496,
+        "annualReturnRate": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2028-12-31",
+      "lifeExpectancy": 62
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 10000,
+      "annualReturnRate": 0
+    }
+  ],
+  "incomes": [
+    {
+      "id": "dividend",
+      "personId": "p1",
+      "_type": "DIVIDEND",
+      "payerId": "opco",
+      "amount": {
+        "_type": "FIXED",
+        "value": 72000
+      },
+      "frequency": "SINGLE",
+      "starts": {
+        "_type": "DATE",
+        "date": "2026-07-01"
+      },
+      "dividendType": "ELIGIBLE"
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "businessIncome": {
+        "amount": {
+          "_type": "FIXED",
+          "value": 600000
+        }
+      },
+      "runningCosts": [
+        {
+          "name": "Bad year",
+          "amount": {
+            "_type": "FIXED",
+            "value": 800000
+          },
+          "starts": {
+            "_type": "DATE",
+            "date": "2027-01-01"
+          },
+          "ends": {
+            "_type": "DATE",
+            "date": "2027-12-31"
+          },
+          "deductibleFrom": "INVESTMENT_INCOME"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 1000000,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ]
+}

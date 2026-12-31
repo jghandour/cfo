@@ -1,0 +1,42 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4022, General Information for GST/HST Registrants",
+    "edition": "RC4022(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+    "read": "2026-11-01",
+    "section": "Reporting periods, When does your reporting period change?: \"Examples\" (ABC Corp, quarterly)"
+  },
+  "quote": "ABC Corp is a registrant with a quarterly reporting period and a fiscal year end of December 31 . In 2024, it had taxable sales of $2,500,000 in each of its four fiscal quarters. ABC Corp has a monthly reporting period beginning October 1, 2024, which is the first day of its fourth fiscal quarter as it went over $6,000,000 in its previous three fiscal quarters ending in its 2024 fiscal year.",
+  "notes": "A quarterly period without an election needs 2023's threshold amount over $1,500,000 and at most $6,000,000 (ETA s. 245(2)(c)), which the guide doesn't give: the request takes $5,000,000. The guide gives each quarter's sales: the request's months take each in the quarter's first month, which no figure checked here depends on (the thresholds read the quarters).",
+  "request": {
+    "sales": 10000000,
+    "priorSuppliesInCanada": 5000000,
+    "months": [
+      {"sales": 2500000},
+      {"sales": 0},
+      {"sales": 0},
+      {"sales": 2500000},
+      {"sales": 0},
+      {"sales": 0},
+      {"sales": 2500000},
+      {"sales": 0},
+      {"sales": 0},
+      {"sales": 2500000},
+      {"sales": 0},
+      {"sales": 0}
+    ]
+  },
+  "expected": [
+    {
+      "as": "a quarterly reporting period",
+      "path": "reporting.period",
+      "value": "QUARTERLY"
+    },
+    {
+      "as": "the first day of its fourth fiscal quarter",
+      "path": "reporting.monthlyFromQuarter",
+      "value": 4
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 21520.57,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 115922.79,
+  "years[year=2026].household.accounts.chequing.nominal.closing": 233556.64,
+  "summary.estates[nominal.personId=p1].nominal.outsideEstate": 90000,
+  "summary.estates[nominal.personId=p2].nominal.outsideEstate": 270000
+}

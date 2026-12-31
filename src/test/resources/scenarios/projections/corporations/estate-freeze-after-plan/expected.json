@@ -1,0 +1,10 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.secondaryWill": 1189525,
+  "years[year=2026].nominal.sharesFinalReturnTax": 0,
+  "years[year=2027].nominal.sharesFinalReturnTax": 0,
+  "years[year=2027].corporations.holdco.nominal.netAssets": 1210000,
+  "years[year=2026].corporations.holdco.nominal.adjustedCostBase": 1000000,
+  "years[year=2027].corporations.holdco.nominal.adjustedCostBase": 1000000,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule33.taxableCapital": 100000,
+  "years[year=2027].corporations.holdco.nominal.tax.schedule33.taxableCapital": 210000
+}

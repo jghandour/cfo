@@ -1,0 +1,105 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 60
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2026-12-31",
+      "lifeExpectancy": 61
+    }
+  ],
+  "relationships": [
+    {
+      "_type": "UNION",
+      "personIds": [
+        "p1",
+        "p2"
+      ],
+      "startDate": "2000-01-01",
+      "endDate": "2022-06-30"
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p2",
+      "balance": 100000,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "samco",
+      "name": "Sam Designs",
+      "shareholders": [
+        {
+          "holderId": "p2",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 70
+            }
+          ]
+        },
+        {
+          "holderId": "p1",
+          "holdings": [
+            {
+              "shareClassId": "common",
+              "shares": 30
+            }
+          ]
+        }
+      ],
+      "accounts": [
+        {
+          "id": "samco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 20000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "samco-due",
+          "name": "Due from Sam",
+          "_type": "DUE_FROM_SHAREHOLDER",
+          "shareholderId": "p2",
+          "advances": [
+            {
+              "year": 2024,
+              "amount": 80000
+            }
+          ],
+          "repayments": []
+        }
+      ],
+      "shareClasses": [
+        {
+          "id": "common",
+          "_type": "COMMON"
+        }
+      ]
+    }
+  ]
+}

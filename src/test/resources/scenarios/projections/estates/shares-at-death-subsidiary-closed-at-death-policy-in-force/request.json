@@ -1,0 +1,123 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 50
+    },
+    {
+      "_type": "TAXPAYER",
+      "id": "p2",
+      "name": "Sam",
+      "birthDate": "1976-01-01",
+      "retirementDate": "2026-01-01",
+      "lifeExpectancy": 60
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "holdco"
+        }
+      ],
+      "closes": {
+        "_type": "DEATH",
+        "personId": "p1"
+      },
+      "opening": {
+        "notional": {
+          "cda": 100000
+        }
+      },
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 100000,
+          "annualReturnRate": 0
+        }
+      ]
+    },
+    {
+      "id": "holdco",
+      "name": "HoldCo",
+      "associatedGroup": "family",
+      "shareholders": [
+        {
+          "holderId": "p1"
+        }
+      ],
+      "accounts": [
+        {
+          "id": "holdco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 0,
+          "annualReturnRate": 0
+        }
+      ]
+    }
+  ],
+  "lifeInsurance": [
+    {
+      "id": "term",
+      "name": "Term life",
+      "_type": "TERM",
+      "insuredId": "p1",
+      "ownerId": "opco",
+      "deathBenefit": 200000,
+      "premium": 0,
+      "startDate": "2020-01-01",
+      "termYears": 20,
+      "adjustedCostBase": 10000
+    },
+    {
+      "id": "whole-on-sam",
+      "name": "Whole life on Sam",
+      "_type": "WHOLE_LIFE",
+      "insuredId": "p2",
+      "ownerId": "opco",
+      "deathBenefit": 100000,
+      "startDate": "2020-01-01"
+    },
+    {
+      "id": "term-on-sam",
+      "name": "Term on Sam, ended",
+      "_type": "TERM",
+      "insuredId": "p2",
+      "ownerId": "opco",
+      "deathBenefit": 100000,
+      "premium": 0,
+      "startDate": "2020-01-01",
+      "termYears": 5
+    }
+  ],
+  "supporterIds": []
+}

@@ -1,0 +1,10 @@
+{
+  "years[year=2027].household.governmentPensions.p1.nominal.cpp.deathBenefit": 2500,
+  "years[year=2027].household.governmentPensions.p1.nominal.cpp.survivor": 0,
+  "years[year=2027].household.governmentPensions.p1.nominal.gis.total": 4862.76,
+  "years[year=2027].household.taxes.p1.nominal.netIncome": 22711.36,
+  "years[year=2027].household.taxes.p1.nominal.taxableIncome": 17848.6,
+  "years[year=2028].household.governmentPensions.p1.nominal.gis.base": 7936.08,
+  "years[year=2028].household.governmentPensions.p1.nominal.gis.topUp": 799.44,
+  "years[year=2028].household.taxes.p1.nominal.totalTax": 0
+}

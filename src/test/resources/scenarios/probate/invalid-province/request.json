@@ -1,0 +1,9 @@
+{
+  "province": "BC",
+  "assets": [
+    {
+      "_type": "BANK_ACCOUNT",
+      "balance": 1000
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "year": 2026,
+  "people": [
+    {
+      "id": "p1",
+      "name": "Alex",
+      "age": 50,
+      "otherIncome": 100000,
+      "sharesGainOrLoss": -80000,
+      "bondsGainOrLoss": 60000,
+      "capitalLossesTransferred": 40000,
+      "netCapitalLossForYearClaimed": 5000,
+      "lossCarryback": {
+        "netCapitalLossToFirstYear": 25000
+      },
+      "dateOfDeath": "2026-06-15"
+    }
+  ]
+}

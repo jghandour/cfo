@@ -1,0 +1,64 @@
+{
+  "_type": "ONE_START",
+  "asOfYear": 2026,
+  "assignment": {
+    "ceases": "2028-06",
+    "cohabitationMonths": 439,
+    "commences": "2027-03",
+    "firstAdditionalJointContributoryMonths": 97,
+    "jointContributoryMonths": 572,
+    "secondAdditionalJointContributoryMonths": 37,
+    "spousePension": {
+      "adjustmentFactor": 1,
+      "base": 500,
+      "firstPayment": "2027-02",
+      "nominal": {
+        "monthly": 500,
+        "yearly": 6000
+      },
+      "startAge": 65,
+      "_type": "ESTIMATE"
+    },
+    "inPay": {
+      "2027-03": {
+        "contributorPaid": 824.77,
+        "spousePaid": 702.23,
+        "toContributor": {
+          "base": 191.87,
+          "firstAdditional": 0,
+          "secondAdditional": 0
+        },
+        "toSpouse": {
+          "base": 394.1,
+          "firstAdditional": 0,
+          "secondAdditional": 0
+        }
+      }
+    }
+  },
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CPP_PENSION"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "inPay": {
+    "2026-06": 1000,
+    "2027-01": 1027
+  },
+  "pension": {
+    "adjustmentFactor": 1,
+    "base": 1000,
+    "firstPayment": "2026-06",
+    "nominal": {
+      "monthly": 1000,
+      "yearly": 12000
+    },
+    "startAge": 65,
+    "_type": "ESTIMATE"
+  }
+}

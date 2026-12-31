@@ -1,0 +1,537 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2/t2-10-26e.pdf
+Form: T2
+Version: T2 E (10/2026)
+Downloaded: 2026-11-07
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+200
+Code 2601
+Protected B 
+when completed
+T2 Corporation Income Tax Return 
+(2026 and later tax years)
+This form serves as a federal, provincial, and territorial corporation income tax return, unless the corporation is located in 
+Quebec or Alberta. If the corporation is located in one of these provinces, you have to file a separate provincial 
+corporation return. A shorter version of the return, the T2 Short, is available for eligible corporations.
+All legislative references on this return are to the federal Income Tax Act and Income Tax Regulations. This return may 
+contain changes that had not yet become law at the time of publication.
+Electronically file or send one completed copy of this return, including schedules and the General Index of Financial 
+Information (GIFI), to your tax centre. You have to file the return within six months after the end of the corporation's tax year.
+For more information see canada.ca/taxes or Guide T4012, T2 Corporation – Income Tax Guide.
+055 Do not use this area
+Identification
+001Business number (BN) ...........................
+002
+Corporation's name
+010
+Address of head office
+Has this address changed since the 
+last time the CRA was notified? ....    Yes    No
+If yes, complete lines 011 to 018.
+011
+012
+015
+City
+016
+Province, territory, or state
+017
+Country (other than Canada)
+018
+Postal or ZIP code
+020
+Mailing address (if different from head office address)
+Has this address changed since the 
+last time the CRA was notified? ....    Yes    No
+If yes, complete lines 021 to 028.
+021 c/o
+022
+023
+025
+City
+026
+Province, territory, or state
+027
+Country (other than Canada)
+028
+Postal or ZIP code
+030
+Location of books and records (if different from head office address)
+Has this address changed since the 
+last time the CRA was notified? ....    Yes     No
+If yes, complete lines 031 to 038.
+031
+032
+035
+City
+036
+Province, territory, or state
+037
+Country (other than Canada)
+038
+Postal or ZIP code
+040 Type of corporation at the end of the tax year (tick one)
+1 Canadian-controlled private corporation (CCPC)
+2 Other private corporation
+3 Public corporation
+4 Corporation controlled by a public corporation
+5 Other corporation (specify)
+043
+If the type of corporation changed 
+during the tax year, provide the 
+effective date of the change ......
+Year  Month  Day
+To which tax year does this return apply?
+060
+Tax year start
+Year  Month  Day
+061
+Tax year-end
+Year  Month  Day
+063
+Has there been an acquisition of control 
+resulting in the application of 
+subsection 249(4) since the tax year 
+start on line 060? ...................    Yes    No
+065If yes, provide the date control was acquired ........................... Year  Month  Day
+066
+Is the date on line 061 a deemed 
+tax year-end according to 
+subsection 249(3.1)? ................    Yes    No
+067
+Is the corporation a professional 
+corporation that is a member of a 
+partnership? .......................    Yes    No
+Is this the first year of filing after:
+070Incorporation? .....................    Yes    No
+071Amalgamation? ....................    Yes    No
+If yes, complete lines 030 to 038 and attach Schedule 24.
+072
+Has there been a wind-up of a 
+subsidiary under section 88 during 
+the current tax year? ................    Yes    No
+If yes, complete and attach Schedule 24.
+076Is this the final tax year before amalgamation? ....................    Yes    No
+078Is this the final return up to dissolution? .......................    Yes    No
+079
+If an election was made under 
+section 261, state the functional 
+currency used .....................
+080Is the corporation a resident of Canada?    Yes    No
+081
+If no, give the country of residence on line 081 and complete and attach 
+Schedule 97.
+082
+Is the non-resident corporation 
+claiming an exemption under an 
+income tax treaty? ..................    Yes    No
+If yes, complete and attach Schedule 91.
+085
+If the corporation is exempt from tax under section 149, tick one of the 
+following boxes:
+1  Exempt under paragraph 149(1)(e) or (l)
+2  Exempt under paragraph 149(1)(j)
+4  Exempt under other paragraphs of section 149
+Do not use this area
+095 096 898
+T2 E (10/2026) (Ce formulaire est disponible en français.) Page 1 of 9
+RC
+=== page 2
+Protected B when completedAttachments
+Financial statement information: Use GIFI schedules 100, 125, and 141.
+Schedules – Answer the following questions. For each yes response, attach the schedule to the T2 return, unless otherwise instructed.
+Yes Schedule
+150Is the corporation related to any other corporations? .............................................................. 9
+160Is the corporation an associated CCPC? ....................................................................... 23
+161Is the corporation an associated CCPC, not electing under subsection 127(10.32), that is claiming the expenditure limit? ......... 49
+151Does the corporation have any non-resident shareholders who own voting shares? ...................................... 19
+162Has the corporation had any transactions, including section 85 transfers, with its shareholders, officers, or employees, other than transactions in the ordinary course of business? Exclude non-arm's length transactions with non-residents ........... 11
+163If you answered yes to the above question, and the transaction was between corporations not dealing at arm's length, were all or substantially all of the assets of the transferor disposed of to the transferee? ................................... 44
+164Has the corporation paid any royalties, management fees, or other similar payments to residents of Canada? .................. 14
+165Is the corporation claiming a deduction for payments to a type of employee benefit plan? .................................. 15
+166Is the corporation claiming a loss or deduction from a tax shelter? .................................................... T5004
+167Is the corporation a member of a partnership for which a partnership account number has been assigned? .................... T5013
+168Did the corporation, a foreign affiliate controlled by the corporation, or any other corporation or trust that did not deal at arm's length with the corporation have a beneficial interest in a non-resident discretionary trust (without reference to section 94)? ............ 22
+169Did the corporation own any shares in one or more foreign affiliates in the tax year? ..................................... 25
+170Has the corporation made any payments to non-residents of Canada under subsections 202(1) and/or 105(1) of the Income Tax Regulations? ................................................................................ 29
+171Did the corporation have a total amount over CAN$1 million of reportable transactions with non-arm's length non-residents? ...... T106
+173For private corporations: Does the corporation have any shareholders who own 10% or more of the corporation's common and/or preferred shares? ................................................................................... 50
+172Has the corporation made payments to, or received amounts from, a retirement compensation plan arrangement during the year?
+180Does the corporation earn income from one or more Internet web pages or websites? .................................... 88
+201Is the net income/loss shown on the financial statements different from the net income/loss for income tax purposes? ........... 1
+202Has the corporation made any charitable donations; gifts of cultural or ecological property; or gifts of medicine? ................ 2
+203Has the corporation received any dividends or paid any taxable dividends for purposes of the dividend refund? ................ 3
+204Is the corporation claiming any type of losses? ................................................................... 4
+205Is the corporation claiming a provincial or territorial tax credit or does it have a permanent establishment in more than one jurisdiction? ........................................................... 5
+206Has the corporation realized any capital gains or incurred any capital losses during the tax year? ............................ 6
+207
+i) Is the corporation a CCPC and reporting a) income or loss from property (other than dividends deductible on line 320 of the 
+T2 return), b) income from a partnership, c) income from a foreign business, d) income from a personal services business,  
+e) income referred to in clause 125(1)(a)(i)(C) or 125(1)(a)(i)(B), f) aggregate investment income as defined in 
+subsection 129(4), or g) an amount assigned to it under subsection 125(3.2) or 125(8); or 
+ii) Is the corporation a member of a partnership and assigning its specified partnership business limit to a designated member under 
+subsection 125(8)? ........................................................................................ 7
+208Does the corporation have any property that is eligible for capital cost allowance?  ....................................... 8
+212Does the corporation have any resource-related deductions? ....................................................... 12
+213Is the corporation claiming deductible reserves? ................................................................. 13
+216Is the corporation claiming a patronage dividend deduction? ........................................................ 16
+217Is the corporation a credit union claiming a deduction for allocations in proportion to borrowing or a provincial credit union tax reduction? 17
+218Is the corporation an investment corporation or a mutual fund corporation? ............................................. 18
+220Is the corporation carrying on business in Canada as a non-resident corporation? ....................................... 20
+221Is the corporation claiming any federal, provincial, or territorial foreign tax credits, or any federal logging tax credits? . . .......... 21
+227Does the corporation have any Canadian manufacturing and processing profits or zero-emission technology manufacturing profits?  27
+231Is the corporation claiming an investment tax credit? .............................................................. 31
+232Is the corporation claiming any scientific research and experimental development (SR&ED) expenditures? .................... T661
+233Is the total taxable capital employed in Canada of the corporation and its related corporations over $10,000,000? ............... 33/34/35
+234Is the total taxable capital employed in Canada of the corporation and its associated corporations over $10,000,000? . ...........
+238Is the corporation subject to gross Part VI tax on capital of financial institutions? ......................................... 38
+242Is the corporation claiming a Part I tax credit? ................................................................... 42
+243Is the corporation subject to Part IV.1 tax on dividends received on taxable preferred shares or Part VI.1 tax on dividends paid? . . . 43
+244Is the corporation agreeing to a transfer of the liability for Part VI.1 tax? ............................................... 45
+250For financial institutions: Is the corporation a member of a related group of financial institutions with one or more members subject to gross Part VI tax? ........................................................... 39
+253Is the corporation claiming a Canadian film or video production tax credit? ............................................. T1131
+254Is the corporation claiming a film or video production services tax credit? .............................................. T1177
+272Is the corporation claiming a Canadian journalism labour tax credit? .................................................. 58
+255Is the corporation subject to Part XIII.1 tax? (Show your calculations on a sheet that you identify as Schedule 92.) .............. 92
+T2 E (10/2026) Page 2 of 9
+=== page 3
+Protected B when completedAttachments (continued)
+271Did the corporation have any foreign affiliates in the tax year? ....................................................... T1134
+259If the corporation is a resident of Canada, did the corporation own or hold specified foreign property where the total cost amount of all such property, at any time in the year, was more than CAN$100,000? ................................................ T1135
+260Did the corporation transfer or loan property to a non-resident trust? .................................................. T1141
+261Did the corporation receive a distribution from or was it indebted to a non-resident trust in the year? ......................... T1142
+262Has the corporation entered into an agreement to allocate assistance for SR&ED carried out in Canada? ..................... T1145
+263Has the corporation entered into an agreement to transfer qualified expenditures incurred in respect of SR&ED contracts? ....... T1146
+264Has the corporation entered into an agreement with other associated corporations for salary or wages of specified employees for SR&ED? ............................................................................. T1174
+265Did the corporation pay taxable dividends (other than capital gains dividends) in the tax year? .............................. 55
+266Has the corporation made an election under subsection 89(11) not to be a CCPC? ...................................... T2002
+267Has the corporation revoked any previous election made under subsection 89(11)? ...................................... T2002
+268Did the corporation (CCPC or deposit insurance corporation (DIC)) pay eligible dividends, or did its general rate income pool (GRIP) change in the tax year? .......................................................... 53
+269Did the corporation (other than a CCPC or DIC) pay eligible dividends, or did its low rate income pool (LRIP) change in the tax year? ..................................................................................... 54
+274Are you an employer reporting a non-qualified security agreement under subsection 110(1.9)? ............................. 59
+276Is the corporation subject to the additional 1.5% tax on banks and life insurers? ......................................... 68
+277Is the corporation a covered entity that redeemed, acquired or cancelled equity of the corporation in the tax year? .............. 56
+278
+Is the corporation subject to the excessive interest and financing expenses limitation (EIFEL) rules contained primarily in  
+sections 18.2 and 18.21? If the corporation is exempt from filing Schedule 130 because it meets the conditions listed on  
+canada.ca/cra-eifel, do not check box 278 ..................................................................... 130
+279Is the corporation an associated CCPC electing to calculate its expenditure limit under subsection 127(10.32), or an eligible Canadian public corporation that is, at any time in the year, part of a consolidated group according to subsection 127(10.62)? ............. 52
+Additional information
+270Did the corporation use the International Financial Reporting Standards (IFRS) when it prepared its financial statements?    Yes    No
+280Is the corporation inactive? .........................................................................    Yes    No
+290Did the corporation meet the definition of substantive CCPC under subsection 248(1) at any time during the tax year? . . .     Yes    No
+Specify the principal products mined, manufactured, 
+sold, constructed, or services provided, giving the 
+approximate percentage of the total revenue that 
+each product or service represents.
+284 285 %
+286 287 %
+288 289 %
+291Did the corporation immigrate to Canada during the tax year? ..............................................    Yes    No
+292Did the corporation emigrate from Canada during the tax year? .............................................    Yes    No
+293Do you want to be considered as a quarterly instalment remitter if you are eligible? ..............................    Yes    No
+294If the corporation was eligible to remit instalments on a quarterly basis for part of the tax year, provide the date the corporation ceased to be eligible ..................................................................... Year  Month  Day
+295If the corporation's major business activity is construction, did you have any subcontractors during the tax year? .......    Yes    No
+Taxable income
+300 ANet income or (loss) for income tax purposes from Schedule 1, financial statements, or GIFI ..........................
+Deduct:
+311Charitable donations from Schedule 2 ...........................................
+313Cultural gifts from Schedule 2 ..................................................
+314Ecological gifts from Schedule 2 ................................................
+320Taxable dividends deductible under section 112 or 113, or subsection 138(6) from Schedule 3 ............................................................
+325Part VI.1 tax deduction1 ......................................................
+331Non-capital losses of previous tax years from Schedule 4 ............................
+332Net capital losses of previous tax years from Schedule 4 .............................
+333Restricted farm losses of previous tax years from Schedule 4 .........................
+334Farm losses of previous tax years from Schedule 4 .................................
+335Limited partnership losses of previous tax years from Schedule 4 ......................
+336Restricted interest and financing expenses from Schedule 4...........................
+340Taxable capital gains or taxable dividends allocated from a central credit union ...........
+350Prospector's and grubstaker's shares ............................................
+352Employer deduction for non-qualified securities.....................................
+BSubtotal Ź
+CSubtotal (amount A minus amount B) (if negative, enter "0")
+355 DSection 110.5 additions or subparagraph 115(1)(a)(vii) additions ...............................................
+360Taxable income (amount C plus amount D) ..............................................................
+1. This amount is equal to 3.5 times the Part VI.1 tax payable at line 724 on page 9.
+T2 E (10/2026) Page 3 of 9
+=== page 4
+Protected B when completed
+Small business deduction
+Canadian-controlled private corporations (CCPCs) throughout the tax year
+400 AIncome eligible for the small business deduction from Schedule 7 ..............................................
+405 BTaxable income from line 360 on page 3, minus 100/28 of the amount on line 632 2                                                                                                                                       on page 8, minus 4 times the amount on line 636 3                      on page 8, and minus any amount that, because of federal law, is exempt from Part I tax .................
+410 CBusiness limit (see notes                                          4 and 5 below) ..................................................................
+Notes:
+4. For CCPCs that are not associated, enter $500,000 on line 410. However, if the corporation's tax year is less than 51 weeks, 
+prorate this amount by the number of days in the tax year divided by 365, and enter the result on line 410.
+5. For associated CCPCs, use Schedule 23 to calculate the amount to be entered on line 410. 
+Business limit reduction
+Taxable capital business limit reduction
+EAmount C × 415 D6
+90,000
+= ........................................
+Passive income business limit reduction
+F417Adjusted aggregate investment income from Schedule 7 7 ............. – 50,000 = ....
+GAmount C
+100,000
+× Amount F = ........................................
+422 HThe greater of amount E and amount G
+426 IReduced business limit (amount C minus amount H) (if negative, enter "0") ......................................
+JBusiness limit the CCPC assigns under subsection 125(3.2) (from line 515 below) .......................................
+428 KReduced business limit after assignment (amount I minus amount J) .........................................
+430Small business deduction – Amount A, B, C, or K, whichever is the least .......... × 19% =
+Enter amount from line 430 at amount L on page 8.
+2. Calculate the amount of foreign non-business income tax credit deductible on line 632 without reference to the refundable tax on the CCPC's investment 
+income (line 604) and without reference to the corporate tax reductions under section 123.4.
+3. Calculate the amount of foreign business income tax credit deductible on line 636 without reference to the corporation tax reductions under section 123.4.
+6. Large corporations
+• If the corporation is not associated with any corporations in both the current and previous tax years, the amount to be entered on line 415 is: (total 
+taxable capital employed in Canada for the prior year minus $10,000,000) multiplied by 0.225% 
+• If the corporation is not associated with any corporations in the current tax year, but was associated in the previous tax year, the amount to be entered 
+on line 415 is: (total taxable capital employed in Canada for the current year minus $10,000,000) multiplied by 0.225%
+• For corporations associated in the current tax year, see Schedule 23 for the special rules that apply.
+7. Enter the total adjusted aggregate investment income of the corporation and all associated corporations for each tax year that ended in the preceding 
+calendar year. This amount is reported at line 745 of the corresponding Schedule 7. Each corporation with such income has to file a Schedule 7.  
+T2 E (10/2026) Page 4 of 9
+=== page 5
+Protected B when completed
+Small business deduction (continued)
+Specified corporate income and assignment under subsection 125(3.2)
+490
+L 
+ Business number of 
+the corporation 
+receiving the 
+assigned amount
+500
+M 
+Income paid under 
+clause 125(1)(a)(i)(B) to the 
+corporation identified in 
+column L8
+505
+N 
+ Business limit assigned to 
+corporation identified in 
+column L9 
+1.
+2.
+3.
+4.
+510Total 515Total
+Notes:
+8. This amount is [as defined in subsection 125(7) specified corporate income (a)(i)] the total of all amounts each of which is income (other than 
+specified farming or fishing income of the corporation for the year) from an active business of the corporation for the year from the provision of 
+services or property to a private corporation (directly or indirectly, in any manner whatever) if
+(A) at any time in the year, the corporation (or one of its shareholders) or a person who does not deal at arm's length with the corporation (or one of its 
+shareholders) holds a direct or indirect interest in the private corporation, and
+(B) it is not the case that all or substantially all of the corporation's income for the year from an active business is from the provision of services or 
+property to
+(I) persons (other than the private corporation) with which the corporation deals at arm's length, or
+(II) partnerships with which the corporation deals at arm's length, other than a partnership in which a person that does not deal at arm's length 
+with the corporation holds a direct or indirect interest.
+9. The amount of the business limit you assign to a CCPC cannot be greater than the amount determined by the formula A – B, where A is the amount of 
+income referred to in column M in respect of that CCPC and B is the portion of the amount described in A that is deductible by you in respect of the 
+amount of income referred to in clauses 125(1)(a)(i)(A) or (B) for the year. The amount on line 515 cannot be greater than the amount on line 426.
+General tax reduction for Canadian-controlled private corporations
+Canadian-controlled private corporations throughout the tax year or substantive CCPCs at any time in the tax year
+ATaxable income from line 360 on page 3  .......................................................................
+BLesser of amounts 9B and 9H from Part 9 of Schedule 27 ...............................
+CAmount 13K from Part 13 of Schedule 27 ............................................
+432 DPersonal services business income ...........................................
+EAmount from line 400, 405, 410, or 428 on page 4, whichever is the least10 ..................
+FAggregate investment income from line 440 on page 611 ................................
+GSubtotal (add amounts B to F) Ź
+HAmount A minus amount G (if negative, enter "0") ................................................................
+IGeneral tax reduction for Canadian-controlled private corporations – Amount H multiplied by 13% .....................
+Enter amount I on line 638 on page 8.
+10. This is not applicable to substantive CCPCs.
+11. Except for a corporation that is, throughout the year, a cooperative corporation (within the meaning assigned by subsection 136(2)) or a credit union.
+General tax reduction
+Do not complete this area if you are a Canadian-controlled private corporation, a substantive CCPC, an investment corporation, a mortgage 
+investment corporation, a mutual fund corporation, or any corporation with taxable income that is not subject to the corporation tax rate of 38%.
+JTaxable income from line 360 on page 3 .......................................................................
+KLesser of amounts 9B and 9H from Part 9 of Schedule 27 ...............................
+LAmount 13K from Part 13 of Schedule 27 ............................................
+434 MPersonal services business income ...........................................
+NSubtotal (add amounts K to M) Ź
+OAmount J minus amount N (if negative, enter "0") ................................................................
+PGeneral tax reduction – Amount O multiplied by 13% ...........................................................
+Enter amount P on line 639 on page 8.
+T2 E (10/2026) Page 5 of 9
+=== page 6
+Protected B when completedRefundable portion of Part I tax  
+Canadian-controlled private corporations throughout the tax year or substantive CCPCs at any time in the tax year
+A440Aggregate investment income from Schedule 7 ............... × 30 2/3% = .......................................
+BForeign non-business income tax credit from line 632 on page 8......................
+C445Foreign investment income from Schedule 7 ............... × 8% = ........
+DSubtotal (amount B minus amount C) (if negative, enter "0") Ż
+EAmount A minus amount D (if negative, enter "0")................................................................
+FTaxable income from line 360 on page 3 ........................................
+GAmount from line 400, 405, 410, or 428 on page 4, whichever is the least12 ..............................
+H
+Foreign non-business 
+income tax credit from 
+line 632 on page 8 ..... × 75 ÷ 29 =
+I
+Foreign business income 
+tax credit from line 636 
+on page 8 ............ × 4 = ....  
+JSubtotal (add amounts G to I) Ż
+LKSubtotal (amount F minus amount J) × 30 2/3% =
+MPart I tax payable minus investment tax credit refund (line 700 minus line 780 from page 9) ...............................
+450 NRefundable portion of Part I tax – Amount E, L, or M, whichever is the least ......................................
+12. This is not applicable to substantive CCPCs.
+T2 E (10/2026) Page 6 of 9
+=== page 7
+Protected B when completed
+Refundable dividend tax on hand
+520 AEligible refundable dividend tax on hand (ERDTOH) at the end of the previous tax year (line 530 of the preceding tax year)  
+535 BNon-eligible refundable dividend tax on hand (NERDTOH) at the end of the previous tax year (line 545 of the preceding tax year) (if negative, enter "0") ........................................................................
+CPart IV tax payable on taxable dividends from connected corporations (amount 2G from Schedule 3)
+DPart IV tax payable on eligible dividends from non-connected corporations (amount 2J from Schedule 3)
+ESubtotal (amount C plus amount D) Ź
+525 FNet ERDTOH transferred on an amalgamation or the wind-up of a subsidiary..................................... 
+570 GERDTOH dividend refund for the previous tax year .........................................................
+HRefundable portion of Part I tax (from line 450 on page 6) .........................................................  
+IPart IV tax before deductions (amount 2A from Schedule 3) .................................
+JPart IV tax allocated to ERDTOH (amount E).............................................
+KPart IV tax reduction due to Part IV.1 tax payable (amount 4D of Schedule 43)...................
+LSubtotal (amount I minus total of amounts J and K) Ź
+540 MNet NERDTOH transferred on an amalgamation or the wind-up of a subsidiary ................................... 
+575 NNERDTOH dividend refund for the previous tax year ........................................................
+O38 1/3% of the total losses applied against Part IV tax (amount 2D from Schedule 3) ...................................
+PPart IV tax payable allocated to NERDTOH, net of losses claimed (amount L minus amount O) (if negative enter "0") ..........
+545NERDTOH at the end of the tax year (total of amounts B, H, M, and P minus amount N) (if negative, enter "0") ........
+QPart IV tax payable allocated to ERDTOH, net of losses claimed (amount E minus the amount, if any, by which amount O exceeds amount L) (if negative, enter "0") .....................................................................
+530ERDTOH at the end of the tax year (total of amounts A, F, and Q minus amount G) (if negative, enter "0") ............
+Dividend refund
+AA38 1/3% of total eligible dividends paid in the tax year (amount 3A from Schedule 3) ................................... 
+BBERDTOH balance at the end of the tax year (line 530) ..........................................................
+CCEligible dividend refund (amount AA or BB, whichever is less) ..................................................
+DD38 1/3% of total non-eligible taxable dividends paid in the tax year (amount 3B from Schedule 3) .........................
+EENERDTOH balance at the end of the tax year (line 545) .........................................................
+FFNon-eligible dividend refund (amount DD or EE, whichever is less) ..............................................
+GGAmount DD minus amount EE (if negative, enter "0") ...........................................................
+HHAmount BB minus amount CC (if negative, enter "0") ...........................................................
+IIAdditional non-eligible dividend refund (amount GG or HH, whichever is less) .....................................
+JJDividend refund – Amount CC plus amount FF plus amount II ..................................................
+Enter amount JJ on line 784 on page 9.
+T2 E (10/2026) Page 7 of 9
+=== page 8
+Protected B when completed
+Part I tax
+550 ABase amount Part I tax – Taxable income (from line 360 on page 3) multiplied by 38% .............................
+Additional tax on personal services business income (section 123.5)
+560 B555Taxable income from a personal services business .......................... × 5% =
+565 CAdditional tax on banks and life insurers from Schedule 68 ...................................................  
+580 DTotal labour requirements addition to tax..................................................................
+602 ERecapture of investment tax credit from Schedule 31 ........................................................
+Calculation for the refundable tax on the Canadian-controlled private corporation's (CCPC) or substantive CCPC's investment income 
+(if it was a CCPC throughout the tax year or a substantive CCPC at any time in the tax year)
+FAggregate investment income from line 440 on page 6 ...................................
+GTaxable income from line 360 on page 3 ........................
+Deduct:
+HAmount from line 400, 405, 410, or 428 on page 4, whichever is the least13...............................................
+INet amount (amount G minus amount H) Ź
+604 JRefundable tax on CCPC's or substantive CCPC's investment income – 10 2/3% of whichever is less: amount F or amount I  
+KSubtotal (add amounts A to E and J)
+Deduct:
+LSmall business deduction from line 430 on page 4 ........................................
+608Federal tax abatement .......................................................
+616Manufacturing and processing profits deduction and zero-emission technology manufacturing deduction from Schedule 27 ...................................................
+620Investment corporation deduction ...............................................
+624Taxed capital gains
+632Federal foreign non-business income tax credit from Schedule 21 ......................
+636Federal foreign business income tax credit from Schedule 21 .........................
+638General tax reduction for CCPCs from amount I on page 5 ...........................
+639General tax reduction from amount P on page 5 ...................................
+640Federal logging tax credit from Schedule 21 .......................................
+641Eligible Canadian bank deduction under section 125.21 ..............................
+648Federal qualifying environmental trust tax credit ....................................
+652Investment tax credit from Schedule 31 ..........................................
+MSubtotal Ź
+NPart I tax payable – Amount K minus amount M .................................................................
+Enter amount N on line 700 on page 9.
+13. This is not applicable to substantive CCPCs.
+Privacy notice
+Personal information (including the SIN) is collected and used to administer or enforce the Income Tax Act and related programs and activities including 
+administering tax, benefits, audit, compliance, and collection. The information collected may be disclosed to other federal, provincial, territorial, aboriginal 
+or foreign government institutions to the extent authorized by law. Failure to provide this information may result in paying interest or penalties, or in other 
+actions. Under the Privacy Act, individuals have a right of protection, access to and correction of their personal information, and to file a complaint with the 
+Privacy Commissioner of Canada regarding the handling of their personal information. Refer to Personal Information Bank CRA PPU 047 on Info Source 
+at canada.ca/cra-info-source.
+T2 E (10/2026) Page 8 of 9
+=== page 9
+Protected B when completedSummary of tax and credits
+Federal tax
+700Part I tax payable from amount N on page 8 .............................................................
+705Part II.2 tax payable from Schedule 56 .................................................................
+710Part III.1 tax payable from Schedule 55 .................................................................
+712Part IV tax payable from Schedule 3 ...................................................................
+716Part IV.1 tax payable from Schedule 43 .................................................................
+720Part VI tax payable from Schedule 38 ..................................................................
+724Part VI.1 tax payable from Schedule 43 .................................................................
+725Part VI.2 tax payable from Schedule 67 .................................................................
+726Part XII.7 tax payable from Schedule 78 ................................................................
+727Part XIII.1 tax payable from Schedule 92 ................................................................
+728Part XIV tax payable from Schedule 20 .................................................................
+Total federal tax
+Add provincial or territorial tax: 750Provincial or territorial jurisdiction ..................
+(if more than one jurisdiction, enter "multiple" and complete Schedule 5) 760Net provincial or territorial tax payable (except Quebec and Alberta) ...........................................
+770 ATotal tax payableDeduct other credits:
+780Investment tax credit refund from Schedule 31 .................................
+784Dividend refund from amount JJ on page 7.....................................
+788Federal capital gains refund from Schedule 18 .................................
+792Federal qualifying environmental trust tax credit refund ...........................
+795Return of fuel charge proceeds to farmers tax credit from Schedule 63 ...............
+796Canadian film or video production tax credit (Form T1131) ........................
+797Film or video production services tax credit (Form T1177) .........................
+798Canadian journalism labour tax credit from Schedule 58 ..........................
+800Tax withheld at source ....................................................
+801Total payments on which tax has been withheld .....
+808Provincial and territorial capital gains refund from Schedule 18 .....................
+812Provincial and territorial refundable tax credits from Schedule 5 ....................
+840Tax instalments paid ......................................................
+890 BTotal credits Ź
+Balance (amount A minus amount B)
+If the result is negative, you have a refund. If the result is positive, you have a balance owing.
+Enter the amount below on whichever line applies.
+ Generally, the CRA does not charge or refund a difference of $2 or less.ź
+894Refund code Refund
+ź
+For information on how to enrol for direct deposit, go to canada.ca/cra-direct-deposit.
+ź
+Balance owing  ..........
+źFor information on how to make your payment, go 
+to canada.ca/payments. 
+896If the corporation is a Canadian-controlled private corporation throughout the tax year, does it qualify for the one-month extension of the date the balance of tax is due? .............................................    Yes    No
+If this return was prepared by a tax preparer for a fee, provide their: 920EFILE number ................................
+925RepID .......................................
+Certification
+950I, 
+Last name
+951
+First name
+954
+Position, office, or rank
+,
+am an authorized signing officer of the corporation. I certify that I have examined this return, including accompanying schedules and statements, and that 
+the information given on this return is, to the best of my knowledge, correct and complete. I also certify that the method of calculating income for this tax 
+year is consistent with that of the previous tax year except as specifically disclosed in a statement attached to this return.
+955
+Date (yyyy/mm/dd) Signature of the authorized signing officer of the corporation
+956
+Telephone number
+957Is the contact person the same as the authorized signing officer? If no, complete the information below ..........    Yes    No
+958
+Name of other authorized person
+959
+Telephone number
+Language of correspondence – Langue de correspondance
+990Indicate your language of correspondence by entering 1 for English or 2 for French. 
+Indiquez votre langue de correspondance en inscrivant 1 pour anglais ou 2 pour français.
+T2 E (10/2026) Page 9 of 9

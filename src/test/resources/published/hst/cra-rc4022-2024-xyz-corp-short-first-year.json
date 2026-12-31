@@ -1,0 +1,29 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4022, General Information for GST/HST Registrants",
+    "edition": "RC4022(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+    "read": "2026-11-01",
+    "section": "Reporting periods, When does your reporting period change?: \"Note\" (XYZ Corp, registered November 1, 2024)"
+  },
+  "quote": "$300,000 x 365/61 = $1,795,081.97 Since this amount is more than $1,500,000, XYZ Corp will be required to file its returns on a quarterly basis in 2025.",
+  "notes": "XYZ Corp's 2024, its first fiscal year, was 61 days of it registered, with $300,000 of taxable sales, taken as made in Canada: the threshold amount for 2025 annualizes them (ETA s. 249(1)(a), A × 365 / B). Its annual period doesn't carry (s. 245(2)(a)(ii): an annual election needs $1,500,000 or less, s. 248(1)). 2025's sales aren't in the source and set nothing here: the request takes $400,000.",
+  "request": {
+    "sales": 400000,
+    "priorSuppliesInCanada": 300000,
+    "priorYearDays": 61,
+    "priorPeriod": "ANNUAL"
+  },
+  "expected": [
+    {
+      "as": "$1,795,081.97",
+      "path": "reporting.thresholdAmount"
+    },
+    {
+      "as": "file its returns on a quarterly basis in 2025",
+      "path": "reporting.period",
+      "value": "QUARTERLY"
+    }
+  ]
+}

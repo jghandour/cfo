@@ -1,0 +1,12 @@
+{
+  "years[year=2029].corporations.opco.nominal.accounts.opco-chequing.closing": 6000,
+  "years[year=2029].corporations.opco.nominal.accounts.opco-chequing.withdrawals": 4000,
+  "years[year=2029].corporations.opco.nominal.lastYearTaxInstalments": 3000,
+  "years[year=2029].corporations.opco.nominal.netAssets": 6000,
+  "years[year=2029].corporations.opco.nominal.tax.payments.lastYearBalance": 1000,
+  "years[year=2029].corporations.opco.nominal.tax.payments.lastYearBalanceDue.dueDate": "2029-02-28",
+  "years[year=2029].corporations.opco.nominal.tax.payments.lastYearBalanceDue.paymentDate": "2029-02-28",
+  "years[year=2029].corporations.opco.nominal.tax.totalTax": 0,
+  "years[year=2029].corporations.opco.nominal.taxPaid": 4000,
+  "years[year=2029].household.taxes.p1.nominal.totalTax": 0
+}

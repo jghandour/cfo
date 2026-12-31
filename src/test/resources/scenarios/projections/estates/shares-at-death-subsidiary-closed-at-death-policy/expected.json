@@ -1,0 +1,11 @@
+{
+  "years[year=2026].corporations.opco.nominal.insuranceProceeds": 200000,
+  "years[year=2026].corporations.opco.nominal.tax.additions.cda.lifeInsurance": 190000,
+  "years[year=2026].corporations.holdco.nominal.tax.cda.closing": 290000,
+  "summary.estates[nominal.personId=p1].nominal.shares": 300000,
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 100000,
+  "summary.estates[nominal.personId=p1].nominal.sharesFinalReturnTax": 346.86,
+  "summary.estates[nominal.personId=p1].nominal.sharesEstateTax": 1121.64,
+  "summary.estates[nominal.personId=p1].nominal.taxOnShares": 1468.5,
+  "summary.milestones[type=END_OF_PLAN].nominal.afterTaxEstate": 298531.5
+}

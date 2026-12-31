@@ -1,0 +1,31 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Federal rules for the tax on split income (Income Tax Act s. 120.4), read by the TOSI calculator. The Act's figures, unchanged by year and not indexed (s. 117.1(2) lists none of s. 120.4)."
+    ],
+    "adultAge": "s. 120.4(1) \"excluded amount\" (e) and \"specified individual\" (b): an individual who \"has attained the age of 17 years before the year\".",
+    "excludedSharesAge": "s. 120.4(1) \"excluded amount\" (a) and (g): an individual who \"has attained the age of 24 years before the year\".",
+    "spouseAge": "s. 120.4(1.1)(c): the individual's spouse or common-law partner \"has attained the age of 64 years before the year\".",
+    "activelyEngagedHours": "s. 120.4(1.1)(a): deemed actively engaged in a year in which the individual \"works in the business at least an average of 20 hours per week\".",
+    "activelyEngagedYears": "s. 120.4(1) \"excluded business\" (b): actively engaged in \"any five prior taxation years\".",
+    "excludedSharesShare": "s. 120.4(1) \"excluded shares\" (b): shares that give \"10% or more of the votes\" and have \"a fair market value of 10% or more\" of all the issued shares.",
+    "servicesIncomeShare": "s. 120.4(1) \"excluded shares\" (a)(i): \"less than 90% of the business income of the corporation\" was from the provision of services.",
+    "relatedBusinessShare": "s. 120.4(1) \"related business\" (c)(ii): the source individuals' shares together when 0.1A ≤ B + C, 10% of the fair market value of all the corporation's shares."
+  },
+  "adultAge": 17,
+  "excludedSharesAge": 24,
+  "spouseAge": 64,
+  "activelyEngagedHours": 20,
+  "activelyEngagedYears": 5,
+  "excludedSharesShare": 0.1,
+  "servicesIncomeShare": 0.9,
+  "relatedBusinessShare": 0.1,
+  "sources": [
+    {
+      "name": "Income Tax Act, s. 120.4(1) \"excluded amount\", \"excluded business\", \"excluded shares\", \"related business\", \"specified individual\" and (1.1)(a), (c)",
+      "url": "https://laws-lois.justice.gc.ca/eng/acts/I-3.3/section-120.4.html",
+      "retrieved": "2026-12-05"
+    }
+  ]
+}

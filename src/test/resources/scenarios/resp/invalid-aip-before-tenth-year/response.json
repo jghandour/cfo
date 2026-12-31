@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "withdrawals[0]",
+      "message": "is an accumulated income payment s. 146.1(2)(d.1)(iii) doesn't permit"
+    }
+  ]
+}

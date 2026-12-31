@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.income.rrspIncome": 57142.86,
+  "years[year=2026].household.taxes.p1.nominal.rrspDeduction": 333.33,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.contributed": 333.33,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.roomRemaining": 9666.67,
+  "years[year=2026].household.accounts.rrsp.nominal.closing": 42857.14,
+  "years[year=2026].household.accounts.rrsp-new.nominal.closing": 3000,
+  "years[year=2027].household.accounts.rrsp.nominal.personal.taxedAtDeath": 42857.14,
+  "years[year=2027].household.accounts.rrsp-new.nominal.personal.taxedAtDeath": 3000
+}

@@ -1,0 +1,109 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "The Home Buyers' Plan (HBP): Understanding eligibility and withdrawals",
+    "edition": "page modified 2026-02-17",
+    "section": "Common mistake #3: You make a new withdrawal, but you haven’t repaid your balance from a previous participation",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/what-home-buyers-plan/avoid-common-home-buyers-plan-mistakes.html",
+    "read": "2026-11-14",
+    "stored": "cra-hbp-mistakes-2026-02.txt"
+  },
+  "notes": "The $25,000 received in 2015 (completion date October 1, 2016) and the $15,000 repaid taken as designated for the years before 2024, so his HBP balance is $10,000 at the start of 2024 and of 2025: the 2025 withdrawal fails s. 146.01(1) \"regular eligible amount\" (i) (the balance at the start of its year nil). What he should have done: the additional $10,000 paid in the first 60 days of 2025 and designated for 2024 (s. 146.01(3)(a)) brings the balance to nil at the start of 2025, and the $60,000 is then an eligible amount. That case takes Alex as meeting the definition's other conditions, the first-time buyer's of \"regular eligible amount\" (e) among them (no owner-occupied home from the start of 2021 to 31 days before the withdrawal), which the page doesn't give (its disclaimer: \"Other conditions might apply\"). The birth date and the days are not in the source.",
+  "cases": [
+    {
+      "name": "as he did",
+      "quote": "Alex withdrew $25,000 from his RRSP under the HBP in 2015. Under the HBP, he needs put that amount back into his RRSP within 15 years. By 2025, Alex has only repaid $15,000 to his RRSP. He then withdraws another $60,000 for a new home. Alex is not eligible to make another HBP withdrawal because he still has a balance to repay from his first withdrawal. The new $60,000 withdrawal is treated as a regular RRSP withdrawal. This means: the $60,000 is added to Alex’s taxable income for 2025",
+      "request": {
+        "year": 2025,
+        "birthDate": "1985-01-01",
+        "homeBuyersPlan": {
+          "eligibleAmountsReceived": 25000,
+          "repaymentsDesignated": 15000,
+          "completionDate": "2016-10-01"
+        },
+        "withdrawals": [
+          {
+            "_type": "HOME_BUYERS_PLAN",
+            "date": "2025-05-01",
+            "amount": 60000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "the $60,000 is added to Alex’s taxable income for 2025",
+          "path": "withdrawals[0].income",
+          "value": 60000
+        },
+        {
+          "as": "Alex is not eligible to make another HBP withdrawal",
+          "path": "withdrawals[0].homeBuyersPlanAmount",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "should have: 2024",
+      "quote": "To use the HBP to buy a new home in 2025, Alex should have repaid his existing participation by December 31, 2024. He would have had to contribute an additional $10,000 to his RRSP in 2024 or in the first 60 days of 2025, and designated that amount as an HBP repayment on his 2024 income tax return.",
+      "request": {
+        "year": 2024,
+        "birthDate": "1985-01-01",
+        "homeBuyersPlan": {
+          "eligibleAmountsReceived": 25000,
+          "repaymentsDesignated": 15000,
+          "completionDate": "2016-10-01"
+        },
+        "contributionsAfterYear": [
+          {
+            "date": "2025-02-01",
+            "amount": 10000,
+            "homeBuyersPlanRepayment": 10000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "$10,000",
+          "path": "homeBuyersPlan.designatedRepayment"
+        },
+        {
+          "as": "Alex should have repaid his existing participation by December 31, 2024",
+          "path": "homeBuyersPlan.balanceAtYearEnd",
+          "value": 0
+        }
+      ]
+    },
+    {
+      "name": "should have: 2025",
+      "quote": "To use the HBP to buy a new home in 2025, Alex should have repaid his existing participation by December 31, 2024. He would have had to contribute an additional $10,000 to his RRSP in 2024 or in the first 60 days of 2025, and designated that amount as an HBP repayment on his 2024 income tax return.",
+      "request": {
+        "year": 2025,
+        "birthDate": "1985-01-01",
+        "homeBuyersPlan": {
+          "eligibleAmountsReceived": 25000,
+          "repaymentsDesignated": 25000,
+          "completionDate": "2016-10-01"
+        },
+        "withdrawals": [
+          {
+            "_type": "HOME_BUYERS_PLAN",
+            "date": "2025-05-01",
+            "amount": 60000
+          }
+        ]
+      },
+      "expected": [
+        {
+          "as": "To use the HBP to buy a new home in 2025",
+          "path": "withdrawals[0].homeBuyersPlanAmount",
+          "value": 60000
+        },
+        {
+          "as": "To use the HBP to buy a new home in 2025",
+          "path": "withdrawals[0].income",
+          "value": 0
+        }
+      ]
+    }
+  ]
+}

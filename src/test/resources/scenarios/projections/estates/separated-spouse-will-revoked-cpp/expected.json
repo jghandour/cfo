@@ -1,0 +1,10 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.totalTax": 55116.53,
+  "summary.estates[nominal.personId=p1].nominal.probate.tax": 15150,
+  "summary.estates[nominal.personId=p1].nominal.cppDeathBenefit": 2500,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.federalTax": 350,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.provincial.tax": 126.25,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.totalTax": 476.25,
+  "summary.estates[nominal.personId=p1].nominal.afterTaxEstate": 991757.22,
+  "years[year=2027].household.governmentPensions.p2.nominal.cpp.survivor": 9232.92
+}

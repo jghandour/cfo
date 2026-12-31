@@ -1,0 +1,28 @@
+{
+  "year": 2025,
+  "people": [
+    {
+      "id": "p1",
+      "name": "Alex",
+      "age": 40,
+      "employmentIncome": 25000,
+      "payDeductions": {
+        "baseCppContributions": 1250,
+        "enhancedCppContributions": 0,
+        "eiPremiums": 410
+      },
+      "medicalExpenses": [
+        {
+          "payerId": "p1",
+          "amount": 4000
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "name": "Sam",
+      "age": 40,
+      "interestAndInvestmentIncome": 20000
+    }
+  ]
+}

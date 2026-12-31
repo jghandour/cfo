@@ -1,0 +1,71 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T7B-CORP, Corporation Instalment Guide 2025",
+    "edition": "T7B Corp.(E) Rev. 24, web edition",
+    "section": "Special rules, Short tax years, Example (Corporation C, an eligible small CCPC)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t7b-corp/corporation-instalment-guide.html",
+    "read": "2026-11-11",
+    "stored": "t7b-corp-2025.txt"
+  },
+  "quote": "Example Corporation C's previous tax year end was January 14, 2025. Its current tax year is cut short as follows: Start of tax year: January 15, 2025 End of tax year: August 31, 2025 Tax owed by instalments under option 2: $300,000. Seven monthly instalments of $25,000 (1/12 of $300,000) each must be paid on February 14, March 14, April 14, May 14, June 14, July 14, and August 14. If the actual tax for the year is $400,000, the remaining $225,000 is due by the balance-due day. For an eligible small CCPC, two quarterly instalments of $75,000 (1/4 of $300,000) each must be paid on April 14 and July 14. If the actual tax for the year is $400,000, the remaining $250,000 is due by the balance-due day.",
+  "notes": "The guide's year from January 15 to August 31, 2025 (its previous year ending January 14, 2025), run a year later with the same days: from January 15 to August 31, 2026, its option 2 base $300,000 (last year's tax, the opening's, taken as federal). Its $400,000 of actual tax is made by the year's business income, $1,610,891.70 (federal tax at 15%, $150,000 of adjusted aggregate investment income grinding the federal business limit to nil, s. 125(5.1)(b): the case's own figure, and of the taxation years that ended in 2025, the opening's precedingCalendarYear, since the previous year ended on January 14 of the calendar year this one ends in and E reads the years \"that ended in the preceding calendar year\"; Ontario's at its rates on the year's days), which only the balance reads. Paying quarterly as an eligible small CCPC (the request's QUARTERLY). Last year's taxable income (the opening's, T2 line 360) is an input the example implies, not states: the small-CCPC test (ITA s. 157(1.2)(a)) reads it where instalments are due and paid quarterly or their frequency is left out; taken as this year's, the case's own figure, so the test reads it as it reads this year's.",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "c",
+        "name": "Corporation C",
+        "taxYearStart": "2026-01-15",
+        "taxYearEnd": "2026-08-31",
+        "activeBusinessIncome": 1610891.7,
+        "instalments": "QUARTERLY",
+        "opening": {
+          "taxableIncome": 1610892,
+          "federalTax": 300000,
+          "provincialTax": 0,
+          "precedingCalendarYear": {
+            "adjustedAggregateInvestmentIncome": 150000
+          }
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "two quarterly instalments of $75,000 (1/4 of $300,000)",
+      "value": 75000,
+      "path": "corporations.c.payments.instalments[0].amount"
+    },
+    {
+      "as": "April 14",
+      "value": "2026-04-14",
+      "path": "corporations.c.payments.instalments[0].dueDate"
+    },
+    {
+      "as": "July 14",
+      "value": "2026-07-14",
+      "path": "corporations.c.payments.instalments[1].dueDate"
+    },
+    {
+      "as": "two quarterly instalments",
+      "value": null,
+      "path": "corporations.c.payments.instalments[2].dueDate",
+      "sourceDeparts": {
+        "engine": "2026-08-31",
+        "departs": "The guide pays only the two complete three-month periods (to April 14 and July 14); the Act adds one for the period of less than three months left at the year's end (July 15 to August 31), on its last day, so three instalments of $75,000, $225,000 in all.",
+        "provision": "s. 157(1.1)(a)(ii): \"on or before the last day of each three-month period in the taxation year (or if the period that remains in a taxation year after the end of the last such three-month period is less than three months, on or before the last day of that remaining period), an amount equal to 1/4 of its first instalment base for the taxation year\""
+      }
+    },
+    {
+      "as": "the remaining $250,000 is due by the balance-due day",
+      "value": 250000,
+      "path": "corporations.c.payments.balance",
+      "sourceDeparts": {
+        "engine": 175000,
+        "departs": "The guide pays only the two complete three-month periods (to April 14 and July 14); the Act adds one for the period of less than three months left at the year's end (July 15 to August 31), on its last day, so three instalments of $75,000, $225,000 in all. The balance is $400,000 less $225,000.",
+        "provision": "s. 157(1.1)(a)(ii): \"on or before the last day of each three-month period in the taxation year (or if the period that remains in a taxation year after the end of the last such three-month period is less than three months, on or before the last day of that remaining period), an amount equal to 1/4 of its first instalment base for the taxation year\""
+      }
+    }
+  ]
+}

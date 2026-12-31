@@ -1,0 +1,78 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 63
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "kim",
+      "name": "Kim",
+      "birthDate": "2009-03-15"
+    },
+    {
+      "_type": "DEPENDANT",
+      "id": "lee",
+      "name": "Lee",
+      "birthDate": "2010-04-20"
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "expenses": [
+      {
+        "id": "kids",
+        "name": "Kids",
+        "amount": {
+          "_type": "FIXED",
+          "value": 500
+        },
+        "frequency": "MONTHLY",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-01-01"
+        },
+        "ends": {
+          "_type": "YOUNGEST_DEPENDANT_AGE",
+          "age": 18
+        }
+      },
+      {
+        "id": "trip",
+        "name": "Trip",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "YEAR_AFTER",
+          "event": {
+            "_type": "YOUNGEST_DEPENDANT_AGE",
+            "age": 18
+          }
+        }
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 100000
+    }
+  ]
+}

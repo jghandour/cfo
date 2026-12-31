@@ -1,0 +1,55 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "properties[2].designatedYears",
+      "message": "must be years owned, 2022 to 2026: 2019 isn't"
+    },
+    {
+      "field": "properties[0].adjustedCostBase",
+      "message": "must be 0: only capital property has one"
+    },
+    {
+      "field": "properties[4].residentInCanadaInAcquisitionYear",
+      "message": "must be empty: only a principal residence has one"
+    },
+    {
+      "field": "properties[4].yearsOwned",
+      "message": "must be empty: only a principal residence has one"
+    },
+    {
+      "field": "properties[3].spouseTransfersTo",
+      "message": "must be empty: only an RRSP, RRIF or FHSA paid to the spouse"
+    },
+    {
+      "field": "properties[0].deceasedShare",
+      "message": "must be 1: the plan is the deceased's alone"
+    },
+    {
+      "field": "properties[4].passesTo",
+      "message": "must not be SUCCESSOR: only a RRIF's, TFSA's or FHSA's is"
+    },
+    {
+      "field": "properties[1].yearsOwned",
+      "message": "must not be null"
+    },
+    {
+      "field": "properties[3].minimumAmount",
+      "message": "must be 0: only a RRIF has one"
+    },
+    {
+      "field": "properties[3].vestedIndefeasibly",
+      "message": "must be true: only capital property passing to the spouse or a spouse trust rolls over (s. 70(6), (6.2))"
+    },
+    {
+      "field": "properties[4].subsection70_5Elected",
+      "message": "must be false: only capital property passing to the spouse or a spouse trust rolls over (s. 70(6), (6.2))"
+    },
+    {
+      "field": "properties[4].fairMarketValue",
+      "message": "must be greater than or equal to 0"
+    }
+  ]
+}

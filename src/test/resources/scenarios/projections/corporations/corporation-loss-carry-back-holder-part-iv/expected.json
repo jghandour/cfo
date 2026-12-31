@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.tax.schedule6.shares": 0,
+  "years[year=2026].corporations.holdco.nominal.tax.totalTax": 0,
+  "years[year=2026].corporations.opco.nominal.accounts.opco-chequing.opening": 1000000,
+  "years[year=2026].corporations.opco.nominal.openingCash": 1000000,
+  "years[year=2026].household.taxes.p1.nominal.provincial.creditsAtRate": 655.94,
+  "years[year=2026].household.taxes.p1.nominal.provincial.nonRefundableCredits": 655.94,
+  "years[year=2027].corporations.holdco.nominal.accounts.holdco-chequing.closing": 100000,
+  "years[year=2027].corporations.holdco.nominal.tax.netIncome": 100000,
+  "years[year=2028].corporations.opco.nominal.accounts.opco-chequing.withdrawals": 250000,
+  "years[year=2028].corporations.opco.nominal.runningCosts": 250000
+}

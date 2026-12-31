@@ -1,0 +1,71 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC243-SCH-A, Schedule A - Excess TFSA Amounts",
+    "edition": "RC243-SCH-A E (25)",
+    "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/rc243-sch-a/rc243-sch-a-25e.pdf",
+    "read": "2026-11-05",
+    "section": "Page 2, Example (Kayla)"
+  },
+  "quote": "Kayla became a Canadian resident in 2024. In the same year, she opened a TFSA and contributed her maximum of $7,000. In 2025, she makes the following contributions: $2,000 on January 12; $2,500 on January 20; $300 on January 26; and $3,500 on February 13. On February 18, Kayla realizes that she has an excess TFSA amount. That same day, she withdraws $1,000. On February 23, she makes another contribution of $900. On March 5, she realizes that she has an excess TFSA amount and withdraws $400. TFSA contribution room at the beginning of the year: $7,000.00. Line 1. Enter the highest amount from Column H for the month of January on line 1 of Section 2. $0.00 Line 2. Enter the highest amount from Column H for the month of February on line 2 of Section 2. $1,300.00 Line 3. Enter the highest amount from Column H for the month of March on line 3 of Section 2. $1,200.00 Note that, assuming no further contributions are made in the year, the remaining excess TFSA amount of $800 from March will carry forward as the highest excess TFSA amount for April",
+  "notes": "The example gives Kayla's room at the beginning of 2025, $7,000 (she used 2024's in 2024): the request is no unused room from 2024 and no 2024 withdrawals, so the room is 2025's dollar limit; her birth date isn't given, so she's taken as an adult (an adult since before 2024). Its chart's room line is Column D's for each month.",
+  "request": {
+    "year": 2025,
+    "birthDate": "1980-06-01",
+    "unusedRoom": 0,
+    "contributions": [
+      {
+        "date": "2025-01-12",
+        "amount": 2000
+      },
+      {
+        "date": "2025-01-20",
+        "amount": 2500
+      },
+      {
+        "date": "2025-01-26",
+        "amount": 300
+      },
+      {
+        "date": "2025-02-13",
+        "amount": 3500
+      },
+      {
+        "date": "2025-02-23",
+        "amount": 900
+      }
+    ],
+    "distributions": [
+      {
+        "date": "2025-02-18",
+        "amount": 1000
+      },
+      {
+        "date": "2025-03-05",
+        "amount": 400
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "$7,000.00",
+      "path": "roomAtStartOfYear"
+    },
+    {
+      "as": "$0.00",
+      "path": "months[0].highestExcess"
+    },
+    {
+      "as": "$1,300.00",
+      "path": "months[1].highestExcess"
+    },
+    {
+      "as": "$1,200.00",
+      "path": "months[2].highestExcess"
+    },
+    {
+      "as": "$800",
+      "path": "months[3].highestExcess"
+    }
+  ]
+}

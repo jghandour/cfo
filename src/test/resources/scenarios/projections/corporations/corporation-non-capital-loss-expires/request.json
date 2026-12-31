@@ -1,0 +1,60 @@
+{
+  "startDate": "2026-01-01",
+  "harvestLosses": false,
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 62
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "p1"
+        }
+      ],
+      "opening": {
+        "nonCapitalLosses": 15000,
+        "nonCapitalLossesByYear": {
+          "2006-12-31": 10000,
+          "2010-12-31": 5000
+        }
+      },
+      "accounts": [
+        {
+          "id": "opco-savings",
+          "name": "Savings",
+          "_type": "SAVINGS",
+          "balance": 100000,
+          "annualReturnRate": 0.04
+        }
+      ]
+    }
+  ]
+}

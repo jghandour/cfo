@@ -1,0 +1,6 @@
+{
+  "summary.estates[nominal.personId=p1].nominal.cppDeathBenefit": 5000,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.otherIncome": 5000,
+  "summary.estates[nominal.personId=p1].nominal.estateReturn.totalTax": 952.5,
+  "summary.estates[nominal.personId=p1].nominal.sharesWay": "FIFTY_PERCENT_SOLUTION"
+}

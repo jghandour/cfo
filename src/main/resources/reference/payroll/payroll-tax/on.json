@@ -1,0 +1,104 @@
+{
+  "status": "verified",
+  "notes": {
+    "general": [
+      "Ontario Employer Health Tax (Employer Health Tax Act): the rate for the employer's total Ontario remuneration in the year, before any exemption (each rate applies to all of it, not as brackets), on the remuneration above the exemption it claims.",
+      "Remuneration: salaries, wages, bonuses, taxable benefits and stock option benefits to employees and former employees (owner-managers' salaries included, dividends not).",
+      "The exemption ($1,000,000 since 2020; indexed for each five-year period from 2029 to 2033 by Ontario's CPI over the five years to September 30 of the year before, the ratio less one to a thousandth and the amount to the nearest $10,000, each period from the last one's unrounded amount: s. 2.1.1; each 12-month period's CPI from consumerPriceIndex, its months' average to the thousandth (s. 2.1.1(4)), and one not yet published the latest published grown with the plan's inflation) is for eligible employers whose Ontario payroll, with their associated employers', is $5,000,000 or less; associated employers share one by agreement.",
+      "Payment: from 2021, an employer whose payroll passes $1,200,000 pays monthly instalments, from February 15 of the year to January 15 of the next (Reg. 319 s. 2), each the month before's remuneration less the exemption not yet deducted, at the rate (s. 3(4), (4.01)); the annual return (and any balance) is due March 15 of the next year."
+    ]
+  },
+  "rates": [
+    {"upTo": 200000, "rate": 0.0098},
+    {"upTo": 230000, "rate": 0.01101},
+    {"upTo": 260000, "rate": 0.01223},
+    {"upTo": 290000, "rate": 0.01344},
+    {"upTo": 320000, "rate": 0.01465},
+    {"upTo": 350000, "rate": 0.01586},
+    {"upTo": 380000, "rate": 0.01708},
+    {"upTo": 400000, "rate": 0.01829},
+    {"upTo": null, "rate": 0.0195}
+  ],
+  "exemption": 1000000,
+  "exemptionIndexing": {
+    "from": 2029,
+    "periodYears": 5,
+    "indexing": {"ratioDecimals": 3, "roundTo": 10000, "rounding": "HALF_UP"}
+  },
+  "consumerPriceIndex": [
+    {"month": "2022-10", "indexFactor": 155.2},
+    {"month": "2022-11", "indexFactor": 155.4},
+    {"month": "2022-12", "indexFactor": 154.8},
+    {"month": "2023-01", "indexFactor": 155.7},
+    {"month": "2023-02", "indexFactor": 156.4},
+    {"month": "2023-03", "indexFactor": 157.3},
+    {"month": "2023-04", "indexFactor": 157.9},
+    {"month": "2023-05", "indexFactor": 158.5},
+    {"month": "2023-06", "indexFactor": 158.4},
+    {"month": "2023-07", "indexFactor": 159.6},
+    {"month": "2023-08", "indexFactor": 159.9},
+    {"month": "2023-09", "indexFactor": 159.7},
+    {"month": "2023-10", "indexFactor": 160.3},
+    {"month": "2023-11", "indexFactor": 160.6},
+    {"month": "2023-12", "indexFactor": 160.0},
+    {"month": "2024-01", "indexFactor": 159.9},
+    {"month": "2024-02", "indexFactor": 160.2},
+    {"month": "2024-03", "indexFactor": 161.4},
+    {"month": "2024-04", "indexFactor": 162.2},
+    {"month": "2024-05", "indexFactor": 163.2},
+    {"month": "2024-06", "indexFactor": 163.1},
+    {"month": "2024-07", "indexFactor": 163.9},
+    {"month": "2024-08", "indexFactor": 163.3},
+    {"month": "2024-09", "indexFactor": 162.8},
+    {"month": "2024-10", "indexFactor": 163.5},
+    {"month": "2024-11", "indexFactor": 163.5},
+    {"month": "2024-12", "indexFactor": 162.7},
+    {"month": "2025-01", "indexFactor": 162.6},
+    {"month": "2025-02", "indexFactor": 164.6},
+    {"month": "2025-03", "indexFactor": 165.1},
+    {"month": "2025-04", "indexFactor": 164.8},
+    {"month": "2025-05", "indexFactor": 165.9},
+    {"month": "2025-06", "indexFactor": 166.0},
+    {"month": "2025-07", "indexFactor": 166.5},
+    {"month": "2025-08", "indexFactor": 166.0},
+    {"month": "2025-09", "indexFactor": 166.1},
+    {"month": "2025-10", "indexFactor": 166.4},
+    {"month": "2025-11", "indexFactor": 166.6},
+    {"month": "2025-12", "indexFactor": 166.1},
+    {"month": "2026-01", "indexFactor": 165.9},
+    {"month": "2026-02", "indexFactor": 166.7},
+    {"month": "2026-03", "indexFactor": 168.2},
+    {"month": "2026-04", "indexFactor": 168.8},
+    {"month": "2026-05", "indexFactor": 170.2},
+    {"month": "2026-06", "indexFactor": 169.3},
+    {"month": "2026-07", "indexFactor": 169.9},
+    {"month": "2026-08", "indexFactor": 170.0},
+    {"month": "2026-09", "indexFactor": 170.3},
+    {"month": "2026-10", "indexFactor": 170.6},
+    {"month": "2026-11", "indexFactor": 169.7}
+  ],
+  "exemptionPayrollLimit": 5000000,
+  "instalmentThreshold": 1200000,
+  "sources": [
+    {
+      "name": "R.R.O. 1990, Reg. 319 (General) under the Employer Health Tax Act, s. 2 (monthly instalments due February 15 and the 15th of each of the next 11 months) and s. 3(1)(b) (the annual return, March 15 of the next year)",
+      "url": "https://www.ontario.ca/laws/regulation/900319",
+      "retrieved": "2026-10-30"
+    },
+    {
+      "name": "Employer Health Tax Act, R.S.O. 1990, c. E.11: s. 2(2) and its table (the rates), s. 2.1(2) (the exemption amount), s. 2.1.1 (its indexing from 2029), s. 3(1) (instalments)",
+      "url": "https://www.ontario.ca/laws/statute/90e11",
+      "retrieved": "2026-10-27"
+    },
+    {
+      "name": "Statistics Canada, Table 18-10-0004-01, Consumer Price Index, monthly, not seasonally adjusted: Ontario, All-items (2002=100), October 2022 to November 2026 (released 2026-12-14)",
+      "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "name": "Ontario - Employer Health Tax (EHT)",
+      "url": "https://www.ontario.ca/document/employer-health-tax-eht",
+      "retrieved": "2026-10-18"
+    }
+  ]
+}

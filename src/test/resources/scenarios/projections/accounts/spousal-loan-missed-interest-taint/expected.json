@@ -1,0 +1,11 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.income.interestAndInvestmentIncome": 3000,
+  "years[year=2026].household.taxes.p2.nominal.income.interestAndInvestmentIncome": 5000,
+  "years[year=2026].household.taxes.p2.nominal.carryingCharges": 3000,
+  "years[year=2027].household.taxes.p1.nominal.income.interestAndInvestmentIncome": 5161.85,
+  "years[year=2027].household.taxes.p2.nominal.income.interestAndInvestmentIncome": 338.15,
+  "years[year=2028].household.taxes.p1.nominal.income.interestAndInvestmentIncome": 5698.57,
+  "years[year=2028].household.taxes.p1.nominal.carryingCharges": 1500,
+  "years[year=2028].household.taxes.p1.nominal.income.sharesGainOrLoss": 11964.19,
+  "years[year=2028].household.taxes.p2.nominal.income.sharesGainOrLoss": 1560.8
+}

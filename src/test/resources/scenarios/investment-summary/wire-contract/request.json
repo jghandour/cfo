@@ -1,0 +1,32 @@
+{
+  "portfolios": [
+    {
+      "accountId": "invest",
+      "investments": [
+        {
+          "name": "Index fund",
+          "balance": 1000
+        },
+        {
+          "name": "Bonds",
+          "balance": 2500.5,
+          "yields": {
+            "interestRate": 0.03
+          }
+        }
+      ]
+    },
+    {
+      "accountId": "empty",
+      "investments": []
+    },
+    {
+      "accountId": "new",
+      "investments": [
+        {
+          "name": "Not entered yet"
+        }
+      ]
+    }
+  ]
+}

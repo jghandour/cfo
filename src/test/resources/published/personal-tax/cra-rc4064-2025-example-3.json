@@ -1,0 +1,59 @@
+{
+  "source": {
+    "publisher": "CRA",
+    "document": "RC4064, Disability-Related Information",
+    "edition": "RC4064(E) Rev. 25 (2025), page modified 2026-01-20",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4064/disability-related-information.html",
+    "read": "2026-11-14",
+    "stored": "rc4064-2026-01.txt",
+    "section": "Canada caregiver amount, Supporting documents, Example 3"
+  },
+  "notes": [
+    "The example is in words, of 2025 (the guide's year): each figure is a line the words say is claimed or not, its amount the 2025 one CRA prints (T1 5006-R E (25) line 30000 '$16,129', line 30499 '× $2,687'; CRA's indexation page, the caregiver amount for other infirm dependants '$8,601'). What the example leaves out is typed as fictional: each claimant earns $60,000 of employment income and no dependant has income, so no amount is reduced by income ('Based on ... income').",
+    "Shawn's wife is in the request with $60,000 of employment income; only Shawn claims for his mother Alexandra, who has no income."
+  ],
+  "quote": "Example 3 Alexandra, age 75, is dependent on her son, Shawn, because of an infirmity. Shawn is married; therefore, he cannot claim an amount for Alexandra on line 30400. He can however claim the Canada caregiver amount on line 30450 of his tax return (Step 5 – Federal tax).",
+  "request": {
+    "year": 2025,
+    "people": [
+      {
+        "id": "shawn",
+        "name": "Shawn",
+        "age": 50,
+        "employmentIncome": 60000
+      },
+      {
+        "id": "wife",
+        "name": "Shawn's wife",
+        "age": 50,
+        "employmentIncome": 60000
+      }
+    ],
+    "dependants": [
+      {
+        "age": 75,
+        "type": "PARENT_OR_GRANDPARENT",
+        "infirm": true,
+        "claimantIds": [
+          "shawn"
+        ]
+      }
+    ]
+  },
+  "expected": [
+    {
+      "person": "shawn",
+      "line": "T1 30400",
+      "as": "he cannot claim an amount for Alexandra on line 30400",
+      "value": 0,
+      "reads": "nil: Shawn is married (ITA s. 118(1)(b)(i))"
+    },
+    {
+      "person": "shawn",
+      "line": "T1 30450",
+      "as": "He can however claim the Canada caregiver amount on line 30450",
+      "value": 8601,
+      "reads": "the caregiver amount for an infirm dependant 18 or older, $8,601, Alexandra's nil income under the $20,197 threshold (ITA s. 118(1)(d))"
+    }
+  ]
+}

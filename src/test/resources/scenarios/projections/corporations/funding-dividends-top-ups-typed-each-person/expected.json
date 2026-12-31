@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.taxes.p1.nominal.taxableIncome": 36800,
+  "years[year=2026].household.taxes.p2.nominal.taxableIncome": 34500,
+  "years[year=2027].household.taxes.p1.nominal.taxableIncome": 36800,
+  "years[year=2027].household.taxes.p2.nominal.taxableIncome": 34500,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule53.grip": 10000,
+  "years[year=2026].household.contributionRoom.p1.nominal.rrsp.excess": 0,
+  "years[year=2026].nominal.netWorth.corporations": 440000,
+  "years[year=2027].nominal.netWorth.corporations": 378000,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 20000,
+  "years[year=2026].household.taxes.p2.nominal.income.nonEligibleDividends": 30000
+}

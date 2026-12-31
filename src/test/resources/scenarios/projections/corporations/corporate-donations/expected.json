@@ -1,0 +1,12 @@
+{
+  "years[year=2027].corporations.opco.nominal.activeBusinessIncome": 50000,
+  "years[year=2027].corporations.opco.nominal.tax.federal.smallBusinessDeduction": 2375,
+  "years[year=2027].corporations.opco.nominal.tax.netTax": 1400,
+  "years[year=2027].corporations.opco.nominal.tax.provincial.taxableIncome": 12500,
+  "years[year=2027].corporations.opco.nominal.tax.taxableIncome": 12500,
+  "years[year=2027].corporations.opco.nominal.tax.totalTax": 1400,
+  "years[year=2028].corporations.opco.nominal.activeBusinessIncome": 50000,
+  "years[year=2028].corporations.opco.nominal.tax.netTax": 4200,
+  "years[year=2028].corporations.opco.nominal.tax.taxableIncome": 37500,
+  "years[year=2028].corporations.opco.nominal.tax.totalTax": 4200
+}

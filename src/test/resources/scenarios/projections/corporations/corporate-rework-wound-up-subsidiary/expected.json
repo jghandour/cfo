@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holdco.nominal.netAssets": 290000,
+  "years[year=2026].corporations.holdco.nominal.tax.partIVTax": 9200,
+  "years[year=2026].corporations.holdco.nominal.tax.totalTax": 9200,
+  "years[year=2026].corporations.subco.nominal.tax.netTax": 5850,
+  "years[year=2026].corporations.subco.nominal.tax.schedule1.taxableCapitalGains": 30000,
+  "years[year=2026].corporations.subco.nominal.tax.schedule6.shares": 60000,
+  "years[year=2026].corporations.subco.nominal.tax.schedule6.taxableCapitalGains": 30000,
+  "years[year=2026].corporations.subco.nominal.tax.totalTax": 15050,
+  "years[year=2027].corporations.holdco.nominal.netAssets": 280800,
+  "summary.estates[nominal.personId=p1].nominal.shares": 290000
+}

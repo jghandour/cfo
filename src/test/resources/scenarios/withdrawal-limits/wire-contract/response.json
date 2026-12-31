@@ -1,0 +1,55 @@
+{
+  "_type": "LIF",
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "LIF_MAXIMUMS",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "LOCKED_IN_RULES"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "RRIF_MINIMUMS"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "maximum": {
+    "amount": 4391.42,
+    "fromEarnings": false,
+    "minimumPaid": false,
+    "rate": 0.054552
+  },
+  "minimum": {
+    "amount": 2596.78,
+    "rate": 0.032258
+  },
+  "minimumAge": 59,
+  "unlocking": {
+    "earliestLifYear": 1966,
+    "engine": {
+      "tables": [
+        {
+          "jurisdiction": "FEDERAL",
+          "status": "VERIFIED",
+          "type": "LOCKED_IN_RULES"
+        }
+      ],
+      "version": "0.0.1-SNAPSHOT"
+    },
+    "nonResidencyAllowsPart": true,
+    "nonResident": false,
+    "oneTimeUnlockMaximum": 41000,
+    "oneTimeUnlockShare": 0.5,
+    "shortenedLifeExpectancy": false,
+    "shortenedLifeExpectancyAllowsPart": false
+  },
+  "year": 2026
+}

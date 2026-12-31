@@ -1,0 +1,8 @@
+{
+  "years[year=2026].corporations.samco.nominal.tax.netTax": 29239,
+  "years[year=2026].corporations.samco.nominal.netAssets": 220761,
+  "summary.estates[nominal.personId=p1].nominal.shares": 66228.3,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 66228.3,
+  "years[year=2026].household.taxes.p1.nominal.income.capitalLossesTransferred": 66228.3,
+  "years[year=2027].corporations.samco.nominal.dividendsPaid.toPeople.nonEligible": 66228.3
+}

@@ -1,0 +1,9 @@
+{
+  "years[year=2026].household.accounts.tfsa-a.nominal.closing": 5000,
+  "years[year=2026].household.accounts.tfsa-a.nominal.personal.transferredDirectly": 15000,
+  "years[year=2026].household.accounts.tfsa-b.nominal.closing": 15000,
+  "years[year=2026].household.contributionRoom.p1.nominal.tfsa.roomRemaining": 1000,
+  "years[year=2026].household.accounts.rrsp-a.nominal.personal.transferredDirectly": 10000,
+  "years[year=2026].household.accounts.rrsp-b.nominal.closing": 10000,
+  "years[year=2027].household.taxes.p1.nominal.income.rrspIncome": 10000
+}

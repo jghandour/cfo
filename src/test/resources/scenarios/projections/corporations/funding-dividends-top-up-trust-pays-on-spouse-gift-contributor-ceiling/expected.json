@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.taxes.p2.nominal.taxableIncome": 51750,
+  "years[year=2026].corporations.holdco.nominal.tax.schedule53.grip": 0,
+  "years[year=2026].nominal.income": 30000,
+  "years[year=2026].corporations.holdco.nominal.cash": 440000,
+  "years[year=2026].household.taxes.p1.nominal.income.nonEligibleDividends": 15000,
+  "years[year=2026].household.taxes.p2.nominal.income.nonEligibleDividends": 45000,
+  "years[year=2026].household.incomeBands.p2.nominal.floor": 69000,
+  "years[year=2026].corporations.holdco.nominal.tax.nextYearBusinessLimit": 500000,
+  "years[year=2026].corporations.holdco.nominal.dividendsPaid.toPeople.nonEligible": 60000,
+  "summary.totals.nominal.income": 30000
+}

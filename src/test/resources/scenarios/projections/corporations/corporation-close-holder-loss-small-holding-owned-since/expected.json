@@ -1,0 +1,12 @@
+{
+  "years[year=2026].corporations.holda.nominal.sharesGainOrLoss": -9996,
+  "years[year=2026].corporations.holda.nominal.tax.schedule4.capital.closing": 9996,
+  "years[year=2026].corporations.holda.nominal.tax.schedule6.shares": -9996,
+  "years[year=2026].corporations.opco.nominal.paidUpCapitalReturned": 100,
+  "years[year=2026].household.accounts.pat-chequing.nominal.closing": 96,
+  "years[year=2026].household.taxes.p1.nominal.income.sharesGainOrLoss": 0,
+  "years[year=2026].household.taxes.p2.nominal.income.sharesGainOrLoss": 0,
+  "years[year=2028].corporations.holda.nominal.tax.schedule4.capital.closing": 9996,
+  "years[year=2028].household.accounts.pat-chequing.nominal.closing": 96,
+  "years[year=2028].household.taxes.p1.nominal.income.sharesGainOrLoss": 4
+}

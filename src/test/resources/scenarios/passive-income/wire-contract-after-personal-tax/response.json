@@ -1,0 +1,240 @@
+{
+  "businessLimit": {
+    "adjustedAggregateInvestmentIncome": 100000,
+    "businessLimit": 500000,
+    "businessLimitAfterAssignment": 250000,
+    "reducedBusinessLimit": 250000,
+    "reduction": 250000,
+    "adjustedAggregateInvestmentIncomeOverThreshold": 50000,
+    "passiveIncomeReduction": 250000,
+    "businessLimitAssigned": 0,
+    "largeCorporationAmount": 0,
+    "taxableCapitalReduction": 0
+  },
+  "businessLimitYear": 2027,
+  "eliminatedAt": 150000,
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CORPORATE_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CORPORATE_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "CORPORATE_TAX",
+        "year": 2026
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "CORPORATE_TAX",
+        "year": 2027
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CORPORATE_TAX_PAYMENTS"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "CORPORATE_TAX_PAYMENTS"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "HOLIDAYS"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "CAPITAL_PROPERTY_RULES"
+      },
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "PRESCRIBED_RATES"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "extraTax": 15000,
+  "extraTaxAfterPersonalTax": -9517.59,
+  "levels": [
+    {
+      "adjustedAggregateInvestmentIncome": 50000,
+      "businessLimit": 500000,
+      "businessTax": 56000,
+      "current": false,
+      "smallBusinessIncome": 500000,
+      "extraTax": 0,
+      "extraTaxAfterPersonalTax": 0,
+      "fullRateTaxableIncome": 0,
+      "gripAdded": 0,
+      "passiveIncomeReduction": 0
+    },
+    {
+      "adjustedAggregateInvestmentIncome": 60000,
+      "businessLimit": 450000,
+      "businessTax": 59000,
+      "current": false,
+      "extraTax": 3000,
+      "extraTaxAfterPersonalTax": -1903.52,
+      "fullRateTaxableIncome": 50000,
+      "gripAdded": 36000,
+      "smallBusinessIncome": 450000,
+      "passiveIncomeReduction": 50000
+    },
+    {
+      "adjustedAggregateInvestmentIncome": 70000,
+      "businessLimit": 400000,
+      "businessTax": 62000,
+      "current": false,
+      "extraTax": 6000,
+      "extraTaxAfterPersonalTax": -3807.03,
+      "fullRateTaxableIncome": 100000,
+      "gripAdded": 72000,
+      "smallBusinessIncome": 400000,
+      "passiveIncomeReduction": 100000
+    },
+    {
+      "adjustedAggregateInvestmentIncome": 80000,
+      "businessLimit": 350000,
+      "businessTax": 65000,
+      "current": false,
+      "extraTax": 9000,
+      "extraTaxAfterPersonalTax": -5710.56,
+      "fullRateTaxableIncome": 150000,
+      "gripAdded": 108000,
+      "smallBusinessIncome": 350000,
+      "passiveIncomeReduction": 150000
+    },
+    {
+      "adjustedAggregateInvestmentIncome": 90000,
+      "businessLimit": 300000,
+      "businessTax": 68000,
+      "current": false,
+      "extraTax": 12000,
+      "extraTaxAfterPersonalTax": -7614.07,
+      "fullRateTaxableIncome": 200000,
+      "gripAdded": 144000,
+      "smallBusinessIncome": 300000,
+      "passiveIncomeReduction": 200000
+    },
+    {
+      "adjustedAggregateInvestmentIncome": 100000,
+      "businessLimit": 250000,
+      "businessTax": 71000,
+      "current": true,
+      "extraTax": 15000,
+      "extraTaxAfterPersonalTax": -9517.59,
+      "fullRateTaxableIncome": 250000,
+      "gripAdded": 180000,
+      "smallBusinessIncome": 250000,
+      "passiveIncomeReduction": 250000
+    },
+    {
+      "adjustedAggregateInvestmentIncome": 110000,
+      "businessLimit": 200000,
+      "businessTax": 74000,
+      "current": false,
+      "extraTax": 18000,
+      "extraTaxAfterPersonalTax": -11421.11,
+      "fullRateTaxableIncome": 300000,
+      "gripAdded": 216000,
+      "smallBusinessIncome": 200000,
+      "passiveIncomeReduction": 300000
+    },
+    {
+      "adjustedAggregateInvestmentIncome": 120000,
+      "businessLimit": 150000,
+      "businessTax": 77000,
+      "current": false,
+      "extraTax": 21000,
+      "extraTaxAfterPersonalTax": -13324.62,
+      "fullRateTaxableIncome": 350000,
+      "gripAdded": 252000,
+      "smallBusinessIncome": 150000,
+      "passiveIncomeReduction": 350000
+    },
+    {
+      "adjustedAggregateInvestmentIncome": 130000,
+      "businessLimit": 100000,
+      "businessTax": 80000,
+      "current": false,
+      "extraTax": 24000,
+      "extraTaxAfterPersonalTax": -15228.15,
+      "fullRateTaxableIncome": 400000,
+      "gripAdded": 288000,
+      "smallBusinessIncome": 100000,
+      "passiveIncomeReduction": 400000
+    },
+    {
+      "adjustedAggregateInvestmentIncome": 140000,
+      "businessLimit": 50000,
+      "businessTax": 83000,
+      "current": false,
+      "extraTax": 27000,
+      "extraTaxAfterPersonalTax": -17131.66,
+      "fullRateTaxableIncome": 450000,
+      "gripAdded": 324000,
+      "smallBusinessIncome": 50000,
+      "passiveIncomeReduction": 450000
+    },
+    {
+      "adjustedAggregateInvestmentIncome": 150000,
+      "businessTax": 86000,
+      "current": false,
+      "extraTax": 30000,
+      "extraTaxAfterPersonalTax": -19035.18,
+      "fullRateTaxableIncome": 500000,
+      "gripAdded": 360000,
+      "passiveIncomeReduction": 500000,
+      "businessLimit": 0,
+      "smallBusinessIncome": 0
+    }
+  ],
+  "marginalCost": 0,
+  "marginalCostAfterPersonalTax": -0.38,
+  "province": "ON",
+  "threshold": 50000,
+  "year": 2026,
+  "schedule7": {
+    "adjustedAggregateInvestmentIncome": 100000,
+    "adjustedGainsAndPropertyIncome": 100000,
+    "adjustedNetPropertyIncome": 100000,
+    "adjustedPropertyIncome": 100000,
+    "aggregateInvestmentIncome": 100000,
+    "gainsAndPropertyIncome": 100000,
+    "netPropertyIncome": 100000,
+    "propertyIncome": 100000,
+    "adjustedAllowableCapitalLosses": 0,
+    "adjustedNetGains": 0,
+    "adjustedPropertyLosses": 0,
+    "adjustedTaxableCapitalGains": 0,
+    "allowableCapitalLosses": 0,
+    "connectedDividends": 0,
+    "foreignInvestmentIncome": 0,
+    "foreignPropertyIncome": 0,
+    "incomeEligible": 0,
+    "incomeFromDesignatedCorporations": 0,
+    "netCapitalLossesClaimed": 0,
+    "netGains": 0,
+    "personalServicesBusinessIncome": 0,
+    "propertyLosses": 0,
+    "specifiedCorporateIncome": 0,
+    "taxableCapitalGains": 0,
+    "taxableDividendsDeductible": 0,
+    "incomeFromAssociatedNonCcpcCorporations": 0
+  },
+  "headroom": 0
+}

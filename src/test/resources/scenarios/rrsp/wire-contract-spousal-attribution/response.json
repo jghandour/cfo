@@ -1,0 +1,196 @@
+{
+  "attributedToSpouse": 4000,
+  "deduction": {
+    "carriedForward": 0,
+    "contributionsAvailable": 0,
+    "deductible": 0,
+    "deduction": 0,
+    "unusedRoom": 0,
+    "repayments": 0,
+    "withdrawnWithin90Days": 0
+  },
+  "deductionLimit": {
+    "dollarLimit": 33810,
+    "lastYearEarnedIncome": 0,
+    "limit": 0,
+    "newRoom": 0
+  },
+  "engine": {
+    "tables": [
+      {
+        "jurisdiction": "FEDERAL",
+        "status": "VERIFIED",
+        "type": "RRSP"
+      },
+      {
+        "jurisdiction": "ON",
+        "status": "VERIFIED",
+        "type": "LUMP_SUM_WITHHOLDING"
+      }
+    ],
+    "version": "0.0.1-SNAPSHOT"
+  },
+  "excess": {
+    "buffer": 2000,
+    "months": [
+      {
+        "allowed": 2000,
+        "month": "2026-01",
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "tax": 0,
+        "transitionalAmount": 0,
+        "undeductedPremiums": 0
+      },
+      {
+        "allowed": 2000,
+        "month": "2026-02",
+        "undeductedPremiums": -2500,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "tax": 0,
+        "transitionalAmount": 0
+      },
+      {
+        "allowed": 2000,
+        "month": "2026-03",
+        "undeductedPremiums": -2500,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "tax": 0,
+        "transitionalAmount": 0
+      },
+      {
+        "allowed": 2000,
+        "month": "2026-04",
+        "undeductedPremiums": -2500,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "tax": 0,
+        "transitionalAmount": 0
+      },
+      {
+        "allowed": 2000,
+        "month": "2026-05",
+        "undeductedPremiums": -2500,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "tax": 0,
+        "transitionalAmount": 0
+      },
+      {
+        "allowed": 2000,
+        "month": "2026-06",
+        "undeductedPremiums": -5000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "tax": 0,
+        "transitionalAmount": 0
+      },
+      {
+        "allowed": 2000,
+        "month": "2026-07",
+        "undeductedPremiums": -5000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "tax": 0,
+        "transitionalAmount": 0
+      },
+      {
+        "allowed": 2000,
+        "month": "2026-08",
+        "undeductedPremiums": -6000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "tax": 0,
+        "transitionalAmount": 0
+      },
+      {
+        "allowed": 2000,
+        "month": "2026-09",
+        "undeductedPremiums": -6000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "tax": 0,
+        "transitionalAmount": 0
+      },
+      {
+        "allowed": 2000,
+        "month": "2026-10",
+        "undeductedPremiums": -6000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "tax": 0,
+        "transitionalAmount": 0
+      },
+      {
+        "allowed": 2000,
+        "month": "2026-11",
+        "undeductedPremiums": -6000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "tax": 0,
+        "transitionalAmount": 0
+      },
+      {
+        "allowed": 2000,
+        "month": "2026-12",
+        "undeductedPremiums": -6000,
+        "excess": 0,
+        "groupPlanAmount": 0,
+        "tax": 0,
+        "transitionalAmount": 0
+      }
+    ],
+    "groupPlanAmountCarriedForward": 0,
+    "subjectToTax": 0,
+    "tax": 0,
+    "undeductedPremiumsCarriedForward": 0
+  },
+  "withdrawals": [
+    {
+      "amount": 2500,
+      "attributedToSpouse": 2500,
+      "date": "2026-02-10",
+      "withheld": 250,
+      "income": 2500,
+      "homeBuyersPlanAmount": 0,
+      "lifelongLearningPlanAmount": 0
+    },
+    {
+      "amount": 2500,
+      "attributedToSpouse": 1500,
+      "date": "2026-06-10",
+      "income": 2500,
+      "withheld": 250,
+      "homeBuyersPlanAmount": 0,
+      "lifelongLearningPlanAmount": 0
+    },
+    {
+      "amount": 1000,
+      "date": "2026-08-10",
+      "income": 1000,
+      "withheld": 100,
+      "attributedToSpouse": 0,
+      "homeBuyersPlanAmount": 0,
+      "lifelongLearningPlanAmount": 0
+    }
+  ],
+  "year": 2026,
+  "nextYearDeductionLimit": {
+    "dollarLimit": 35390,
+    "lastYearEarnedIncome": 0,
+    "limit": 0,
+    "newRoom": 0
+  },
+  "spousalPremiumsLeft": {
+    "2024": 0,
+    "2026": 0
+  },
+  "spousalAttributionPeriods": [
+    {
+      "from": "2026-01-01",
+      "to": "2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "taxReturn": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "opco",
+        "activeBusinessIncome": 100000
+      }
+    ]
+  },
+  "filed": {
+    "unknownCorp": {
+      "netIncome": 100000
+    }
+  }
+}

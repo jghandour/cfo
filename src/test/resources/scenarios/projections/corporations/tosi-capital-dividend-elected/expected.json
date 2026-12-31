@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.taxes.p2.nominal.federalTax": 5513.08,
+  "years[year=2026].household.taxes.p2.nominal.totalTax": 9728.13,
+  "years[year=2026].household.taxes.p2.nominal.provincial.splitIncomeTax": 4721.9,
+  "years[year=2026].household.taxes.p2.nominal.provincial.tax": 4035.05,
+  "years[year=2026].household.taxes.p2.nominal.federalSplitIncomeTax": 7590,
+  "years[year=2026].household.taxes.p2.nominal.federalDividendTaxCredit": 2076.92,
+  "years[year=2026].corporations.opco.nominal.tax.capitalDividendElections[payable=2026-12-31].excess": 0,
+  "years[year=2026].nominal.income": 30000,
+  "years[year=2026].household.taxes.p2.nominal.splitIncome": 23000,
+  "years[year=2026].household.taxes.p2.nominal.t5Slips[payerId=opco].nonEligibleDividends": 20000
+}

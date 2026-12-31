@@ -1,0 +1,12 @@
+{
+  "years[year=2027].corporations.holdco.nominal.portfolio": 1210000.01,
+  "years[year=2027].corporations.holdco.nominal.freeze.remaining": 1290250,
+  "years[year=2026].nominal.sharesFinalReturnTax": 0,
+  "years[year=2027].nominal.sharesFinalReturnTax": 0,
+  "years[year=2027].household.taxes.p1.nominal.income.sharesGainOrLoss": 1290150,
+  "years[year=2027].corporations.holdco.nominal.accounts.holdco-chequing.deposits": 100,
+  "summary.estates[nominal.personId=p1].nominal.secondaryWill": 1290250,
+  "summary.estates[nominal.personId=p1].nominal.sharesGain": 1290150,
+  "summary.freezes[nominal.corporationId=holdco].nominal.remaining": 1290250,
+  "years[year=2026].corporations.holdco.nominal.cash": 200000
+}

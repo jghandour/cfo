@@ -1,0 +1,12 @@
+{
+  "years[year=2026].household.accounts.a.nominal.closing": 10500,
+  "years[year=2026].household.accounts.b.nominal.closing": 52000,
+  "years[year=2027].household.accounts.a.nominal.closing": 11025,
+  "years[year=2028].household.accounts.a.nominal.withdrawals": 11025,
+  "years[year=2028].household.accounts.a.nominal.closing": 0,
+  "years[year=2028].household.accounts.chequing.nominal.withdrawals": 20808,
+  "years[year=2028].household.taxes.p1.nominal.totalTax": 0,
+  "years[year=2029].household.accounts.chequing.nominal.withdrawals": 21224.16,
+  "years[year=2029].household.taxes.p1.nominal.totalTax": 0,
+  "summary.estates[nominal.personId=p1].nominal.probate.provincial.returnDue.paymentDate": "2030-07-02"
+}

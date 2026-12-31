@@ -1,0 +1,27 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "RC4022, General Information for GST/HST Registrants",
+    "edition": "RC4022(E) Rev. 25",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html",
+    "read": "2026-11-01",
+    "section": "Instalment payments, Who has to make instalment payments?: \"Example\""
+  },
+  "quote": "You are a corporation with a December 31 fiscal year end. Your net tax for the 2023 fiscal year was $4,000. You estimate that your net tax for 2024 will be $3,200. The CRA will calculate your quarterly instalments at $1,000 each ($4,000 ÷ 4). However, if you choose to base your instalments on your estimate for 2024, you can make quarterly payments of $800 ($3,200 ÷ 4) .",
+  "notes": "The instalment the law requires is a quarter of the instalment base, the lesser of the year's net tax and last year's (ETA s. 237(1)(a), (2)): $800, the guide's estimate-based figure; its $1,000 is what the CRA asks without an estimate. The year's net tax, $3,200, is the HST collected on $24,615.38 of sales at 13% ($3,199.9994, to the cent); the business is marked excluded from the quick method so the net tax is the regular method's, which the guide doesn't say.",
+  "request": {
+    "sales": 24615.38,
+    "priorNetTax": 4000,
+    "excludedBusiness": true
+  },
+  "expected": [
+    {
+      "as": "$3,200",
+      "path": "reporting.netTax"
+    },
+    {
+      "as": "$800",
+      "path": "reporting.annual.instalment"
+    }
+  ]
+}

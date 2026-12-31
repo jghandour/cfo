@@ -1,0 +1,35 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Sam",
+      "birthDate": "1955-03-10",
+      "retirementDate": "2020-06-30",
+      "lifeExpectancy": 74,
+      "cpp": {
+        "_type": "ESTIMATE",
+        "annualAt65": 12000
+      }
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0.0234,
+    "wageGrowthRate": 0.0234,
+    "shelterRate": 0.0234
+  },
+  "budget": {
+    "ageBasisPersonId": "p1"
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 0,
+      "annualReturnRate": 0
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+Source: https://catalogue.servicecanada.gc.ca/apps/EForms/pdf/en/ISP-3008.pdf
+Form: ISP_3008
+Version: SC ISP-3008 (2025-06-16) E
+Downloaded: 2026-11-06
+Note: This is not the official version. It is a plain-text copy of the form's text as Service Canada (ESDC) publishes it on canada.ca, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the text of the form's XFA template (its draws, captions and rich text, in document order; scripts, tooltips and field values left out), non-breaking spaces as spaces.
+----------------------------------------------------------------------
+
+PROTECTED B (when completed)
+SC ISP-3008 (2025-06-16) E
+/
+Disponible en français
+Service Canada delivers Employment and Social Development Canada
+programs and services for the Government of Canada
+Social Insurance Number:
+PROTECTED B (when completed)
+SC ISP-3008 (2025-06-16) E
+/
+Personal Information Bank ESDC PPU 116
+Application for the Allowance or Allowance for the Survivor
+Under the Old Age Security Program
+Important:
+Unless stated on this application, you do not need to provide proof when applying. However, Service Canada may contact you later to ask for more information or documents.
+1.
+Social Insurance Number
+2.
+Optional
+Mr.
+Mrs.
+Ms.
+Miss
+Your first name, initial and last name
+3.
+Name at birth (if different from above)
+4.
+Date of birth (YYYY-MM-DD)
+5.
+Country of birth (If born in Canada, indicate province or
+territory)
+6.
+Preferred language for correspondence
+English
+French
+7a.
+Home address (no.,street, apt., RR)
+City/Town
+Province/Territory
+Country
+Postal code
+7b.
+Mailing address if different from home address (no., street, apt., PO box, RR)
+City/Town
+Province/Territory
+Country
+Postal code
+7c.
+Telephone number during the day
+7d.
+Service Canada may contact you by email to provide you with information or ask you to call us. Personal information will not be requested or shared.
+Email address (Optional)
+8.
+Payment information
+Direct deposit in Canada:
+Complete the boxes below with
+your
+banking information.
+Branch Number
+(5 digits)
+Institution Number
+(3 digits)
+Account Number
+(maximum of 12 digits)
+Name(s) on the account
+Telephone number of your financial institution
+Direct deposit outside Canada:
+For direct deposit outside Canada, please contact us at 1-800-277-9914 from the United States and at 613-957-1954 from all other countries (collect calls accepted). The form and a list of countries where direct deposit service is available can be found at
+www.directdeposit.gc.ca
+.
+9.
+Current marital status
+Single
+Married
+Common-Law
+Separated
+Divorced
+Surviving spouse or common-law partner
+a)
+If your marital status is
+married
+or
+common-law
+, you must also provide the following information:
+First name, initial and last name of your spouse or common-law partner
+Date of birth (YYYY-MM-DD)
+Social Insurance Number
+Home address
+0
+Same as number 7a
+OR
+:
+Postal code:
+b)
+If you are
+a surviving spouse or common-law partner,
+please provide the following information. If you are not a surviving spouse or common-law partner, go to question 10.
+First name, initial and last name of your deceased spouse or common-law partner
+Social Insurance Number of your deceased spouse or common-law partner
+Date of death
+YYYY-MM-DD
+(You will need to submit proof of death for your deceased spouse or common-law partner.
+See the information sheet under "Documents Required".)
+c)
+Were you married to the deceased at the time of death?
+No
+Yes
+If yes, please give date of marriage.
+YYYY-MM-DD
+d)
+Were you living common-law with the deceased at the time of death?
+No
+Yes
+If yes, date you started living common-law.
+YYYY-MM-DD
+e)
+Have you married since the death of your former spouse or common-law partner?
+No
+Yes
+If yes, please give date of marriage.
+YYYY-MM-DD
+f)
+Have you lived in a common-law relationship since the death of your former spouse or common-law partner?
+No
+Yes
+If yes, please provide date you started living common-law.
+YYYY-MM-DD
+Canadian legal status (
+You must complete either
+10a, 10b
+or
+10c)
+10a.
+I am a Canadian citizen and have lived continuously in Canada since birth.
+0
+Yes
+Proceed to question 15
+10.
+10b.
+I am living in Canada now and I am a:
+Canadian Citizen
+Temporary resident permit holder (formerly known as Minister's Permit)
+Permanent Resident
+(formerly known as Landed Immigrant)
+Other (please specify)
+Note:
+You must provide proof of your legal status in Canada. (See the information sheet under "Documents Required".)
+10c.
+I am currently living permanently outside of Canada, and immediately before I left Canada I was a:
+Canadian Citizen
+Temporary resident permit holder (formerly known as Minister's Permit)
+Permanent Resident
+(formerly known as Landed Immigrant)
+Other (please specify)
+Note:
+You must provide proof of your legal status in Canada. (See the information sheet under "Documents Required".)
+11.
+If you were born outside Canada,
+please indicate:
+The date you first entered Canada
+YYYY-MM-DD
+The city where you
+first entered Canada
+13.
+Residence history
+List below
+all
+of the places you have lived from age 18 to present
+both
+inside
+and
+outside of Canada. Do not include periods when you were outside Canada for less than six months at a time.
+(
+Note:
+You
+must
+provide proof of your residence history. See the information sheet under
+"Documents Required". If you need more space, use a separate sheet of paper.)
+Period From
+YYYY-MM-DD
+To
+YYYY-MM-DD
+Country
+a)
+b)
+c)
+Were you ever admitted into Canada under a sponsorship agreement?
+Yes
+No
+(if No, please go to question 13)
+Please provide the following details on your sponsorship:
+Immigration, Refugees and Citizenship Canada (IRCC) Unique Client Identifier (UCI) Number:
+Category of sponsorship agreement:
+Was your sponsorship agreement with the province of Quebec?
+Yes
+No
+Date you became a Permanent Resident of Canada: (YYYY-MM-DD)
+Length of sponsorship undertaking in years:
+Was there a break in your sponsorship?
+Yes
+No
+If yes, please describe the type of break:
+12.
+You may have to provide a document to prove a break in sponsorship. See the Reference Guide for information.
+14.
+Give the following information about one person, not related to you by blood or marriage, with whom we can confirm your residence in Canada. Please note that if for any reason we lose contact with you, we could contact that person to get in touch with you.
+First name, initial and last name
+Telephone number during the day
+Mr.
+Mrs.
+Ms.
+Miss
+Mailing address
+Postal code
+15.
+Signature
+I declare that the information on this application is true and complete. I realize that my personal information is governed by the
+Privacy Act
+and may be disclosed where authorized under the
+Old Age Security Act.
+Note:
+If you make a false or misleading statement, you may be subject to an administrative monetary penalty and interest, if any, under the
+Old Age Security Act
+, or may be charged with an offence. Any benefits you received or obtained to which there was no entitlement would have to be repaid.
+Applicant's signature
+X
+Date
+(YYYY-MM-DD)
+Signature with a mark or by someone other than the applicant
+If you (the applicant) signed with a mark (e.g. X), the mark must be made in the presence of a witness.
+If the application was signed by someone who has the authority to act on behalf of the applicant, that person must provide proof of authorization (
+contact us to find out what documents are required
+). In either situation, the witness or the person who signed the application on behalf of the applicant must provide the following information:
+Name
+Address
+Postal code
+Relationship to the applicant
+Telephone number during the day
+Benefits from other countries
+(See the information sheet under "Social Security Agreements".)
+a)
+If you have lived or worked in a country other than Canada, you could qualify for benefits from that country. Please provide the following information:
+Country
+Insurance Number
+Period
+Lived
+From
+(YYYY-MM-DD)
+To
+(YYYY-MM-DD)
+Period Worked
+From
+(YYYY-MM-DD)
+To
+(YYYY-MM-DD)
+b)
+If you are a
+surviving spouse or common-law partner
+and your deceased spouse or common-law partner has lived or worked in a country other than Canada, you could qualify for benefits from that country. Please provide the following information:
+Country
+Insurance Number
+Period
+Lived
+From
+(YYYY-MM-DD)
+To
+(YYYY-MM-DD)
+Period Worked
+From
+(YYYY-MM-DD)
+To
+(YYYY-MM-DD)
+Have you applied for or received a benefit from that country?
+Yes
+No
+(If you have lived or worked in more than 1 country, use a separate sheet of paper.)
+If the applicant signed with a mark, the witness must also sign the following declaration:
+I have read the content of this application to the applicant who appeared to fully understand and who made his or her mark in my presence.
+Witness's signature
+X
+Date
+(YYYY-MM-DD)
+Service
+Canada
+Service Canada Offices
+Old Age Security
+Mail your forms to:
+The nearest Service Canada office listed below.
+From outside of Canada:
+The Service Canada office in the
+province where you last resided
+.
+Need help completing the forms?
+Canada or the United States:
+1-800-277-9914
+All other countries:
+613-957-1954
+(we accept collect calls)
+TTY:
+1-800-255-4786
+Important:
+Please have your social insurance number ready when you call.
+NEWFOUNDLAND AND LABRADOR
+Service Canada
+PO Box 9430
+Station A
+St. John's
+NL
+A1A 2Y5
+CANADA
+PRINCE EDWARD ISLAND
+Service Canada
+PO Box 8000
+Station Central
+Charlottetown
+PE
+C1A 8K1
+CANADA
+NOVA SCOTIA
+Service Canada
+PO Box 1687
+Station Central
+Halifax
+NS
+B3J 3J4
+CANADA
+NEW BRUNSWICK
+Service Canada
+PO Box 250
+Fredericton
+NB
+E3B 4Z6
+CANADA
+QUEBEC
+Service Canada
+PO Box 1816
+Station Terminus
+Quebec
+QC
+G1K 7L5
+CANADA
+ONTARIO
+For postal codes beginning with "L, M or N"
+Service Canada
+PO Box 5100
+Station D
+Scarborough
+ON
+M1R 5C8
+CANADA
+ONTARIO
+For postal codes beginning with "K or P"
+Service Canada
+PO Box 2013
+Station Main
+Timmins
+ON
+P4N 8C8
+CANADA
+MANITOBA AND SASKATCHEWAN
+Service Canada
+PO Box 818
+Station Main
+Winnipeg
+MB
+R3C 2N4
+CANADA
+ALBERTA / NORTHWEST TERRITORIES
+AND NUNAVUT
+Service Canada
+PO Box 2710
+Station Main
+Edmonton
+AB
+T5J 2G4
+CANADA
+BRITISH COLUMBIA AND YUKON
+Service Canada
+PO Box 1177
+Station CSC
+Victoria
+BC
+V8W 2V2
+CANADA
+Disponible en français
+SC ISP-3501-OAS (2016-05-09) E
+ISP3008

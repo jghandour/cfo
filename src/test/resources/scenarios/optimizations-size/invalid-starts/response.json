@@ -1,0 +1,11 @@
+{
+  "detail": "Invalid request",
+  "status": 400,
+  "title": "Bad Request",
+  "errors": [
+    {
+      "field": "starts",
+      "message": "must be less than or equal to 10"
+    }
+  ]
+}

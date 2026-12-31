@@ -1,0 +1,11 @@
+{
+  "years[year=2026].household.accounts.lira.nominal.withdrawals": 0,
+  "years[year=2027].household.accounts.lira.nominal.withdrawals": 0,
+  "years[year=2028].household.accounts.lira.nominal.withdrawals": 10000,
+  "years[year=2028].household.accounts.lira.nominal.personal.unlocked": 10000,
+  "years[year=2028].household.accounts.lira.nominal.closing": 30000,
+  "years[year=2029].household.accounts.lira.nominal.closing": 20000,
+  "years[year=2030].household.accounts.lira.nominal.closing": 10000,
+  "years[year=2031].household.accounts.lira.nominal.closing": 0,
+  "years[year=2032].household.accounts.lira.nominal.withdrawals": 0
+}

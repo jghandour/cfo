@@ -1,0 +1,550 @@
+{
+  "slug": "payroll",
+  "entries": [
+    {
+      "id": "payroll-other-authorized-credits-and-labour-sponsored-shares",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "153(1.1)"
+        },
+        {
+          "act": "INCOME_TAX_REGULATIONS",
+          "section": "100(5)"
+        }
+      ],
+      "formLines": [
+        {
+          "form": "T4127",
+          "line": "K3"
+        },
+        {
+          "form": "T4127",
+          "line": "K3P"
+        },
+        {
+          "form": "T4127",
+          "line": "LCF"
+        },
+        {
+          "form": "T4127",
+          "line": "LCP"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "A tax services office's letter is taken for its deductions alone (authorizedDeductions, T4127's F1): no other credit it authorizes (K3, K3P) and no labour-sponsored fund shares bought through payroll (LCF, LCP) reduce a pay's tax. The request has no field for them.",
+      "reason": "A household's corporations do not sell labour-sponsored shares through payroll, and a letter authorizing other credits is not met."
+    },
+    {
+      "id": "payroll-commissions-under-td1x",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_REGULATIONS",
+          "section": "107(2)"
+        }
+      ],
+      "formLines": [
+        {
+          "form": "T4127",
+          "line": "E"
+        },
+        {
+          "form": "T4127",
+          "line": "G"
+        },
+        {
+          "form": "T4127",
+          "line": "I1"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Every pay is salary or wages withheld on by its pay period (ss. 102, 106): no commission employee's TD1X election and its annual estimate of remuneration and expenses.",
+      "reason": "The plan's employees are paid salaries and bonuses, not commissions."
+    },
+    {
+      "id": "payroll-fhsa-contribution-deducted-from-pay",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_REGULATIONS",
+          "section": "100(3)(c.1)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The registered plan contributions deducted from a pay (T4127's F, F3) are an RRSP's, an RPP's or a retirement compensation arrangement's; a contribution to an FHSA through payroll has no field and reduces no pay's taxable amount.",
+      "reason": "The plan contributes to an FHSA from the person's own cash, not through an employer."
+    },
+    {
+      "id": "payroll-cpt20-election-on-a-non-cash-benefit-alone",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "A pay whose only remuneration is a non-cash benefit deducts what its cash bears (none); no employee's election (form CPT20) to pay the contributions the employer could not deduct.",
+      "reason": "An election made by the employee on their own return, on a fact the request does not have."
+    },
+    {
+      "id": "payroll-remuneration-other-than-salary-bonuses-and-benefits",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Remuneration is salary or wages, a bonus, a retroactive increase and taxable benefits: pensions, retiring allowances, death benefits and the lump sums of Income Tax Regulations s. 103(4) have no field and are withheld on by no pay (s. 103(4)'s rates are applied where a registered plan's withdrawal is withheld on, not here).",
+      "reason": "The payroll calculator is an employer's pays to its employees; the plan pays none of the others through an employer's payroll."
+    },
+    {
+      "id": "payroll-employees-outside-canada-and-exempt-employment",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "CANADA_PENSION_PLAN",
+          "section": "6(1)"
+        },
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "81(1)(a)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Every employee is taken as employed and resident in Canada, in pensionable employment, with taxable employment income: no employee neither employed nor resident in Canada (Income Tax Regulations s. 104(2)), no employment outside Canada or detached worker under the Canada-United States agreement, and no tax-exempt Indian's employment income.",
+      "reason": "Only what affects Canada and the United States is in scope, and the plan's employees work for the household's corporations in their province."
+    },
+    {
+      "id": "payroll-reduced-ei-premium-for-a-wage-loss-plan",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "EMPLOYMENT_INSURANCE_ACT",
+          "section": "69"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The employer's EI premium is 1.4 times the employee's (EI Act s. 68) for every employer: no reduced rate for a registered wage-loss replacement plan.",
+      "reason": "A household's corporations register no wage-loss plan with the Commission."
+    },
+    {
+      "id": "payroll-employer-health-tax-special-employers",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "EMPLOYER_HEALTH_TAX_ACT",
+          "section": "2.1(9)"
+        },
+        {
+          "act": "EMPLOYER_HEALTH_TAX_ACT",
+          "section": "2.1(4.1)"
+        },
+        {
+          "act": "EMPLOYER_HEALTH_TAX_ACT",
+          "section": "4"
+        },
+        {
+          "act": "EMPLOYER_HEALTH_TAX_ACT",
+          "section": "2.2"
+        },
+        {
+          "act": "EMPLOYER_HEALTH_TAX_ACT",
+          "section": "5(2.0.1)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "An employer is a private-sector employer with its own establishment in the province: no registered charity's exemption by location (s. 2.1(9) to (11), Reg. 319 s. 5), no partnership's designated member, no deemed employer of a non-resident's workers, no stock option benefit left out of remuneration, and no amalgamation's return. The request has no field for them.",
+      "reason": "Corporations are the household's own Canadian-controlled private corporations."
+    },
+    {
+      "id": "payroll-hardship-spreading-and-later-pays-tax",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [
+        {
+          "act": "INCOME_TAX_ACT",
+          "section": "227(8.4)"
+        }
+      ],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Each pay withholds its own tax, as far as its cash goes: no spreading of the tax on a large non-cash benefit over the balance of the year for undue hardship (T4130, the employer's option on a fact the request does not have), no employee's request that a later pay deduct more (T4001), and no non-resident payee's recovery of tax not withheld (the employees are resident).",
+      "reason": "Options and requests on facts outside a pay's own figures; the engine's employees are resident."
+    },
+    {
+      "id": "payroll-amounts-not-deducted-before-the-plan",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "A plan's first year carries no CPP or EI not deducted from earlier payments and still recoverable at its start: the projection's opening has no field for them, so none is recovered or lapses in the first year. A payroll request gives them itself (deductionsNotRecovered).",
+      "reason": "The plan's opening balances do not record an employer's short pays of the year before."
+    },
+    {
+      "id": "payroll-slip-and-return-identification",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T4",
+          "line": "12"
+        },
+        {
+          "form": "T4",
+          "line": "29"
+        },
+        {
+          "form": "T4",
+          "line": "50"
+        },
+        {
+          "form": "T4",
+          "line": "54"
+        },
+        {
+          "form": "T4_SUMMARY",
+          "line": "82"
+        },
+        {
+          "form": "T4_SUMMARY",
+          "line": "84"
+        },
+        {
+          "form": "T4_SUMMARY",
+          "line": "86"
+        },
+        {
+          "form": "ON_EHT_RETURN",
+          "line": "8"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The response writes a slip's and a return's amounts, not who files it or what was paid: no social insurance number (T4 box 12), employment code (29), RPP or DPSP registration number (50) or employer's account number (54); the T4 Summary's remittances made, overpayment and balance due (lines 82 to 86) and the EHT return's payment amount (line 8) are the employer's books', the remittances and instalments each given where they fall due.",
+      "reason": "The calculators hold no names, numbers or payments made; the response's remittances and instalments say what is due and when."
+    },
+    {
+      "id": "payroll-slip-boxes-not-met",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T4",
+          "line": "45"
+        },
+        {
+          "form": "T4",
+          "line": "46"
+        },
+        {
+          "form": "T4",
+          "line": "52"
+        },
+        {
+          "form": "T4_SUMMARY",
+          "line": "52"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "No employer-offered dental benefits code (T4 box 45), no charitable donations deducted from pay (46) and no pension adjustment (52; T4 Summary line 52): the request has no field for a dental plan, payroll giving or a registered pension plan's benefit accrual.",
+      "reason": "The plan's employers offer no dental plan or payroll giving, and its registered pension contributions are given as deducted amounts (rppContributions), with no pension adjustment worked out."
+    },
+    {
+      "id": "payroll-quebec-and-other-provinces-lines",
+      "status": "DEFERRED",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T4",
+          "line": "17"
+        },
+        {
+          "form": "T4",
+          "line": "17A"
+        },
+        {
+          "form": "T4",
+          "line": "55"
+        },
+        {
+          "form": "T4",
+          "line": "56"
+        },
+        {
+          "form": "T4127",
+          "line": "BPAMB"
+        },
+        {
+          "form": "T4127",
+          "line": "BPANS"
+        },
+        {
+          "form": "T4127",
+          "line": "BPAYT"
+        },
+        {
+          "form": "T4127",
+          "line": "DQ"
+        },
+        {
+          "form": "T4127",
+          "line": "D2Q"
+        },
+        {
+          "form": "T4127",
+          "line": "F5Q"
+        },
+        {
+          "form": "T4127",
+          "line": "K2Q"
+        },
+        {
+          "form": "T4127",
+          "line": "K2RQ"
+        },
+        {
+          "form": "T4127",
+          "line": "K4P"
+        },
+        {
+          "form": "T4127",
+          "line": "K5P"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": "Other provinces",
+      "behavior": "A T4 has no Quebec Pension Plan contributions (boxes 17, 17A) and no provincial parental insurance plan premiums or insurable earnings (55, 56), and a pay works none of T4127's factors for Quebec, the territories or another province's basic personal amount and credits: a request naming a province other than Ontario is refused on its field.",
+      "reason": "Another province's withholding, and Quebec's QPP and QPIP, wait with its rules."
+    },
+    {
+      "id": "payroll-t4127-federal-formulas",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T4127",
+          "line": "BPAF"
+        },
+        {
+          "form": "T4127",
+          "line": "CEA"
+        },
+        {
+          "form": "T4127",
+          "line": "K"
+        },
+        {
+          "form": "T4127",
+          "line": "K1"
+        },
+        {
+          "form": "T4127",
+          "line": "K2"
+        },
+        {
+          "form": "T4127",
+          "line": "K2R"
+        },
+        {
+          "form": "T4127",
+          "line": "K4"
+        },
+        {
+          "form": "T4127",
+          "line": "R"
+        },
+        {
+          "form": "T4127",
+          "line": "T1"
+        },
+        {
+          "form": "T4127",
+          "line": "T3"
+        },
+        {
+          "form": "T4127",
+          "line": "TC"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The federal tax withheld is the Income Tax Regulations' (s. 102(1) on Schedule I's ranges, s. 103 on a bonus or retroactive increase, s. 106(1) past the ranges), not T4127's Option 1 federal factors: T4127's federal figures are a published example's sourceMethod, the Regulations' asserted beside them. The province's part is T4127's Option 1, which its regulation adopts.",
+      "reason": "No federal provision adopts T4127."
+    },
+    {
+      "id": "payroll-t4127-option-2-cumulative-averaging",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "T4127",
+          "line": "M"
+        },
+        {
+          "form": "T4127",
+          "line": "M1"
+        },
+        {
+          "form": "T4127",
+          "line": "S1"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "Each pay is worked by T4127's Option 1 for the province's part: no cumulative averaging over the year to date (Option 2), which the request has no field to choose.",
+      "reason": "Option 2 is the employer's alternative method; a plan's pays are worked one way."
+    },
+    {
+      "id": "payroll-td1-lines-behind-the-total-claim",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [
+        {
+          "form": "TD1",
+          "line": "1"
+        },
+        {
+          "form": "TD1",
+          "line": "2"
+        },
+        {
+          "form": "TD1",
+          "line": "3"
+        },
+        {
+          "form": "TD1",
+          "line": "4"
+        },
+        {
+          "form": "TD1",
+          "line": "5"
+        },
+        {
+          "form": "TD1",
+          "line": "6"
+        },
+        {
+          "form": "TD1",
+          "line": "7"
+        },
+        {
+          "form": "TD1",
+          "line": "8"
+        },
+        {
+          "form": "TD1",
+          "line": "9"
+        },
+        {
+          "form": "TD1",
+          "line": "10"
+        },
+        {
+          "form": "TD1",
+          "line": "11"
+        },
+        {
+          "form": "TD1",
+          "line": "12"
+        }
+      ],
+      "unwiredFields": [],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "The request takes the TD1's total claim amount (line 13, federalClaim, and the province's, provincialClaim), not the lines that add up to it; left out, the basic personal amount is claimed.",
+      "reason": "The employer withholds on the total the employee gives; what makes it up is the employee's own return's."
+    },
+    {
+      "id": "payroll-planning-standalone-only-fields",
+      "status": "OUT_OF_SCOPE",
+      "provisions": [],
+      "formLines": [],
+      "unwiredFields": [
+        "com.jagsits.financial.payroll.PayPeriodRequest.additionalTax",
+        "com.jagsits.financial.payroll.PayPeriodRequest.authorizedDeductions",
+        "com.jagsits.financial.payroll.PayPeriodRequest.authorizedDeductionsPaysLeft",
+        "com.jagsits.financial.payroll.PayPeriodRequest.bonusRegisteredPlanContributionsNotDeducted",
+        "com.jagsits.financial.payroll.PayPeriodRequest.bonusType",
+        "com.jagsits.financial.payroll.PayPeriodRequest.cppElectionRevoked",
+        "com.jagsits.financial.payroll.PayPeriodRequest.cppNotDeducted",
+        "com.jagsits.financial.payroll.PayPeriodRequest.deductionsNotRecovered",
+        "com.jagsits.financial.payroll.PayPeriodRequest.eiPremiumsNotDeducted",
+        "com.jagsits.financial.payroll.PayPeriodRequest.federalClaim",
+        "com.jagsits.financial.payroll.PayPeriodRequest.northernResidentsDeduction",
+        "com.jagsits.financial.payroll.PayPeriodRequest.payPeriodsInYear",
+        "com.jagsits.financial.payroll.PayPeriodRequest.pensionableMonths",
+        "com.jagsits.financial.payroll.PayPeriodRequest.previousGrossPay",
+        "com.jagsits.financial.payroll.PayPeriodRequest.provincialClaim",
+        "com.jagsits.financial.payroll.PayPeriodRequest.provincialReductionDependants",
+        "com.jagsits.financial.payroll.PayPeriodRequest.registeredPlanContributionsNotDeducted",
+        "com.jagsits.financial.payroll.PayPeriodRequest.retroactivePayPeriods",
+        "com.jagsits.financial.payroll.PayPeriodRequest.rppContributions",
+        "com.jagsits.financial.payroll.PayPeriodRequest.secondAdditionalCppNotDeducted",
+        "com.jagsits.financial.payroll.PayPeriodRequest.supportPayments",
+        "com.jagsits.financial.payroll.PayPeriodRequest.supportPaymentsNotDeducted",
+        "com.jagsits.financial.payroll.PayPeriodRequest.unionDues",
+        "com.jagsits.financial.payroll.PayPeriodRequest.unionDuesNotDeducted",
+        "com.jagsits.financial.payroll.PayPeriodRequest.yearToDate",
+        "com.jagsits.financial.payroll.PayrollRequest$Employee.payPeriodEnd",
+        "com.jagsits.financial.payroll.PayrollRequest$Employee.yearToDate",
+        "com.jagsits.financial.payroll.PayrollRequest$Member.eligible",
+        "com.jagsits.financial.payroll.PayrollRequest$OtherEmployer.propertyAcquired",
+        "com.jagsits.financial.payroll.PayrollRequest$PastYear.associatedRemitted",
+        "com.jagsits.financial.payroll.PayrollRequest$PastYear.months",
+        "com.jagsits.financial.payroll.PayrollRequest$PastYear.required",
+        "com.jagsits.financial.payroll.PayrollRequest$PayrollTaxFacts.eligible",
+        "com.jagsits.financial.payroll.PayrollRequest$PayrollTaxFacts.estimatedRemuneration",
+        "com.jagsits.financial.payroll.PayrollRequest$Remitting.associatedMonthlyWithholding",
+        "com.jagsits.financial.payroll.PayrollRequest$Remitting.compliant",
+        "com.jagsits.financial.payroll.PayrollRequest$Remitting.newEmployerFrom"
+      ],
+      "enforcement": "NO_FIELD",
+      "validator": null,
+      "roadmap": null,
+      "behavior": "In the projection an employee's pays are the plan's salaries and bonuses on their dates, each with the benefits and RRSP pays given with it: the basic personal amounts are claimed (no TD1 claim, dependants or extra tax asked), nothing is directed from a pay but RRSP premiums (no RPP contributions, union dues, support payments, northern residents deduction or authorized deductions), a non-periodic payment is a bonus (no retroactive increase), every pay of the year is given (no year to date, and a pay period's count and the CPP's months are worked from the pays' dates and the employee's dates), what a short pay leaves undeducted is the calculator's own answer carried on the employee (not each pay's stated shortfall), an election to stop contributing is never revoked, every associated employer is eligible for the exemption, and an employer's remitting history is its two years before the plan.",
+      "reason": "The plan holds a salary's amount, frequency, dates and employer; standalone callers set every field."
+    }
+  ]
+}

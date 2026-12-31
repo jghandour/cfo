@@ -1,0 +1,152 @@
+{
+  "startDate": "2026-01-01",
+  "people": [
+    {
+      "_type": "TAXPAYER",
+      "id": "p1",
+      "name": "Alex",
+      "birthDate": "1966-01-01",
+      "retirementDate": "2020-01-01",
+      "lifeExpectancy": 61
+    }
+  ],
+  "assumptions": {
+    "inflationRate": 0,
+    "wageGrowthRate": 0,
+    "shelterRate": 0,
+    "annualReturnRate": 0
+  },
+  "budget": {
+    "ageBasisPersonId": "p1",
+    "transfers": [
+      {
+        "id": "opco-buys",
+        "name": "OpCo buys",
+        "amount": {
+          "_type": "FIXED",
+          "value": 6000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2026-12-10"
+        },
+        "fromAccountId": "opco-chequing",
+        "toAccountId": "opco-investments"
+      },
+      {
+        "id": "alex-sells",
+        "name": "Alex sells",
+        "amount": {
+          "_type": "FIXED",
+          "value": 5000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-05"
+        },
+        "fromAccountId": "alex-broker",
+        "toAccountId": "chequing"
+      },
+      {
+        "id": "opco-sells-in-period",
+        "name": "OpCo sells within the 30 days",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-01-20"
+        },
+        "fromAccountId": "opco-investments",
+        "toAccountId": "opco-chequing"
+      },
+      {
+        "id": "opco-sells-after",
+        "name": "OpCo sells after the period",
+        "amount": {
+          "_type": "FIXED",
+          "value": 1000
+        },
+        "frequency": "SINGLE",
+        "starts": {
+          "_type": "DATE",
+          "date": "2027-03-01"
+        },
+        "fromAccountId": "opco-investments",
+        "toAccountId": "opco-chequing"
+      }
+    ]
+  },
+  "accounts": [
+    {
+      "id": "chequing",
+      "name": "Chequing",
+      "_type": "CHEQUING",
+      "ownerId": "p1",
+      "balance": 10000,
+      "annualReturnRate": 0
+    },
+    {
+      "id": "alex-broker",
+      "name": "Alex's broker",
+      "_type": "NON_REGISTERED",
+      "ownerId": "p1",
+      "holdings": {
+        "_type": "LISTED",
+        "investments": [
+          {
+            "id": "alex-equity",
+            "name": "All-equity ETF",
+            "security": "XEQT",
+            "balance": 10000,
+            "annualReturnRate": 0,
+            "adjustedCostBase": 14000
+          }
+        ]
+      }
+    }
+  ],
+  "corporations": [
+    {
+      "id": "opco",
+      "name": "OpCo",
+      "shareholders": [
+        {
+          "holderId": "p1",
+          "activeInBusiness": true
+        }
+      ],
+      "accounts": [
+        {
+          "id": "opco-chequing",
+          "name": "Chequing",
+          "_type": "CHEQUING",
+          "balance": 50000,
+          "annualReturnRate": 0
+        },
+        {
+          "id": "opco-investments",
+          "name": "Investments",
+          "_type": "NON_REGISTERED",
+          "holdings": {
+            "_type": "LISTED",
+            "investments": [
+              {
+                "id": "opco-equity",
+                "name": "All-equity ETF",
+                "security": "XEQT",
+                "balance": 0,
+                "annualReturnRate": 0,
+                "adjustedCostBase": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

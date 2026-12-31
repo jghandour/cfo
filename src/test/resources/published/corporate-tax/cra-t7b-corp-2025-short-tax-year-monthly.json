@@ -1,0 +1,96 @@
+{
+  "source": {
+    "publisher": "Canada Revenue Agency",
+    "document": "T7B-CORP, Corporation Instalment Guide 2025",
+    "edition": "T7B Corp.(E) Rev. 24, web edition",
+    "section": "Special rules, Short tax years, Example (Corporation C, monthly)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t7b-corp/corporation-instalment-guide.html",
+    "read": "2026-11-11",
+    "stored": "t7b-corp-2025.txt"
+  },
+  "quote": "Example Corporation C's previous tax year end was January 14, 2025. Its current tax year is cut short as follows: Start of tax year: January 15, 2025 End of tax year: August 31, 2025 Tax owed by instalments under option 2: $300,000. Seven monthly instalments of $25,000 (1/12 of $300,000) each must be paid on February 14, March 14, April 14, May 14, June 14, July 14, and August 14. If the actual tax for the year is $400,000, the remaining $225,000 is due by the balance-due day.",
+  "notes": "The guide's year from January 15 to August 31, 2025 (its previous year ending January 14, 2025), run a year later with the same days: from January 15 to August 31, 2026, its option 2 base $300,000 (last year's tax, the opening's, taken as federal). Its $400,000 of actual tax is made by the year's business income, $1,610,891.70 (federal tax at 15%, $150,000 of adjusted aggregate investment income grinding the federal business limit to nil, s. 125(5.1)(b): the case's own figure, and of the taxation years that ended in 2025, the opening's precedingCalendarYear, since the previous year ended on January 14 of the calendar year this one ends in and E reads the years \"that ended in the preceding calendar year\"; Ontario's at its rates on the year's days), which only the balance reads. Seven complete months, so seven instalments on the 14th (s. 157(1)(a)(ii): \"on or before the last day of each month in the year\", months counted from the year's start), the part-month from August 15 none. June 14, 2026 is a Sunday (in the guide's 2025 a Saturday): its dueDate stays June 14, and it may be paid on June 15, its paymentDate (Interpretation Act s. 26).",
+  "request": {
+    "year": 2026,
+    "corporations": [
+      {
+        "id": "c",
+        "name": "Corporation C",
+        "taxYearStart": "2026-01-15",
+        "taxYearEnd": "2026-08-31",
+        "activeBusinessIncome": 1610891.7,
+        "instalments": "MONTHLY",
+        "opening": {
+          "federalTax": 300000,
+          "provincialTax": 0,
+          "precedingCalendarYear": {
+            "adjustedAggregateInvestmentIncome": 150000
+          }
+        }
+      }
+    ]
+  },
+  "expected": [
+    {
+      "as": "Seven monthly instalments of $25,000 (1/12 of $300,000)",
+      "value": 25000,
+      "path": "corporations.c.payments.instalments[0].amount"
+    },
+    {
+      "as": "February 14",
+      "value": "2026-02-14",
+      "path": "corporations.c.payments.instalments[0].dueDate"
+    },
+    {
+      "as": "March 14",
+      "value": "2026-03-14",
+      "path": "corporations.c.payments.instalments[1].dueDate"
+    },
+    {
+      "as": "April 14",
+      "value": "2026-04-14",
+      "path": "corporations.c.payments.instalments[2].dueDate"
+    },
+    {
+      "as": "May 14",
+      "value": "2026-05-14",
+      "path": "corporations.c.payments.instalments[3].dueDate"
+    },
+    {
+      "as": "June 14",
+      "value": "2026-06-14",
+      "path": "corporations.c.payments.instalments[4].dueDate"
+    },
+    {
+      "as": "June 14",
+      "value": "2026-06-15",
+      "path": "corporations.c.payments.instalments[4].paymentDate",
+      "reads": "June 14, 2026 is a Sunday. Interpretation Act s. 35(1) \"holiday\" names \"Sunday\", and s. 26: \"Where the time limited for the doing of a thing expires or falls on a holiday, the thing may be done on the day next following that is not a holiday.\" The guide (Paying on time) agrees: \"When the due date falls on a Saturday, Sunday, or public holiday recognized by the CRA, your payment is considered on time for calculating instalment interest and penalty if the CRA receives it on or before the next business day.\" So the June 14 instalment may be paid on June 15, 2026, its paymentDate; its dueDate stays June 14."
+    },
+    {
+      "as": "July 14",
+      "value": "2026-07-14",
+      "path": "corporations.c.payments.instalments[5].dueDate"
+    },
+    {
+      "as": "August 14",
+      "value": "2026-08-14",
+      "path": "corporations.c.payments.instalments[6].dueDate"
+    },
+    {
+      "as": "August 14.",
+      "value": null,
+      "path": "corporations.c.payments.instalments[7].dueDate"
+    },
+    {
+      "as": "If the actual tax for the year is $400,000",
+      "value": 400000,
+      "path": "corporations.c.netTax"
+    },
+    {
+      "as": "the remaining $225,000 is due by the balance-due day",
+      "value": 225000,
+      "path": "corporations.c.payments.balance"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "year": 2026,
+  "portfolio": {
+    "balance": 1000000,
+    "yields": {
+      "interestRate": -0.01
+    }
+  }
+}

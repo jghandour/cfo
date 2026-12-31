@@ -1,0 +1,172 @@
+Source: https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t3sch9/t3sch9-25e.pdf
+Form: T3_SCHEDULE_9
+Version: T3 SCH 9 E (25)
+Downloaded: 2026-11-10
+Note: This is not the official version. It is a plain-text copy of the text in the Canada Revenue Agency's PDF, extracted for checking this project's form lines; for the official form, see canada.ca, which is authoritative.
+Contents: the form's whole text, page by page.
+----------------------------------------------------------------------
+
+=== page 1
+T3–
+Income Allocations and Designations to Beneficiaries
+Protected B when completed
+Schedule 9
+Enter the tax year in the box above.
+Include a completed copy of this schedule with the T3 trust return.
+Do not complete this schedule if line 26 of the T3 return is zero or negative, unless the trust is:
+• a revocable/reversionary trust or blind trust which has realized either:
+• a loss from property that the trust received from a person, or
+• an allowable capital loss from the disposition of property that the trust received from a person
+• an insurance segregated fund trust that realized a capital loss from the disposition of any property
+Part A – Total income allocations and designations to beneficiaries
+1. Number of beneficiaries to whom income on line 928 is being allocated
+(including beneficiaries being allocated less than $100 for whom no T3 slip is being prepared)
+9001
+2. Total resident income allocated under $100 per beneficiary for which no T3 slips were prepared
+9002
+3. Total resident income allocated to non-taxable entities
+9003
+4. Total taxable capital gains, excluding return of capital, allocated to redeeming unit holders using Form T5008
+9004
+5. Do the T3 slips include amounts attributed to a person under a provision other than subsection 75(2)?
+If yes, attach a statement showing the amount, the full name, and the tax identification number of the person(s) and any
+transferor(s). For additional information, see Chapter 3 on the T4013, T3 Trust Guide. 6. Is the trust reporting income (or losses), or taxable capital gains (or allowable capital losses) to which subsection 75(2) applies?
+If yes, attach a statement showing the amount, the full name, and the tax identification number of the person(s) to which the
+amount is being attributed to. For additional information, see Chapter 3 on the T4013, T3 Trust Guide.
+7. Was each beneficiary allocated an equal share of the income? If no, attach a statement showing the breakdown. 9005
+9006
+9007
+Yes Yes Yes 1 No 2
+1 No 2
+1 No 2
+Box
+no. Type of income Column 1
+Resident
+Column 2
+Non-resident
+Column 3
+By preferred beneficiary
+election
+21 Taxable capital gains 9211 1* 9212 2* 9213
+1*
+921
+22 Lump sum pension income 9221 9222
+922
+23 Actual amount of dividends other than eligible dividends 9231 9232 9233
+923
+24 Foreign business income 9241 9242 9243
+924
+25 Foreign non-business income 9251 9252 9253
+925
+26 Other income 9261 9262 9263
+926
+49 Actual amount of eligible dividends 9491 9492 9493
+949
+Totals
+4* Part B – Summary of other amounts designated to beneficiaries
+3*
+928
+Box
+no. Description Column 1
+Resident
+Column 2
+Non-resident
+Column 3
+By preferred beneficiary
+election
+30 Taxable capital gains eligible for deduction 5*, 6*, 9301 1* 9302 9303
+1*
+930
+31 Qualifying pension income 9311
+931
+32 Taxable amount of dividends other than eligible
+dividends (see line 932 on the T4013, T3 Trust Guide) 9321 9323
+932
+33 Foreign business income tax paid 9331 9332 9333
+933
+34 Foreign non-business income tax paid 9341 9342 9343
+934
+35 Eligible death benefits 9351 9352
+935
+37 Insurance segregated fund net capital losses 7*, 9361 1*
+9362
+937
+38 Part XII.2 tax credit 9381
+938
+39 Dividend tax credit for dividends other than eligible
+9.0301%
+dividends (line 932 )× =
+9391 9393
+939
+40 Investment costs or expenditures for
+investment tax credit 9401 9402 9403
+940
+41 Investment tax credit 9*
+9411 9412 9413
+941
+42 Amount resulting in cost base adjustment 9551 9552 9553
+942
+45 Other credits 9451 9452
+945
+46 Pension income qualifying for an eligible annuity for a
+minor 9461 9462
+946
+47 Retiring allowance qualifying for transfer to an RPP or
+RRSP 9561 9562
+947
+48 Eligible amount of charitable donations 8*
+9481 9482
+948
+50 Taxable amount of eligible dividends
+(see line 950 on the T4013, T3 Trust Guide) 9501 9503
+950
+51 Dividend tax credit for eligible dividends
+15.0198%
+(line 950 )× =
+9511 9513
+951
+T3 SCH 9 E (25) (Ce formulaire est disponible en français.) Page 1 of 2
+
+=== page 2
+Protected B when completed
+Box
+no. Description Column 1
+Resident
+Column 2
+Non-resident
+Column 3
+By preferred beneficiary
+election
+55
+Box 30 Capital gains eligible for deduction from
+dispositions of qualified farm and fishing property
+(QFFP)
+1* 1*
+29301 29302 29303
+930-1B
+57
+Box 30 Capital gains eligible for deduction from
+dispositions of qualified small business corporation
+shares (QSBCS)
+1* 1*
+49301 49302 49303
+930-2B
+See the privacy notice on your return.
+Notes
+1* When completing T3 slips and the T3 Summary, multiply the amounts by 2. In addition, if you have reported an amount in column 1 or 3, you must complete the tables above.
+See Boxes 21, 30, 37, 55, and 57 in Chapter 4 of the T4013, T3 Trust Guide for instructions on how to report these amounts on the T3 slips.
+2* Taxable capital gains can only be designated to a non-resident beneficiary if they are the beneficiary of a trust that is a mutual fund trust throughout the tax year.
+3* Enter this amount on lines 8 and 15 of Schedule 10, Part XII.2 Tax, Part XIII Non-Resident Withholding Tax, and Part II.2 Tax on Repurchases of Equity.
+4* The total of line 928 cannot be greater than the amount on line 26 of the T3 return.
+5* Special rules apply where the trust is designating, in its tax year, an amount in respect of a beneficiary relating to a capital gain reserve claimed by the trust in a prior tax year
+which is eligible for the beneficiary's capital gains deduction. See the T4013, T3 Trust Guide for instructions on how to complete Box 30 and the Footnotes area of the T3 slip to
+ensure beneficiaries have sufficient information to claim the capital gains deduction.
+6* Special rules apply where the trust is designating, in its tax year, amounts in respect of its beneficiaries that include both taxable capital gains which are eligible for a beneficiary's
+capital gains deduction and taxable capital gains that are not eligible. See the T4013, T3 Trust Guide for information on the amount of eligible taxable capital gains that the trust
+may designate to each beneficiary.
+7* The amount on line 937 cannot be greater than the net capital loss reported on line 25 of Schedule 1, Dispositions of Capital Property.
+8* Only communal organizations can designate these amounts. For more information, see the T4013, T3 Trust Guide and Guide P113, Gifts and Income Tax.
+9* Only graduated rate estates and communal organizations can designate these amounts. For more information, see the T4013, T3 Trust Guide.
+T3 SCH 9 E (25) Page 2 of 2
+
+

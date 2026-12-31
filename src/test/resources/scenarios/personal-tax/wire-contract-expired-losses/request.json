@@ -1,0 +1,16 @@
+{
+  "year": 2026,
+  "people": [
+    {
+      "id": "p1",
+      "name": "Alex",
+      "age": 50,
+      "interestAndInvestmentIncome": 2000,
+      "nonCapitalLosses": {
+        "2005": 1000,
+        "2006": 4000,
+        "2010": 3000
+      }
+    }
+  ]
+}
