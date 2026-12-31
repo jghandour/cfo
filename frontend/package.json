@@ -19,7 +19,7 @@
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.2.3",
     "@vue/test-utils": "^2.4.6",
-    "happy-dom": "^17.4.4",
+    "happy-dom": "^21.0.4",
     "openapi-typescript": "^7.6.1",
     "typescript": "^5.8.2",
     "vite": "^6.2.5",
